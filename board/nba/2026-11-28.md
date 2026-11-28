@@ -1,6 +1,6 @@
 # NBA board, 2026-11-28
 
-Slate updated 2026-11-28 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-28 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -13,6 +13,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 13:15 Philadelphia 76ers: Dean Wade Out → Day-To-Day
 - 14:05 Charlotte Hornets: Ryan Kalkbrenner Day-To-Day → removed from report
 - 14:05 Chicago Bulls: Josh Giddey not listed → Day-To-Day
+- 14:45 Indiana Pacers: Quenton Jackson not listed → Out
+- 14:45 Philadelphia 76ers: Dean Wade Day-To-Day → Out
+- 14:45 Philadelphia 76ers: Kentavious Caldwell-Pope not listed → Day-To-Day
+- 14:45 Philadelphia 76ers: Dominick Barlow not listed → Out
 
 ## ORL @ WSH, 17:00 ET
 Line: ORL -3.5, total 218.5 (DraftKings).
@@ -99,8 +103,8 @@ Line: CHA -6.5, total 212.5 (DraftKings).
 | Ryan Kalkbrenner | – | 14.8 (6.4) → 16.9 (8.5) | 3.8/4.5 → 5 (0–10) | 4.4/5.1 → 4 (1–8) | 0.6/1.2 → 0 (0–2) | 0/0 → 0 (0–0) | 10 (3–19) |
 
 ## IND @ CHI, 20:00 ET
-Line: CHI -1.5, total 231.5 (DraftKings).
-**IND** (back-to-back). Out: Tyrese Haliburton, T.J. McConnell, Ben Sheppard. Freed minutes: 58.7.
+Line: IND -1.5, total 231.5 (DraftKings).
+**IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, T.J. McConnell, Ben Sheppard. Freed minutes: 80.3.
 - Without T.J. McConnell: Kobe Brown min +12.2, pts +5.3, reb +2.3, ast +1.2 (n=6 vs 2)
 - Without Tyrese Haliburton: Aaron Nesmith min +8.8, pts -1.6, reb +2, ast +1 (n=13 vs 3)
 - Without T.J. McConnell: Jarace Walker min +7.3, pts +1.5, reb +3.1, ast +0.7 (n=12 vs 6)
@@ -115,7 +119,7 @@ Line: CHI -1.5, total 231.5 (DraftKings).
 | Ivica Zubac | – | 26.4 (3.6) → 26 (18.3) | 10.8/10.6 → 11 (4–19) | 11.6/9.6 → 10 (5–16) | 2/1.8 → 2 (0–4) | 0/0 → 0 (0–0) | 23 (12–36) |
 | Kelly Oubre Jr. | – | 23.6 (5.4) → 24.8 (17.2) | 15.4/12.1 → 13 (5–21) | 4.4/3.4 → 4 (1–7) | 0.4/1.1 → 1 (0–2) | 1.8/1.2 → 1 (0–3) | 18 (8–28) |
 | Obi Toppin | – | 20.8 (3.9) → 19.5 (11.8) | 10.2/11.2 → 11 (4–19) | 3.6/4.1 → 4 (1–8) | 1.8/1.6 → 2 (0–4) | 0.8/1.3 → 1 (0–3) | 17 (7–29) |
-| Quenton Jackson | – | 20 (3.8) → 21.1 (13.4) | 7.6/8.9 → 9 (3–16) | 2.4/3.4 → 3 (1–6) | 1.8/2.7 → 2 (1–5) | 1/1.1 → 1 (0–2) | 15 (6–25) |
+| Quenton Jackson | Out | 20 (3.8) | 7.6/8.9 | 2.4/3.4 | 1.8/2.7 | 1/1.1 | – |
 | Braden Smith | – | 18.4 (10.5) → 18.3 (5.3) | 5.4/4.8 → 5 (0–12) | 2.4/1.4 → 2 (0–6) | 3.8/3.2 → 2 (0–5) | 0.8/0.5 → 0 (0–2) | 10 (1–22) |
 | Jalen Slawson | – | 16.2 (4.2) → 16.9 (9.2) | 7.2/4.8 → 6 (1–11) | 5/3.8 → 4 (1–7) | 2/1.4 → 2 (0–4) | 0.8/0.4 → 1 (0–2) | 11 (3–21) |
 | T.J. McConnell | Out | 15.8 (4.1) | 8.2/7 | 2.8/2.3 | 5.2/4.3 | 0/0 | – |
@@ -141,7 +145,7 @@ Line: CHI -1.5, total 231.5 (DraftKings).
 | Patrick Williams | – | 17.2 (5.4) → 18.6 (10.9) | 5.6/6.8 → 6 (1–12) | 2.4/2.8 → 2 (0–5) | 1/1.5 → 1 (0–3) | 0.8/1 → 1 (0–3) | 10 (3–19) |
 
 ## OKC @ MIL, 20:00 ET
-Line: OKC -12.5, total 228.5 (DraftKings).
+Line: OKC -13.5, total 226.5 (DraftKings).
 **OKC** (2 rest days). Out: Jalen Williams, Chet Holmgren, Aday Mara, Jaylin Williams, Cason Wallace, Nikola Topic. Freed minutes: 128.8. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +17.7, pts +6.5, reb +3.2, ast +1.5 (n=16 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +17.7, pts +6.5, reb +3.2, ast +1.5 (n=16 vs 3)
@@ -179,12 +183,12 @@ Line: OKC -12.5, total 228.5 (DraftKings).
 | Pete Nance | – | 13.7 (10.3) → 14.2 (1.5) | 3.3/3.3 → 4 (0–11) | 1.3/1.3 → 2 (0–5) | 1.3/1.3 → 1 (0–3) | 0.3/0.3 → 0 (0–2) | 7 (0–17) |
 
 ## PHI @ HOU, 20:30 ET
-Line: HOU -12.5, total 219.5 (DraftKings).
-**PHI** (back-to-back). Out: Joel Embiid, LeBron James, Jaylen Brown. Freed minutes: 97.1. Out all season so far (already in the lines): Ariel Hukporti.
+Line: HOU -13.5, total 219.5 (DraftKings).
+**PHI** (back-to-back). Out: Joel Embiid, LeBron James, Dean Wade, Jaylen Brown, Dominick Barlow. Freed minutes: 139. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Jaylen Brown: Anfernee Simons min +9.7, pts +10.1, reb -0.3, ast +0.7 (n=4 vs 16)
+- Without Dean Wade: Justin Edwards min +7.3, pts +1.1, reb +0.3, ast +0 (n=2 vs 7)
 - Without Jaylen Brown: Justin Edwards min +7.3, pts +1.1, reb +0.3, ast +0 (n=2 vs 7)
 - Without Joel Embiid: Jabari Walker min +6.9, pts +4.4, reb +0.6, ast -0.1 (n=4 vs 12)
-- Without Joel Embiid: Dean Wade min +6.7, pts +2, reb +0.3, ast +2.3 (n=5 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -192,12 +196,12 @@ Line: HOU -12.5, total 219.5 (DraftKings).
 | Tyrese Maxey | – | 34.4 (2.2) → 33 (25.4) | 21.4/25.3 → 22 (12–34) | 2.4/3.2 → 3 (1–5) | 6/5.7 → 5 (2–9) | 1.8/2.4 → 2 (0–4) | 31 (18–45) |
 | Joel Embiid | Out | 31.6 (3.5) | 24.6/20 | 8.6/9.1 | 4.6/4.1 | 0.6/0.5 | – |
 | LeBron James | Out | 31.6 (2.4) | 22.4/17.4 | 6.4/6.9 | 6.6/6.8 | 2.4/1.3 | – |
-| Dean Wade | Day-To-Day | 31 (5.5) → 27.3 (19.6) | 6.6/4.7 → 6 (1–11) | 5.8/4.4 → 5 (2–9) | 1.6/1.7 → 1 (0–3) | 1.4/0.9 → 1 (0–3) | 12 (5–21) |
+| Dean Wade | Out | 31 (5.5) | 6.6/4.7 | 5.8/4.4 | 1.6/1.7 | 1.4/0.9 | – |
 | Jaylen Brown | Out | 29.4 (5.7) | 21.2/21.4 | 4.8/6 | 2.6/3.4 | 1.4/1.8 | – |
-| Kentavious Caldwell-Pope | – | 26.6 (6.2) → 24.4 (16.1) | 6.8/5.8 → 7 (2–14) | 2.6/2.6 → 2 (0–5) | 1.6/1.6 → 2 (0–5) | 1.6/1.4 → 1 (0–3) | 12 (4–21) |
+| Kentavious Caldwell-Pope | Day-To-Day | 26.6 (6.2) → 24.4 (16.1) | 6.8/5.8 → 7 (2–14) | 2.6/2.6 → 2 (0–5) | 1.6/1.6 → 2 (0–5) | 1.6/1.4 → 1 (0–3) | 12 (4–21) |
 | Anfernee Simons | – | 24.4 (6.8) → 22.5 (13.6) | 12.8/10.9 → 12 (4–21) | 1/1.8 → 2 (0–4) | 1.4/1.2 → 2 (0–4) | 2.8/2.4 → 2 (0–5) | 16 (6–27) |
 | Jabari Walker | – | 18.6 (3.5) → 17.8 (10.1) | 7.2/6.7 → 6 (1–13) | 4.6/4.6 → 4 (1–8) | 2/1.1 → 1 (0–3) | 0.6/0.6 → 1 (0–2) | 12 (4–22) |
-| Dominick Barlow | – | 15.2 (2.6) → 17 (9.3) | 9.8/9.8 → 7 (1–13) | 5.5/5.5 → 4 (1–8) | 0.5/0.5 → 1 (0–2) | 0.2/0.2 → 0 (0–1) | 12 (4–22) |
+| Dominick Barlow | Out | 15.2 (2.6) | 9.8/9.8 | 5.5/5.5 | 0.5/0.5 | 0.2/0.2 | – |
 | Adem Bona | – | 12.2 (6.2) → 13.4 (5.2) | 2.4/1.9 → 3 (0–7) | 3.8/3.8 → 3 (1–7) | 0.2/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 6 (1–14) |
 
 **HOU** (2 rest days). Out: Steven Adams. Freed minutes: 13.3.
