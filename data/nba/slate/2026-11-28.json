@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_et": "2026-11-28 16:15",
+ "updated_et": "2026-11-28 17:14",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "WSH",
    "away_name": "Orlando Magic",
    "home_name": "Washington Wizards",
-   "state": "pre",
+   "state": "in",
    "spread_text": "ORL -6.5",
    "spread": 6.5,
    "total": 217.5,
@@ -28,8 +28,8 @@
    "state": "pre",
    "spread_text": "CHA -6.5",
    "spread": -6.5,
-   "total": 212.5,
-   "odds_source": "DraftKings",
+   "total": 211.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "IND -1.5",
    "spread": 1.5,
    "total": 231.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -57,7 +57,7 @@
    "spread_text": "OKC -12.5",
    "spread": 12.5,
    "total": 222.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "HOU -13.5",
    "spread": -13.5,
    "total": 219.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -377,10 +377,10 @@
   "Washington Wizards": [
    {
     "player": "Anthony Davis",
-    "status": "Day-To-Day",
-    "detail": "Davis (illness) is listed as questionable for Saturday's game against the Magic.",
-    "type": "day-to-day",
-    "updated": "2026-11-28T20:19Z"
+    "status": "Out",
+    "detail": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+    "type": "out",
+    "updated": "2026-11-28T21:09Z"
    },
    {
     "player": "Tristan Vukcevic",
@@ -531,6 +531,13 @@
    "player": "Anthony Davis",
    "from": "not listed",
    "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 17:14",
+   "team": "Washington Wizards",
+   "player": "Anthony Davis",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
