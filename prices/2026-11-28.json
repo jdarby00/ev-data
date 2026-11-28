@@ -12,8 +12,7 @@
    "home": "Rockets",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -32,28 +31,9 @@
    "home": "Wizards",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z close skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
-   "players": [],
-   "requested_rev": 1,
-   "slate": false,
-   "snapshots": [],
-   "sport": "basketball_nba"
-  },
-  "basketball_nba|oklahoma city thunder@milwaukee bucks|player_points_rebounds_alternate": {
-   "api_away": "Oklahoma City Thunder",
-   "api_home": "Milwaukee Bucks",
-   "away": "Oklahoma City Thunder",
-   "close": false,
-   "commence_time": "2026-11-29T01:10:00Z",
-   "event_id": "638cefeed67cdd691e1686e024981563",
-   "home": "Milwaukee Bucks",
-   "issues": [
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
-   ],
-   "market": "player_points_rebounds_alternate",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -70,8 +50,7 @@
    "home": "Bulls",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_assists",
    "players": [],
@@ -90,8 +69,7 @@
    "home": "Bulls",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
    "players": [],
@@ -110,8 +88,7 @@
    "home": "Bulls",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -130,8 +107,7 @@
    "home": "Bucks",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
    "players": [],
@@ -150,8 +126,7 @@
    "home": "Bucks",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -170,8 +145,7 @@
    "home": "Bucks",
    "issues": [
     "2026-11-28T19:26:00Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-28T20:52:19Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_rebounds",
    "players": [],
@@ -179,45 +153,11 @@
    "slate": false,
    "snapshots": [],
    "sport": "basketball_nba"
-  },
-  "basketball_ncaab|slate|h2h": {
-   "away": "*",
-   "close": false,
-   "commence_time": "2026-11-29T03:30:00Z",
-   "event_id": "slate",
-   "games": 38,
-   "home": "*",
-   "issues": [
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
-   ],
-   "market": "h2h",
-   "players": [],
-   "requested_rev": 1,
-   "slate": true,
-   "snapshots": [],
-   "sport": "basketball_ncaab"
-  },
-  "basketball_ncaab|slate|spreads": {
-   "away": "*",
-   "close": false,
-   "commence_time": "2026-11-29T03:30:00Z",
-   "event_id": "slate",
-   "games": 38,
-   "home": "*",
-   "issues": [
-    "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)"
-   ],
-   "market": "spreads",
-   "players": [],
-   "requested_rev": 1,
-   "slate": true,
-   "snapshots": [],
-   "sport": "basketball_ncaab"
   }
  },
  "issues": [],
  "spent_month": 420,
  "spent_today": 0,
  "stop": null,
- "updated": "2026-11-28T21:50:42Z"
+ "updated": "2026-11-28T20:52:19Z"
 }
