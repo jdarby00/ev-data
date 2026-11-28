@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_et": "2026-11-28 05:20",
+ "updated_et": "2026-11-28 13:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "ORL -3.5",
    "spread": 3.5,
-   "total": 220.5,
+   "total": 218.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -26,9 +26,9 @@
    "away_name": "Brooklyn Nets",
    "home_name": "Charlotte Hornets",
    "state": "pre",
-   "spread_text": "CHA -5.5",
-   "spread": -5.5,
-   "total": 213.5,
+   "spread_text": "CHA -6.5",
+   "spread": -6.5,
+   "total": 212.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -42,7 +42,7 @@
    "state": "pre",
    "spread_text": "CHI -2.5",
    "spread": -2.5,
-   "total": 234.5,
+   "total": 233.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -54,8 +54,8 @@
    "away_name": "Oklahoma City Thunder",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "OKC -11.5",
-   "spread": 11.5,
+   "spread_text": "OKC -12.5",
+   "spread": 12.5,
    "total": 228.5,
    "odds_source": "Draft Kings",
    "season_type": 2
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "HOU -12.5",
    "spread": -12.5,
-   "total": 220.5,
+   "total": 219.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -80,9 +80,9 @@
    {
     "player": "Moritz Wagner",
     "status": "Out",
-    "detail": "Wagner (knee) won't be available for Friday's game against Toronto.",
+    "detail": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
     "type": "out",
-    "updated": "2026-11-26T21:33Z"
+    "updated": "2026-11-28T18:05Z"
    },
    {
     "player": "Nolan Traore",
@@ -93,6 +93,13 @@
    }
   ],
   "Charlotte Hornets": [
+   {
+    "player": "Michael Ajayi",
+    "status": "Day-To-Day",
+    "detail": "Charlotte transferred Ajayi to the G League on Tuesday.",
+    "type": "day-to-day",
+    "updated": "2026-11-28T15:46Z"
+   },
    {
     "player": "Grayson Allen",
     "status": "Out",
@@ -155,26 +162,26 @@
   "Houston Rockets": [
    {
     "player": "Steven Adams",
-    "status": "Day-To-Day",
-    "detail": "Adams (knee) is questionable for Saturday's game against the 76ers.",
-    "type": "day-to-day",
-    "updated": "2026-11-27T22:06Z"
+    "status": "Out",
+    "detail": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+    "type": "out",
+    "updated": "2026-11-28T17:41Z"
    }
   ],
   "Indiana Pacers": [
+   {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "detail": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
+    "type": "out",
+    "updated": "2026-11-28T15:24Z"
+   },
    {
     "player": "T.J. McConnell",
     "status": "Out",
     "detail": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
     "type": "out",
     "updated": "2026-11-27T23:02Z"
-   },
-   {
-    "player": "Tyrese Haliburton",
-    "status": "Out",
-    "detail": "Haliburton (hamstring) has been ruled out per Scott Agness of FieldhouseFiles.com for Friday's game against the 76ers. The guard participated in practice activities earlier this week as he continues working toward his return.",
-    "type": "out",
-    "updated": "2026-11-27T16:20Z"
    },
    {
     "player": "Ben Sheppard",
@@ -187,10 +194,10 @@
   "Milwaukee Bucks": [
    {
     "player": "Kasparas Jakucionis",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
-    "type": "out",
-    "updated": "2026-11-27T17:58Z"
+    "type": "day-to-day",
+    "updated": "2026-11-28T13:58Z"
    }
   ],
   "Oklahoma City Thunder": [
@@ -246,13 +253,6 @@
   ],
   "Orlando Magic": [
    {
-    "player": "Colin Castleton",
-    "status": "Out",
-    "detail": "Castleton totaled five points (2-4 FG, 1-1 3Pt) and four rebounds in seven minutes during Tuesday's 132-116 preseason win over the Cavaliers.",
-    "type": "out",
-    "updated": "2026-11-28T01:53Z"
-   },
-   {
     "player": "Kevin Porter Jr.",
     "status": "Out",
     "detail": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
@@ -299,9 +299,16 @@
    {
     "player": "Joel Embiid",
     "status": "Out",
-    "detail": "Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.",
+    "detail": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
     "type": "out",
-    "updated": "2026-11-28T05:48Z"
+    "updated": "2026-11-28T17:33Z"
+   },
+   {
+    "player": "Dean Wade",
+    "status": "Day-To-Day",
+    "detail": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
+    "type": "day-to-day",
+    "updated": "2026-11-28T13:58Z"
    },
    {
     "player": "LeBron James",
@@ -309,13 +316,6 @@
     "detail": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
     "type": "out",
     "updated": "2026-11-28T05:46Z"
-   },
-   {
-    "player": "Dean Wade",
-    "status": "Out",
-    "detail": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-    "type": "out",
-    "updated": "2026-11-27T23:33Z"
    },
    {
     "player": "Jaylen Brown",
@@ -363,5 +363,41 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-11-28 13:15",
+   "team": "Charlotte Hornets",
+   "player": "Michael Ajayi",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 13:15",
+   "team": "Houston Rockets",
+   "player": "Steven Adams",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 13:15",
+   "team": "Milwaukee Bucks",
+   "player": "Kasparas Jakucionis",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 13:15",
+   "team": "Orlando Magic",
+   "player": "Colin Castleton",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-28 13:15",
+   "team": "Philadelphia 76ers",
+   "player": "Dean Wade",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
