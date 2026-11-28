@@ -1,32 +1,7 @@
 {
  "date": "2026-11-28",
- "built_at": "2026-11-28T19:26:03Z",
+ "built_at": "2026-11-28T20:50:52Z",
  "code_card": [
-  {
-   "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Inter team total 1.5 under/no",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "home",
-   "team_id": "110",
-   "line": 1.5,
-   "side": "under",
-   "book": "draftkings",
-   "price": 212,
-   "p": 0.8272,
-   "p_mkt": 0.8272,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 3.12,
-   "edge": 1.5809,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false,
-   "role": "Value"
-  },
   {
    "lane": "likely",
    "sport": "nba",
@@ -92,7 +67,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 13 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5,
+   "team_spread": -13.5,
    "role": "Likely to win"
   },
   {
@@ -203,78 +178,6 @@
  "value": [
   {
    "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Inter team total 1.5 under/no",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "home",
-   "team_id": "110",
-   "line": 1.5,
-   "side": "under",
-   "book": "draftkings",
-   "price": 212,
-   "p": 0.8272,
-   "p_mkt": 0.8272,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 3.12,
-   "edge": 1.5809,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Inter team total 2.5 under/no",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "home",
-   "team_id": "110",
-   "line": 2.5,
-   "side": "under",
-   "book": "draftkings",
-   "price": -138,
-   "p": 0.9597,
-   "p_mkt": 0.9597,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 1.725,
-   "edge": 0.6555,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Genoa team total 0.5 over/yes",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "away",
-   "team_id": "3263",
-   "line": 0.5,
-   "side": "over",
-   "book": "draftkings",
-   "price": -151,
-   "p": 0.9235,
-   "p_mkt": 0.9235,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 1.662,
-   "edge": 0.5349,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
    "sport": "nba",
    "game": "IND @ CHI",
    "start_utc": "2026-11-29T01:00Z",
@@ -369,7 +272,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 15 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -604,7 +507,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 14 of 15 this season, 9 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -637,31 +540,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 15 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
-  },
-  {
-   "lane": "likely",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "event_id": "401874977",
-   "kind": "game",
-   "market": "moneyline",
-   "line": 0.0,
-   "side": "away",
-   "bet": "GEN to win",
-   "book": "draftkings",
-   "price": -360,
-   "p": 0.7344,
-   "p_mkt": 0.7344,
-   "basis": "all-books fair (6 books)",
-   "flags": [],
-   "anchor_only": true,
-   "tier": "Straight",
-   "decimal": 1.278,
-   "edge": -0.0614,
-   "gate_evidence": "team line: needs injury, rest and form checks by hand",
-   "parlay_ok": false
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -730,7 +609,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 14 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -864,7 +743,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 14 of 15 this season, 9 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -932,7 +811,7 @@
    "min_floor": 0.83,
    "gate_evidence": "cleared 11 of 15 this season, 8 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -1037,7 +916,7 @@
    "min_floor": 0.62,
    "gate_evidence": "cleared 14 of 19 this season, 8 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 15; minutes tonight -1.6",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -1070,7 +949,7 @@
    "min_floor": 0.46,
    "gate_evidence": "cleared 11 of 13 this season, 8 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 9",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -1136,7 +1015,7 @@
    "min_floor": 0.46,
    "gate_evidence": "cleared 10 of 13 this season, 7 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 9",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -1268,7 +1147,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 13 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -1719,7 +1598,7 @@
    "min_floor": 0.78,
    "gate_evidence": "cleared 12 of 18 this season, 7 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 25; minutes tonight +1.4",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -1786,7 +1665,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 9 of 13 this season, 7 of 10 in the last 10; minutes 21 a game, fewest in the last 5: 17",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -1884,7 +1763,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 13 of 18 this season, 7 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -1918,7 +1797,7 @@
    "min_floor": 0.83,
    "gate_evidence": "cleared 11 of 15 this season, 7 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -1951,7 +1830,7 @@
    "min_floor": 0.78,
    "gate_evidence": "cleared 12 of 17 this season, 6 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 22; minutes tonight -2.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -2019,7 +1898,7 @@
    "min_floor": 0.98,
    "gate_evidence": "cleared 9 of 14 this season, 7 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 24; minutes tonight +1.2",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2087,7 +1966,7 @@
    "min_floor": 0.83,
    "gate_evidence": "cleared 10 of 15 this season, 7 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -2284,7 +2163,7 @@
    "min_floor": 0.71,
    "gate_evidence": "cleared 11 of 16 this season, 6 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 14; minutes tonight -1.3",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -2384,7 +2263,7 @@
    "min_floor": 0.88,
    "gate_evidence": "cleared 12 of 18 this season, 8 of 10 in the last 10; minutes 34 a game, fewest in the last 5: 30",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -2418,7 +2297,7 @@
    "min_floor": 0.62,
    "gate_evidence": "cleared 12 of 19 this season, 5 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 15; minutes tonight -1.6",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -2482,7 +2361,7 @@
    "min_floor": 0.77,
    "gate_evidence": "cleared 5 of 8 this season, 5 of 8 in the last 8; minutes 22 a game, fewest in the last 5: 17",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -2547,7 +2426,7 @@
    "min_floor": 0.46,
    "gate_evidence": "cleared 8 of 13 this season, 7 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 9",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -2603,7 +2482,7 @@
    "min_floor": 0.88,
    "gate_evidence": "cleared 14 of 19 this season, 7 of 10 in the last 10; minutes 19 a game, fewest in the last 5: 17; minutes tonight -2.1 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -12.5
+   "team_spread": -13.5
   }
  ],
  "boost_plays": [
@@ -3299,78 +3178,6 @@
  "candidates": [
   {
    "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Inter team total 1.5 under/no",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "home",
-   "team_id": "110",
-   "line": 1.5,
-   "side": "under",
-   "book": "draftkings",
-   "price": 212,
-   "p": 0.8272,
-   "p_mkt": 0.8272,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 3.12,
-   "edge": 1.5809,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Inter team total 2.5 under/no",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "home",
-   "team_id": "110",
-   "line": 2.5,
-   "side": "under",
-   "book": "draftkings",
-   "price": -138,
-   "p": 0.9597,
-   "p_mkt": 0.9597,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 1.725,
-   "edge": 0.6555,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "bet": "Genoa team total 0.5 over/yes",
-   "event_id": "401874977",
-   "kind": "team_total",
-   "team_side": "away",
-   "team_id": "3263",
-   "line": 0.5,
-   "side": "over",
-   "book": "draftkings",
-   "price": -151,
-   "p": 0.9235,
-   "p_mkt": 0.9235,
-   "basis": "grid anchored to every book's 1X2 and total",
-   "flags": [],
-   "tier": "Straight",
-   "decimal": 1.662,
-   "edge": 0.5349,
-   "gate_evidence": "no player history in data",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
    "sport": "nba",
    "game": "IND @ CHI",
    "start_utc": "2026-11-29T01:00Z",
@@ -3463,7 +3270,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 15 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -3698,7 +3505,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 14 of 15 this season, 9 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -3731,31 +3538,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 15 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
-  },
-  {
-   "lane": "likely",
-   "sport": "soccer",
-   "game": "GEN @ INT",
-   "start_utc": "2026-11-28T19:45Z",
-   "event_id": "401874977",
-   "kind": "game",
-   "market": "moneyline",
-   "line": 0.0,
-   "side": "away",
-   "bet": "GEN to win",
-   "book": "draftkings",
-   "price": -360,
-   "p": 0.7344,
-   "p_mkt": 0.7344,
-   "basis": "all-books fair (6 books)",
-   "flags": [],
-   "anchor_only": true,
-   "tier": "Straight",
-   "decimal": 1.278,
-   "edge": -0.0614,
-   "gate_evidence": "team line: needs injury, rest and form checks by hand",
-   "parlay_ok": false
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -3824,7 +3607,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 14 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -3958,7 +3741,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 14 of 15 this season, 9 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -4026,7 +3809,7 @@
    "min_floor": 0.83,
    "gate_evidence": "cleared 11 of 15 this season, 8 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -4131,7 +3914,7 @@
    "min_floor": 0.62,
    "gate_evidence": "cleared 14 of 19 this season, 8 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 15; minutes tonight -1.6",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -4164,7 +3947,7 @@
    "min_floor": 0.46,
    "gate_evidence": "cleared 11 of 13 this season, 8 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 9",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -4230,7 +4013,7 @@
    "min_floor": 0.46,
    "gate_evidence": "cleared 10 of 13 this season, 7 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 9",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -4362,7 +4145,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 13 of 18 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -4813,7 +4596,7 @@
    "min_floor": 0.78,
    "gate_evidence": "cleared 12 of 18 this season, 7 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 25; minutes tonight +1.4",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -4880,7 +4663,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 9 of 13 this season, 7 of 10 in the last 10; minutes 21 a game, fewest in the last 5: 17",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -4978,7 +4761,7 @@
    "min_floor": 0.8,
    "gate_evidence": "cleared 13 of 18 this season, 7 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 26",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -5012,7 +4795,7 @@
    "min_floor": 0.83,
    "gate_evidence": "cleared 11 of 15 this season, 7 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -5045,7 +4828,7 @@
    "min_floor": 0.78,
    "gate_evidence": "cleared 12 of 17 this season, 6 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 22; minutes tonight -2.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -5113,7 +4896,7 @@
    "min_floor": 0.98,
    "gate_evidence": "cleared 9 of 14 this season, 7 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 24; minutes tonight +1.2",
    "parlay_ok": true,
-   "team_spread": 1.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -5181,7 +4964,7 @@
    "min_floor": 0.83,
    "gate_evidence": "cleared 10 of 15 this season, 7 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -5378,7 +5161,7 @@
    "min_floor": 0.71,
    "gate_evidence": "cleared 11 of 16 this season, 6 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 14; minutes tonight -1.3",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -5478,7 +5261,7 @@
    "min_floor": 0.88,
    "gate_evidence": "cleared 12 of 18 this season, 8 of 10 in the last 10; minutes 34 a game, fewest in the last 5: 30",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -5512,7 +5295,7 @@
    "min_floor": 0.62,
    "gate_evidence": "cleared 12 of 19 this season, 5 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 15; minutes tonight -1.6",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -5576,7 +5359,7 @@
    "min_floor": 0.77,
    "gate_evidence": "cleared 5 of 8 this season, 5 of 8 in the last 8; minutes 22 a game, fewest in the last 5: 17",
    "parlay_ok": true,
-   "team_spread": -1.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -5641,7 +5424,7 @@
    "min_floor": 0.46,
    "gate_evidence": "cleared 8 of 13 this season, 7 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 9",
    "parlay_ok": true,
-   "team_spread": -12.5
+   "team_spread": -13.5
   },
   {
    "lane": "likely",
@@ -5697,7 +5480,7 @@
    "min_floor": 0.88,
    "gate_evidence": "cleared 14 of 19 this season, 7 of 10 in the last 10; minutes 19 a game, fewest in the last 5: 17; minutes tonight -2.1 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -12.5
+   "team_spread": -13.5
   }
  ],
  "parlays": [
