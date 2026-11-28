@@ -1,13 +1,11 @@
 # NBA board, 2026-11-28
 
-Slate updated 2026-11-28 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-28 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 13:15 Charlotte Hornets: Michael Ajayi not listed → Day-To-Day
-- 13:15 Houston Rockets: Steven Adams Day-To-Day → Out
 - 13:15 Milwaukee Bucks: Kasparas Jakucionis Out → Day-To-Day
 - 13:15 Orlando Magic: Colin Castleton Out → removed from report
 - 13:15 Philadelphia 76ers: Dean Wade Out → Day-To-Day
@@ -17,10 +15,16 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Philadelphia 76ers: Dean Wade Day-To-Day → Out
 - 14:45 Philadelphia 76ers: Kentavious Caldwell-Pope not listed → Day-To-Day
 - 14:45 Philadelphia 76ers: Dominick Barlow not listed → Out
+- 16:15 Milwaukee Bucks: Kasparas Jakucionis Day-To-Day → Out
+- 16:15 Milwaukee Bucks: Jaime Jaquez Jr. not listed → Out
+- 16:15 Milwaukee Bucks: Tyler Herro not listed → Out
+- 16:15 Milwaukee Bucks: Kyle Kuzma not listed → Out
+- 16:15 Orlando Magic: Anthony Black Day-To-Day → Out
+- 16:15 Washington Wizards: Anthony Davis not listed → Day-To-Day
 
 ## ORL @ WSH, 17:00 ET
-Line: ORL -3.5, total 218.5 (DraftKings).
-**ORL** (3 rest days). Out: Paolo Banchero. Freed minutes: 33.5. Out all season so far (already in the lines): Kevin Porter Jr., Jonathan Isaac, Izaiyah Nelson, Noah Penda.
+Line: ORL -6.5, total 217.5 (DraftKings).
+**ORL** (3 rest days). Out: Anthony Black, Paolo Banchero. Freed minutes: 66.4. Out all season so far (already in the lines): Kevin Porter Jr., Jonathan Isaac, Izaiyah Nelson, Noah Penda.
 - Without Paolo Banchero: Nikola Vucevic min +8.1, pts +4.3, reb +2, ast +0.8 (n=12 vs 2)
 - Without Paolo Banchero: Franz Wagner min +6.3, pts +4.8, reb +1.1, ast +3.5 (n=15 vs 2)
 - Without Paolo Banchero: Jase Richardson min +5.7, pts +1.4, reb +0.2, ast -1 (n=11 vs 2)
@@ -30,7 +34,7 @@ Line: ORL -3.5, total 218.5 (DraftKings).
 |---|---|---|---|---|---|---|---|
 | Franz Wagner | – | 36 (2.1) → 35.8 (28.2) | 23.8/24.2 → 24 (14–36) | 7.6/7 → 7 (3–11) | 7.8/8.1 → 6 (3–10) | 0.6/1.2 → 1 (0–3) | 37 (23–53) |
 | Desmond Bane | – | 35 (2.4) → 34.5 (26.8) | 19.6/18.7 → 20 (10–30) | 3/3.8 → 3 (1–6) | 4.2/3 → 4 (1–7) | 4.4/4.2 → 3 (1–6) | 27 (15–40) |
-| Anthony Black | Day-To-Day | 34 (3.3) → 33.3 (25.7) | 13.4/15.3 → 14 (7–23) | 4/5 → 4 (2–8) | 4.6/5.1 → 4 (2–7) | 1.8/1.9 → 1 (0–3) | 23 (12–35) |
+| Anthony Black | Out | 34 (3.3) | 13.4/15.3 | 4/5 | 4.6/5.1 | 1.8/1.9 | – |
 | Paolo Banchero | Out | 33.5 (7.5) | 24.5/24.5 | 6.5/6.5 | 7.5/7.5 | 1.5/1.5 | – |
 | Wendell Carter Jr. | – | 31.8 (4.3) → 32.2 (24.5) | 10.2/12.5 → 11 (5–19) | 7.6/8.8 → 8 (4–13) | 2.2/1.4 → 2 (0–4) | 1/1 → 1 (0–2) | 22 (11–33) |
 | Tristan da Silva | – | 28.4 (4.1) → 29.2 (21.5) | 13/14.2 → 13 (5–21) | 3/3.6 → 4 (1–7) | 1.2/1.5 → 1 (0–3) | 3/3.3 → 2 (1–5) | 18 (9–28) |
@@ -50,7 +54,7 @@ Line: ORL -3.5, total 218.5 (DraftKings).
 |---|---|---|---|---|---|---|---|
 | Kyshawn George | – | 37.4 (4.4) → 35.1 (27.5) | 19.4/18.1 → 18 (9–28) | 5.4/4.6 → 5 (2–9) | 3.4/4.4 → 4 (2–8) | 3.4/2.6 → 3 (1–6) | 28 (16–41) |
 | AJ Dybantsa | – | 36.2 (4.3) → 36.1 (28.4) | 20/16.7 → 16 (8–25) | 9.2/7.2 → 8 (4–12) | 4.8/3.1 → 4 (1–7) | 1/0.9 → 1 (0–3) | 28 (16–41) |
-| Anthony Davis | – | 34.6 (3.6) → 34.4 (26.7) | 27.8/25.6 → 25 (14–37) | 9.8/10.1 → 11 (6–17) | 1.4/2 → 2 (0–4) | 1/0.8 → 1 (0–2) | 38 (24–54) |
+| Anthony Davis | Day-To-Day | 34.6 (3.6) → 34.4 (26.7) | 27.8/25.6 → 25 (14–37) | 9.8/10.1 → 11 (6–17) | 1.4/2 → 2 (0–4) | 1/0.8 → 1 (0–2) | 38 (24–54) |
 | Trae Young | – | 32.6 (5.3) → 32.5 (24.9) | 13.6/17.1 → 17 (9–27) | 1.8/2.6 → 2 (0–4) | 9.6/8.9 → 9 (5–15) | 2.2/2.1 → 2 (0–4) | 29 (17–43) |
 | Alex Sarr | – | 24.6 (6.3) → 26 (17.6) | 7.8/11 → 12 (5–21) | 4/6.6 → 6 (3–10) | 1.2/1.6 → 2 (0–4) | 1.6/1.2 → 1 (0–3) | 20 (10–32) |
 | Bilal Coulibaly | – | 22.6 (3.4) → 23.7 (16.1) | 7.6/7.1 → 9 (3–16) | 4.8/4.2 → 4 (1–7) | 0.8/0.7 → 1 (0–3) | 1.4/0.7 → 1 (0–3) | 14 (6–24) |
@@ -145,7 +149,7 @@ Line: IND -1.5, total 231.5 (DraftKings).
 | Patrick Williams | – | 17.2 (5.4) → 18.6 (10.9) | 5.6/6.8 → 6 (1–12) | 2.4/2.8 → 2 (0–5) | 1/1.5 → 1 (0–3) | 0.8/1 → 1 (0–3) | 10 (3–19) |
 
 ## OKC @ MIL, 20:00 ET
-Line: OKC -13.5, total 226.5 (DraftKings).
+Line: OKC -12.5, total 222.5 (DraftKings).
 **OKC** (2 rest days). Out: Jalen Williams, Chet Holmgren, Aday Mara, Jaylin Williams, Cason Wallace, Nikola Topic. Freed minutes: 128.8. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +17.7, pts +6.5, reb +3.2, ast +1.5 (n=16 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +17.7, pts +6.5, reb +3.2, ast +1.5 (n=16 vs 3)
@@ -166,19 +170,23 @@ Line: OKC -13.5, total 226.5 (DraftKings).
 | Alex Caruso | – | 21.8 (6.7) → 19.9 (11.1) | 9.2/7.7 → 7 (1–14) | 2.4/3.5 → 2 (0–5) | 2.4/2.8 → 2 (0–5) | 1.8/1.5 → 1 (0–3) | 12 (4–22) |
 | Micah Peavy | – | 20.4 (6.7) → 20.2 (11.5) | 5/3.9 → 5 (0–10) | 4.2/3.7 → 3 (1–6) | 0.8/0.4 → 1 (0–2) | 0.6/0.5 → 0 (0–2) | 9 (2–17) |
 
-**MIL** (back-to-back). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Kevin Porter Jr..
+**MIL** (back-to-back). Out: Tyler Herro, Kyle Kuzma, Jaime Jaquez Jr., Kasparas Jakucionis. Freed minutes: 105.1. Out all season so far (already in the lines): Kevin Porter Jr..
+- Without Kasparas Jakucionis: AJ Green min -9.4, pts -6.1, reb -0.7, ast -0.1 (n=2 vs 16)
+- Without Kasparas Jakucionis: Ryan Rollins min +6.3, pts +0, reb +2.7, ast +0.1 (n=2 vs 16)
+- Without Kasparas Jakucionis: Myles Turner min +3.6, pts +2.9, reb +5.6, ast -0.7 (n=2 vs 16)
+- Without Kasparas Jakucionis: Nate Ament min -1.3, pts -3.1, reb +0.4, ast +0.5 (n=2 vs 16)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Tyler Herro | – | 36 (6.1) → 31.8 (23.7) | 29.8/22.2 → 22 (12–33) | 5.2/4.3 → 4 (2–7) | 5.4/4.5 → 4 (2–8) | 4/2.9 → 2 (1–5) | 31 (18–45) |
-| Kyle Kuzma | – | 31.2 (3.5) → 27.8 (20.1) | 16/12.5 → 13 (6–21) | 4.2/5 → 4 (1–7) | 2/2.4 → 2 (0–5) | 2.4/1.8 → 2 (0–4) | 20 (10–31) |
-| Jaime Jaquez Jr. | – | 28.4 (4.4) → 27.4 (19.8) | 11.6/14.4 → 13 (6–22) | 4.2/5.1 → 5 (2–8) | 2.4/2.9 → 3 (1–6) | 1/1.7 → 1 (0–3) | 21 (11–33) |
+| Tyler Herro | Out | 36 (6.1) | 29.8/22.2 | 5.2/4.3 | 5.4/4.5 | 4/2.9 | – |
+| Kyle Kuzma | Out | 31.2 (3.5) | 16/12.5 | 4.2/5 | 2/2.4 | 2.4/1.8 | – |
+| Jaime Jaquez Jr. | Out | 28.4 (4.4) | 11.6/14.4 | 4.2/5.1 | 2.4/2.9 | 1/1.7 | – |
 | Brayden Burries | – | 26.6 (3.1) → 25.9 (18.2) | 16/11.6 → 12 (5–20) | 6/5.6 → 5 (2–9) | 3/2.5 → 2 (0–5) | 1.4/1.1 → 1 (0–3) | 20 (10–32) |
 | Myles Turner | – | 26 (2.8) → 26.7 (19) | 9.2/7.9 → 10 (3–17) | 8/6.6 → 7 (3–11) | 2.6/2.6 → 2 (0–4) | 1.6/1.4 → 2 (0–4) | 18 (9–29) |
 | Ryan Rollins | – | 24 (4.7) → 24.9 (17.2) | 8.6/10 → 11 (4–18) | 3.4/4.6 → 4 (1–7) | 3.8/3.9 → 4 (1–7) | 0.6/1.3 → 1 (0–3) | 19 (9–30) |
 | Kel'el Ware | – | 22.6 (3.2) → 21.1 (13.4) | 9.2/8.8 → 9 (3–17) | 7.4/6.8 → 7 (3–13) | 1.4/1 → 1 (0–2) | 1/0.8 → 1 (0–2) | 18 (8–30) |
 | Nate Ament | – | 21.6 (6) → 19.6 (11.6) | 7/7.2 → 6 (1–13) | 4.2/3.1 → 3 (1–7) | 0.4/0.6 → 1 (0–3) | 0.8/0.9 → 1 (0–2) | 11 (4–20) |
-| Kasparas Jakucionis | Day-To-Day | 15.4 (8.1) → 14.9 (4.6) | 8.8/8.2 → 6 (0–13) | 2.6/2.5 → 2 (0–5) | 3.2/3.3 → 2 (0–5) | 1.2/0.9 → 1 (0–3) | 10 (1–22) |
+| Kasparas Jakucionis | Out | 15.4 (8.1) | 8.8/8.2 | 2.6/2.5 | 3.2/3.3 | 1.2/0.9 | – |
 | Gary Trent Jr. | – | 14.8 (8) → 12.1 (2) | 4/4.1 → 4 (0–10) | 0.8/0.7 → 0 (0–2) | 0.2/0.2 → 0 (0–2) | 0.8/1 → 1 (0–3) | 5 (0–13) |
 | Pete Nance | – | 13.7 (10.3) → 14.2 (1.5) | 3.3/3.3 → 4 (0–11) | 1.3/1.3 → 2 (0–5) | 1.3/1.3 → 1 (0–3) | 0.3/0.3 → 0 (0–2) | 7 (0–17) |
 

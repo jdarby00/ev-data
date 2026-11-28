@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_et": "2026-11-28 14:45",
+ "updated_et": "2026-11-28 16:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "Orlando Magic",
    "home_name": "Washington Wizards",
    "state": "pre",
-   "spread_text": "ORL -3.5",
-   "spread": 3.5,
-   "total": 218.5,
+   "spread_text": "ORL -6.5",
+   "spread": 6.5,
+   "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -54,9 +54,9 @@
    "away_name": "Oklahoma City Thunder",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "OKC -13.5",
-   "spread": 13.5,
-   "total": 226.5,
+   "spread_text": "OKC -12.5",
+   "spread": 12.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -201,10 +201,31 @@
   "Milwaukee Bucks": [
    {
     "player": "Kasparas Jakucionis",
-    "status": "Day-To-Day",
-    "detail": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
-    "type": "day-to-day",
-    "updated": "2026-11-28T13:58Z"
+    "status": "Out",
+    "detail": "Jakucionis (ankle) is out for Saturday's game against the Thunder.",
+    "type": "out",
+    "updated": "2026-11-28T19:45Z"
+   },
+   {
+    "player": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "detail": "Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.",
+    "type": "out",
+    "updated": "2026-11-28T19:42Z"
+   },
+   {
+    "player": "Tyler Herro",
+    "status": "Out",
+    "detail": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
+    "type": "out",
+    "updated": "2026-11-28T19:37Z"
+   },
+   {
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "detail": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
+    "type": "out",
+    "updated": "2026-11-28T19:36Z"
    }
   ],
   "Oklahoma City Thunder": [
@@ -260,18 +281,18 @@
   ],
   "Orlando Magic": [
    {
+    "player": "Anthony Black",
+    "status": "Out",
+    "detail": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+    "type": "out",
+    "updated": "2026-11-28T20:31Z"
+   },
+   {
     "player": "Kevin Porter Jr.",
     "status": "Out",
     "detail": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
     "type": "out",
     "updated": "2026-11-27T21:08Z"
-   },
-   {
-    "player": "Anthony Black",
-    "status": "Day-To-Day",
-    "detail": "Black (back) is questionable for Saturday's game against the Wizards.",
-    "type": "day-to-day",
-    "updated": "2026-11-27T21:05Z"
    },
    {
     "player": "Jonathan Isaac",
@@ -354,6 +375,13 @@
    }
   ],
   "Washington Wizards": [
+   {
+    "player": "Anthony Davis",
+    "status": "Day-To-Day",
+    "detail": "Davis (illness) is listed as questionable for Saturday's game against the Magic.",
+    "type": "day-to-day",
+    "updated": "2026-11-28T20:19Z"
+   },
    {
     "player": "Tristan Vukcevic",
     "status": "Out",
@@ -461,6 +489,48 @@
    "player": "Dominick Barlow",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 16:15",
+   "team": "Milwaukee Bucks",
+   "player": "Kasparas Jakucionis",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 16:15",
+   "team": "Milwaukee Bucks",
+   "player": "Jaime Jaquez Jr.",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 16:15",
+   "team": "Milwaukee Bucks",
+   "player": "Tyler Herro",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 16:15",
+   "team": "Milwaukee Bucks",
+   "player": "Kyle Kuzma",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 16:15",
+   "team": "Orlando Magic",
+   "player": "Anthony Black",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 16:15",
+   "team": "Washington Wizards",
+   "player": "Anthony Davis",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }
