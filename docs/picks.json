@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "built_at": "2026-11-29T23:20:27Z",
+ "built_at": "2026-11-29T23:21:53Z",
  "code_card": [
   {
    "lane": "value",
@@ -5617,6 +5617,35 @@
    "tier": "Value",
    "decimal": 2.16,
    "edge": 0.007,
+   "gate_evidence": "model vs market",
+   "parlay_ok": false,
+   "gate_cut": "model-disagreement pick: this lane loses"
+  },
+  {
+   "lane": "early",
+   "sport": "nba",
+   "game": "LAC @ GS",
+   "start_utc": "2026-11-30T01:30Z",
+   "event_id": "401910059",
+   "kind": "prop",
+   "player": "Charles Bassey",
+   "team": "GS",
+   "stat": "pts",
+   "line": 10.5,
+   "side": "under",
+   "bet": "Charles Bassey under 10.5 points",
+   "book": "fanduel",
+   "price": -104,
+   "p": 0.5116,
+   "p_mkt": 0.4996,
+   "p_model": 0.6197,
+   "basis": "board 62% vs market 50%: lines tend to move toward the board; bet early at the best price",
+   "flags": [
+    "minutes adj -2.2 min, mean -1.1"
+   ],
+   "tier": "Value",
+   "decimal": 1.962,
+   "edge": 0.0038,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
