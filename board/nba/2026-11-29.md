@@ -1,6 +1,6 @@
 # NBA board, 2026-11-29
 
-Slate updated 2026-11-29 13:43 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-29 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -201,7 +201,7 @@ Line: DET -4.5, total 205.5 (DraftKings).
 | Ronald Holland II | – | 16.6 (4) → 16.8 (9.1) | 5.8/5.4 → 6 (1–13) | 5.2/4 → 4 (1–7) | 1.4/1.6 → 1 (0–3) | 0.8/0.7 → 0 (0–2) | 11 (3–21) |
 
 ## ATL @ NY, 18:00 ET
-Line: NY -5.5, total 217.5 (DraftKings).
+Line: NY -5.5, total 218.5 (DraftKings).
 **ATL** (1 rest day). Out: CJ McCollum, Jock Landale, Asa Newell. Freed minutes: 52.8. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Jock Landale: Zuby Ejiofor min +10.9, pts +4.6, reb +2.9, ast +1.6 (n=9 vs 3)
 - Without Jock Landale: Corey Kispert min +9.9, pts +4.8, reb +1.5, ast +0.4 (n=8 vs 3)
