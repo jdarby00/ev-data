@@ -7,7 +7,7 @@
    "api_home": "Houston Rockets",
    "away": "76ers",
    "close": true,
-   "commence_time": "2026-11-29T01:40:00Z",
+   "commence_time": "2026-11-29T01:41:00Z",
    "event_id": "c4b53c6aebbd7b81fd821526ad9503e8",
    "home": "Rockets",
    "issues": [
@@ -17,7 +17,8 @@
     "2026-11-28T21:58:35Z lock skipped: monthly cap reached (420/420)",
     "2026-11-28T23:10:54Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T00:58:33Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-29T01:28:38Z close skipped: monthly cap reached (420/420)"
+    "2026-11-29T01:28:38Z close skipped: monthly cap reached (420/420)",
+    "no close snapshot before start"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -225,7 +226,8 @@
     "2026-11-28T21:58:35Z lock skipped: monthly cap reached (420/420)",
     "2026-11-28T23:10:54Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T00:58:33Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-29T01:28:38Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-29T01:28:38Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-29T01:58:59Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "h2h",
    "players": [],
@@ -246,7 +248,8 @@
     "2026-11-28T21:58:35Z lock skipped: monthly cap reached (420/420)",
     "2026-11-28T23:10:54Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T00:58:33Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-29T01:28:38Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-29T01:28:38Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-29T01:58:59Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "spreads",
    "players": [],
@@ -260,5 +263,5 @@
  "spent_month": 420,
  "spent_today": 0,
  "stop": null,
- "updated": "2026-11-29T01:28:38Z"
+ "updated": "2026-11-29T01:58:59Z"
 }
