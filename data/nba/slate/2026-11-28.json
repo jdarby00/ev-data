@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_et": "2026-11-28 19:33",
+ "updated_et": "2026-11-28 21:10",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -25,7 +25,7 @@
    "home": "CHA",
    "away_name": "Brooklyn Nets",
    "home_name": "Charlotte Hornets",
-   "state": "in",
+   "state": "post",
    "spread_text": "CHA -6.5",
    "spread": -6.5,
    "total": 211.5,
@@ -39,7 +39,7 @@
    "home": "CHI",
    "away_name": "Indiana Pacers",
    "home_name": "Chicago Bulls",
-   "state": "pre",
+   "state": "in",
    "spread_text": "IND -2.5",
    "spread": 2.5,
    "total": 230.5,
@@ -53,7 +53,7 @@
    "home": "MIL",
    "away_name": "Oklahoma City Thunder",
    "home_name": "Milwaukee Bucks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -13.5",
    "spread": 13.5,
    "total": 222.5,
@@ -67,7 +67,7 @@
    "home": "HOU",
    "away_name": "Philadelphia 76ers",
    "home_name": "Houston Rockets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "HOU -13.5",
    "spread": -13.5,
    "total": 220.5,
@@ -267,18 +267,18 @@
   ],
   "Orlando Magic": [
    {
-    "player": "Anthony Black",
-    "status": "Out",
-    "detail": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
-    "type": "out",
-    "updated": "2026-11-28T20:31Z"
+    "player": "Kevin Porter Jr.",
+    "status": "Day-To-Day",
+    "detail": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
+    "type": "day-to-day",
+    "updated": "2026-11-29T00:52Z"
    },
    {
-    "player": "Kevin Porter Jr.",
-    "status": "Out",
-    "detail": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
-    "type": "out",
-    "updated": "2026-11-27T21:08Z"
+    "player": "Anthony Black",
+    "status": "Day-To-Day",
+    "detail": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+    "type": "day-to-day",
+    "updated": "2026-11-29T00:52Z"
    },
    {
     "player": "Jonathan Isaac",
@@ -316,13 +316,6 @@
     "detail": "Wade (hamstring) has been ruled out for Saturday's game against Houston.",
     "type": "out",
     "updated": "2026-11-28T19:23Z"
-   },
-   {
-    "player": "Kentavious Caldwell-Pope",
-    "status": "Day-To-Day",
-    "detail": "Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-11-28T19:21Z"
    },
    {
     "player": "Dominick Barlow",
@@ -363,10 +356,10 @@
   "Washington Wizards": [
    {
     "player": "Anthony Davis",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
-    "type": "out",
-    "updated": "2026-11-28T21:09Z"
+    "type": "day-to-day",
+    "updated": "2026-11-29T00:53Z"
    },
    {
     "player": "Tristan Vukcevic",
@@ -573,6 +566,34 @@
    "player": "T.J. McConnell",
    "from": "Out",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-28 21:10",
+   "team": "Orlando Magic",
+   "player": "Kevin Porter Jr.",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 21:10",
+   "team": "Orlando Magic",
+   "player": "Anthony Black",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 21:10",
+   "team": "Philadelphia 76ers",
+   "player": "Kentavious Caldwell-Pope",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-28 21:10",
+   "team": "Washington Wizards",
+   "player": "Anthony Davis",
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }
