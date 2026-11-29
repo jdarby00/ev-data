@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_et": "2026-11-28 17:14",
+ "updated_et": "2026-11-28 19:33",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "WSH",
    "away_name": "Orlando Magic",
    "home_name": "Washington Wizards",
-   "state": "in",
+   "state": "post",
    "spread_text": "ORL -6.5",
    "spread": 6.5,
    "total": 217.5,
@@ -25,7 +25,7 @@
    "home": "CHA",
    "away_name": "Brooklyn Nets",
    "home_name": "Charlotte Hornets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "CHA -6.5",
    "spread": -6.5,
    "total": 211.5,
@@ -40,9 +40,9 @@
    "away_name": "Indiana Pacers",
    "home_name": "Chicago Bulls",
    "state": "pre",
-   "spread_text": "IND -1.5",
-   "spread": 1.5,
-   "total": 231.5,
+   "spread_text": "IND -2.5",
+   "spread": 2.5,
+   "total": 230.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -54,8 +54,8 @@
    "away_name": "Oklahoma City Thunder",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "OKC -12.5",
-   "spread": 12.5,
+   "spread_text": "OKC -13.5",
+   "spread": 13.5,
    "total": 222.5,
    "odds_source": "Draft Kings",
    "season_type": 2
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "HOU -13.5",
    "spread": -13.5,
-   "total": 219.5,
+   "total": 220.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -94,11 +94,11 @@
   ],
   "Charlotte Hornets": [
    {
-    "player": "Grayson Allen",
-    "status": "Out",
-    "detail": "Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.",
-    "type": "out",
-    "updated": "2026-11-28T18:08Z"
+    "player": "Moussa Diabate",
+    "status": "Day-To-Day",
+    "detail": "Diabate (illness) is questionable to play Saturday's game against the Nets.",
+    "type": "day-to-day",
+    "updated": "2026-11-28T23:04Z"
    },
    {
     "player": "Michael Ajayi",
@@ -125,10 +125,10 @@
   "Chicago Bulls": [
    {
     "player": "Josh Giddey",
-    "status": "Day-To-Day",
-    "detail": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports.",
-    "type": "day-to-day",
-    "updated": "2026-11-28T18:23Z"
+    "status": "Out",
+    "detail": "Giddey (ankle) won't play in Saturday's game against the Pacers.",
+    "type": "out",
+    "updated": "2026-11-28T23:21Z"
    },
    {
     "player": "Norman Powell",
@@ -136,20 +136,6 @@
     "detail": "Powell (hamstring) is out for Saturday's game against the Pacers.",
     "type": "out",
     "updated": "2026-11-28T01:54Z"
-   },
-   {
-    "player": "Noa Essengue",
-    "status": "Day-To-Day",
-    "detail": "Essengue (thumb) is probable to play Saturday against the Pacers.",
-    "type": "day-to-day",
-    "updated": "2026-11-27T19:06Z"
-   },
-   {
-    "player": "Jalen Smith",
-    "status": "Day-To-Day",
-    "detail": "Smith (illness) is listed as probable for Saturday's game against Indiana.",
-    "type": "day-to-day",
-    "updated": "2026-11-27T18:36Z"
    },
    {
     "player": "Caleb Wilson",
@@ -170,18 +156,18 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "Johnny Furphy",
+    "status": "Out",
+    "detail": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
+    "type": "out",
+    "updated": "2026-11-28T22:22Z"
+   },
+   {
     "player": "Quenton Jackson",
     "status": "Out",
     "detail": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
     "type": "out",
     "updated": "2026-11-28T19:12Z"
-   },
-   {
-    "player": "T.J. McConnell",
-    "status": "Out",
-    "detail": "McConnell (hamstring) is listed as questionable for Saturday's game against Chicago.",
-    "type": "out",
-    "updated": "2026-11-28T19:07Z"
    },
    {
     "player": "Tyrese Haliburton",
@@ -230,6 +216,13 @@
   ],
   "Oklahoma City Thunder": [
    {
+    "player": "Jaylin Williams",
+    "status": "Out",
+    "detail": "Williams (back) is listed as out for Saturday's game against Milwaukee.",
+    "type": "out",
+    "updated": "2026-11-28T22:15Z"
+   },
+   {
     "player": "Nikola Topic",
     "status": "Out",
     "detail": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",
@@ -242,13 +235,6 @@
     "detail": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today.",
     "type": "out",
     "updated": "2026-11-27T23:10Z"
-   },
-   {
-    "player": "Jaylin Williams",
-    "status": "Out",
-    "detail": "Williams (back) is listed as out for Wednesday's game against Minnesota.",
-    "type": "out",
-    "updated": "2026-11-24T23:24Z"
    },
    {
     "player": "Jalen Williams",
@@ -538,6 +524,55 @@
    "player": "Anthony Davis",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Charlotte Hornets",
+   "player": "Moussa Diabate",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Charlotte Hornets",
+   "player": "Grayson Allen",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Chicago Bulls",
+   "player": "Josh Giddey",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Chicago Bulls",
+   "player": "Noa Essengue",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Chicago Bulls",
+   "player": "Jalen Smith",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Indiana Pacers",
+   "player": "Johnny Furphy",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-28 19:33",
+   "team": "Indiana Pacers",
+   "player": "T.J. McConnell",
+   "from": "Out",
+   "to": "removed from report"
   }
  ]
 }

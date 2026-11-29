@@ -1,12 +1,12 @@
 # Scoreboard
 
-Built Sat 28 Nov 2026, 5:14 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
+Built Sat 28 Nov 2026, 7:33 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
 
 ## Jake's real money
 
 | Contestant | Bets | W–L–P–V | Profit | ROI | Bankroll | Max drawdown | CLV (n, avg, beat close) | Pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| jake | 37 | 5–32–0–0 | $-116.97 | -51.5% | $-116.97 | $116.97 | – | 0 |
+| jake | 46 | 6–40–0–0 | $-157.87 | -54.2% | $-157.87 | $157.87 | – | 1 |
 
 ## Paper contestants at real prices (start $500, logged stake)
 
@@ -51,10 +51,10 @@ CLV is the expected value of the bet price against the de-vigged closing price (
 | boost_parlay_50 | 4 | 0–4–0–0 | $-20.00 | -100.0% | $480.00 | $20.00 | – | 0 |
 | always_over | 37 | 14–17–0–6 | $-24.28 | -15.7% | $475.72 | $54.49 | – | 0 |
 | card | 170 | 50–120–0–0 | $-244.00 | -28.7% | $256.00 | $290.35 | 3, -4.7%, 100% | 18 |
-| r15_pra_under | 1153 | 566–560–0–27 | $-294.43 | -5.2% | $205.57 | $298.86 | 168, -5.5%, 41% | 17 |
-| r15_ast_under | 1080 | 513–540–0–27 | $-464.32 | -8.8% | $35.68 | $564.36 | 10, -4.3%, 44% | 16 |
-| r15_combo_under | 2346 | 1155–1135–0–56 | $-563.99 | -4.9% | $-63.99 | $647.66 | – | 36 |
-| r16_avg_under | 4587 | 2374–2123–0–90 | $-757.38 | -3.4% | $-257.38 | $767.88 | 233, -5.2%, 44% | 0 |
+| r15_pra_under | 1153 | 566–560–0–27 | $-294.43 | -5.2% | $205.57 | $298.86 | 168, -5.5%, 41% | 58 |
+| r15_ast_under | 1080 | 513–540–0–27 | $-464.32 | -8.8% | $35.68 | $564.36 | 10, -4.3%, 44% | 50 |
+| r15_combo_under | 2346 | 1155–1135–0–56 | $-563.99 | -4.9% | $-63.99 | $647.66 | – | 108 |
+| r16_avg_under | 4587 | 2374–2123–0–90 | $-757.38 | -3.4% | $-257.38 | $767.88 | 233, -5.2%, 44% | 188 |
 
 ## Calibration (real-price bets with a final win chance)
 
@@ -70,4 +70,4 @@ Brier score 0.257 (a coin flip is 0.250).
 ## Open items
 
 - a6ac9837fa5c: withdrawal after the start ignored
-- 93 pending (waiting for box scores or a manual settle).
+- 429 pending (waiting for box scores or a manual settle).
