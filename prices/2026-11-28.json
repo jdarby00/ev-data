@@ -217,9 +217,9 @@
   "basketball_ncaab|slate|h2h": {
    "away": "*",
    "close": false,
-   "commence_time": "2026-11-29T03:30:00Z",
+   "commence_time": "2026-11-29T03:35:00Z",
    "event_id": "slate",
-   "games": 4,
+   "games": 2,
    "home": "*",
    "issues": [
     "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)",
@@ -228,7 +228,8 @@
     "2026-11-29T00:58:33Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T01:28:38Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T01:58:59Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-29T02:59:43Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-29T02:59:43Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-29T03:18:39Z close skipped: monthly cap reached (420/420)"
    ],
    "market": "h2h",
    "players": [],
@@ -240,9 +241,9 @@
   "basketball_ncaab|slate|spreads": {
    "away": "*",
    "close": false,
-   "commence_time": "2026-11-29T03:30:00Z",
+   "commence_time": "2026-11-29T03:35:00Z",
    "event_id": "slate",
-   "games": 4,
+   "games": 2,
    "home": "*",
    "issues": [
     "2026-11-28T21:50:42Z lock skipped: monthly cap reached (420/420)",
@@ -251,7 +252,8 @@
     "2026-11-29T00:58:33Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T01:28:38Z lock skipped: monthly cap reached (420/420)",
     "2026-11-29T01:58:59Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-29T02:59:43Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-29T02:59:43Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-29T03:18:39Z close skipped: monthly cap reached (420/420)"
    ],
    "market": "spreads",
    "players": [],
@@ -265,5 +267,5 @@
  "spent_month": 420,
  "spent_today": 0,
  "stop": null,
- "updated": "2026-11-29T02:59:43Z"
+ "updated": "2026-11-29T03:18:39Z"
 }
