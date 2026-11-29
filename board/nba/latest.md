@@ -1,6 +1,6 @@
 # NBA board, 2026-11-29
 
-Slate updated 2026-11-29 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-29 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,7 +11,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 13:43 Orlando Magic: Kevin Porter Jr. Day-To-Day → Out
 
 ## MIA @ CLE, 15:30 ET
-Line: CLE -1.5, total 241.5 (DraftKings).
+Line: CLE -1.5, total 241.5 (Draft Kings).
 **MIA** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -49,7 +49,7 @@ Line: CLE -1.5, total 241.5 (DraftKings).
 | Craig Porter Jr. | – | 16 (6.3) → 14.4 (6.1) | 4.4/2.1 → 3 (0–8) | 3.4/2.3 → 2 (0–6) | 3.2/1.8 → 2 (0–5) | 0/0.1 → 0 (0–1) | 8 (1–17) |
 
 ## LAL @ MEM, 16:00 ET
-Line: LAL -4.5, total 230.5 (DraftKings).
+Line: LAL -4.5, total 230.5 (Draft Kings).
 **LAL** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -85,7 +85,7 @@ Line: LAL -4.5, total 230.5 (DraftKings).
 | Isaiah Stewart | Day-To-Day | 17.8 (4.7) → 18.4 (10.7) | 10/10.6 → 9 (3–16) | 3.2/3.3 → 3 (1–7) | 1.2/0.9 → 1 (0–2) | 0.6/0.9 → 0 (0–2) | 13 (5–24) |
 
 ## BOS @ SA, 16:00 ET
-Line: SA -4.5, total 214.5 (DraftKings).
+Line: SA -4.5, total 214.5 (Draft Kings).
 **BOS** (1 rest day). Out: Mitchell Robinson. Freed minutes: 17.5.
 - Without Mitchell Robinson: Mike Conley min +9, pts +9.5, reb +2.2, ast +2.5 (n=2 vs 4)
 - Without Mitchell Robinson: Neemias Queta min +7.1, pts +2.4, reb +3.6, ast +0.2 (n=5 vs 13)
@@ -122,7 +122,7 @@ Line: SA -4.5, total 214.5 (DraftKings).
 | Carter Bryant | – | 14.6 (5.3) → 12.8 (5.1) | 3.2/3.4 → 4 (0–9) | 3.2/1.5 → 2 (0–6) | 0.6/0.6 → 0 (0–2) | 0.8/0.8 → 1 (0–2) | 7 (1–15) |
 
 ## PHX @ UTAH, 17:00 ET
-Line: PHX -4.5, total 220.5 (DraftKings).
+Line: PHX -4.5, total 221.5 (Draft Kings).
 **PHX** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Mark Williams.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -159,7 +159,7 @@ Line: PHX -4.5, total 220.5 (DraftKings).
 | Jusuf Nurkic | – | 18 (–) → 20.8 (13.1) | 5/5 → 8 (2–15) | 6/6 → 8 (3–13) | 11/11 → 5 (2–9) | 1/1 → 0 (0–2) | 21 (9–34) |
 
 ## ORL @ DET, 18:00 ET
-Line: DET -4.5, total 205.5 (DraftKings).
+Line: DET -4.5, total 206.5 (Draft Kings).
 **ORL** (back-to-back). Out: Paolo Banchero. Freed minutes: 33.5. Out all season so far (already in the lines): Izaiyah Nelson, Jonathan Isaac, Noah Penda, Kevin Porter Jr..
 - Without Paolo Banchero: Nikola Vucevic min +9.1, pts +5.2, reb +2.4, ast +0.9 (n=13 vs 2)
 - Without Paolo Banchero: Franz Wagner min +5.8, pts +4.7, reb +0.9, ast +3.4 (n=16 vs 2)
@@ -201,7 +201,7 @@ Line: DET -4.5, total 205.5 (DraftKings).
 | Ronald Holland II | – | 16.6 (4) → 16.8 (9.1) | 5.8/5.4 → 6 (1–13) | 5.2/4 → 4 (1–7) | 1.4/1.6 → 1 (0–3) | 0.8/0.7 → 0 (0–2) | 11 (3–21) |
 
 ## ATL @ NY, 18:00 ET
-Line: NY -5.5, total 218.5 (DraftKings).
+Line: NY -5.5, total 218.5 (Draft Kings).
 **ATL** (1 rest day). Out: CJ McCollum, Jock Landale, Asa Newell. Freed minutes: 52.8. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Jock Landale: Zuby Ejiofor min +10.9, pts +4.6, reb +2.9, ast +1.6 (n=9 vs 3)
 - Without Jock Landale: Corey Kispert min +9.9, pts +4.8, reb +1.5, ast +0.4 (n=8 vs 3)
@@ -243,7 +243,7 @@ Line: NY -5.5, total 218.5 (DraftKings).
 | Jordan Clarkson | Out | 10 (3.7) | 3.2/4.9 | 1.8/1.6 | 0.4/0.4 | 0.2/0.5 | – |
 
 ## NO @ POR, 18:00 ET
-Line: POR -10.5, total 228.5 (DraftKings).
+Line: POR -10.5, total 228.5 (Draft Kings).
 **NO** (1 rest day). Out: Dejounte Murray, Bennedict Mathurin. Freed minutes: 46.6.
 - Without Bennedict Mathurin: Saddiq Bey min +7.6, pts -2.2, reb +1, ast +1 (n=8 vs 12)
 - Without Dejounte Murray: Saddiq Bey min +7.5, pts +2, reb +3.1, ast +0 (n=11 vs 9)
@@ -285,7 +285,7 @@ Line: POR -10.5, total 228.5 (DraftKings).
 | Vit Krejci | Out | 10.6 (7.2) | 3.6/2.7 | 1.4/1.6 | 1/1.1 | 0.6/0.4 | – |
 
 ## DEN @ TOR, 18:00 ET
-Line: DEN -2.5, total 223.5 (DraftKings).
+Line: DEN -2.5, total 223.5 (Draft Kings).
 **DEN** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -319,7 +319,7 @@ Line: DEN -2.5, total 223.5 (DraftKings).
 | Jamison Battle | – | 19.2 (8.2) → 18.5 (8.2) | 10.2/9.3 → 8 (1–16) | 3.2/2.1 → 3 (0–6) | 0/0.3 → 0 (0–1) | 2.2/2.1 → 1 (0–4) | 11 (3–21) |
 
 ## LAC @ GS, 20:30 ET
-Line: GS -2.5, total 216.5 (DraftKings).
+Line: GS -2.5, total 215.5 (Draft Kings).
 **LAC** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -357,7 +357,7 @@ Line: GS -2.5, total 216.5 (DraftKings).
 | Georges Niang | – | 14 (4.3) → 15.5 (7.8) | 5.4/6.7 → 5 (1–11) | 1.4/2.7 → 2 (0–5) | 0.6/1.3 → 1 (0–3) | 1.2/1.2 → 1 (0–2) | 9 (2–17) |
 
 ## MIN @ SAC, 21:00 ET
-Line: MIN -8.5, total 220.5 (DraftKings).
+Line: MIN -8.5, total 220.5 (Draft Kings).
 **MIN** (1 rest day). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without Anthony Edwards: Bones Hyland min +8.8, pts +9.7, reb -0.1, ast +2.5 (n=16 vs 4)
 - Without Anthony Edwards: Ayo Dosunmu min +7.4, pts +8.1, reb +0.4, ast -0.3 (n=16 vs 4)
