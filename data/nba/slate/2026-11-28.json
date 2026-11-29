@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_et": "2026-11-28 21:10",
+ "updated_et": "2026-11-28 22:13",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -185,6 +185,13 @@
    }
   ],
   "Milwaukee Bucks": [
+   {
+    "player": "Myles Turner",
+    "status": "Day-To-Day",
+    "detail": "Turner (leg) exited Saturday's game versus the Thunder, Steve McGehee of News 9 Oklahoma City reports.",
+    "type": "day-to-day",
+    "updated": "2026-11-29T02:39Z"
+   },
    {
     "player": "Kasparas Jakucionis",
     "status": "Out",
@@ -593,6 +600,13 @@
    "team": "Washington Wizards",
    "player": "Anthony Davis",
    "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-11-28 22:13",
+   "team": "Milwaukee Bucks",
+   "player": "Myles Turner",
+   "from": "not listed",
    "to": "Day-To-Day"
   }
  ]

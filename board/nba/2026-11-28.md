@@ -1,12 +1,11 @@
 # NBA board, 2026-11-28
 
-Slate updated 2026-11-28 21:10 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-28 22:13 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 16:15 Milwaukee Bucks: Kyle Kuzma not listed → Out
 - 16:15 Orlando Magic: Anthony Black Day-To-Day → Out
 - 16:15 Washington Wizards: Anthony Davis not listed → Day-To-Day
 - 17:14 Washington Wizards: Anthony Davis Day-To-Day → Out
@@ -21,6 +20,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 21:10 Orlando Magic: Anthony Black Out → Day-To-Day
 - 21:10 Philadelphia 76ers: Kentavious Caldwell-Pope Day-To-Day → removed from report
 - 21:10 Washington Wizards: Anthony Davis Out → Day-To-Day
+- 22:13 Milwaukee Bucks: Myles Turner not listed → Day-To-Day
 
 ## ORL @ WSH, 17:00 ET
 Line: ORL -6.5, total 217.5 (DraftKings).
@@ -182,7 +182,7 @@ Line: OKC -13.5, total 222.5 (Draft Kings).
 | Kyle Kuzma | Out | 31.2 (3.5) | 16/12.5 | 4.2/5 | 2/2.4 | 2.4/1.8 | – |
 | Jaime Jaquez Jr. | Out | 28.4 (4.4) | 11.6/14.4 | 4.2/5.1 | 2.4/2.9 | 1/1.7 | – |
 | Brayden Burries | – | 26.6 (3.1) → 25.9 (18.2) | 16/11.6 → 12 (5–20) | 6/5.6 → 5 (2–9) | 3/2.5 → 2 (0–5) | 1.4/1.1 → 1 (0–3) | 20 (10–32) |
-| Myles Turner | – | 26 (2.8) → 26.7 (19) | 9.2/7.9 → 10 (3–17) | 8/6.6 → 7 (3–11) | 2.6/2.6 → 2 (0–4) | 1.6/1.4 → 2 (0–4) | 18 (9–29) |
+| Myles Turner | Day-To-Day | 26 (2.8) → 26.7 (19) | 9.2/7.9 → 10 (3–17) | 8/6.6 → 7 (3–11) | 2.6/2.6 → 2 (0–4) | 1.6/1.4 → 2 (0–4) | 18 (9–29) |
 | Ryan Rollins | – | 24 (4.7) → 24.9 (17.2) | 8.6/10 → 11 (4–18) | 3.4/4.6 → 4 (1–7) | 3.8/3.9 → 4 (1–7) | 0.6/1.3 → 1 (0–3) | 19 (9–30) |
 | Kel'el Ware | – | 22.6 (3.2) → 21.1 (13.4) | 9.2/8.8 → 9 (3–17) | 7.4/6.8 → 7 (3–13) | 1.4/1 → 1 (0–2) | 1/0.8 → 1 (0–2) | 18 (8–30) |
 | Nate Ament | – | 21.6 (6) → 19.6 (11.6) | 7/7.2 → 6 (1–13) | 4.2/3.1 → 3 (1–7) | 0.4/0.6 → 1 (0–3) | 0.8/0.9 → 1 (0–2) | 11 (4–20) |
