@@ -1,12 +1,11 @@
 # NBA board, 2026-11-29
 
-Slate updated 2026-11-29 21:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-29 22:41 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 17:16 Orlando Magic: Anthony Black Day-To-Day → removed from report
 - 17:16 Portland Trail Blazers: Robert Williams III not listed → Out
 - 17:16 Portland Trail Blazers: Ja Morant Out → removed from report
 - 17:16 Sacramento Kings: Zach LaVine Day-To-Day → Out
@@ -21,6 +20,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 20:18 New Orleans Pelicans: Zion Williamson Day-To-Day → Out
 - 20:18 Portland Trail Blazers: Deni Avdija not listed → Day-To-Day
 - 21:44 Denver Nuggets: Spencer Jones not listed → Out
+- 22:41 Denver Nuggets: Spencer Jones Out → Day-To-Day
 
 ## MIA @ CLE, 15:30 ET
 Line: CLE -1.5, total 241.5 (Draft Kings).
@@ -297,11 +297,7 @@ Line: POR -12.5, total 228.5 (Draft Kings).
 
 ## DEN @ TOR, 18:00 ET
 Line: DEN -2.5, total 224.5 (Draft Kings).
-**DEN** (1 rest day). Out: Spencer Jones. Freed minutes: 18.4.
-- Without Spencer Jones: Bryce Hopkins min +15.5, pts +4.9, reb +1.9, ast +0.6 (n=5 vs 3)
-- Without Spencer Jones: Trevon Brazile min +8.8, pts +3.9, reb +3.3, ast +0.2 (n=7 vs 10)
-- Without Spencer Jones: Alpha Diallo min +8.7, pts +0.3, reb +0.5, ast +0.2 (n=3 vs 2)
-- Without Spencer Jones: DeMar DeRozan min +4.9, pts +1.4, reb -0.1, ast +0.7 (n=6 vs 10)
+**DEN** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -311,7 +307,7 @@ Line: DEN -2.5, total 224.5 (Draft Kings).
 | Cameron Johnson | – | 30.6 (2.9) → 30.4 (22.7) | 14.8/12.9 → 13 (6–21) | 3.4/3.5 → 3 (1–6) | 3.6/2.4 → 3 (1–5) | 2.4/2.1 → 2 (0–4) | 19 (10–30) |
 | Aaron Gordon | – | 29.4 (3.2) → 28.6 (20.9) | 11.6/11.2 → 13 (5–21) | 5.6/4.9 → 5 (2–9) | 3.2/2.3 → 3 (1–5) | 0.4/0.9 → 1 (0–3) | 21 (10–32) |
 | DeMar DeRozan | – | 20.8 (3.2) → 21.5 (13.8) | 11.2/9.8 → 11 (4–19) | 2.2/2.1 → 2 (0–4) | 1.2/2.2 → 2 (0–4) | 0.2/0.2 → 0 (0–1) | 15 (6–26) |
-| Spencer Jones | Out | 18.8 (3.3) | 2.8/3.8 | 2.4/2.4 | 0.4/0.7 | 0.4/0.7 | – |
+| Spencer Jones | Day-To-Day | 18.8 (3.3) → 19 (11.3) | 2.8/3.8 → 4 (0–8) | 2.4/2.4 → 2 (0–5) | 0.4/0.7 → 0 (0–2) | 0.4/0.7 → 0 (0–2) | 7 (1–14) |
 | Julian Strawther | – | 15 (–) → 15 (7.3) | 5/5 → 7 (1–13) | 3/3 → 2 (0–4) | 2/2 → 1 (0–3) | 1/1 → 1 (0–2) | 10 (2–19) |
 
 **TOR** (1 rest day). Out: RJ Barrett, Kawhi Leonard. Freed minutes: 60.1.

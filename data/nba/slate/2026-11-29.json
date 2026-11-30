@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_et": "2026-11-29 21:44",
+ "updated_et": "2026-11-29 22:41",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -211,10 +211,10 @@
   "Denver Nuggets": [
    {
     "player": "Spencer Jones",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",
-    "type": "out",
-    "updated": "2026-11-30T01:25Z"
+    "type": "day-to-day",
+    "updated": "2026-11-30T03:39Z"
    }
   ],
   "Detroit Pistons": [
@@ -785,6 +785,13 @@
    "player": "Spencer Jones",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-11-29 22:41",
+   "team": "Denver Nuggets",
+   "player": "Spencer Jones",
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }
