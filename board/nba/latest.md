@@ -1,15 +1,11 @@
 # NBA board, 2026-11-30
 
-Slate updated 2026-11-30 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-30 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:05 Denver Nuggets: Jamal Murray not listed → Day-To-Day
-- 14:05 Detroit Pistons: Paul Reed not listed → Day-To-Day
-- 14:05 Detroit Pistons: Kevin Huerter not listed → Day-To-Day
-- 14:05 New Orleans Pelicans: Zion Williamson Out → Day-To-Day
 - 14:05 Sacramento Kings: Zach LaVine Out → Day-To-Day
 - 14:05 Washington Wizards: Reece Beekman Out → removed from report
 - 14:45 Boston Celtics: Paul George not listed → Out
@@ -21,9 +17,13 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 San Antonio Spurs: Keldon Johnson not listed → Day-To-Day
 - 14:45 San Antonio Spurs: Dylan Harper not listed → Out
 - 14:45 San Antonio Spurs: Victor Wembanyama not listed → Out
+- 16:15 New Orleans Pelicans: Herbert Jones not listed → Out
+- 16:15 New Orleans Pelicans: Yves Missi not listed → Out
+- 16:15 New Orleans Pelicans: Trey Murphy III not listed → Out
+- 16:15 New Orleans Pelicans: Zion Williamson Day-To-Day → removed from report
 
 ## WSH @ CHA, 19:00 ET
-Line: CHA -3.5, total 213.5 (DraftKings).
+Line: CHA -3.5, total 213.5 (Draft Kings).
 **WSH** (1 rest day). Out: Justin Champagnie. Freed minutes: 18.5. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
 - Without Justin Champagnie: Bub Carrington min -5.5, pts -3.7, reb +0.4, ast -0.4 (n=15 vs 4)
 - Without Justin Champagnie: Will Riley min +5.2, pts +2, reb +1.1, ast +0.4 (n=14 vs 3)
@@ -65,7 +65,7 @@ Line: CHA -3.5, total 213.5 (DraftKings).
 | Ryan Kalkbrenner | – | 16.8 (6.8) → 18.7 (9.8) | 5/4.7 → 5 (1–11) | 4.4/5.1 → 5 (1–9) | 0.6/1.2 → 1 (0–2) | 0/0 → 0 (0–0) | 11 (3–21) |
 
 ## DEN @ DET, 19:00 ET
-Line: DET -2.5, total 219.5 (DraftKings).
+Line: DET -2.5, total 219.5 (Draft Kings).
 **DEN** (back-to-back). Out: Spencer Jones. Freed minutes: 17.7.
 - Without Spencer Jones: Bryce Hopkins min +15.5, pts +4.9, reb +1.9, ast +0.6 (n=5 vs 3)
 - Without Spencer Jones: Trevon Brazile min +9.3, pts +4.1, reb +3.2, ast +0.2 (n=7 vs 11)
@@ -104,7 +104,7 @@ Line: DET -2.5, total 219.5 (DraftKings).
 | Ronald Holland II | – | 17.8 (3.8) → 17.5 (9.8) | 8.6/6.1 → 7 (2–14) | 4.8/3.9 → 4 (1–7) | 1/1.5 → 1 (0–3) | 1.2/0.8 → 1 (0–2) | 12 (4–22) |
 
 ## OKC @ BKN, 19:30 ET
-Line: OKC -8.5, total 225.5 (DraftKings).
+Line: OKC -9.5, total 225.5 (Draft Kings).
 **OKC** (1 rest day). Out: Jalen Williams, Chet Holmgren, Aday Mara, Jaylin Williams, Cason Wallace, Nikola Topic. Freed minutes: 128.8. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +17.6, pts +6.4, reb +3.2, ast +1.5 (n=17 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +17.6, pts +6.4, reb +3.2, ast +1.5 (n=17 vs 3)
@@ -146,7 +146,7 @@ Line: OKC -8.5, total 225.5 (DraftKings).
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
 ## LAL @ HOU, 19:30 ET
-Line: HOU -6.5, total 222.5 (DraftKings).
+Line: HOU -6.5, total 221.5 (Draft Kings).
 **LAL** (back-to-back). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -182,7 +182,7 @@ Line: HOU -6.5, total 222.5 (DraftKings).
 | Isaiah Crawford | Out | 7.6 (7.1) | 3.4/2.6 | 2.8/1.2 | 0.6/0.2 | 0.2/0.4 | – |
 
 ## BOS @ DAL, 20:00 ET
-Line: BOS -1.5, total 218.5 (DraftKings).
+Line: BOS -1.5, total 218.5 (Draft Kings).
 **BOS** (back-to-back). Out: Paul George, Mitchell Robinson. Freed minutes: 47.5.
 - Without Mitchell Robinson: Jordan Walsh min -7.1, pts -4.3, reb -0.7, ast +0.4 (n=4 vs 14)
 - Without Paul George: Neemias Queta min +6.2, pts +0.6, reb +2.3, ast +0.9 (n=3 vs 16)
@@ -224,7 +224,7 @@ Line: BOS -1.5, total 218.5 (DraftKings).
 | Sergio de Larrea | Out | 11.8 (12.5) | 5.2/5.2 | 2/2 | 1.2/1.2 | 0.8/0.8 | – |
 
 ## SA @ MIL, 20:00 ET
-Line: SA -8.5, total 227.5 (DraftKings).
+Line: SA -8.5, total 227.5 (Draft Kings).
 **SA** (back-to-back). Out: Victor Wembanyama, Dylan Harper. Freed minutes: 61.7. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
 - Without Dylan Harper: Ja'Kobi Gillespie min +9, pts -1, reb +1.5, ast +2 (n=2 vs 2)
 - Without Dylan Harper: Harrison Barnes min +6.8, pts +1.7, reb +1.3, ast +1 (n=4 vs 15)
@@ -266,22 +266,22 @@ Line: SA -8.5, total 227.5 (DraftKings).
 | Gary Trent Jr. | – | 15.6 (8.1) → 13.9 (3.6) | 4.6/4.1 → 4 (0–11) | 1.2/0.8 → 1 (0–2) | 0.4/0.3 → 0 (0–2) | 0.8/0.9 → 1 (0–3) | 6 (0–13) |
 
 ## NO @ SAC, 22:00 ET
-Line: NO -2.5, total 228.5 (DraftKings).
-**NO** (back-to-back). Out: Dejounte Murray, Bennedict Mathurin. Freed minutes: 46.6.
-- Without Dejounte Murray: Herbert Jones min +7.7, pts +5, reb +0.4, ast +1.7 (n=12 vs 9)
-- Without Dejounte Murray: Saddiq Bey min +7.3, pts +1.1, reb +3.2, ast +0.2 (n=12 vs 9)
-- Without Bennedict Mathurin: Saddiq Bey min +7.1, pts -3.1, reb +1.2, ast +1.2 (n=9 vs 12)
-- Without Bennedict Mathurin: DeAndre Jordan min -6.2, pts -2, reb -4.5, ast -0.5 (n=2 vs 3)
+Line: NO -2.5, total 229.5 (Draft Kings).
+**NO** (back-to-back). Out: Trey Murphy III, Dejounte Murray, Herbert Jones, Yves Missi, Bennedict Mathurin. Freed minutes: 127.4.
+- Without Trey Murphy III: Bryce McGowens min +13.4, pts +7.8, reb +0.6, ast -0.2 (n=2 vs 7)
+- Without Yves Missi: Jaron Pierre Jr. min -12.1, pts -5.8, reb -0.8, ast -0.2 (n=2 vs 5)
+- Without Trey Murphy III: Jordan Poole min +8.5, pts +3, reb +0.1, ast +1.4 (n=7 vs 8)
+- Without Yves Missi: Karlo Matkovic min +8.1, pts +5.1, reb +1.7, ast +0.7 (n=11 vs 8)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Jeremiah Fears | – | 35.4 (4) → 33 (25.3) | 16/15.7 → 16 (8–25) | 4.4/4.8 → 4 (2–8) | 5.8/5.5 → 5 (2–9) | 1.2/1.1 → 1 (0–3) | 25 (14–38) |
 | Saddiq Bey | – | 33 (5.3) → 32.6 (24.9) | 11.6/15.3 → 15 (7–23) | 5.6/4.7 → 5 (2–9) | 3.2/2.7 → 3 (1–6) | 1.2/2 → 2 (0–4) | 23 (12–35) |
-| Zion Williamson | Day-To-Day | 33 (4) → 33 (25.3) | 22.4/22.1 → 23 (13–34) | 6/5.4 → 6 (3–10) | 3/2.8 → 3 (1–6) | 0/0.3 → 0 (0–1) | 32 (19–46) |
-| Trey Murphy III | – | 32.6 (3.3) → 33.6 (25.9) | 21.4/17 → 20 (11–30) | 5.4/4.8 → 5 (2–9) | 1.8/2.9 → 3 (1–5) | 3/2.4 → 3 (1–5) | 28 (16–41) |
+| Zion Williamson | – | 33 (4) → 33 (25.3) | 22.4/22.1 → 23 (13–34) | 6/5.4 → 6 (3–10) | 3/2.8 → 3 (1–6) | 0/0.3 → 0 (0–1) | 32 (19–46) |
+| Trey Murphy III | Out | 32.6 (3.3) | 21.4/17 | 5.4/4.8 | 1.8/2.9 | 3/2.4 | – |
 | Dejounte Murray | Out | 30.8 (6.9) | 10/13.4 | 3.6/4.6 | 3.2/4.4 | 1/0.9 | – |
-| Herbert Jones | – | 29 (4.4) → 28.6 (20.9) | 6.4/6.4 → 7 (2–13) | 4/3 → 3 (1–6) | 2.8/1.8 → 2 (1–5) | 1.2/1 → 1 (0–3) | 13 (5–22) |
-| Yves Missi | – | 24.6 (7.8) → 22.1 (12.2) | 4.2/5.3 → 5 (1–10) | 9/8.7 → 7 (3–13) | 1/1.4 → 1 (0–3) | 0/0 → 0 (0–0) | 14 (5–24) |
+| Herbert Jones | Out | 29 (4.4) | 6.4/6.4 | 4/3 | 2.8/1.8 | 1.2/1 | – |
+| Yves Missi | Out | 24.6 (7.8) | 4.2/5.3 | 9/8.7 | 1/1.4 | 0/0 | – |
 | Derik Queen | – | 24.2 (6.2) → 23.5 (15.3) | 14/12.5 → 12 (5–21) | 10.2/7.3 → 7 (3–13) | 1.6/2 → 2 (0–5) | 0.4/0.6 → 0 (0–2) | 22 (11–36) |
 | Jordan Poole | – | 23.6 (5.3) → 24.4 (16.7) | 19.6/13.5 → 16 (7–26) | 1.8/1.8 → 2 (0–4) | 1.6/2.9 → 2 (1–5) | 3.4/1.9 → 2 (1–5) | 20 (10–32) |
 | Trendon Watford | – | 19.6 (2.3) → 19.1 (11.4) | 6.8/6.6 → 7 (1–13) | 4.2/3.8 → 4 (1–7) | 1.4/1.2 → 2 (0–4) | 0.4/0.2 → 0 (0–1) | 13 (4–23) |
