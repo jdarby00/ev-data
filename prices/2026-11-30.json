@@ -12,7 +12,8 @@
    "home": "Dallas Mavericks",
    "issues": [
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_assists",
    "players": [],
@@ -32,7 +33,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
    "players": [],
@@ -52,9 +54,28 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_rebounds",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|los angeles lakers@houston rockets|player_points_assists": {
+   "api_away": "Los Angeles Lakers",
+   "api_home": "Houston Rockets",
+   "away": "Los Angeles Lakers",
+   "close": false,
+   "commence_time": "2026-12-01T00:40:00Z",
+   "event_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+   "home": "Houston Rockets",
+   "issues": [
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
+   ],
+   "market": "player_points_assists",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -70,7 +91,8 @@
    "event_id": "de9f19b83a0f6edafafcecfa5b541362",
    "home": "Pistons",
    "issues": [
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "spreads",
    "players": [],
@@ -89,7 +111,8 @@
    "home": "Brooklyn Nets",
    "issues": [
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_assists",
    "players": [],
@@ -108,7 +131,8 @@
    "home": "Brooklyn Nets",
    "issues": [
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points_rebounds_assists_alternate",
    "players": [],
@@ -128,7 +152,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
    "players": [],
@@ -148,7 +173,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -166,9 +192,28 @@
    "event_id": "6f9f1ab05990653e8c9b6dc806d9ecae",
    "home": "Kings",
    "issues": [
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "spreads",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|san antonio spurs@milwaukee bucks|player_points_assists_alternate": {
+   "api_away": "San Antonio Spurs",
+   "api_home": "Milwaukee Bucks",
+   "away": "San Antonio Spurs",
+   "close": false,
+   "commence_time": "2026-12-01T01:10:00Z",
+   "event_id": "8d7d3f1801bfae92801ef12a01683623",
+   "home": "Milwaukee Bucks",
+   "issues": [
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
+   ],
+   "market": "player_points_assists_alternate",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -186,7 +231,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
    "players": [],
@@ -206,7 +252,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points",
    "players": [],
@@ -226,7 +273,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -246,7 +294,8 @@
    "issues": [
     "2026-11-30T19:26:12Z lock skipped: monthly cap reached (420/420)",
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "player_rebounds",
    "players": [],
@@ -264,7 +313,8 @@
    "home": "*",
    "issues": [
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "h2h",
    "players": [],
@@ -282,7 +332,8 @@
    "home": "*",
    "issues": [
     "2026-11-30T21:48:41Z lock skipped: monthly cap reached (420/420)",
-    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)"
+    "2026-11-30T23:11:09Z lock skipped: monthly cap reached (420/420)",
+    "2026-11-30T23:32:40Z lock skipped: monthly cap reached (420/420)"
    ],
    "market": "spreads",
    "players": [],
@@ -296,5 +347,5 @@
  "spent_month": 420,
  "spent_today": 0,
  "stop": null,
- "updated": "2026-11-30T23:11:09Z"
+ "updated": "2026-11-30T23:32:40Z"
 }
