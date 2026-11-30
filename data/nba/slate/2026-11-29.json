@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_et": "2026-11-29 17:16",
+ "updated_et": "2026-11-29 20:18",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "CLE",
    "away_name": "Miami Heat",
    "home_name": "Cleveland Cavaliers",
-   "state": "in",
+   "state": "post",
    "spread_text": "CLE -1.5",
    "spread": -1.5,
    "total": 241.5,
@@ -25,7 +25,7 @@
    "home": "MEM",
    "away_name": "Los Angeles Lakers",
    "home_name": "Memphis Grizzlies",
-   "state": "in",
+   "state": "post",
    "spread_text": "LAL -4.5",
    "spread": 4.5,
    "total": 230.5,
@@ -39,7 +39,7 @@
    "home": "SA",
    "away_name": "Boston Celtics",
    "home_name": "San Antonio Spurs",
-   "state": "in",
+   "state": "post",
    "spread_text": "SA -4.5",
    "spread": -4.5,
    "total": 214.5,
@@ -53,7 +53,7 @@
    "home": "UTAH",
    "away_name": "Phoenix Suns",
    "home_name": "Utah Jazz",
-   "state": "in",
+   "state": "post",
    "spread_text": "PHX -4.5",
    "spread": 4.5,
    "total": 221.5,
@@ -67,7 +67,7 @@
    "home": "DET",
    "away_name": "Orlando Magic",
    "home_name": "Detroit Pistons",
-   "state": "pre",
+   "state": "in",
    "spread_text": "DET -3.5",
    "spread": -3.5,
    "total": 206.5,
@@ -81,7 +81,7 @@
    "home": "NY",
    "away_name": "Atlanta Hawks",
    "home_name": "New York Knicks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "NY -5.5",
    "spread": -5.5,
    "total": 217.5,
@@ -95,7 +95,7 @@
    "home": "POR",
    "away_name": "New Orleans Pelicans",
    "home_name": "Portland Trail Blazers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "POR -12.5",
    "spread": -12.5,
    "total": 228.5,
@@ -109,7 +109,7 @@
    "home": "TOR",
    "away_name": "Denver Nuggets",
    "home_name": "Toronto Raptors",
-   "state": "pre",
+   "state": "in",
    "spread_text": "DEN -2.5",
    "spread": 2.5,
    "total": 224.5,
@@ -127,7 +127,7 @@
    "spread_text": "GS -3.5",
    "spread": -3.5,
    "total": 215.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -140,8 +140,8 @@
    "state": "pre",
    "spread_text": "MIN -9.5",
    "spread": 9.5,
-   "total": 220.5,
-   "odds_source": "Draft Kings",
+   "total": 218.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -246,13 +246,6 @@
    }
   ],
   "Golden State Warriors": [
-   {
-    "player": "Gui Santos",
-    "status": "Day-To-Day",
-    "detail": "Santos (knee) is questionable for Sunday's game against the Clippers.",
-    "type": "day-to-day",
-    "updated": "2026-11-29T01:06Z"
-   },
    {
     "player": "Stephen Curry",
     "status": "Out",
@@ -365,13 +358,6 @@
     "updated": "2026-11-29T16:43Z"
    },
    {
-    "player": "Rudy Gobert",
-    "status": "Day-To-Day",
-    "detail": "Gobert (foot) is questionable for Sunday's game against the Kings.",
-    "type": "day-to-day",
-    "updated": "2026-11-29T01:19Z"
-   },
-   {
     "player": "LaMelo Ball",
     "status": "Out",
     "detail": "Ball (ankle) is out for Sunday's game against the Kings.",
@@ -396,10 +382,10 @@
   "New Orleans Pelicans": [
    {
     "player": "Zion Williamson",
-    "status": "Day-To-Day",
-    "detail": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management.",
-    "type": "day-to-day",
-    "updated": "2026-11-29T21:07Z"
+    "status": "Out",
+    "detail": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+    "type": "out",
+    "updated": "2026-11-29T22:07Z"
    },
    {
     "player": "Bennedict Mathurin",
@@ -487,11 +473,18 @@
   ],
   "Portland Trail Blazers": [
    {
+    "player": "Deni Avdija",
+    "status": "Day-To-Day",
+    "detail": "Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.",
+    "type": "day-to-day",
+    "updated": "2026-11-30T00:56Z"
+   },
+   {
     "player": "Robert Williams III",
     "status": "Out",
-    "detail": "Williams (illness) is questionable for Sunday's game against the Pelicans.",
+    "detail": "Williams (illness) is out for Sunday's game against the Pelicans.",
     "type": "out",
-    "updated": "2026-11-29T22:11Z"
+    "updated": "2026-11-29T22:10Z"
    },
    {
     "player": "Chris Youngblood",
@@ -748,6 +741,34 @@
    "player": "Mo Bamba",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-29 20:18",
+   "team": "Golden State Warriors",
+   "player": "Gui Santos",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-29 20:18",
+   "team": "Minnesota Timberwolves",
+   "player": "Rudy Gobert",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-11-29 20:18",
+   "team": "New Orleans Pelicans",
+   "player": "Zion Williamson",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-11-29 20:18",
+   "team": "Portland Trail Blazers",
+   "player": "Deni Avdija",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }

@@ -1,15 +1,11 @@
 # NBA board, 2026-11-29
 
-Slate updated 2026-11-29 17:16 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-11-29 20:18 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 17:16 New Orleans Pelicans: Zion Williamson not listed → Day-To-Day
-- 17:16 New York Knicks: Josh Hart Day-To-Day → Out
-- 17:16 New York Knicks: Jordan Clarkson Out → removed from report
-- 17:16 New York Knicks: Miles McBride Out → removed from report
 - 17:16 New York Knicks: OG Anunoby Out → removed from report
 - 17:16 Orlando Magic: Anthony Black Day-To-Day → removed from report
 - 17:16 Portland Trail Blazers: Robert Williams III not listed → Out
@@ -21,6 +17,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 17:16 Toronto Raptors: Ja'Kobe Walter Day-To-Day → removed from report
 - 17:16 Utah Jazz: Svi Mykhailiuk Day-To-Day → Out
 - 17:16 Utah Jazz: Mo Bamba Day-To-Day → removed from report
+- 20:18 Golden State Warriors: Gui Santos Day-To-Day → removed from report
+- 20:18 Minnesota Timberwolves: Rudy Gobert Day-To-Day → removed from report
+- 20:18 New Orleans Pelicans: Zion Williamson Day-To-Day → Out
+- 20:18 Portland Trail Blazers: Deni Avdija not listed → Day-To-Day
 
 ## MIA @ CLE, 15:30 ET
 Line: CLE -1.5, total 241.5 (Draft Kings).
@@ -255,17 +255,17 @@ Line: NY -5.5, total 217.5 (Draft Kings).
 
 ## NO @ POR, 18:00 ET
 Line: POR -12.5, total 228.5 (Draft Kings).
-**NO** (1 rest day). Out: Dejounte Murray, Bennedict Mathurin. Freed minutes: 46.6.
+**NO** (1 rest day). Out: Zion Williamson, Dejounte Murray, Bennedict Mathurin. Freed minutes: 79.4.
+- Without Zion Williamson: Jordan Poole min +11.3, pts +3.7, reb +1.3, ast -1.2 (n=2 vs 12)
 - Without Bennedict Mathurin: Saddiq Bey min +7.6, pts -2.2, reb +1, ast +1 (n=8 vs 12)
 - Without Dejounte Murray: Saddiq Bey min +7.5, pts +2, reb +3.1, ast +0 (n=11 vs 9)
 - Without Dejounte Murray: Herbert Jones min +7.4, pts +5.6, reb +0.2, ast +1.7 (n=11 vs 9)
-- Without Bennedict Mathurin: DeAndre Jordan min -6.2, pts -2, reb -4.5, ast -0.5 (n=2 vs 3)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Saddiq Bey | – | 35.2 (6.1) → 31.5 (23.4) | 12.4/15.8 → 15 (7–24) | 5.8/4.6 → 5 (2–9) | 3.4/2.6 → 2 (1–5) | 1.6/2.1 → 2 (0–4) | 23 (12–35) |
 | Jeremiah Fears | – | 34.2 (4) → 30.8 (23.1) | 17/15.9 → 16 (7–25) | 5/4.9 → 4 (2–8) | 5.6/5.5 → 5 (2–9) | 1.4/1.1 → 1 (0–3) | 25 (14–38) |
-| Zion Williamson | Day-To-Day | 33 (4) → 31.5 (23.8) | 22.4/22.1 → 22 (12–33) | 6/5.4 → 5 (2–9) | 3/2.8 → 3 (1–6) | 0/0.3 → 0 (0–1) | 30 (17–45) |
+| Zion Williamson | Out | 33 (4) | 22.4/22.1 | 6/5.4 | 3/2.8 | 0/0.3 | – |
 | Trey Murphy III | – | 32.4 (3.5) → 31.7 (24) | 17.4/15.9 → 17 (9–27) | 5.2/4.8 → 5 (2–8) | 2.2/2.9 → 2 (1–5) | 2.4/2.2 → 2 (0–5) | 25 (14–37) |
 | Dejounte Murray | Out | 30.8 (6.9) | 10/13.4 | 3.6/4.6 | 3.2/4.4 | 1/0.9 | – |
 | Herbert Jones | – | 29 (4.4) → 27.8 (20.1) | 7.8/6.7 → 8 (2–14) | 3.2/2.9 → 3 (1–6) | 3/1.8 → 2 (1–5) | 1.8/1.1 → 1 (0–3) | 14 (6–23) |
@@ -283,7 +283,7 @@ Line: POR -12.5, total 228.5 (Draft Kings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Deni Avdija | – | 33.8 (4.2) → 32.5 (24.8) | 27.4/24.9 → 25 (14–36) | 7.8/6.6 → 6 (3–11) | 6/6.2 → 6 (3–10) | 3/2.3 → 2 (0–4) | 37 (23–54) |
+| Deni Avdija | Day-To-Day | 33.8 (4.2) → 32.5 (24.8) | 27.4/24.9 → 25 (14–36) | 7.8/6.6 → 6 (3–11) | 6/6.2 → 6 (3–10) | 3/2.3 → 2 (0–4) | 37 (23–54) |
 | Toumani Camara | – | 32.6 (3.7) → 30.3 (22.6) | 11.4/12 → 11 (4–19) | 5.6/4 → 5 (2–8) | 2.2/1.5 → 2 (0–4) | 2.2/2.5 → 2 (0–4) | 18 (9–28) |
 | Damian Lillard | Out | 32.4 (4.8) | 24/20.9 | 3.6/3.2 | 4/4.2 | 3.4/3.1 | – |
 | Jrue Holiday | – | 31.2 (2.9) → 28.6 (21) | 15.2/13.8 → 14 (6–23) | 4.6/3.8 → 4 (1–7) | 6.4/4.7 → 5 (2–9) | 2.4/2.5 → 2 (0–5) | 24 (13–37) |
@@ -330,7 +330,7 @@ Line: DEN -2.5, total 224.5 (Draft Kings).
 | Jamison Battle | – | 19.2 (8.2) → 18.5 (8.2) | 10.2/9.3 → 8 (1–16) | 3.2/2.1 → 3 (0–6) | 0/0.3 → 0 (0–1) | 2.2/2.1 → 1 (0–4) | 11 (3–21) |
 
 ## LAC @ GS, 20:30 ET
-Line: GS -3.5, total 215.5 (Draft Kings).
+Line: GS -3.5, total 215.5 (DraftKings).
 **LAC** (1 rest day). Out: Yanic Konan Niederhauser. Freed minutes: 12.6. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Yanic Konan Niederhauser: Kobe Sanders min +12.2, pts +5.5, reb +2, ast +2.3 (n=13 vs 5)
 - Without Yanic Konan Niederhauser: Isaiah Jackson min +10.1, pts +3.2, reb +2, ast +0.9 (n=12 vs 5)
@@ -366,13 +366,13 @@ Line: GS -3.5, total 215.5 (Draft Kings).
 | Stephen Curry | Out | 24.8 (8.2) | 26.4/27.8 | 3.6/3.7 | 3.8/3.9 | 4.2/4.3 | – |
 | Charles Bassey | – | 23.6 (4.8) → 20.1 (12.5) | 12.2/8.9 → 10 (3–18) | 8.4/6.1 → 7 (3–12) | 1.4/0.8 → 1 (0–3) | 0/0 → 0 (0–0) | 18 (8–30) |
 | Will Richard | – | 22 (5.5) → 21 (13.3) | 8.6/6.7 → 7 (1–12) | 2.2/2.2 → 2 (0–5) | 1.6/1.1 → 1 (0–3) | 0.8/1 → 1 (0–2) | 10 (3–19) |
-| Gui Santos | Day-To-Day | 19 (5.3) → 18.2 (10.5) | 10.8/7.6 → 9 (2–16) | 3.8/4.1 → 3 (1–7) | 2/1.6 → 2 (0–4) | 1.2/0.8 → 1 (0–3) | 14 (5–24) |
+| Gui Santos | – | 19 (5.3) → 18.2 (10.5) | 10.8/7.6 → 9 (2–16) | 3.8/4.1 → 3 (1–7) | 2/1.6 → 2 (0–4) | 1.2/0.8 → 1 (0–3) | 14 (5–24) |
 | Gary Payton II | – | 17.4 (4.5) → 15.6 (7.9) | 6.8/5.2 → 6 (1–13) | 3.2/2 → 3 (1–6) | 1.2/0.6 → 1 (0–3) | 0.8/0.5 → 0 (0–2) | 11 (3–20) |
 | Al Horford | – | 16.4 (3.3) → 17 (9.3) | 3.6/4.1 → 5 (1–11) | 4.2/3.8 → 4 (1–7) | 2/2 → 2 (0–5) | 0.6/0.9 → 1 (0–3) | 11 (3–21) |
 | Georges Niang | – | 14 (4.3) → 15.5 (7.8) | 5.4/6.7 → 5 (1–11) | 1.4/2.7 → 2 (0–5) | 0.6/1.3 → 1 (0–3) | 1.2/1.2 → 1 (0–2) | 9 (2–17) |
 
 ## MIN @ SAC, 21:00 ET
-Line: MIN -9.5, total 220.5 (Draft Kings).
+Line: MIN -9.5, total 218.5 (DraftKings).
 **MIN** (1 rest day). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without Anthony Edwards: Bones Hyland min +8.8, pts +9.7, reb -0.1, ast +2.5 (n=16 vs 4)
 - Without Anthony Edwards: Ayo Dosunmu min +7.4, pts +8.1, reb +0.4, ast -0.3 (n=16 vs 4)
@@ -385,7 +385,7 @@ Line: MIN -9.5, total 220.5 (Draft Kings).
 | Jonathan Kuminga | – | 34 (5.2) → 32.1 (24.4) | 16/13.3 → 15 (7–24) | 4.6/5.4 → 6 (3–10) | 2.2/2.6 → 2 (1–5) | 1.2/1.5 → 1 (0–3) | 23 (13–35) |
 | Anthony Edwards | Out | 33.8 (4.7) | 33.2/33.2 | 4.8/4.8 | 3.5/3.5 | 4.5/4.5 | – |
 | Ayo Dosunmu | – | 33.6 (3.5) → 33.2 (25.5) | 18.2/18.5 → 19 (10–29) | 3.2/4.3 → 4 (1–7) | 4.6/3.8 → 4 (2–7) | 3/2.4 → 3 (1–5) | 27 (15–40) |
-| Rudy Gobert | Day-To-Day | 32.2 (4.4) → 30.8 (23.1) | 9/7.9 → 9 (3–16) | 7.2/10.1 → 9 (5–14) | 2.2/1.8 → 2 (0–4) | 0/0 → 0 (0–0) | 21 (10–32) |
+| Rudy Gobert | – | 32.2 (4.4) → 30.8 (23.1) | 9/7.9 → 9 (3–16) | 7.2/10.1 → 9 (5–14) | 2.2/1.8 → 2 (0–4) | 0/0 → 0 (0–0) | 21 (10–32) |
 | LaMelo Ball | Out | 31.4 (3.4) | 16.2/17.3 | 6.2/4.4 | 5.6/5.7 | 2.8/3.3 | – |
 | Terrence Shannon Jr. | – | 24.2 (4.8) → 23.4 (15.7) | 12.8/12.9 → 11 (4–20) | 3.6/3.4 → 3 (1–5) | 3.4/3.1 → 2 (0–5) | 1/1.3 → 1 (0–3) | 17 (7–28) |
 | Trey Lyles | – | 19.6 (5.1) → 21 (13.3) | 6.8/6.4 → 7 (2–13) | 5/4.2 → 4 (1–8) | 1.4/1.2 → 1 (0–4) | 1.4/1.1 → 1 (0–3) | 13 (5–23) |
