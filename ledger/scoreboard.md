@@ -1,12 +1,12 @@
 # Scoreboard
 
-Built Mon 30 Nov 2026, 6:25 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
+Built Tue 01 Dec 2026, 1:07 AM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
 
 ## Jake's real money
 
 | Contestant | Bets | W–L–P–V | Profit | ROI | Bankroll | Max drawdown | CLV (n, avg, beat close) | Pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| jake | 47 | 6–41–0–0 | $-162.87 | -55.0% | $-162.87 | $162.87 | – | 0 |
+| jake | 52 | 7–45–0–0 | $-188.67 | -54.5% | $-188.67 | $192.87 | – | 0 |
 
 ## Paper contestants at real prices (start $500, logged stake)
 
