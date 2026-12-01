@@ -1,5 +1,5 @@
 {
- "credits_remaining": 460,
+ "credits_remaining": 459,
  "date": "2026-12-01",
  "groups": {
   "basketball_nba|grizzlies@76ers|player_points_rebounds_assists": {
@@ -82708,6 +82708,282 @@
    ],
    "sport": "basketball_nba"
   },
+  "basketball_nba|pacers@cavaliers|spreads": {
+   "api_away": "Indiana Pacers",
+   "api_home": "Cleveland Cavaliers",
+   "away": "Pacers",
+   "close": true,
+   "commence_time": "2026-12-02T00:10:00Z",
+   "event_id": "968478b41b6e76e76d67c222a52b2506",
+   "home": "Cavaliers",
+   "issues": [],
+   "market": "spreads",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754480",
+       "event_sid": "1028754480",
+       "last_update": "2026-12-01T23:11:05Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": null,
+         "player": "",
+         "price": -106,
+         "sid": "4439417499",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "",
+         "price": -117,
+         "sid": "4439417500",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/indiana-pacers-at-cleveland-cavaliers-20132087",
+       "event_sid": "20132087",
+       "last_update": "2026-12-01T23:10:41Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=20132087-1583648569-2364828847&type=Single",
+         "player": "",
+         "price": -105,
+         "sid": "2364828847",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=20132087-1583648569-2364828837&type=Single",
+         "player": "",
+         "price": -105,
+         "sid": "2364828837",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491195845",
+       "event_sid": "491195845",
+       "last_update": "2026-12-01T23:11:06Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.0,
+         "link": null,
+         "player": "",
+         "price": -110,
+         "sid": null,
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.0,
+         "link": null,
+         "player": "",
+         "price": -110,
+         "sid": null,
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754480",
+       "event_sid": "1028754480",
+       "last_update": "2026-12-01T23:10:42Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": null,
+         "player": "",
+         "price": -107,
+         "sid": "4439417499",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "",
+         "price": -115,
+         "sid": "4439417500",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754480",
+       "event_sid": "1028754480",
+       "last_update": "2026-12-01T23:11:05Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754480?coupon={pickType}|4439417499|{wagerAmount}",
+         "player": "",
+         "price": -106,
+         "sid": "4439417499",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754480?coupon={pickType}|4439417500|{wagerAmount}",
+         "player": "",
+         "price": -117,
+         "sid": "4439417500",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/indiana-pacers-cleveland-cavaliers-202612011900",
+       "event_sid": "34097418",
+       "last_update": "2026-12-01T23:10:56Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": null,
+         "player": "",
+         "price": -115,
+         "sid": "2488215593",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "",
+         "price": -105,
+         "sid": "2488215474",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35109942",
+       "event_sid": "35109942",
+       "last_update": "2026-12-01T23:10:30Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0HC87473391N150_1",
+         "player": "",
+         "price": -110,
+         "sid": "0HC87473391N150_1",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0HC87473391P150_3",
+         "player": "",
+         "price": -110,
+         "sid": "0HC87473391P150_3",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/1a49e327-0ec1-4375-bd40-c7986ed49305",
+       "event_sid": "1a49e327-0ec1-4375-bd40-c7986ed49305",
+       "last_update": "2026-12-01T23:10:42Z",
+       "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/1a49e327-0ec1-4375-bd40-c7986ed49305/section/lines",
+       "market_sid": "4bc993a2-b005-4d36-bcfe-e466732a683c",
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=cde6e622-00d5-44bc-b802-e113206035b9&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "",
+         "price": -110,
+         "sid": "cde6e622-00d5-44bc-b802-e113206035b9",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5222aad1-594d-4380-a061-e014751e5a74&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "",
+         "price": -110,
+         "sid": "5222aad1-594d-4380-a061-e014751e5a74",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/indiana-pacers-%40-cleveland-cavaliers-36377751",
+       "event_sid": "36377751",
+       "last_update": "2026-12-01T23:10:54Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629636034&selectionId=60424",
+         "player": "",
+         "price": -105,
+         "sid": "60424",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629636034&selectionId=237481",
+         "player": "",
+         "price": -115,
+         "sid": "237481",
+         "side": "Indiana Pacers"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/7260004691694715299",
+       "event_sid": "7260004691694715299",
+       "last_update": "2026-12-01T23:11:06Z",
+       "market_link": null,
+       "market_sid": "7868673078843277742",
+       "outcomes": [
+        {
+         "line": -1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6033456230689800622",
+         "player": "",
+         "price": -115,
+         "sid": "6033456230689800622",
+         "side": "Cleveland Cavaliers"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/9121799675159118254",
+         "player": "",
+         "price": -105,
+         "sid": "9121799675159118254",
+         "side": "Indiana Pacers"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-01T23:11:12Z",
+     "kind": "lock",
+     "minutes_to_tip": 58.8,
+     "raw": "raw/2026-12-01/968478b41b6e76e76d67c222a52b2506-spreads-lock-20261201T231112904338Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
   "basketball_nba|raptors@rockets|player_points": {
    "api_away": "Toronto Raptors",
    "api_home": "Houston Rockets",
@@ -115172,8 +115448,8 @@
   }
  },
  "issues": [],
- "spent_month": 40,
- "spent_today": 21,
+ "spent_month": 41,
+ "spent_today": 22,
  "stop": null,
- "updated": "2026-12-01T22:00:17Z"
+ "updated": "2026-12-01T23:11:12Z"
 }
