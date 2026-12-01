@@ -1,6 +1,6 @@
 # NBA board, 2026-12-01
 
-Slate updated 2026-12-01 04:57 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-01 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -9,7 +9,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 03:57 Houston Rockets: Isaiah Crawford Out → Day-To-Day
 
 ## IND @ CLE, 19:00 ET
-Line: CLE -3.5, total 237.5 (DraftKings).
+Line: CLE -3.5, total 238.5 (DraftKings).
 **IND** (2 rest days). Out: Tyrese Haliburton, Ben Sheppard. Freed minutes: 45. Out all season so far (already in the lines): Johnny Furphy.
 - Without Tyrese Haliburton: Aaron Nesmith min +9.2, pts -1, reb +2.2, ast +1.1 (n=14 vs 3)
 - Without Tyrese Haliburton: Jalen Slawson min +6.8, pts +2.8, reb +1.2, ast +0.8 (n=15 vs 3)
@@ -173,7 +173,7 @@ Line: NY -8.5, total 221.5 (DraftKings).
 | Zach Collins | – | 18 (7.5) → 15.2 (5.6) | 5.6/3.2 → 6 (1–13) | 2.6/2.4 → 3 (1–7) | 2/1.2 → 1 (0–3) | 0.8/0.3 → 0 (0–2) | 11 (2–22) |
 
 ## TOR @ HOU, 20:30 ET
-Line: HOU -5.5, total 216.5 (DraftKings).
+Line: HOU -5.5, total 217.5 (DraftKings).
 **TOR** (1 rest day). Out: RJ Barrett, Kawhi Leonard. Freed minutes: 60.1.
 - Without RJ Barrett: Allen Graves min +16.5, pts +6.1, reb +3, ast -0.3 (n=5 vs 14)
 - Without Kawhi Leonard: Alijah Martin min +9.6, pts +3.3, reb +1.9, ast +0.8 (n=16 vs 2)
@@ -194,19 +194,19 @@ Line: HOU -5.5, total 216.5 (DraftKings).
 | Jamal Shead | – | 20.6 (5.4) → 21.7 (14) | 6.8/7.5 → 7 (1–12) | 1.8/1.9 → 2 (0–4) | 5.8/6.3 → 5 (2–10) | 0.8/0.9 → 1 (0–2) | 14 (5–24) |
 | Trayce Jackson-Davis | – | 12.6 (6.4) → 10 (1.6) | 4.4/3.5 → 3 (0–9) | 4/2.9 → 3 (0–7) | 0.8/0.5 → 0 (0–2) | 0/0 → 0 (0–0) | 7 (0–16) |
 
-**HOU** (2 rest days). Out: none listed. Freed minutes: 0.
+**HOU** (back-to-back). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Kevin Durant | – | 31.6 (3.1) → 31.7 (24) | 21/21.2 → 21 (12–32) | 5.4/5.5 → 5 (2–9) | 3.4/3.7 → 4 (1–7) | 2/1.6 → 2 (0–4) | 30 (17–44) |
-| Fred VanVleet | – | 29.6 (3.4) → 29.4 (21.7) | 14.4/13.8 → 12 (5–20) | 2.2/2.9 → 4 (1–7) | 5.6/5.5 → 4 (1–7) | 2.8/2.8 → 2 (0–4) | 20 (10–31) |
-| Amen Thompson | – | 29.4 (5.1) → 31.2 (23.5) | 19/16.6 → 17 (8–27) | 6.8/6.9 → 6 (3–11) | 3.4/3.4 → 4 (1–7) | 0.2/0.3 → 0 (0–1) | 28 (16–41) |
-| Jabari Smith Jr. | – | 29 (4.1) → 30.5 (22.8) | 16.2/15.4 → 14 (6–23) | 4.8/6.1 → 6 (2–10) | 1.6/2 → 1 (0–3) | 2.6/2.4 → 2 (0–4) | 22 (11–33) |
-| Alperen Sengun | – | 28.8 (6.4) → 31.1 (22.7) | 19.8/21.9 → 20 (10–31) | 8.8/9.2 → 8 (4–14) | 6.6/7.1 → 6 (3–10) | 1.2/1.1 → 1 (0–2) | 35 (20–51) |
-| Tari Eason | – | 21.6 (4.9) → 23.1 (15.4) | 10/10.4 → 10 (3–17) | 4/5.7 → 5 (2–9) | 2.4/1.6 → 2 (0–4) | 1.6/1.1 → 1 (0–3) | 17 (7–28) |
-| Marcus Smart | – | 21 (2.5) → 21.4 (13.7) | 4.2/6.9 → 6 (1–12) | 2.6/2.6 → 2 (0–5) | 3.6/2.6 → 3 (1–5) | 0.8/1.4 → 1 (0–3) | 11 (4–20) |
-| Reed Sheppard | – | 18 (3.7) → 19.2 (11.5) | 8.2/8.7 → 9 (2–16) | 2.6/1.8 → 2 (0–4) | 2.8/2.8 → 3 (1–5) | 2/2.1 → 2 (0–4) | 13 (5–24) |
-| Clint Capela | – | 14.8 (8.6) → 13.5 (2.7) | 3.8/3 → 3 (0–9) | 5.6/4.9 → 5 (0–10) | 2.2/1.7 → 1 (0–3) | 0/0 → 0 (0–0) | 9 (0–21) |
+| Alperen Sengun | – | 33.2 (6.5) → 32.1 (23.5) | 23.8/22.2 → 21 (11–32) | 8/8.9 → 8 (4–13) | 8/7.1 → 6 (3–11) | 1.2/1.1 → 1 (0–2) | 36 (21–52) |
+| Kevin Durant | – | 31.6 (2.8) → 31.8 (24.1) | 19.8/21 → 21 (11–31) | 5.8/5.4 → 5 (2–8) | 2.8/3.5 → 3 (1–6) | 1.6/1.6 → 2 (0–4) | 29 (17–43) |
+| Amen Thompson | – | 31 (5.1) → 32.8 (25.1) | 20.4/16.9 → 18 (9–27) | 6.2/6.8 → 6 (3–11) | 3.2/3.3 → 4 (1–7) | 0.6/0.4 → 0 (0–2) | 28 (16–42) |
+| Jabari Smith Jr. | – | 31 (3.8) → 31.6 (23.9) | 16.4/15.6 → 15 (7–24) | 6.2/6.3 → 6 (3–11) | 1.6/2 → 1 (0–3) | 2.4/2.4 → 2 (0–4) | 23 (12–35) |
+| Fred VanVleet | – | 30.6 (3.5) → 29.9 (22.2) | 13.2/13.5 → 12 (5–20) | 2/2.8 → 3 (1–6) | 6.4/5.7 → 4 (2–8) | 2.6/2.8 → 2 (0–4) | 20 (10–31) |
+| Marcus Smart | – | 22.4 (3) → 22.2 (14.5) | 3.8/6.5 → 6 (1–11) | 2.4/2.5 → 2 (0–4) | 3.8/2.7 → 3 (1–6) | 0.6/1.3 → 1 (0–3) | 11 (4–19) |
+| Tari Eason | – | 19.4 (5.6) → 21.5 (13.8) | 8.2/10 → 9 (3–16) | 4/5.6 → 5 (2–9) | 2.2/1.7 → 2 (0–4) | 1.4/1.1 → 1 (0–3) | 15 (6–26) |
+| Clint Capela | – | 16.4 (8) → 13.1 (2.9) | 3.8/2.9 → 3 (0–8) | 6/4.8 → 4 (0–10) | 2.4/1.6 → 1 (0–3) | 0/0 → 0 (0–0) | 9 (0–20) |
+| Reed Sheppard | – | 16.2 (3.7) → 18.7 (11) | 6.8/8.9 → 9 (3–17) | 2/1.8 → 2 (0–4) | 2.4/2.7 → 2 (0–5) | 1.4/2.1 → 2 (0–4) | 13 (5–24) |
 | Steven Adams | – | 14.4 (3) → 15.2 (7.5) | 4.4/4.3 → 4 (0–9) | 5.4/4.8 → 5 (2–10) | 1.2/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 10 (3–20) |
 | Isaiah Crawford | Day-To-Day | 7.6 (7.1) → 6.7 (0) | 3.4/2.6 → 2 (0–7) | 2.8/1.2 → 1 (0–4) | 0.6/0.2 → 0 (0–1) | 0.2/0.4 → 0 (0–1) | 3 (0–11) |
 
@@ -244,7 +244,7 @@ Line: PHX -6.5, total 222.5 (DraftKings).
 | Mark Williams | Out | none this season; last season 23.6 min, 11.7 pts | | | | |
 
 ## UTAH @ GS, 22:00 ET
-Line: GS -3.5, total 216.5 (DraftKings).
+Line: GS -3.5, total 215.5 (DraftKings).
 **UTAH** (1 rest day). Out: Svi Mykhailiuk, Lauri Markkanen, Jaren Jackson Jr.. Freed minutes: 76.9.
 - Without Lauri Markkanen: Josh Green min +7.9, pts +2, reb +0.5, ast +0.7 (n=13 vs 6)
 - Without Lauri Markkanen: Brice Sensabaugh min +7.6, pts +6.1, reb +1.2, ast +0.9 (n=13 vs 8)
