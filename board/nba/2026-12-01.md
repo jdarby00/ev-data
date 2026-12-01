@@ -1,6 +1,6 @@
 # NBA board, 2026-12-01
 
-Slate updated 2026-12-01 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-01 06:10 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -173,7 +173,7 @@ Line: NY -8.5, total 221.5 (DraftKings).
 | Zach Collins | – | 18 (7.5) → 15.2 (5.6) | 5.6/3.2 → 6 (1–13) | 2.6/2.4 → 3 (1–7) | 2/1.2 → 1 (0–3) | 0.8/0.3 → 0 (0–2) | 11 (2–22) |
 
 ## TOR @ HOU, 20:30 ET
-Line: HOU -5.5, total 217.5 (DraftKings).
+Line: HOU -6.5, total 217.5 (DraftKings).
 **TOR** (1 rest day). Out: RJ Barrett, Kawhi Leonard. Freed minutes: 60.1.
 - Without RJ Barrett: Allen Graves min +16.5, pts +6.1, reb +3, ast -0.3 (n=5 vs 14)
 - Without Kawhi Leonard: Alijah Martin min +9.6, pts +3.3, reb +1.9, ast +0.8 (n=16 vs 2)
@@ -211,7 +211,7 @@ Line: HOU -5.5, total 217.5 (DraftKings).
 | Isaiah Crawford | Day-To-Day | 7.6 (7.1) → 6.7 (0) | 3.4/2.6 → 2 (0–7) | 2.8/1.2 → 1 (0–4) | 0.6/0.2 → 0 (0–1) | 0.2/0.4 → 0 (0–1) | 3 (0–11) |
 
 ## LAC @ PHX, 21:00 ET
-Line: PHX -6.5, total 222.5 (DraftKings).
+Line: PHX -6.5, total 221.5 (DraftKings).
 **LAC** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -286,7 +286,7 @@ Line: GS -3.5, total 215.5 (DraftKings).
 | Georges Niang | – | 15.2 (3.5) → 16.4 (8.7) | 5/6.8 → 6 (1–12) | 2/2.8 → 2 (0–5) | 0.8/1.4 → 1 (0–3) | 1.4/1.3 → 1 (0–3) | 10 (2–19) |
 
 ## MIN @ POR, 23:00 ET
-Line: POR -3.5, total 219.5 (DraftKings).
+Line: POR -2.5, total 219.5 (DraftKings).
 **MIN** (1 rest day). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without LaMelo Ball: Bones Hyland min +11.6, pts +5.8, reb +2.7, ast +1.1 (n=2 vs 19)
 - Without Anthony Edwards: Bones Hyland min +9.2, pts +9.9, reb +0.1, ast +2.5 (n=17 vs 4)
