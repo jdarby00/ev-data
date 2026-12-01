@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated_et": "2026-12-01 14:45",
+ "updated_et": "2026-12-01 16:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -40,8 +40,8 @@
    "away_name": "Atlanta Hawks",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -3.5",
-   "spread": -3.5,
+   "spread_text": "MIA -4.5",
+   "spread": -4.5,
    "total": 235.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "POR -2.5",
    "spread": -2.5,
-   "total": 217.5,
+   "total": 216.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -489,18 +489,18 @@
   ],
   "Portland Trail Blazers": [
    {
+    "player": "Robert Williams III",
+    "status": "Out",
+    "detail": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+    "type": "out",
+    "updated": "2026-12-01T21:03Z"
+   },
+   {
     "player": "Chris Youngblood",
     "status": "Out",
     "detail": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
     "type": "out",
     "updated": "2026-12-01T00:28Z"
-   },
-   {
-    "player": "Robert Williams III",
-    "status": "Day-To-Day",
-    "detail": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T00:24Z"
    },
    {
     "player": "Yang Hansen",
@@ -653,6 +653,13 @@
    "at_et": "2026-12-01 14:45",
    "team": "LA Clippers",
    "player": "Yanic Konan Niederhauser",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-01 16:15",
+   "team": "Portland Trail Blazers",
+   "player": "Robert Williams III",
    "from": "Day-To-Day",
    "to": "Out"
   }

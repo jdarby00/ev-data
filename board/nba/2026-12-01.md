@@ -1,6 +1,6 @@
 # NBA board, 2026-12-01
 
-Slate updated 2026-12-01 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-01 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -16,6 +16,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Houston Rockets: Isaiah Crawford Day-To-Day → Out
 - 14:45 Houston Rockets: Fred VanVleet Day-To-Day → Out
 - 14:45 LA Clippers: Yanic Konan Niederhauser Day-To-Day → Out
+- 16:15 Portland Trail Blazers: Robert Williams III Day-To-Day → Out
 
 ## IND @ CLE, 19:00 ET
 Line: CLE -3.5, total 238.5 (DraftKings).
@@ -102,7 +103,7 @@ Line: PHI -4.5, total 225.5 (DraftKings).
 | Adem Bona | – | 14.8 (7.2) → 16.1 (6.8) | 3.4/2.4 → 4 (0–9) | 4/4.1 → 4 (1–8) | 0.6/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 8 (1–17) |
 
 ## ATL @ MIA, 19:30 ET
-Line: MIA -3.5, total 235.5 (DraftKings).
+Line: MIA -4.5, total 235.5 (DraftKings).
 **ATL** (1 rest day). Out: CJ McCollum, Jock Landale, Asa Newell. Freed minutes: 52.8. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Jock Landale: Zuby Ejiofor min +11.5, pts +5, reb +3, ast +1.5 (n=10 vs 3)
 - Without Jock Landale: Corey Kispert min +10.4, pts +5, reb +2.4, ast +0.6 (n=9 vs 3)
@@ -303,7 +304,7 @@ Line: GS -4.5, total 216.5 (DraftKings).
 | Georges Niang | – | 15.2 (3.5) → 16.4 (8.7) | 5/6.8 → 6 (1–12) | 2/2.8 → 2 (0–5) | 0.8/1.4 → 1 (0–3) | 1.4/1.3 → 1 (0–3) | 10 (2–19) |
 
 ## MIN @ POR, 23:00 ET
-Line: POR -2.5, total 217.5 (DraftKings).
+Line: POR -2.5, total 216.5 (DraftKings).
 **MIN** (1 rest day). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without LaMelo Ball: Bones Hyland min +11.6, pts +5.8, reb +2.7, ast +1.1 (n=2 vs 19)
 - Without Anthony Edwards: Bones Hyland min +9.2, pts +9.9, reb +0.1, ast +2.5 (n=17 vs 4)
@@ -324,11 +325,11 @@ Line: POR -2.5, total 217.5 (DraftKings).
 | Jaylen Clark | Out | 17.4 (7.3) | 5.6/4.5 | 3/2.1 | 0.6/0.8 | 0.8/0.8 | – |
 | Joan Beringer | – | 17.2 (4.3) → 16.5 (8.8) | 2/4.5 → 5 (1–11) | 4.6/6 → 5 (1–9) | 0.6/0.5 → 0 (0–2) | 0/0 → 0 (0–0) | 11 (3–20) |
 
-**POR** (1 rest day). Out: Damian Lillard, Chris Youngblood, Vit Krejci, Yang Hansen. Freed minutes: 62.3. Out all season so far (already in the lines): Shaedon Sharpe.
+**POR** (1 rest day). Out: Damian Lillard, Robert Williams III, Chris Youngblood, Vit Krejci, Yang Hansen. Freed minutes: 78.9. Out all season so far (already in the lines): Shaedon Sharpe.
+- Without Robert Williams III: Deni Avdija min -10, pts -10.4, reb +0.1, ast -3.8 (n=3 vs 15)
 - Without Damian Lillard: Scoot Henderson min +9.3, pts +9.1, reb +3.2, ast +4 (n=2 vs 18)
 - Without Damian Lillard: Micah Potter min +8.7, pts +6.3, reb +2.6, ast +0.8 (n=2 vs 9)
 - Without Damian Lillard: Sidy Cissoko min +8.2, pts +2.7, reb +0.8, ast -0.8 (n=2 vs 18)
-- Without Damian Lillard: Donovan Clingan min +7.6, pts -0.8, reb +1.4, ast -0.1 (n=2 vs 18)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -340,7 +341,7 @@ Line: POR -2.5, total 217.5 (DraftKings).
 | Sidy Cissoko | – | 28.6 (3.7) → 28.3 (20.6) | 10.8/8.6 → 9 (3–16) | 3.8/3.8 → 3 (1–7) | 1/1.8 → 1 (0–3) | 2/1.5 → 1 (0–3) | 14 (6–23) |
 | Scoot Henderson | – | 27.4 (5.3) → 27.2 (19.5) | 13.6/10.8 → 15 (7–23) | 4/2.6 → 3 (1–6) | 3.2/1.9 → 3 (1–6) | 1.6/1.2 → 2 (0–4) | 21 (11–33) |
 | Ja Morant | – | 26.4 (3.1) → 26.9 (19.2) | 17.4/17.4 → 18 (9–28) | 2.6/2.6 → 3 (1–5) | 6.4/6.4 → 7 (3–12) | 1.6/1.6 → 1 (0–3) | 28 (15–42) |
-| Robert Williams III | Day-To-Day | 17.2 (1.6) → 17 (9.3) | 6.4/6.5 → 6 (1–13) | 5.6/6.2 → 6 (2–11) | 1/1 → 1 (0–2) | 0/0 → 0 (0–0) | 13 (4–24) |
+| Robert Williams III | Out | 17.2 (1.6) | 6.4/6.5 | 5.6/6.2 | 1/1 | 0/0 | – |
 | Chris Youngblood | Out | 14.8 (8.3) | 6.6/6 | 1.6/1.3 | 1.2/1 | 1.4/1.3 | – |
 | Vit Krejci | Out | 10.6 (7.2) | 3.6/2.7 | 1.4/1.6 | 1/1.1 | 0.6/0.4 | – |
 
