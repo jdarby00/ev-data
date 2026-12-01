@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated_et": "2026-12-01 06:10",
+ "updated_et": "2026-12-01 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -26,9 +26,9 @@
    "away_name": "Memphis Grizzlies",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "PHI -5.5",
-   "spread": -5.5,
-   "total": 226.5,
+   "spread_text": "PHI -3.5",
+   "spread": -3.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -40,8 +40,8 @@
    "away_name": "Atlanta Hawks",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -2.5",
-   "spread": -2.5,
+   "spread_text": "MIA -3.5",
+   "spread": -3.5,
    "total": 235.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -68,9 +68,9 @@
    "away_name": "Toronto Raptors",
    "home_name": "Houston Rockets",
    "state": "pre",
-   "spread_text": "HOU -6.5",
-   "spread": -6.5,
-   "total": 217.5,
+   "spread_text": "HOU -5.5",
+   "spread": -5.5,
+   "total": 214.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "PHX -6.5",
    "spread": -6.5,
-   "total": 221.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -96,8 +96,8 @@
    "away_name": "Utah Jazz",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "GS -3.5",
-   "spread": -3.5,
+   "spread_text": "GS -4.5",
+   "spread": -4.5,
    "total": 215.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -112,13 +112,20 @@
    "state": "pre",
    "spread_text": "POR -2.5",
    "spread": -2.5,
-   "total": 219.5,
+   "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Atlanta Hawks": [
+   {
+    "player": "Nickeil Alexander-Walker",
+    "status": "Day-To-Day",
+    "detail": "Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.",
+    "type": "day-to-day",
+    "updated": "2026-12-01T18:09Z"
+   },
    {
     "player": "Jock Landale",
     "status": "Out",
@@ -169,13 +176,6 @@
     "detail": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
     "type": "out",
     "updated": "2026-11-30T20:39Z"
-   },
-   {
-    "player": "Josh Giddey",
-    "status": "Day-To-Day",
-    "detail": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
-    "type": "day-to-day",
-    "updated": "2026-11-30T20:36Z"
    },
    {
     "player": "Caleb Wilson",
@@ -253,6 +253,13 @@
    }
   ],
   "Houston Rockets": [
+   {
+    "player": "Fred VanVleet",
+    "status": "Day-To-Day",
+    "detail": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
+    "type": "day-to-day",
+    "updated": "2026-12-01T14:42Z"
+   },
    {
     "player": "Isaiah Crawford",
     "status": "Day-To-Day",
@@ -367,18 +374,18 @@
   ],
   "Miami Heat": [
    {
+    "player": "Giannis Antetokounmpo",
+    "status": "Day-To-Day",
+    "detail": "Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.",
+    "type": "day-to-day",
+    "updated": "2026-12-01T18:10Z"
+   },
+   {
     "player": "Pelle Larsson",
     "status": "Day-To-Day",
     "detail": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
     "type": "day-to-day",
     "updated": "2026-11-30T22:27Z"
-   },
-   {
-    "player": "Giannis Antetokounmpo",
-    "status": "Day-To-Day",
-    "detail": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
-    "type": "day-to-day",
-    "updated": "2026-11-30T22:21Z"
    }
   ],
   "Minnesota Timberwolves": [
@@ -413,11 +420,18 @@
   ],
   "New York Knicks": [
    {
+    "player": "Josh Hart",
+    "status": "Out",
+    "detail": "Hart (calf) is out for Tuesday's game against the Bulls.",
+    "type": "out",
+    "updated": "2026-12-01T18:42Z"
+   },
+   {
     "player": "Jordan Clarkson",
-    "status": "Day-To-Day",
-    "detail": "Clarkson (foot) is questionable for Tuesday's game in Chicago.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T01:40Z"
+    "status": "Out",
+    "detail": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
+    "type": "out",
+    "updated": "2026-12-01T18:24Z"
    },
    {
     "player": "Andre Drummond",
@@ -425,13 +439,6 @@
     "detail": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
     "type": "out",
     "updated": "2026-11-30T21:51Z"
-   },
-   {
-    "player": "Josh Hart",
-    "status": "Day-To-Day",
-    "detail": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
-    "type": "day-to-day",
-    "updated": "2026-11-30T21:49Z"
    }
   ],
   "Philadelphia 76ers": [
@@ -578,6 +585,41 @@
    "player": "Isaiah Crawford",
    "from": "Out",
    "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-01 14:05",
+   "team": "Atlanta Hawks",
+   "player": "Nickeil Alexander-Walker",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-01 14:05",
+   "team": "Chicago Bulls",
+   "player": "Josh Giddey",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-01 14:05",
+   "team": "Houston Rockets",
+   "player": "Fred VanVleet",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-01 14:05",
+   "team": "New York Knicks",
+   "player": "Josh Hart",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-01 14:05",
+   "team": "New York Knicks",
+   "player": "Jordan Clarkson",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
