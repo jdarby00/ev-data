@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated_et": "2026-12-01 14:05",
+ "updated_et": "2026-12-01 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -26,8 +26,8 @@
    "away_name": "Memphis Grizzlies",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "PHI -3.5",
-   "spread": -3.5,
+   "spread_text": "PHI -4.5",
+   "spread": -4.5,
    "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -68,8 +68,8 @@
    "away_name": "Toronto Raptors",
    "home_name": "Houston Rockets",
    "state": "pre",
-   "spread_text": "HOU -5.5",
-   "spread": -5.5,
+   "spread_text": "HOU -6.5",
+   "spread": -6.5,
    "total": 214.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -98,7 +98,7 @@
    "state": "pre",
    "spread_text": "GS -4.5",
    "spread": -4.5,
-   "total": 215.5,
+   "total": 216.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -187,6 +187,13 @@
   ],
   "Cleveland Cavaliers": [
    {
+    "player": "Norchad Omier",
+    "status": "Out",
+    "detail": "Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",
+    "type": "out",
+    "updated": "2026-12-01T19:07Z"
+   },
+   {
     "player": "Nae'Qwan Tomlin",
     "status": "Out",
     "detail": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
@@ -254,18 +261,18 @@
   ],
   "Houston Rockets": [
    {
-    "player": "Fred VanVleet",
-    "status": "Day-To-Day",
-    "detail": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T14:42Z"
+    "player": "Isaiah Crawford",
+    "status": "Out",
+    "detail": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+    "type": "out",
+    "updated": "2026-12-01T19:05Z"
    },
    {
-    "player": "Isaiah Crawford",
-    "status": "Day-To-Day",
-    "detail": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T06:07Z"
+    "player": "Fred VanVleet",
+    "status": "Out",
+    "detail": "VanVleet (rest) is out for Tuesday's game against Toronto.",
+    "type": "out",
+    "updated": "2026-12-01T19:02Z"
    }
   ],
   "Indiana Pacers": [
@@ -301,10 +308,10 @@
   "LA Clippers": [
    {
     "player": "Yanic Konan Niederhauser",
-    "status": "Day-To-Day",
-    "detail": "NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T00:03Z"
+    "status": "Out",
+    "detail": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+    "type": "out",
+    "updated": "2026-12-01T19:05Z"
    },
    {
     "player": "Bradley Beal",
@@ -618,6 +625,34 @@
    "at_et": "2026-12-01 14:05",
    "team": "New York Knicks",
    "player": "Jordan Clarkson",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-01 14:45",
+   "team": "Cleveland Cavaliers",
+   "player": "Norchad Omier",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-01 14:45",
+   "team": "Houston Rockets",
+   "player": "Isaiah Crawford",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-01 14:45",
+   "team": "Houston Rockets",
+   "player": "Fred VanVleet",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-01 14:45",
+   "team": "LA Clippers",
+   "player": "Yanic Konan Niederhauser",
    "from": "Day-To-Day",
    "to": "Out"
   }
