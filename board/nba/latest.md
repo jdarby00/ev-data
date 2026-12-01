@@ -1,6 +1,6 @@
 # NBA board, 2026-12-01
 
-Slate updated 2026-12-01 03:57 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-01 04:57 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -173,7 +173,7 @@ Line: NY -8.5, total 221.5 (DraftKings).
 | Zach Collins | – | 18 (7.5) → 15.2 (5.6) | 5.6/3.2 → 6 (1–13) | 2.6/2.4 → 3 (1–7) | 2/1.2 → 1 (0–3) | 0.8/0.3 → 0 (0–2) | 11 (2–22) |
 
 ## TOR @ HOU, 20:30 ET
-Line: HOU -5.5, total 217.5 (DraftKings).
+Line: HOU -5.5, total 216.5 (DraftKings).
 **TOR** (1 rest day). Out: RJ Barrett, Kawhi Leonard. Freed minutes: 60.1.
 - Without RJ Barrett: Allen Graves min +16.5, pts +6.1, reb +3, ast -0.3 (n=5 vs 14)
 - Without Kawhi Leonard: Alijah Martin min +9.6, pts +3.3, reb +1.9, ast +0.8 (n=16 vs 2)
