@@ -1,11 +1,11 @@
 # NBA board, 2026-12-02
 
-Slate updated 2026-12-02 03:00 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-02 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## MEM @ DET, 19:00 ET
-Line: DET -7.5, total 217.5 (DraftKings).
+Line: DET -7.5, total 216.5 (DraftKings).
 **MEM** (back-to-back). Out: Cameron Boozer, Jerami Grant, Zach Edey, Scotty Pippen Jr., GG Jackson. Freed minutes: 103.9. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +17.9, pts +7.3, reb +2.1, ast +1.3 (n=6 vs 12)
 - Without Jerami Grant: Kris Murray min +17.4, pts +6.6, reb +1.9, ast +1.6 (n=7 vs 11)
@@ -89,7 +89,7 @@ Line: DEN -6.5, total 226.5 (DraftKings).
 | Adem Bona | – | 13.8 (6.6) → 15 (6.4) | 2.4/2.2 → 3 (0–8) | 4.4/4.1 → 4 (1–8) | 0.4/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 7 (1–16) |
 
 ## CHA @ BOS, 19:30 ET
-Line: BOS -12.5, total 206.5 (DraftKings).
+Line: BOS -11.5, total 207.5 (DraftKings).
 **CHA** (1 rest day). Out: Dennis Schroder, Kon Knueppel. Freed minutes: 36.
 - Without Dennis Schroder: Christian Anderson min +10.1, pts +7.7, reb +0.2, ast +2.3 (n=10 vs 8)
 - Without Dennis Schroder: Coby White min +7.3, pts +13.5, reb +0.1, ast +1.6 (n=10 vs 2)
@@ -169,7 +169,7 @@ Line: ATL -6.5, total 228.5 (DraftKings).
 | Jock Landale | Out | 13 (5.4) | 6.6/6.8 | 5.2/4.9 | 0.4/1.7 | 0.8/0.6 | – |
 
 ## ORL @ DAL, 20:00 ET
-Line: DAL -1.5, total 218.5 (DraftKings).
+Line: DAL -1.5, total 217.5 (DraftKings).
 **ORL** (2 rest days). Out: Paolo Banchero. Freed minutes: 33.5. Out all season so far (already in the lines): Izaiyah Nelson, Jonathan Isaac, Noah Penda.
 - Without Paolo Banchero: Nikola Vucevic min +9.5, pts +5, reb +2.5, ast +0.9 (n=14 vs 2)
 - Without Paolo Banchero: Franz Wagner min +5.8, pts +5.1, reb +0.9, ast +3.3 (n=17 vs 2)
@@ -211,7 +211,7 @@ Line: DAL -1.5, total 218.5 (DraftKings).
 | Santi Aldama | – | 13.8 (4.7) → 15.5 (7.8) | 7/6.8 → 8 (2–15) | 2.6/2.8 → 3 (1–7) | 0.6/0.6 → 1 (0–3) | 0.6/0.8 → 1 (0–2) | 12 (4–23) |
 
 ## NY @ MIL, 20:00 ET
-Line: NY -8.5, total 220.5 (DraftKings).
+Line: NY -8.5, total 221.5 (DraftKings).
 **NY** (back-to-back). Out: Josh Hart, Andre Drummond, Jordan Clarkson. Freed minutes: 54.4.
 - Without Josh Hart: Mohamed Diawara min +9.5, pts +3.6, reb +2.2, ast +2.1 (n=5 vs 6)
 - Without Andre Drummond: Pacome Dadiet min +6.6, pts -0.1, reb +0.8, ast +0.7 (n=3 vs 7)
@@ -253,7 +253,7 @@ Line: NY -8.5, total 220.5 (DraftKings).
 | Gary Trent Jr. | – | 15.6 (8.1) → 13.9 (3.6) | 4.6/4.1 → 4 (0–11) | 1.2/0.8 → 1 (0–2) | 0.4/0.3 → 0 (0–2) | 0.8/0.9 → 1 (0–3) | 6 (0–13) |
 
 ## LAL @ NO, 20:00 ET
-Line: LAL -9.5, total 229.5 (DraftKings).
+Line: LAL -8.5, total 228.5 (DraftKings).
 **LAL** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
