@@ -1,13 +1,515 @@
 {
- "credits_remaining": 450,
+ "credits_remaining": 448,
  "date": "2026-12-02",
  "groups": {
+  "basketball_nba|nuggets@76ers|spreads": {
+   "api_away": "Denver Nuggets",
+   "api_home": "Philadelphia 76ers",
+   "away": "Nuggets",
+   "close": true,
+   "commence_time": "2026-12-03T00:10:00Z",
+   "event_id": "553f927b33101f213f02080af0b0aa8f",
+   "home": "76ers",
+   "issues": [],
+   "market": "spreads",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754438",
+       "event_sid": "1028754438",
+       "last_update": "2026-12-02T18:31:24Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -8.5,
+         "link": null,
+         "player": "",
+         "price": -105,
+         "sid": "4440784686",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "",
+         "price": -118,
+         "sid": "4440784685",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491196512",
+       "event_sid": "491196512",
+       "last_update": "2026-12-02T18:31:09Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -8.0,
+         "link": null,
+         "player": "",
+         "price": -112,
+         "sid": null,
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 8.0,
+         "link": null,
+         "player": "",
+         "price": -108,
+         "sid": null,
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754438",
+       "event_sid": "1028754438",
+       "last_update": "2026-12-02T18:31:23Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -8.5,
+         "link": null,
+         "player": "",
+         "price": -105,
+         "sid": "4440784686",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "",
+         "price": -118,
+         "sid": "4440784685",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754438",
+       "event_sid": "1028754438",
+       "last_update": "2026-12-02T18:31:35Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -8.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754438?coupon={pickType}|4440784686|{wagerAmount}",
+         "player": "",
+         "price": -105,
+         "sid": "4440784686",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 8.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754438?coupon={pickType}|4440784685|{wagerAmount}",
+         "player": "",
+         "price": -118,
+         "sid": "4440784685",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/denver-nuggets-philadelphia-76ers-202612021900",
+       "event_sid": "34179428",
+       "last_update": "2026-12-02T18:31:00Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -8.0,
+         "link": null,
+         "player": "",
+         "price": -115,
+         "sid": "2490215313",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 8.0,
+         "link": null,
+         "player": "",
+         "price": -105,
+         "sid": "2490216040",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35116314",
+       "event_sid": "35116314",
+       "last_update": "2026-12-02T18:31:40Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -8.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0HC87488751N850_3",
+         "player": "",
+         "price": -105,
+         "sid": "0HC87488751N850_3",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 8.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0HC87488751P850_1",
+         "player": "",
+         "price": -116,
+         "sid": "0HC87488751P850_1",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/c8a66eee-ee6e-4857-829a-5ada132b5af7",
+       "event_sid": "c8a66eee-ee6e-4857-829a-5ada132b5af7",
+       "last_update": "2026-12-02T18:30:58Z",
+       "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/c8a66eee-ee6e-4857-829a-5ada132b5af7/section/lines",
+       "market_sid": "7bc2de22-929c-43ba-aef0-8bb3bc1be133",
+       "outcomes": [
+        {
+         "line": -7.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2fb064cc-3854-419d-8768-c6e2d93d1379&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "",
+         "price": -115,
+         "sid": "2fb064cc-3854-419d-8768-c6e2d93d1379",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e9d39167-0aa2-4540-8ea7-40b417516a13&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "",
+         "price": -105,
+         "sid": "e9d39167-0aa2-4540-8ea7-40b417516a13",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-%40-philadelphia-76ers-36381656",
+       "event_sid": "36381656",
+       "last_update": "2026-12-02T18:31:33Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -7.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629868161&selectionId=237492",
+         "player": "",
+         "price": -108,
+         "sid": "237492",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.629868161&selectionId=40274538",
+         "player": "",
+         "price": -112,
+         "sid": "40274538",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/4684864690938053028",
+       "event_sid": "4684864690938053028",
+       "last_update": "2026-12-02T18:30:50Z",
+       "market_link": null,
+       "market_sid": "5619517181258760597",
+       "outcomes": [
+        {
+         "line": -7.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1399081380459184533",
+         "player": "",
+         "price": -120,
+         "sid": "1399081380459184533",
+         "side": "Denver Nuggets"
+        },
+        {
+         "line": 7.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5058256077697712533",
+         "player": "",
+         "price": 100,
+         "sid": "5058256077697712533",
+         "side": "Philadelphia 76ers"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-02T18:31:46Z",
+     "kind": "lock",
+     "minutes_to_tip": 338.2,
+     "raw": "raw/2026-12-02/553f927b33101f213f02080af0b0aa8f-spreads-lock-20261202T183146167002Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|raptors@spurs|spreads": {
+   "api_away": "Toronto Raptors",
+   "api_home": "San Antonio Spurs",
+   "away": "Raptors",
+   "close": true,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "event_id": "f25c768a00d5a173b1e5e22a7176427c",
+   "home": "Spurs",
+   "issues": [],
+   "market": "spreads",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754398",
+       "event_sid": "1028754398",
+       "last_update": "2026-12-02T18:31:24Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -15.5,
+         "link": null,
+         "player": "",
+         "price": -108,
+         "sid": "4440701312",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "",
+         "price": -115,
+         "sid": "4440701313",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491196510",
+       "event_sid": "491196510",
+       "last_update": "2026-12-02T18:31:09Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -15.0,
+         "link": null,
+         "player": "",
+         "price": -110,
+         "sid": null,
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.0,
+         "link": null,
+         "player": "",
+         "price": -110,
+         "sid": null,
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754398",
+       "event_sid": "1028754398",
+       "last_update": "2026-12-02T18:31:23Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -15.5,
+         "link": null,
+         "player": "",
+         "price": -108,
+         "sid": "4440701312",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "",
+         "price": -115,
+         "sid": "4440701313",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754398",
+       "event_sid": "1028754398",
+       "last_update": "2026-12-02T18:31:35Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -15.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754398?coupon={pickType}|4440701312|{wagerAmount}",
+         "player": "",
+         "price": -108,
+         "sid": "4440701312",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754398?coupon={pickType}|4440701313|{wagerAmount}",
+         "player": "",
+         "price": -115,
+         "sid": "4440701313",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/toronto-raptors-san-antonio-spurs-202612022000",
+       "event_sid": "34223462",
+       "last_update": "2026-12-02T18:31:00Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -15.0,
+         "link": null,
+         "player": "",
+         "price": -105,
+         "sid": "2491361125",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.0,
+         "link": null,
+         "player": "",
+         "price": -115,
+         "sid": "2491361124",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35116440",
+       "event_sid": "35116440",
+       "last_update": "2026-12-02T18:31:40Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0HC87489064N1450_1",
+         "player": "",
+         "price": -117,
+         "sid": "0HC87489064N1450_1",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0HC87489064P1450_3",
+         "player": "",
+         "price": -103,
+         "sid": "0HC87489064P1450_3",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/fa2137fc-af0d-44a7-bdb9-f2586c084dec",
+       "event_sid": "fa2137fc-af0d-44a7-bdb9-f2586c084dec",
+       "last_update": "2026-12-02T18:30:58Z",
+       "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/fa2137fc-af0d-44a7-bdb9-f2586c084dec/section/lines",
+       "market_sid": "30f7de7d-92af-4f1f-9b95-df25adfadad1",
+       "outcomes": [
+        {
+         "line": -14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b9c306e6-aa0b-4723-8601-3afd7790706f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "",
+         "price": -110,
+         "sid": "b9c306e6-aa0b-4723-8601-3afd7790706f",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6bc4807b-c193-4c3d-b0a8-64f1057a29fe&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "",
+         "price": -110,
+         "sid": "6bc4807b-c193-4c3d-b0a8-64f1057a29fe",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/toronto-raptors-%40-san-antonio-spurs-36385886",
+       "event_sid": "36385886",
+       "last_update": "2026-12-02T18:31:33Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": -15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143335&selectionId=237471",
+         "player": "",
+         "price": -105,
+         "sid": "237471",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630143335&selectionId=237476",
+         "player": "",
+         "price": -115,
+         "sid": "237476",
+         "side": "Toronto Raptors"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/3758950235244724651",
+       "event_sid": "3758950235244724651",
+       "last_update": "2026-12-02T18:30:50Z",
+       "market_link": null,
+       "market_sid": "348642021782716844",
+       "outcomes": [
+        {
+         "line": -15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/63507870374822316",
+         "player": "",
+         "price": -105,
+         "sid": "63507870374822316",
+         "side": "San Antonio Spurs"
+        },
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7646725217936605612",
+         "player": "",
+         "price": -115,
+         "sid": "7646725217936605612",
+         "side": "Toronto Raptors"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-02T18:31:46Z",
+     "kind": "lock",
+     "minutes_to_tip": 398.2,
+     "raw": "raw/2026-12-02/f25c768a00d5a173b1e5e22a7176427c-spreads-lock-20261202T183146167002Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
   "basketball_ncaab|slate|h2h": {
    "away": "*",
    "close": false,
    "commence_time": "2026-12-03T03:30:00Z",
    "event_id": "slate",
-   "games": 63,
+   "games": 62,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -14775,8 +15277,8 @@
   }
  },
  "issues": [],
- "spent_month": 50,
- "spent_today": 1,
+ "spent_month": 52,
+ "spent_today": 3,
  "stop": null,
- "updated": "2026-12-02T17:23:32Z"
+ "updated": "2026-12-02T18:31:46Z"
 }
