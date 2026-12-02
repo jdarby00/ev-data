@@ -1,6 +1,6 @@
 # NBA board, 2026-12-02
 
-Slate updated 2026-12-02 10:36 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-02 11:50 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,9 +11,11 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 10:36 Milwaukee Bucks: Kasparas Jakucionis Out → removed from report
 - 10:36 New York Knicks: Josh Hart Out → Day-To-Day
 - 10:36 New York Knicks: Jordan Clarkson Out → Day-To-Day
+- 11:50 Milwaukee Bucks: Cormac Ryan not listed → Day-To-Day
+- 11:50 New Orleans Pelicans: Malik Dia not listed → Day-To-Day
 
 ## MEM @ DET, 19:00 ET
-Line: DET -7.5, total 216.5 (Draft Kings).
+Line: DET -6.5, total 216.5 (Draft Kings).
 **MEM** (back-to-back). Out: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 84.1. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +17.9, pts +7.3, reb +2.1, ast +1.3 (n=6 vs 12)
 - Without Jerami Grant: Kris Murray min +17.4, pts +6.6, reb +1.9, ast +1.6 (n=7 vs 11)
@@ -97,7 +99,7 @@ Line: DEN -6.5, total 227.5 (Draft Kings).
 | Adem Bona | – | 13.8 (6.6) → 15 (6.4) | 2.4/2.2 → 3 (0–8) | 4.4/4.1 → 4 (1–8) | 0.4/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 7 (1–16) |
 
 ## CHA @ BOS, 19:30 ET
-Line: BOS -12.5, total 205.5 (Draft Kings).
+Line: BOS -12.5, total 204.5 (Draft Kings).
 **CHA** (1 rest day). Out: Dennis Schroder, Kon Knueppel. Freed minutes: 36.
 - Without Dennis Schroder: Christian Anderson min +10.1, pts +7.7, reb +0.2, ast +2.3 (n=10 vs 8)
 - Without Dennis Schroder: Coby White min +7.3, pts +13.5, reb +0.1, ast +1.6 (n=10 vs 2)
@@ -261,7 +263,7 @@ Line: NY -7.5, total 220.5 (Draft Kings).
 | Gary Trent Jr. | – | 15.6 (8.1) → 13.9 (3.6) | 4.6/4.1 → 4 (0–11) | 1.2/0.8 → 1 (0–2) | 0.4/0.3 → 0 (0–2) | 0.8/0.9 → 1 (0–3) | 6 (0–13) |
 
 ## LAL @ NO, 20:00 ET
-Line: LAL -8.5, total 229.5 (Draft Kings).
+Line: LAL -8.5, total 228.5 (Draft Kings).
 **LAL** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -339,7 +341,7 @@ Line: OKC -11.5, total 222.5 (Draft Kings).
 | Alex Caruso | – | 20.4 (6.1) → 21.4 (13.3) | 11.2/8.6 → 9 (2–16) | 2/3.5 → 3 (1–6) | 2/2.7 → 2 (0–4) | 2/1.7 → 1 (0–3) | 14 (5–24) |
 
 ## TOR @ SA, 20:00 ET
-Line: SA -13.5, total 214.5 (Draft Kings).
+Line: SA -13.5, total 215.5 (Draft Kings).
 **TOR** (back-to-back). Out: RJ Barrett, Kawhi Leonard. Freed minutes: 60.1.
 - Without RJ Barrett: Allen Graves min +16.3, pts +6.4, reb +3.2, ast -0.4 (n=6 vs 14)
 - Without Kawhi Leonard: Alijah Martin min +9.6, pts +3.3, reb +1.9, ast +0.8 (n=16 vs 2)
@@ -376,7 +378,7 @@ Line: SA -13.5, total 214.5 (Draft Kings).
 | Jordan McLaughlin | – | 12 (5.2) → 10.5 (2.8) | 2/2.5 → 3 (0–7) | 1.8/1.7 → 1 (0–3) | 0.8/1.4 → 1 (0–3) | 0/0.2 → 0 (0–1) | 5 (0–12) |
 
 ## SAC @ PHX, 21:00 ET
-Line: PHX -9.5, total 223.5 (Draft Kings).
+Line: PHX -9.5, total 221.5 (Draft Kings).
 **SAC** (1 rest day). Out: Zach LaVine. Freed minutes: 32.9. Out all season so far (already in the lines): Ben Simmons.
 - Without Zach LaVine: Daeqwon Plowden min +10.5, pts +5.2, reb +0.8, ast +0.8 (n=2 vs 11)
 - Without Zach LaVine: Alex Karaban min +7.8, pts -1, reb +2.3, ast +0.2 (n=2 vs 7)
