@@ -1,5 +1,5 @@
 {
- "credits_remaining": 452,
+ "credits_remaining": 451,
  "date": "2026-12-01",
  "groups": {
   "basketball_nba|grizzlies@76ers|player_points_rebounds_assists": {
@@ -32510,7 +32510,9 @@
    "commence_time": "2026-12-02T03:10:00Z",
    "event_id": "91ed2dba95756398ec7febd3bf857aab",
    "home": "Warriors",
-   "issues": [],
+   "issues": [
+    "2026-12-02T02:48:44Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_points",
    "players": [],
    "requested_rev": 1,
@@ -37505,6 +37507,2377 @@
      "kind": "lock",
      "minutes_to_tip": 463.7,
      "raw": "raw/2026-12-01/91ed2dba95756398ec7febd3bf857aab-player_points_rebounds_assists-lock-20261201T192617735880Z.json",
+     "rev": 1
+    },
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754470",
+       "event_sid": "1028754470",
+       "last_update": "2026-12-02T02:48:44Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -121,
+         "sid": "4439122298",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -112,
+         "sid": "4439153110",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -120,
+         "sid": "4439153114",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -114,
+         "sid": "4439141795",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -108,
+         "sid": "4439141801",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -104,
+         "sid": "4439650649",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": 100,
+         "sid": "4439805709",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -108,
+         "sid": "4439778793",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -148,
+         "sid": "4440012179",
+         "side": "Over"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -115,
+         "sid": "4440327307",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/utah-jazz-at-golden-state-warriors-20132094",
+       "event_sid": "20132094",
+       "last_update": "2026-12-02T02:48:04Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 24.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827232-8079323&type=Single",
+         "player": "Jusuf Nurkic",
+         "price": -110,
+         "sid": "8079323",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827232-8079324&type=Single",
+         "player": "Jusuf Nurkic",
+         "price": -120,
+         "sid": "8079324",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827226-8079313&type=Single",
+         "player": "Keyonte George",
+         "price": -120,
+         "sid": "8079313",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827226-8079314&type=Single",
+         "player": "Keyonte George",
+         "price": -110,
+         "sid": "8079314",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827293-8079447&type=Single",
+         "player": "Draymond Green",
+         "price": -105,
+         "sid": "8079447",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827293-8079448&type=Single",
+         "player": "Draymond Green",
+         "price": -125,
+         "sid": "8079448",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827349-8079559&type=Single",
+         "player": "Darryn Peterson",
+         "price": -115,
+         "sid": "8079559",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827349-8079560&type=Single",
+         "player": "Darryn Peterson",
+         "price": -115,
+         "sid": "8079560",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827285-8079429&type=Single",
+         "player": "Brandin Podziemski",
+         "price": -120,
+         "sid": "8079429",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4827285-8079430&type=Single",
+         "player": "Brandin Podziemski",
+         "price": -110,
+         "sid": "8079430",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4829732-8084948&type=Single",
+         "player": "Gui Santos",
+         "price": -105,
+         "sid": "8084948",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4829732-8084949&type=Single",
+         "player": "Gui Santos",
+         "price": -125,
+         "sid": "8084949",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4829800-8085084&type=Single",
+         "player": "De'Anthony Melton",
+         "price": -125,
+         "sid": "8085084",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4829800-8085085&type=Single",
+         "player": "De'Anthony Melton",
+         "price": -105,
+         "sid": "8085085",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4833819-8093611&type=Single",
+         "player": "Yaxel Lendeborg",
+         "price": -111,
+         "sid": "8093611",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:51459-4833819-8093612&type=Single",
+         "player": "Yaxel Lendeborg",
+         "price": -120,
+         "sid": "8093612",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491195847",
+       "event_sid": "491195847",
+       "last_update": "2026-12-02T02:48:21Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -110,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -118,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -116,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -111,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -110,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -118,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -103,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -125,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -116,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -111,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -105,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -123,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -111,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -116,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -111,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -116,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -119,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -109,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -123,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -105,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -120,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -108,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754470",
+       "event_sid": "1028754470",
+       "last_update": "2026-12-02T02:48:15Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -121,
+         "sid": "4439122298",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -112,
+         "sid": "4439122299",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -112,
+         "sid": "4439153110",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -121,
+         "sid": "4439153111",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -120,
+         "sid": "4439153114",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -113,
+         "sid": "4439153115",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -114,
+         "sid": "4439141795",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -118,
+         "sid": "4439141796",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -108,
+         "sid": "4439141801",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -125,
+         "sid": "4439141802",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -104,
+         "sid": "4439650649",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -130,
+         "sid": "4439650650",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": 100,
+         "sid": "4439805709",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -136,
+         "sid": "4439805710",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -108,
+         "sid": "4439778793",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -125,
+         "sid": "4439778794",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -148,
+         "sid": "4440012179",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": 108,
+         "sid": "4440012180",
+         "side": "Under"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -115,
+         "sid": "4440327307",
+         "side": "Over"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -117,
+         "sid": "4440327308",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470",
+       "event_sid": "1028754470",
+       "last_update": "2026-12-02T02:48:41Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 13.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4440012179|{wagerAmount}",
+         "player": "Gui Santos",
+         "price": -148,
+         "sid": "4440012179",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4440012180|{wagerAmount}",
+         "player": "Gui Santos",
+         "price": 108,
+         "sid": "4440012180",
+         "side": "Under"
+        },
+        {
+         "line": 33.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4440327307|{wagerAmount}",
+         "player": "Yaxel Lendeborg",
+         "price": -115,
+         "sid": "4440327307",
+         "side": "Over"
+        },
+        {
+         "line": 33.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4440327308|{wagerAmount}",
+         "player": "Yaxel Lendeborg",
+         "price": -117,
+         "sid": "4440327308",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439650649|{wagerAmount}",
+         "player": "Brice Sensabaugh",
+         "price": -104,
+         "sid": "4439650649",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439650650|{wagerAmount}",
+         "player": "Brice Sensabaugh",
+         "price": -130,
+         "sid": "4439650650",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439153114|{wagerAmount}",
+         "player": "Ace Bailey",
+         "price": -120,
+         "sid": "4439153114",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439153115|{wagerAmount}",
+         "player": "Ace Bailey",
+         "price": -113,
+         "sid": "4439153115",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439153110|{wagerAmount}",
+         "player": "De'Anthony Melton",
+         "price": -112,
+         "sid": "4439153110",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439153111|{wagerAmount}",
+         "player": "De'Anthony Melton",
+         "price": -121,
+         "sid": "4439153111",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439122298|{wagerAmount}",
+         "player": "Draymond Green",
+         "price": -121,
+         "sid": "4439122298",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439122299|{wagerAmount}",
+         "player": "Draymond Green",
+         "price": -113,
+         "sid": "4439122299",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439141801|{wagerAmount}",
+         "player": "Keyonte George",
+         "price": -108,
+         "sid": "4439141801",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439141802|{wagerAmount}",
+         "player": "Keyonte George",
+         "price": -125,
+         "sid": "4439141802",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439141795|{wagerAmount}",
+         "player": "Darryn Peterson",
+         "price": -114,
+         "sid": "4439141795",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439141796|{wagerAmount}",
+         "player": "Darryn Peterson",
+         "price": -118,
+         "sid": "4439141796",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439805709|{wagerAmount}",
+         "player": "Brandin Podziemski",
+         "price": 100,
+         "sid": "4439805709",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439805710|{wagerAmount}",
+         "player": "Brandin Podziemski",
+         "price": -136,
+         "sid": "4439805710",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439778793|{wagerAmount}",
+         "player": "Jusuf Nurkic",
+         "price": -108,
+         "sid": "4439778793",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754470?coupon={pickType}|4439778794|{wagerAmount}",
+         "player": "Jusuf Nurkic",
+         "price": -125,
+         "sid": "4439778794",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/utah-jazz-golden-state-warriors-202612012200",
+       "event_sid": "34138459",
+       "last_update": "2026-12-02T02:48:10Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -185,
+         "sid": "2496738755",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": 140,
+         "sid": "2496738756",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -150,
+         "sid": "2496738757",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": 115,
+         "sid": "2496738758",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -120,
+         "sid": "2496738743",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -110,
+         "sid": "2496738744",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": 105,
+         "sid": "2496738759",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -135,
+         "sid": "2496738760",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": 125,
+         "sid": "2496738761",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ace Bailey",
+         "price": -165,
+         "sid": "2496738762",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -185,
+         "sid": "2495992942",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": 140,
+         "sid": "2495992943",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -150,
+         "sid": "2496007351",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": 115,
+         "sid": "2496007352",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -125,
+         "sid": "2496007272",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -105,
+         "sid": "2496007273",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -105,
+         "sid": "2495992946",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -125,
+         "sid": "2495992947",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": 115,
+         "sid": "2496007353",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Brandin Podziemski",
+         "price": -150,
+         "sid": "2496007354",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -240,
+         "sid": "2496730907",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": 175,
+         "sid": "2496730908",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -180,
+         "sid": "2496730909",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": 135,
+         "sid": "2496730910",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -135,
+         "sid": "2496730911",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": 105,
+         "sid": "2496730912",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -110,
+         "sid": "2496733660",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -120,
+         "sid": "2496733661",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": 115,
+         "sid": "2496730913",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brice Sensabaugh",
+         "price": -150,
+         "sid": "2496730914",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -215,
+         "sid": "2496602240",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": 160,
+         "sid": "2496602241",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -170,
+         "sid": "2496602242",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": 130,
+         "sid": "2496602243",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -135,
+         "sid": "2496602244",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": 105,
+         "sid": "2496602245",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -110,
+         "sid": "2496602108",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -120,
+         "sid": "2496602109",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": 110,
+         "sid": "2496602246",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Charles Bassey",
+         "price": -145,
+         "sid": "2496602247",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -190,
+         "sid": "2496028605",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": 145,
+         "sid": "2496028606",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -160,
+         "sid": "2496028607",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": 120,
+         "sid": "2496028608",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -125,
+         "sid": "2496028609",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -105,
+         "sid": "2496028610",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -105,
+         "sid": "2496028569",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -125,
+         "sid": "2496028570",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": 115,
+         "sid": "2496028611",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Darryn Peterson",
+         "price": -150,
+         "sid": "2496028612",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -200,
+         "sid": "2495992932",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": 150,
+         "sid": "2495992933",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -160,
+         "sid": "2495992934",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": 120,
+         "sid": "2495992935",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -125,
+         "sid": "2496007268",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -105,
+         "sid": "2496007269",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": 100,
+         "sid": "2495992936",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -130,
+         "sid": "2495992937",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": 120,
+         "sid": "2495992938",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "De'Anthony Melton",
+         "price": -160,
+         "sid": "2495992939",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -200,
+         "sid": "2496007323",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": 150,
+         "sid": "2496007324",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -150,
+         "sid": "2496007325",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": 115,
+         "sid": "2496007326",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "2496007266",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "2496007267",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": 110,
+         "sid": "2496007343",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -145,
+         "sid": "2496007344",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": 140,
+         "sid": "2496007345",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Draymond Green",
+         "price": -185,
+         "sid": "2496007346",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -260,
+         "sid": "2496220618",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": 190,
+         "sid": "2496220619",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -190,
+         "sid": "2496220620",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": 145,
+         "sid": "2496220621",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -145,
+         "sid": "2496220529",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": 110,
+         "sid": "2496220530",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -110,
+         "sid": "2496217305",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -120,
+         "sid": "2496217306",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": 115,
+         "sid": "2496220533",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Gui Santos",
+         "price": -150,
+         "sid": "2496220534",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -170,
+         "sid": "2496028613",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": 130,
+         "sid": "2496028614",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -145,
+         "sid": "2496028615",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": 110,
+         "sid": "2496028616",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "2496028571",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "2496028572",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": 105,
+         "sid": "2496028617",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -135,
+         "sid": "2496028618",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": 125,
+         "sid": "2496028619",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Jusuf Nurkic",
+         "price": -165,
+         "sid": "2496028620",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -165,
+         "sid": "2496028621",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": 125,
+         "sid": "2496028622",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -135,
+         "sid": "2496028623",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": 105,
+         "sid": "2496028624",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -115,
+         "sid": "2496028573",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -115,
+         "sid": "2496028574",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": 105,
+         "sid": "2496028625",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -135,
+         "sid": "2496028626",
+         "side": "Under"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": 120,
+         "sid": "2496028627",
+         "side": "Over"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Keyonte George",
+         "price": -160,
+         "sid": "2496028628",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -170,
+         "sid": "2495992924",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": 130,
+         "sid": "2495992925",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -145,
+         "sid": "2495992926",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": 110,
+         "sid": "2495992927",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -120,
+         "sid": "2496007270",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -110,
+         "sid": "2496007271",
+         "side": "Under"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": 100,
+         "sid": "2495992928",
+         "side": "Over"
+        },
+        {
+         "line": 33.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -130,
+         "sid": "2495992929",
+         "side": "Under"
+        },
+        {
+         "line": 34.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": 115,
+         "sid": "2495992930",
+         "side": "Over"
+        },
+        {
+         "line": 34.5,
+         "link": null,
+         "player": "Yaxel Lendeborg",
+         "price": -150,
+         "sid": "2495992931",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35109948",
+       "event_sid": "35109948",
+       "last_update": "2026-12-02T02:48:36Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 32.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172534%232388764951_13L42648Q1-1513825307Q20",
+         "player": "Yaxel Lendeborg",
+         "price": -117,
+         "sid": "0QA394172534#2388764951_13L42648Q1-1513825307Q20",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172534%232388765033_15L42648Q1781189804Q20",
+         "player": "Yaxel Lendeborg",
+         "price": -112,
+         "sid": "0QA394172534#2388765033_15L42648Q1781189804Q20",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172823%232389193260_13L42648Q1-455224747Q20",
+         "player": "Keyonte George",
+         "price": -113,
+         "sid": "0QA394172823#2389193260_13L42648Q1-455224747Q20",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172823%232389193261_15L42648Q1-1028645666Q20",
+         "player": "Keyonte George",
+         "price": -116,
+         "sid": "0QA394172823#2389193261_15L42648Q1-1028645666Q20",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173043%232389198702_13L42648Q11608296884Q20",
+         "player": "Darryn Peterson",
+         "price": -107,
+         "sid": "0QA394173043#2389198702_13L42648Q11608296884Q20",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173043%232389198703_15L42648Q1-1640069678Q20",
+         "player": "Darryn Peterson",
+         "price": -123,
+         "sid": "0QA394173043#2389198703_15L42648Q1-1640069678Q20",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173010%232389158888_13L42648Q11150749965Q20",
+         "player": "Brandin Podziemski",
+         "price": -125,
+         "sid": "0QA394173010#2389158888_13L42648Q11150749965Q20",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173010%232389158889_15L42648Q1-1103599648Q20",
+         "player": "Brandin Podziemski",
+         "price": -105,
+         "sid": "0QA394173010#2389158889_15L42648Q1-1103599648Q20",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172409%232389204141_13L42648Q1716690889Q20",
+         "player": "Jusuf Nurkic",
+         "price": -116,
+         "sid": "0QA394172409#2389204141_13L42648Q1716690889Q20",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172409%232389204142_15L42648Q11257077830Q20",
+         "player": "Jusuf Nurkic",
+         "price": -114,
+         "sid": "0QA394172409#2389204142_15L42648Q11257077830Q20",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172404%232389197904_13L42648Q1155166553Q20",
+         "player": "Ace Bailey",
+         "price": -122,
+         "sid": "0QA394172404#2389197904_13L42648Q1155166553Q20",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172404%232389197905_15L42648Q1-97865098Q20",
+         "player": "Ace Bailey",
+         "price": -108,
+         "sid": "0QA394172404#2389197905_15L42648Q1-97865098Q20",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172521%232388774957_13L42648Q1155166553Q20",
+         "player": "Charles Bassey",
+         "price": -110,
+         "sid": "0QA394172521#2388774957_13L42648Q1155166553Q20",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172521%232388774960_15L42648Q1-97865098Q20",
+         "player": "Charles Bassey",
+         "price": -119,
+         "sid": "0QA394172521#2388774960_15L42648Q1-97865098Q20",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172326%232389158877_13L42648Q1-1292882637Q20",
+         "player": "De'Anthony Melton",
+         "price": -126,
+         "sid": "0QA394172326#2389158877_13L42648Q1-1292882637Q20",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172326%232389158878_15L42648Q1-2119913821Q20",
+         "player": "De'Anthony Melton",
+         "price": -105,
+         "sid": "0QA394172326#2389158878_15L42648Q1-2119913821Q20",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173117%232388985547_13L42648Q11491484638Q20",
+         "player": "Brice Sensabaugh",
+         "price": -112,
+         "sid": "0QA394173117#2388985547_13L42648Q11491484638Q20",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173117%232388985548_15L42648Q1-1265202981Q20",
+         "player": "Brice Sensabaugh",
+         "price": -117,
+         "sid": "0QA394173117#2388985548_15L42648Q1-1265202981Q20",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172969%232389191941_13L42648Q11467344483Q20",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "0QA394172969#2389191941_13L42648Q11467344483Q20",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394172969%232389191942_15L42648Q11216533194Q20",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "0QA394172969#2389191942_15L42648Q11216533194Q20",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173074%232388765663_13L42648Q1-1377184288Q20",
+         "player": "Gui Santos",
+         "price": -110,
+         "sid": "0QA394173074#2388765663_13L42648Q1-1377184288Q20",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA394173074%232388765723_15L42648Q1-2057847312Q20",
+         "player": "Gui Santos",
+         "price": -120,
+         "sid": "0QA394173074#2388765723_15L42648Q1-2057847312Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/5c7c1732-aacd-4672-b779-ca392aa094ab",
+       "event_sid": "5c7c1732-aacd-4672-b779-ca392aa094ab",
+       "last_update": "2026-12-02T02:47:40Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 32.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8a7217e4-70e7-4c27-ad8c-45842435a210&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Yaxel Lendeborg",
+         "price": -125,
+         "sid": "8a7217e4-70e7-4c27-ad8c-45842435a210",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ca8425cd-463e-4156-bd90-3ce8b4a469de&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Yaxel Lendeborg",
+         "price": -105,
+         "sid": "ca8425cd-463e-4156-bd90-3ce8b4a469de",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d9e92b0e-4634-4529-9d96-efe7cb34aaec&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Keyonte George",
+         "price": -110,
+         "sid": "d9e92b0e-4634-4529-9d96-efe7cb34aaec",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a2a31ad4-5e6c-45c9-87d5-00984fbea270&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Keyonte George",
+         "price": -120,
+         "sid": "a2a31ad4-5e6c-45c9-87d5-00984fbea270",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3b80118e-3aa3-4b60-9313-b166bd8cfdd3&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brandin Podziemski",
+         "price": -125,
+         "sid": "3b80118e-3aa3-4b60-9313-b166bd8cfdd3",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=72294eef-d87f-4cd8-b9e4-5cf637839a08&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brandin Podziemski",
+         "price": -105,
+         "sid": "72294eef-d87f-4cd8-b9e4-5cf637839a08",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=70a4fc1f-c4fa-4874-bd84-45bdfff091ab&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "70a4fc1f-c4fa-4874-bd84-45bdfff091ab",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0d9cc1f5-4d70-407c-a912-ebf2c03d9db7&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "0d9cc1f5-4d70-407c-a912-ebf2c03d9db7",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9f715a5c-1f5e-429d-86c1-12bb45019d17&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Darryn Peterson",
+         "price": -105,
+         "sid": "9f715a5c-1f5e-429d-86c1-12bb45019d17",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=13daee3b-7ced-443b-b5df-18b8c0805846&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Darryn Peterson",
+         "price": -125,
+         "sid": "13daee3b-7ced-443b-b5df-18b8c0805846",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a695ff22-2423-4cd8-b5df-c9ea4bf90911&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Charles Bassey",
+         "price": -110,
+         "sid": "a695ff22-2423-4cd8-b5df-c9ea4bf90911",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=114638af-3c1d-4fe0-b351-73e5bfba8b6a&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Charles Bassey",
+         "price": -120,
+         "sid": "114638af-3c1d-4fe0-b351-73e5bfba8b6a",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9ccc92f0-c366-4956-b00e-107f0b239ce1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ace Bailey",
+         "price": -120,
+         "sid": "9ccc92f0-c366-4956-b00e-107f0b239ce1",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=61a2d913-c503-4383-8adc-9ca8bdcd0280&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ace Bailey",
+         "price": -110,
+         "sid": "61a2d913-c503-4383-8adc-9ca8bdcd0280",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a2bde4e-32ca-4c35-a0d2-502f8cb8377e&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "De'Anthony Melton",
+         "price": -105,
+         "sid": "2a2bde4e-32ca-4c35-a0d2-502f8cb8377e",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=320d3239-1cfa-4104-b0cf-378d076daad1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "De'Anthony Melton",
+         "price": -125,
+         "sid": "320d3239-1cfa-4104-b0cf-378d076daad1",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=639a5ee7-d177-4141-8a5a-981c562b924d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "639a5ee7-d177-4141-8a5a-981c562b924d",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=65157cb2-1d37-436e-9b39-ddcd22125d17&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "65157cb2-1d37-436e-9b39-ddcd22125d17",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ab56214c-1a3c-4ad2-94b2-0554a1e04266&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brice Sensabaugh",
+         "price": -115,
+         "sid": "ab56214c-1a3c-4ad2-94b2-0554a1e04266",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=74cab9d2-abb5-41ba-b31f-1890d7109261&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brice Sensabaugh",
+         "price": -115,
+         "sid": "74cab9d2-abb5-41ba-b31f-1890d7109261",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=01aa9ee3-67b0-4608-a187-5250ea7ce381&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Gui Santos",
+         "price": -105,
+         "sid": "01aa9ee3-67b0-4608-a187-5250ea7ce381",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ce1b3f9f-70b3-4f8a-947a-6fa6425aba4d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Gui Santos",
+         "price": -125,
+         "sid": "ce1b3f9f-70b3-4f8a-947a-6fa6425aba4d",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-%40-golden-state-warriors-36377763",
+       "event_sid": "36377763",
+       "last_update": "2026-12-02T02:47:15Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 17.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630361933&selectionId=50495220",
+         "player": "Brice Sensabaugh",
+         "price": -115,
+         "sid": "50495220",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630361933&selectionId=50495214",
+         "player": "Brice Sensabaugh",
+         "price": -111,
+         "sid": "50495214",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630101584&selectionId=90729780",
+         "player": "Darryn Peterson",
+         "price": -125,
+         "sid": "90729780",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630101584&selectionId=90729781",
+         "player": "Darryn Peterson",
+         "price": -102,
+         "sid": "90729781",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630103998&selectionId=22041168",
+         "player": "De'Anthony Melton",
+         "price": -104,
+         "sid": "22041168",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630103998&selectionId=22041169",
+         "player": "De'Anthony Melton",
+         "price": -122,
+         "sid": "22041169",
+         "side": "Under"
+        },
+        {
+         "line": 33.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630104472&selectionId=64937530",
+         "player": "Yaxel Lendeborg",
+         "price": -104,
+         "sid": "64937530",
+         "side": "Over"
+        },
+        {
+         "line": 33.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630104472&selectionId=64937543",
+         "player": "Yaxel Lendeborg",
+         "price": -122,
+         "sid": "64937543",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630104342&selectionId=12260600",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "12260600",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630104342&selectionId=12260599",
+         "player": "Draymond Green",
+         "price": -111,
+         "sid": "12260599",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630362622&selectionId=77851408",
+         "player": "Ace Bailey",
+         "price": -113,
+         "sid": "77851408",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630362622&selectionId=77851407",
+         "player": "Ace Bailey",
+         "price": -115,
+         "sid": "77851407",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630100968&selectionId=50315096",
+         "player": "Keyonte George",
+         "price": -111,
+         "sid": "50315096",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630100968&selectionId=50315095",
+         "player": "Keyonte George",
+         "price": -115,
+         "sid": "50315095",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630102111&selectionId=52263972",
+         "player": "Brandin Podziemski",
+         "price": -120,
+         "sid": "52263972",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630102111&selectionId=52263968",
+         "player": "Brandin Podziemski",
+         "price": -106,
+         "sid": "52263968",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630101264&selectionId=12628729",
+         "player": "Jusuf Nurkic",
+         "price": -111,
+         "sid": "12628729",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630101264&selectionId=12628728",
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "12628728",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630196741&selectionId=72134278",
+         "player": "Gui Santos",
+         "price": -125,
+         "sid": "72134278",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630196741&selectionId=72134280",
+         "player": "Gui Santos",
+         "price": -102,
+         "sid": "72134280",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/871653771546067342",
+       "event_sid": "871653771546067342",
+       "last_update": "2026-12-02T02:47:49Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 14.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/573664393152299410",
+         "player": "Gui Santos",
+         "price": -105,
+         "sid": "573664393152299410",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3547676220518957458",
+         "player": "Gui Santos",
+         "price": -125,
+         "sid": "3547676220518957458",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3577195605906293152",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "3577195605906293152",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5696561443049177504",
+         "player": "Draymond Green",
+         "price": -115,
+         "sid": "5696561443049177504",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6330842866157486491",
+         "player": "De'Anthony Melton",
+         "price": -105,
+         "sid": "6330842866157486491",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6848334610840027547",
+         "player": "De'Anthony Melton",
+         "price": -125,
+         "sid": "6848334610840027547",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1655162273106362774",
+         "player": "Yaxel Lendeborg",
+         "price": -115,
+         "sid": "1655162273106362774",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/854365964364546454",
+         "player": "Yaxel Lendeborg",
+         "price": -115,
+         "sid": "854365964364546454",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3130685686213116317",
+         "player": "Keyonte George",
+         "price": -115,
+         "sid": "3130685686213116317",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5776691204781638045",
+         "player": "Keyonte George",
+         "price": -115,
+         "sid": "5776691204781638045",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7892206998880649622",
+         "player": "Brandin Podziemski",
+         "price": -120,
+         "sid": "7892206998880649622",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3977593760277201302",
+         "player": "Brandin Podziemski",
+         "price": -110,
+         "sid": "3977593760277201302",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3969452529508549022",
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "3969452529508549022",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7586617086473011614",
+         "player": "Jusuf Nurkic",
+         "price": -115,
+         "sid": "7586617086473011614",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7686417557902983582",
+         "player": "Darryn Peterson",
+         "price": -120,
+         "sid": "7686417557902983582",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1802394275999252894",
+         "player": "Darryn Peterson",
+         "price": -110,
+         "sid": "1802394275999252894",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3691038540287836562",
+         "player": "Charles Bassey",
+         "price": -110,
+         "sid": "3691038540287836562",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5066360460868190610",
+         "player": "Charles Bassey",
+         "price": -120,
+         "sid": "5066360460868190610",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7454194200341512603",
+         "player": "Brice Sensabaugh",
+         "price": -115,
+         "sid": "7454194200341512603",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3039681403099939227",
+         "player": "Brice Sensabaugh",
+         "price": -115,
+         "sid": "3039681403099939227",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6677509150804672925",
+         "player": "Ace Bailey",
+         "price": -120,
+         "sid": "6677509150804672925",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/789298928622371229",
+         "player": "Ace Bailey",
+         "price": -110,
+         "sid": "789298928622371229",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-02T02:48:44Z",
+     "kind": "close",
+     "minutes_to_tip": 21.3,
+     "raw": "raw/2026-12-01/91ed2dba95756398ec7febd3bf857aab-player_points_rebounds_assists-close-20261202T024844177847Z.json",
      "rev": 1
     }
    ],
@@ -95943,7 +98316,7 @@
    "api_home": "Houston Rockets",
    "away": "Raptors",
    "close": true,
-   "commence_time": "2026-12-02T01:40:00Z",
+   "commence_time": "2026-12-02T01:42:00Z",
    "event_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
    "home": "Rockets",
    "issues": [],
@@ -102590,7 +104963,7 @@
    "close": false,
    "commence_time": "2026-12-02T03:00:00Z",
    "event_id": "slate",
-   "games": 50,
+   "games": 24,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -115390,7 +117763,7 @@
    "close": false,
    "commence_time": "2026-12-02T03:00:00Z",
    "event_id": "slate",
-   "games": 50,
+   "games": 24,
    "home": "*",
    "issues": [],
    "market": "spreads",
@@ -131997,8 +134370,8 @@
   }
  },
  "issues": [],
- "spent_month": 48,
- "spent_today": 29,
+ "spent_month": 49,
+ "spent_today": 30,
  "stop": null,
- "updated": "2026-12-02T01:28:44Z"
+ "updated": "2026-12-02T02:48:44Z"
 }
