@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated_et": "2026-12-02 12:49",
+ "updated_et": "2026-12-02 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "Memphis Grizzlies",
    "home_name": "Detroit Pistons",
    "state": "pre",
-   "spread_text": "DET -6.5",
-   "spread": -6.5,
-   "total": 215.5,
+   "spread_text": "DET -3.5",
+   "spread": -3.5,
+   "total": 214.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,8 +26,8 @@
    "away_name": "Denver Nuggets",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "DEN -7.5",
-   "spread": 7.5,
+   "spread_text": "DEN -8.5",
+   "spread": 8.5,
    "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "ATL -5.5",
    "spread": -5.5,
-   "total": 226.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -126,7 +126,7 @@
    "state": "pre",
    "spread_text": "SA -14.5",
    "spread": -14.5,
-   "total": 215.5,
+   "total": 213.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -164,9 +164,9 @@
    {
     "player": "Jock Landale",
     "status": "Out",
-    "detail": "Landale (toe) is out for Tuesday's game against Miami.",
+    "detail": "Landale (toe) is listed as questionable for Wednesday's game against Indiana.",
     "type": "out",
-    "updated": "2026-11-30T22:13Z"
+    "updated": "2026-12-02T18:10Z"
    },
    {
     "player": "Asa Newell",
@@ -291,18 +291,18 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "Cade Cunningham",
+    "status": "Out",
+    "detail": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
+    "type": "out",
+    "updated": "2026-12-02T18:05Z"
+   },
+   {
     "player": "Jalen Duren",
     "status": "Out",
     "detail": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
     "type": "out",
     "updated": "2026-12-01T23:53Z"
-   },
-   {
-    "player": "Cade Cunningham",
-    "status": "Out",
-    "detail": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
-    "type": "out",
-    "updated": "2026-12-01T22:22Z"
    },
    {
     "player": "Paul Reed",
@@ -335,18 +335,25 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "detail": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
+    "type": "out",
+    "updated": "2026-12-02T18:24Z"
+   },
+   {
+    "player": "T.J. McConnell",
+    "status": "Out",
+    "detail": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+    "type": "out",
+    "updated": "2026-12-02T18:23Z"
+   },
+   {
     "player": "Johnny Furphy",
     "status": "Out",
     "detail": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
     "type": "out",
     "updated": "2026-12-02T15:24Z"
-   },
-   {
-    "player": "Tyrese Haliburton",
-    "status": "Out",
-    "detail": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
-    "type": "out",
-    "updated": "2026-12-02T03:33Z"
    },
    {
     "player": "Ben Sheppard",
@@ -389,13 +396,6 @@
    }
   ],
   "Memphis Grizzlies": [
-   {
-    "player": "Zach Edey",
-    "status": "Day-To-Day",
-    "detail": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
-    "type": "day-to-day",
-    "updated": "2026-12-02T14:55Z"
-   },
    {
     "player": "Scotty Pippen Jr.",
     "status": "Out",
@@ -487,6 +487,20 @@
   ],
   "New Orleans Pelicans": [
    {
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "detail": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+    "type": "out",
+    "updated": "2026-12-02T18:55Z"
+   },
+   {
+    "player": "Herbert Jones",
+    "status": "Out",
+    "detail": "Jones (knee) is out for Wednesday's game against the Lakers.",
+    "type": "out",
+    "updated": "2026-12-02T18:53Z"
+   },
+   {
     "player": "Malik Dia",
     "status": "Day-To-Day",
     "detail": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
@@ -501,25 +515,11 @@
     "updated": "2026-12-01T22:37Z"
    },
    {
-    "player": "Bennedict Mathurin",
-    "status": "Day-To-Day",
-    "detail": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T22:36Z"
-   },
-   {
     "player": "Trey Murphy III",
     "status": "Day-To-Day",
     "detail": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
     "type": "day-to-day",
     "updated": "2026-12-01T22:35Z"
-   },
-   {
-    "player": "Herbert Jones",
-    "status": "Day-To-Day",
-    "detail": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-01T22:34Z"
    },
    {
     "player": "Julian Reese",
@@ -628,18 +628,39 @@
   ],
   "Philadelphia 76ers": [
    {
+    "player": "Dominick Barlow",
+    "status": "Out",
+    "detail": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
+    "type": "out",
+    "updated": "2026-12-02T18:13Z"
+   },
+   {
     "player": "Dean Wade",
     "status": "Out",
-    "detail": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
+    "detail": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
     "type": "out",
-    "updated": "2026-11-30T22:29Z"
+    "updated": "2026-12-02T18:11Z"
    },
    {
     "player": "Jaylen Brown",
     "status": "Out",
-    "detail": "Brown (hamstring) won't play Tuesday against Memphis.",
+    "detail": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
     "type": "out",
-    "updated": "2026-11-30T22:07Z"
+    "updated": "2026-12-02T18:09Z"
+   },
+   {
+    "player": "Joel Embiid",
+    "status": "Out",
+    "detail": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+    "type": "out",
+    "updated": "2026-12-02T18:07Z"
+   },
+   {
+    "player": "LeBron James",
+    "status": "Day-To-Day",
+    "detail": "James (back) is doubtful for Wednesday's game against Denver.",
+    "type": "day-to-day",
+    "updated": "2026-12-02T18:05Z"
    },
    {
     "player": "Ariel Hukporti",
@@ -706,6 +727,27 @@
   ],
   "Toronto Raptors": [
    {
+    "player": "Collin Murray-Boyles",
+    "status": "Out",
+    "detail": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+    "type": "out",
+    "updated": "2026-12-02T18:19Z"
+   },
+   {
+    "player": "Immanuel Quickley",
+    "status": "Out",
+    "detail": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
+    "type": "out",
+    "updated": "2026-12-02T18:15Z"
+   },
+   {
+    "player": "Scottie Barnes",
+    "status": "Day-To-Day",
+    "detail": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-02T18:15Z"
+   },
+   {
     "player": "Kawhi Leonard",
     "status": "Out",
     "detail": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
@@ -768,6 +810,76 @@
    "at_et": "2026-12-02 11:50",
    "team": "New Orleans Pelicans",
    "player": "Malik Dia",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Indiana Pacers",
+   "player": "T.J. McConnell",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Memphis Grizzlies",
+   "player": "Zach Edey",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "Bennedict Mathurin",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "Herbert Jones",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Philadelphia 76ers",
+   "player": "Dominick Barlow",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Philadelphia 76ers",
+   "player": "Joel Embiid",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Philadelphia 76ers",
+   "player": "LeBron James",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Toronto Raptors",
+   "player": "Collin Murray-Boyles",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Toronto Raptors",
+   "player": "Immanuel Quickley",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-02 14:05",
+   "team": "Toronto Raptors",
+   "player": "Scottie Barnes",
    "from": "not listed",
    "to": "Day-To-Day"
   }
