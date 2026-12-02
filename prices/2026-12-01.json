@@ -32507,11 +32507,12 @@
    "api_home": "Golden State Warriors",
    "away": "Jazz",
    "close": true,
-   "commence_time": "2026-12-02T03:10:00Z",
+   "commence_time": "2026-12-02T03:11:00Z",
    "event_id": "91ed2dba95756398ec7febd3bf857aab",
    "home": "Warriors",
    "issues": [
-    "2026-12-02T02:48:44Z close skipped: daily cap reached (30/30)"
+    "2026-12-02T02:48:44Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_points",
    "players": [],
@@ -35665,7 +35666,7 @@
    "api_home": "Golden State Warriors",
    "away": "Jazz",
    "close": true,
-   "commence_time": "2026-12-02T03:10:00Z",
+   "commence_time": "2026-12-02T03:11:00Z",
    "event_id": "91ed2dba95756398ec7febd3bf857aab",
    "home": "Warriors",
    "issues": [],
@@ -104961,9 +104962,9 @@
   "basketball_ncaab|slate|h2h": {
    "away": "*",
    "close": false,
-   "commence_time": "2026-12-02T03:00:00Z",
+   "commence_time": "2026-12-02T03:10:00Z",
    "event_id": "slate",
-   "games": 24,
+   "games": 15,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -117761,9 +117762,9 @@
   "basketball_ncaab|slate|spreads": {
    "away": "*",
    "close": false,
-   "commence_time": "2026-12-02T03:00:00Z",
+   "commence_time": "2026-12-02T03:10:00Z",
    "event_id": "slate",
-   "games": 24,
+   "games": 15,
    "home": "*",
    "issues": [],
    "market": "spreads",
@@ -134373,5 +134374,5 @@
  "spent_month": 49,
  "spent_today": 30,
  "stop": null,
- "updated": "2026-12-02T02:48:44Z"
+ "updated": "2026-12-02T03:58:45Z"
 }
