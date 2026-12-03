@@ -1,12 +1,14 @@
 # NBA board, 2026-12-03
 
-Slate updated 2026-12-03 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-03 16:47 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
 - 14:05 Chicago Bulls: Leonard Miller Day-To-Day → removed from report
+- 16:47 Portland Trail Blazers: Robert Williams III Day-To-Day → Out
+- 16:47 Portland Trail Blazers: Chris Youngblood Out → removed from report
 
 ## WSH @ MIA, 19:30 ET
 Line: MIA -10.5, total 231.5 (DraftKings).
@@ -46,7 +48,7 @@ Line: MIA -10.5, total 231.5 (DraftKings).
 | Nikola Jovic | – | 12.2 (4.4) → 12.2 (4.5) | 4.6/3.5 → 5 (0–10) | 2.4/2.7 → 2 (0–5) | 2/1.5 → 1 (0–4) | 0.8/0.5 → 0 (0–2) | 8 (1–18) |
 
 ## CLE @ CHI, 20:00 ET
-Line: CLE -4.5, total 236.5 (DraftKings).
+Line: CLE -4.5, total 235.5 (DraftKings).
 **CLE** (1 rest day). Out: Evan Mobley, Norchad Omier. Freed minutes: 44.2. Out all season so far (already in the lines): Nae'Qwan Tomlin.
 - Without Norchad Omier: Riley Minix min -11.5, pts +2, reb +2, ast +0 (n=2 vs 2)
 - Without Norchad Omier: Tyrese Proctor min -7.7, pts -1.8, reb -1.1, ast -1.5 (n=13 vs 7)
@@ -109,11 +111,11 @@ Line: POR -10.5, total 225.5 (DraftKings).
 | Jusuf Nurkic | – | 19.7 (1.2) → 20.9 (13.2) | 8/8 → 8 (2–15) | 8.7/8.7 → 8 (4–14) | 11/11 → 6 (2–11) | 1.3/1.3 → 1 (0–2) | 23 (11–37) |
 | Josh Green | Out | 19.6 (8.1) | 3.2/4.4 | 1.8/1.8 | 1/0.9 | 0.6/0.8 | – |
 
-**POR** (1 rest day). Out: Damian Lillard, Chris Youngblood, Vit Krejci, Yang Hansen. Freed minutes: 62.3. Out all season so far (already in the lines): Shaedon Sharpe.
+**POR** (1 rest day). Out: Damian Lillard, Robert Williams III, Vit Krejci, Yang Hansen. Freed minutes: 65.4. Out all season so far (already in the lines): Shaedon Sharpe.
+- Without Vit Krejci: Chris Youngblood min +9.6, pts +5.4, reb +1.3, ast +0.6 (n=3 vs 3)
 - Without Damian Lillard: Donovan Clingan min +8.1, pts +1.4, reb +1.6, ast +0.2 (n=3 vs 18)
 - Without Damian Lillard: Scoot Henderson min +7.8, pts +6.4, reb +2.4, ast +2.8 (n=3 vs 18)
 - Without Damian Lillard: Micah Potter min +7.7, pts +3.5, reb +2.4, ast +0.5 (n=3 vs 9)
-- Without Vit Krejci: Sidy Cissoko min +5.8, pts +3.1, reb -0.5, ast -0.6 (n=14 vs 7)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -125,7 +127,7 @@ Line: POR -10.5, total 225.5 (DraftKings).
 | Sidy Cissoko | – | 29 (3.9) → 27.5 (19.9) | 9.4/8.4 → 8 (2–14) | 4/3.8 → 3 (1–6) | 1/1.7 → 1 (0–3) | 1.4/1.4 → 1 (0–3) | 13 (5–22) |
 | Scoot Henderson | – | 28.4 (4.8) → 27.3 (19.6) | 15.2/10.9 → 14 (6–23) | 4.4/2.6 → 3 (1–6) | 3.4/1.9 → 3 (1–6) | 1.6/1.2 → 1 (0–4) | 21 (10–32) |
 | Ja Morant | – | 27.6 (3) → 27.4 (19.7) | 17/16.5 → 17 (8–27) | 2.4/2.8 → 3 (1–6) | 5.4/5.8 → 6 (3–11) | 1.4/1.5 → 1 (0–3) | 27 (15–41) |
-| Robert Williams III | Day-To-Day | 17.2 (1.6) → 17 (9.3) | 6.4/6.5 → 6 (1–13) | 5.6/6.2 → 6 (2–11) | 1/1 → 1 (0–2) | 0/0 → 0 (0–0) | 13 (4–24) |
-| Chris Youngblood | Out | 14.8 (8.3) | 6.6/6 | 1.6/1.3 | 1.2/1 | 1.4/1.3 | – |
+| Robert Williams III | Out | 17.2 (1.6) | 6.4/6.5 | 5.6/6.2 | 1/1 | 0/0 | – |
+| Chris Youngblood | – | 14.8 (8.3) → 13.9 (3.4) | 6.6/6 → 5 (0–12) | 1.6/1.3 → 2 (0–4) | 1.2/1 → 1 (0–2) | 1.4/1.3 → 1 (0–3) | 8 (0–18) |
 | Vit Krejci | Out | 10.6 (7.2) | 3.6/2.7 | 1.4/1.6 | 1/1.1 | 0.6/0.4 | – |
 

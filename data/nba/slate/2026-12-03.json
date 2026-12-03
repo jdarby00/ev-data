@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated_et": "2026-12-03 16:15",
+ "updated_et": "2026-12-03 16:47",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -28,7 +28,7 @@
    "state": "pre",
    "spread_text": "CLE -4.5",
    "spread": 4.5,
-   "total": 236.5,
+   "total": 235.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -96,18 +96,11 @@
   ],
   "Portland Trail Blazers": [
    {
-    "player": "Chris Youngblood",
-    "status": "Out",
-    "detail": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-    "type": "out",
-    "updated": "2026-12-03T01:21Z"
-   },
-   {
     "player": "Robert Williams III",
-    "status": "Day-To-Day",
-    "detail": "Williams (illness) is questionable for Thursday's game against the Jazz.",
-    "type": "day-to-day",
-    "updated": "2026-12-03T01:18Z"
+    "status": "Out",
+    "detail": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+    "type": "out",
+    "updated": "2026-12-03T21:05Z"
    },
    {
     "player": "Yang Hansen",
@@ -205,6 +198,20 @@
    "team": "Chicago Bulls",
    "player": "Leonard Miller",
    "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-03 16:47",
+   "team": "Portland Trail Blazers",
+   "player": "Robert Williams III",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-03 16:47",
+   "team": "Portland Trail Blazers",
+   "player": "Chris Youngblood",
+   "from": "Out",
    "to": "removed from report"
   }
  ]
