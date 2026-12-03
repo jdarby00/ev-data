@@ -1,8 +1,12 @@
 # NBA board, 2026-12-03
 
-Slate updated 2026-12-03 12:29 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-03 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
+
+## Status changes today
+
+- 14:05 Chicago Bulls: Leonard Miller Day-To-Day → removed from report
 
 ## WSH @ MIA, 19:30 ET
 Line: MIA -10.5, total 231.5 (DraftKings).
@@ -42,7 +46,7 @@ Line: MIA -10.5, total 231.5 (DraftKings).
 | Nikola Jovic | – | 12.2 (4.4) → 12.2 (4.5) | 4.6/3.5 → 5 (0–10) | 2.4/2.7 → 2 (0–5) | 2/1.5 → 1 (0–4) | 0.8/0.5 → 0 (0–2) | 8 (1–18) |
 
 ## CLE @ CHI, 20:00 ET
-Line: CLE -3.5, total 236.5 (DraftKings).
+Line: CLE -4.5, total 237.5 (DraftKings).
 **CLE** (1 rest day). Out: Evan Mobley, Norchad Omier. Freed minutes: 44.2. Out all season so far (already in the lines): Nae'Qwan Tomlin.
 - Without Norchad Omier: Riley Minix min -11.5, pts +2, reb +2, ast +0 (n=2 vs 2)
 - Without Norchad Omier: Tyrese Proctor min -7.7, pts -1.8, reb -1.1, ast -1.5 (n=13 vs 7)

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated_et": "2026-12-03 12:29",
+ "updated_et": "2026-12-03 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -26,9 +26,9 @@
    "away_name": "Cleveland Cavaliers",
    "home_name": "Chicago Bulls",
    "state": "pre",
-   "spread_text": "CLE -3.5",
-   "spread": 3.5,
-   "total": 236.5,
+   "spread_text": "CLE -4.5",
+   "spread": 4.5,
+   "total": 237.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -49,13 +49,6 @@
  ],
  "injuries": {
   "Chicago Bulls": [
-   {
-    "player": "Leonard Miller",
-    "status": "Day-To-Day",
-    "detail": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-    "type": "day-to-day",
-    "updated": "2026-12-02T20:21Z"
-   },
    {
     "player": "Norman Powell",
     "status": "Out",
@@ -206,5 +199,13 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-03 14:05",
+   "team": "Chicago Bulls",
+   "player": "Leonard Miller",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  }
+ ]
 }
