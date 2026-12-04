@@ -139019,7 +139019,8 @@
    "home": "Miami Heat",
    "issues": [
     "2026-12-03T23:02:53Z lock skipped: daily cap reached (30/30)",
-    "2026-12-03T23:11:19Z lock skipped: daily cap reached (30/30)"
+    "2026-12-03T23:11:19Z lock skipped: daily cap reached (30/30)",
+    "2026-12-04T00:28:51Z close skipped: daily cap reached (30/30)"
    ],
    "market": "player_rebounds_alternate",
    "players": [],
@@ -142607,7 +142608,9 @@
    "commence_time": "2026-12-04T00:40:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Heat",
-   "issues": [],
+   "issues": [
+    "2026-12-04T00:28:51Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_points",
    "players": [],
    "requested_rev": 1,
@@ -160359,5 +160362,5 @@
  "spent_month": 108,
  "spent_today": 30,
  "stop": null,
- "updated": "2026-12-03T23:11:19Z"
+ "updated": "2026-12-04T00:28:51Z"
 }
