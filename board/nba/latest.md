@@ -1,11 +1,11 @@
 # NBA board, 2026-12-04
 
-Slate updated 2026-12-04 14:06 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-04 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## PHI @ ATL, 19:00 ET
-Line: PHI -1.5, total 227.5 (Draft Kings).
+Line: PHI -1.5, total 226.5 (Draft Kings).
 **PHI** (1 rest day). Out: Dean Wade, Jaylen Brown. Freed minutes: 59.9. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Dean Wade: Justin Edwards min +12.8, pts +4.1, reb +1.3, ast +0 (n=4 vs 7)
 - Without Jaylen Brown: Justin Edwards min +12.8, pts +4.1, reb +1.3, ast +0 (n=4 vs 7)
