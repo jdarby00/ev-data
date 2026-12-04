@@ -33,8 +33,8 @@ Residual = how often the side won minus the fair chance the books gave it. The r
 
 | Contestant | Rows | Nights | Graded | Won | Fair | ROI |
 |---|---|---|---|---|---|---|
-| r15_ast_under | 1499 | 20 | 1457 | 48.9% | 50.4% | -8.7% |
-| r15_combo_under | 3244 | 20 | 3159 | 50.5% | 50.1% | -4.8% |
-| r15_pra_under | 1593 | 20 | 1551 | 50.5% | 50.3% | -4.9% |
+| r15_ast_under | 1519 | 21 | 1457 | 48.9% | 50.4% | -8.7% |
+| r15_combo_under | 3290 | 21 | 3159 | 50.5% | 50.1% | -4.8% |
+| r15_pra_under | 1614 | 21 | 1551 | 50.5% | 50.3% | -4.9% |
 
 Pass mark (pre-registered): 15+ nights and 500+ r15_pra_under rows, ROI > 0, day-resampled 5% bound above -2%.
