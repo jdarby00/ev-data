@@ -7,11 +7,12 @@
    "api_home": "Chicago Bulls",
    "away": "Cavaliers",
    "close": true,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
    "issues": [
-    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_assists",
    "players": [],
@@ -2429,11 +2430,12 @@
    "api_home": "Chicago Bulls",
    "away": "Cavaliers",
    "close": true,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
    "issues": [
-    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_points",
    "players": [],
@@ -6155,11 +6157,12 @@
    "api_home": "Chicago Bulls",
    "away": "Cavaliers",
    "close": true,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
    "issues": [
-    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -9249,11 +9252,12 @@
    "api_home": "Chicago Bulls",
    "away": "Cavaliers",
    "close": true,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
    "issues": [
-    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_rebounds",
    "players": [],
@@ -11983,7 +11987,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -22707,7 +22711,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -25022,7 +25026,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -30896,7 +30900,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -37362,7 +37366,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -46286,7 +46290,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -51113,7 +51117,7 @@
    "api_home": "Chicago Bulls",
    "away": "Cleveland Cavaliers",
    "close": false,
-   "commence_time": "2026-12-04T01:10:00Z",
+   "commence_time": "2026-12-04T01:11:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Chicago Bulls",
    "issues": [],
@@ -56888,7 +56892,9 @@
    "commence_time": "2026-12-04T03:10:00Z",
    "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
    "home": "Trail Blazers",
-   "issues": [],
+   "issues": [
+    "2026-12-04T02:58:45Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_points",
    "players": [],
    "requested_rev": 1,
@@ -60244,7 +60250,9 @@
    "commence_time": "2026-12-04T03:10:00Z",
    "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
    "home": "Trail Blazers",
-   "issues": [],
+   "issues": [
+    "2026-12-04T02:58:45Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_points_rebounds_assists",
    "players": [],
    "requested_rev": 1,
@@ -62840,7 +62848,9 @@
    "commence_time": "2026-12-04T03:10:00Z",
    "event_id": "c2d0bca6e7481862bbe33b6af92850ed",
    "home": "Trail Blazers",
-   "issues": [],
+   "issues": [
+    "2026-12-04T02:58:45Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_rebounds",
    "players": [],
    "requested_rev": 1,
@@ -146164,7 +146174,7 @@
    "close": false,
    "commence_time": "2026-12-04T03:30:00Z",
    "event_id": "slate",
-   "games": 23,
+   "games": 17,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -152714,7 +152724,7 @@
    "close": false,
    "commence_time": "2026-12-04T03:30:00Z",
    "event_id": "slate",
-   "games": 23,
+   "games": 17,
    "home": "*",
    "issues": [],
    "market": "spreads",
@@ -160371,5 +160381,5 @@
  "spent_month": 108,
  "spent_today": 30,
  "stop": null,
- "updated": "2026-12-04T00:58:53Z"
+ "updated": "2026-12-04T02:58:45Z"
 }
