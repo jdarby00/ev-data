@@ -10,7 +10,9 @@
    "commence_time": "2026-12-04T01:10:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
-   "issues": [],
+   "issues": [
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_assists",
    "players": [],
    "requested_rev": 1,
@@ -2430,7 +2432,9 @@
    "commence_time": "2026-12-04T01:10:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
-   "issues": [],
+   "issues": [
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_points",
    "players": [],
    "requested_rev": 1,
@@ -6154,7 +6158,9 @@
    "commence_time": "2026-12-04T01:10:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
-   "issues": [],
+   "issues": [
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_points_rebounds_assists",
    "players": [],
    "requested_rev": 1,
@@ -9246,7 +9252,9 @@
    "commence_time": "2026-12-04T01:10:00Z",
    "event_id": "3501807d08043d51846c1b0560635af4",
    "home": "Bulls",
-   "issues": [],
+   "issues": [
+    "2026-12-04T00:58:53Z close skipped: daily cap reached (30/30)"
+   ],
    "market": "player_rebounds",
    "players": [],
    "requested_rev": 1,
@@ -107479,7 +107487,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [],
@@ -112627,7 +112635,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [],
@@ -123191,7 +123199,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [],
@@ -127417,7 +127425,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [],
@@ -133395,7 +133403,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [],
@@ -139014,7 +139022,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [
@@ -139034,7 +139042,7 @@
    "api_home": "Miami Heat",
    "away": "Washington Wizards",
    "close": false,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Miami Heat",
    "issues": [],
@@ -142605,11 +142613,12 @@
    "api_home": "Miami Heat",
    "away": "Wizards",
    "close": true,
-   "commence_time": "2026-12-04T00:40:00Z",
+   "commence_time": "2026-12-04T00:41:00Z",
    "event_id": "8710b631f69438db26a552b01d05929e",
    "home": "Heat",
    "issues": [
-    "2026-12-04T00:28:51Z close skipped: daily cap reached (30/30)"
+    "2026-12-04T00:28:51Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_points",
    "players": [],
@@ -146155,7 +146164,7 @@
    "close": false,
    "commence_time": "2026-12-04T03:30:00Z",
    "event_id": "slate",
-   "games": 24,
+   "games": 23,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -152705,7 +152714,7 @@
    "close": false,
    "commence_time": "2026-12-04T03:30:00Z",
    "event_id": "slate",
-   "games": 24,
+   "games": 23,
    "home": "*",
    "issues": [],
    "market": "spreads",
@@ -160362,5 +160371,5 @@
  "spent_month": 108,
  "spent_today": 30,
  "stop": null,
- "updated": "2026-12-04T00:28:51Z"
+ "updated": "2026-12-04T00:58:53Z"
 }
