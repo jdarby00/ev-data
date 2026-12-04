@@ -1,11 +1,11 @@
 # NBA board, 2026-12-04
 
-Slate updated 2026-12-04 06:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-04 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## PHI @ ATL, 19:00 ET
-Line: PHI -1.5, total 226.5 (Draft Kings).
+Line: PHI -1.5, total 227.5 (DraftKings).
 **PHI** (1 rest day). Out: Dean Wade, Jaylen Brown. Freed minutes: 59.9. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Dean Wade: Justin Edwards min +12.8, pts +4.1, reb +1.3, ast +0 (n=4 vs 7)
 - Without Jaylen Brown: Justin Edwards min +12.8, pts +4.1, reb +1.3, ast +0 (n=4 vs 7)
@@ -47,8 +47,8 @@ Line: PHI -1.5, total 226.5 (Draft Kings).
 | Jock Landale | – | 13 (5.4) → 15.2 (7.5) | 6.6/6.8 → 7 (1–14) | 5.2/4.9 → 4 (1–8) | 0.4/1.7 → 1 (0–3) | 0.8/0.6 → 0 (0–2) | 12 (3–23) |
 
 ## SA @ DAL, 21:30 ET
-Line: SA -8.5, total 224.5 (Draft Kings).
-**SA** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Jayden Quaintance, Tobias Harris.
+Line: SA -8.5, total 223.5 (DraftKings).
+**SA** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -61,8 +61,8 @@ Line: SA -8.5, total 224.5 (Draft Kings).
 | Keldon Johnson | – | 22.4 (5.2) → 22.4 (14.7) | 6.6/8.4 → 10 (3–17) | 5/5.3 → 5 (2–8) | 1.4/2.3 → 1 (0–4) | 0.8/0.5 → 1 (0–2) | 16 (7–27) |
 | Carter Bryant | – | 20.4 (7.7) → 18.1 (8.2) | 6.2/4.1 → 6 (1–12) | 5.8/2.2 → 4 (1–8) | 1.4/0.8 → 1 (0–3) | 1.6/1 → 1 (0–3) | 11 (3–21) |
 | Luke Kornet | – | 14.6 (5.6) → 16.1 (8.4) | 3.4/3.9 → 5 (0–10) | 2.8/3.9 → 4 (1–8) | 1.8/1.3 → 1 (0–3) | 0/0 → 0 (0–0) | 10 (3–19) |
-| Jayden Quaintance | Out | no games | | | | |
 | Tobias Harris | Out | none this season; last season 27.8 min, 13.3 pts | | | | |
+| Jayden Quaintance | Out | no games | | | | |
 
 **DAL** (1 rest day). Out: Sergio de Larrea, Tobi Lawal. Freed minutes: 16.4. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without Sergio de Larrea: Max Christie min -15.8, pts -3.2, reb -2.1, ast -1.9 (n=14 vs 4)
