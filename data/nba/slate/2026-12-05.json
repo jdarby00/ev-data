@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated_et": "2026-12-05 05:20",
+ "updated_et": "2026-12-05 13:48",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "BOS -5.5",
    "spread": 5.5,
-   "total": 206.5,
+   "total": 207.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -28,20 +28,13 @@
    "state": "pre",
    "spread_text": "POR -4.5",
    "spread": -4.5,
-   "total": 223.5,
+   "total": 224.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Detroit Pistons": [
-   {
-    "player": "Ebuka Okorie",
-    "status": "Out",
-    "detail": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-    "type": "out",
-    "updated": "2026-12-04T22:19Z"
-   },
    {
     "player": "Cade Cunningham",
     "status": "Out",
@@ -146,5 +139,13 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-05 13:48",
+   "team": "Detroit Pistons",
+   "player": "Ebuka Okorie",
+   "from": "Out",
+   "to": "removed from report"
+  }
+ ]
 }

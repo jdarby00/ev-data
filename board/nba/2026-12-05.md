@@ -1,11 +1,15 @@
 # NBA board, 2026-12-05
 
-Slate updated 2026-12-05 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-05 13:48 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 13:48 Detroit Pistons: Ebuka Okorie Out → removed from report
+
 ## BOS @ DET, 19:30 ET
-Line: BOS -5.5, total 206.5 (Draft Kings).
+Line: BOS -5.5, total 207.5 (Draft Kings).
 **BOS** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -21,7 +25,7 @@ Line: BOS -5.5, total 206.5 (Draft Kings).
 | Hugo Gonzalez | – | 16.4 (6.8) → 16.2 (7.3) | 3.6/4 → 4 (0–9) | 3.2/2.7 → 3 (1–7) | 1.6/0.8 → 1 (0–2) | 0.6/0.6 → 0 (0–2) | 8 (1–16) |
 | Luka Garza | – | 12.2 (4.9) → 12.2 (4.5) | 3.8/5.3 → 5 (0–11) | 1.4/2.7 → 2 (0–5) | 0/1.2 → 0 (0–2) | 0.6/0.8 → 0 (0–2) | 8 (1–17) |
 
-**DET** (2 rest days). Out: Cade Cunningham, Jalen Duren, Taurean Prince, Ebuka Okorie. Freed minutes: 65.1.
+**DET** (2 rest days). Out: Cade Cunningham, Jalen Duren, Taurean Prince. Freed minutes: 60.9.
 - Without Jalen Duren: Daniss Jenkins min +13.9, pts +5.3, reb +0.2, ast +0.5 (n=19 vs 2)
 - Without Cade Cunningham: Elijah Harkless min +13.2, pts +5.3, reb +1.9, ast +4.2 (n=6 vs 3)
 - Without Taurean Prince: Elijah Harkless min +11.9, pts +4.1, reb +2, ast +4 (n=7 vs 2)
@@ -42,7 +46,7 @@ Line: BOS -5.5, total 206.5 (Draft Kings).
 | Ronald Holland II | – | 18.4 (3.9) → 17.4 (9.7) | 9/5.9 → 7 (1–13) | 3.6/3.8 → 3 (1–7) | 2/1.8 → 1 (0–3) | 1/0.7 → 0 (0–2) | 12 (4–21) |
 
 ## MEM @ POR, 22:00 ET
-Line: POR -4.5, total 223.5 (Draft Kings).
+Line: POR -4.5, total 224.5 (Draft Kings).
 **MEM** (2 rest days). Out: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 84.1. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +18.2, pts +6.5, reb +2.6, ast +1 (n=7 vs 12)
 - Without Jerami Grant: Kris Murray min +17.8, pts +5.9, reb +2.4, ast +1.4 (n=8 vs 11)
