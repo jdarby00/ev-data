@@ -1,12 +1,15 @@
 # NBA board, 2026-12-04
 
-Slate updated 2026-12-04 20:46 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-04 21:56 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
 - 20:46 Atlanta Hawks: Luguentz Dort not listed → Out
+- 21:56 Dallas Mavericks: Marcus Sasser Day-To-Day → Out
+- 21:56 Dallas Mavericks: Caleb Martin Day-To-Day → Out
+- 21:56 Dallas Mavericks: Tobi Lawal Out → removed from report
 
 ## PHI @ ATL, 19:00 ET
 Line: PHI -1.5, total 226.5 (Draft Kings).
@@ -68,11 +71,11 @@ Line: SA -8.5, total 224.5 (DraftKings).
 | Tobias Harris | Out | none this season; last season 27.8 min, 13.3 pts | | | | |
 | Jayden Quaintance | Out | no games | | | | |
 
-**DAL** (1 rest day). Out: Sergio de Larrea, Tobi Lawal. Freed minutes: 16.4. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
+**DAL** (1 rest day). Out: Caleb Martin, Sergio de Larrea, Marcus Sasser. Freed minutes: 47.6. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without Sergio de Larrea: Max Christie min -15.8, pts -3.2, reb -2.1, ast -1.9 (n=14 vs 4)
-- Without Sergio de Larrea: Marcus Sasser min -11.1, pts -5.9, reb -1, ast -1 (n=9 vs 4)
-- Without Tobi Lawal: Marcus Sasser min -10.5, pts -3.5, reb -0.5, ast -1.3 (n=6 vs 7)
+- Without Caleb Martin: Max Christie min +13, pts +5.2, reb +1.3, ast +1.2 (n=6 vs 12)
 - Without Sergio de Larrea: Walter Clayton Jr. min +8.2, pts +1.4, reb +0.3, ast +0.2 (n=17 vs 3)
+- Without Sergio de Larrea: Zaccharie Risacher min -7.5, pts +0.9, reb -1.5, ast -0.4 (n=17 vs 4)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -82,7 +85,7 @@ Line: SA -8.5, total 224.5 (DraftKings).
 | Daniel Gafford | – | 25.4 (5.8) → 24.4 (16.6) | 7.6/8.4 → 8 (3–15) | 5.4/5.4 → 6 (3–11) | 2.2/2 → 1 (0–3) | 0/0.1 → 0 (0–0) | 16 (7–27) |
 | Zaccharie Risacher | – | 25.4 (5) → 24 (16.3) | 9.2/8.7 → 9 (3–16) | 4.8/4.8 → 4 (1–7) | 1/1.1 → 1 (0–2) | 0.6/1 → 1 (0–3) | 14 (6–24) |
 | Naji Marshall | – | 23.4 (4.9) → 23.3 (15.6) | 9.4/10.6 → 10 (4–18) | 1.8/2.6 → 3 (1–6) | 2.6/3.5 → 2 (0–5) | 0.8/0.9 → 1 (0–2) | 16 (7–26) |
-| Caleb Martin | Day-To-Day | 22.6 (6.6) → 22.3 (13.7) | 7.8/6.5 → 7 (1–13) | 4.4/3.5 → 4 (1–7) | 3.6/2.7 → 3 (1–5) | 1.8/1.3 → 1 (0–3) | 13 (5–23) |
+| Caleb Martin | Out | 22.6 (6.6) | 7.8/6.5 | 4.4/3.5 | 3.6/2.7 | 1.8/1.3 | – |
 | Morez Johnson Jr. | – | 20.6 (4.5) → 19.4 (11.7) | 7.6/6.6 → 7 (2–13) | 5.4/4.8 → 4 (1–8) | 2/1.5 → 2 (0–4) | 0.4/0.2 → 0 (0–2) | 13 (4–23) |
 | Walter Clayton Jr. | – | 16.6 (4.9) → 18.1 (10.4) | 5.4/7.2 → 6 (1–12) | 1.2/2.6 → 2 (0–4) | 2.6/3.2 → 3 (1–6) | 0.8/1.2 → 1 (0–2) | 11 (4–21) |
 | Max Christie | – | 15.6 (6.9) → 17 (8) | 9/6.7 → 8 (2–15) | 2/2.6 → 2 (0–4) | 0.6/1 → 1 (0–2) | 1.8/1.4 → 1 (0–4) | 10 (3–20) |
