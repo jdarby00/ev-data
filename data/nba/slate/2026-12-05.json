@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated_et": "2026-12-05 14:45",
+ "updated_et": "2026-12-05 16:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "BOS -5.5",
    "spread": 5.5,
    "total": 206.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -29,7 +29,7 @@
    "spread_text": "POR -4.5",
    "spread": -4.5,
    "total": 223.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -96,25 +96,18 @@
   ],
   "Portland Trail Blazers": [
    {
+    "player": "Jrue Holiday",
+    "status": "Out",
+    "detail": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+    "type": "out",
+    "updated": "2026-12-05T21:00Z"
+   },
+   {
     "player": "Yang Hansen",
     "status": "Out",
     "detail": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
     "type": "out",
     "updated": "2026-12-05T01:11Z"
-   },
-   {
-    "player": "Robert Williams III",
-    "status": "Out",
-    "detail": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
-    "type": "out",
-    "updated": "2026-12-05T01:10Z"
-   },
-   {
-    "player": "Jrue Holiday",
-    "status": "Day-To-Day",
-    "detail": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
-    "type": "day-to-day",
-    "updated": "2026-12-05T01:09Z"
    },
    {
     "player": "Damian Lillard",
@@ -144,6 +137,20 @@
    "at_et": "2026-12-05 13:48",
    "team": "Detroit Pistons",
    "player": "Ebuka Okorie",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-05 16:15",
+   "team": "Portland Trail Blazers",
+   "player": "Jrue Holiday",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-05 16:15",
+   "team": "Portland Trail Blazers",
+   "player": "Robert Williams III",
    "from": "Out",
    "to": "removed from report"
   }

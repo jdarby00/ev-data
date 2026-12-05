@@ -1,15 +1,17 @@
 # NBA board, 2026-12-05
 
-Slate updated 2026-12-05 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-05 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
 - 13:48 Detroit Pistons: Ebuka Okorie Out → removed from report
+- 16:15 Portland Trail Blazers: Jrue Holiday Day-To-Day → Out
+- 16:15 Portland Trail Blazers: Robert Williams III Out → removed from report
 
 ## BOS @ DET, 19:30 ET
-Line: BOS -5.5, total 206.5 (DraftKings).
+Line: BOS -5.5, total 206.5 (Draft Kings).
 **BOS** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -46,7 +48,7 @@ Line: BOS -5.5, total 206.5 (DraftKings).
 | Ronald Holland II | – | 18.4 (3.9) → 17.4 (9.7) | 9/5.9 → 7 (1–13) | 3.6/3.8 → 3 (1–7) | 2/1.8 → 1 (0–3) | 1/0.7 → 0 (0–2) | 12 (4–21) |
 
 ## MEM @ POR, 22:00 ET
-Line: POR -4.5, total 223.5 (DraftKings).
+Line: POR -4.5, total 223.5 (Draft Kings).
 **MEM** (2 rest days). Out: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 84.1. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +18.2, pts +6.5, reb +2.6, ast +1 (n=7 vs 12)
 - Without Jerami Grant: Kris Murray min +17.8, pts +5.9, reb +2.4, ast +1.4 (n=8 vs 11)
@@ -67,23 +69,23 @@ Line: POR -4.5, total 223.5 (DraftKings).
 | Zach Edey | – | 17.8 (4.6) → 19.2 (11.5) | 7.2/8.6 → 9 (3–17) | 5.6/6.9 → 7 (3–12) | 0.6/0.8 → 1 (0–2) | 0/0.1 → 0 (0–0) | 17 (7–29) |
 | Scotty Pippen Jr. | Out | 16.2 (2.5) | 6.4/6.4 | 2.2/2.2 | 2.2/2.2 | 0.4/0.4 | – |
 
-**POR** (1 rest day). Out: Damian Lillard, Robert Williams III, Vit Krejci, Yang Hansen. Freed minutes: 65.4. Out all season so far (already in the lines): Shaedon Sharpe.
-- Without Robert Williams III: Chris Youngblood min +8.8, pts +0.5, reb +2.2, ast +1.6 (n=2 vs 5)
+**POR** (1 rest day). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Damian Lillard: Scoot Henderson min +8.3, pts +8.9, reb +1.9, ast +2.3 (n=4 vs 18)
 - Without Damian Lillard: Micah Potter min +8.2, pts +2.8, reb +2.6, ast +1 (n=4 vs 9)
-- Without Robert Williams III: Micah Potter min +7.7, pts +0.5, reb +1.8, ast +1.1 (n=5 vs 8)
+- Without Damian Lillard: Donovan Clingan min +7.3, pts +1.5, reb +1.9, ast -0.1 (n=4 vs 18)
+- Without Vit Krejci: Chris Youngblood min +7.1, pts +3.2, reb +1.3, ast +0.3 (n=4 vs 3)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Toumani Camara | – | 33.4 (3.4) → 33.3 (25.6) | 15.6/12.6 → 14 (6–22) | 5.8/4.2 → 5 (2–9) | 1.2/1.4 → 1 (0–4) | 3/2.6 → 3 (1–5) | 21 (11–32) |
 | Damian Lillard | Out | 32.4 (4.8) | 24/20.9 | 3.6/3.2 | 4/4.2 | 3.4/3.1 | – |
-| Jrue Holiday | Day-To-Day | 31.4 (2.8) → 30 (22.3) | 13/13.8 → 15 (7–23) | 4.2/3.8 → 4 (2–7) | 4.8/4.5 → 5 (2–9) | 2/2.4 → 2 (0–5) | 24 (13–37) |
+| Jrue Holiday | Out | 31.4 (2.8) | 13/13.8 | 4.2/3.8 | 4.8/4.5 | 2/2.4 | – |
 | Deni Avdija | – | 31.2 (6.2) → 31.7 (23.5) | 22.6/23.9 → 23 (12–34) | 9.8/7.1 → 7 (4–12) | 6.2/6.1 → 6 (3–10) | 1.6/2.1 → 2 (0–4) | 37 (22–53) |
 | Donovan Clingan | – | 30.8 (4.8) → 30.2 (22.5) | 11.2/11.5 → 13 (5–20) | 12/11.5 → 12 (7–19) | 2/2.1 → 2 (0–4) | 0.6/0.9 → 1 (0–2) | 27 (15–41) |
 | Scoot Henderson | – | 29.8 (5) → 28.3 (20.6) | 17/11.5 → 16 (7–25) | 4.4/2.6 → 3 (1–6) | 3.2/1.9 → 3 (1–6) | 1.8/1.3 → 2 (0–4) | 22 (11–34) |
 | Sidy Cissoko | – | 29.8 (3.8) → 27.5 (19.8) | 8.8/8.1 → 7 (2–13) | 4/3.8 → 3 (1–6) | 1.4/1.7 → 1 (0–3) | 1.2/1.4 → 1 (0–3) | 12 (5–21) |
 | Ja Morant | – | 27.4 (2.8) → 27.1 (19.4) | 17.4/16.1 → 17 (8–27) | 2/2.6 → 3 (1–5) | 4.8/5.6 → 6 (3–11) | 1.6/1.6 → 1 (0–3) | 26 (14–40) |
-| Robert Williams III | Out | 17.2 (1.6) | 6.4/6.5 | 5.6/6.2 | 1/1 | 0/0 | – |
+| Robert Williams III | – | 17.2 (1.6) → 17 (9.3) | 6.4/6.5 → 6 (1–13) | 5.6/6.2 → 6 (2–11) | 1/1 → 1 (0–2) | 0/0 → 0 (0–0) | 13 (4–24) |
 | Chris Youngblood | – | 13.4 (7.9) → 12.4 (2.3) | 5.2/5.1 → 4 (0–11) | 1.6/1.4 → 1 (0–4) | 1/0.9 → 0 (0–2) | 1.2/1.1 → 1 (0–3) | 7 (0–16) |
 | Micah Potter | – | 12.2 (5.8) → 11.8 (4.1) | 4/3.1 → 5 (0–11) | 3.6/2.7 → 3 (0–7) | 1/0.5 → 1 (0–2) | 0.8/0.5 → 1 (0–2) | 9 (1–18) |
 
