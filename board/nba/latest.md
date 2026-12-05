@@ -1,93 +1,85 @@
-# NBA board, 2026-12-04
+# NBA board, 2026-12-05
 
-Slate updated 2026-12-04 22:48 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-05 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
-## Status changes today
-
-- 20:46 Atlanta Hawks: Luguentz Dort not listed → Out
-- 21:56 Dallas Mavericks: Marcus Sasser Day-To-Day → Out
-- 21:56 Dallas Mavericks: Caleb Martin Day-To-Day → Out
-- 21:56 Dallas Mavericks: Tobi Lawal Out → removed from report
-
-## PHI @ ATL, 19:00 ET
-Line: PHI -1.5, total 226.5 (Draft Kings).
-**PHI** (1 rest day). Out: Dean Wade, Jaylen Brown. Freed minutes: 59.9. Out all season so far (already in the lines): Ariel Hukporti.
-- Without Dean Wade: Justin Edwards min +12.8, pts +4.1, reb +1.3, ast +0 (n=4 vs 7)
-- Without Jaylen Brown: Justin Edwards min +12.8, pts +4.1, reb +1.3, ast +0 (n=4 vs 7)
-- Without Dean Wade: Rayan Rupert min +11.5, pts +4, reb +3.5, ast +0.5 (n=2 vs 2)
-- Without Jaylen Brown: Rayan Rupert min +11.5, pts +4, reb +3.5, ast +0.5 (n=2 vs 2)
+## BOS @ DET, 19:30 ET
+Line: BOS -5.5, total 206.5 (Draft Kings).
+**BOS** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Joel Embiid | – | 33 (3.4) → 32 (24.3) | 23.4/19.6 → 22 (12–34) | 10/9.2 → 9 (5–14) | 5.8/4.4 → 5 (2–8) | 0.6/0.4 → 1 (0–2) | 36 (22–52) |
-| LeBron James | – | 33 (3.1) → 32.7 (25) | 22/17.5 → 20 (11–30) | 7.2/6.9 → 6 (3–11) | 6.8/6.8 → 7 (3–11) | 2.6/1.4 → 2 (0–4) | 33 (20–48) |
-| VJ Edgecombe | – | 33 (3.6) → 33.8 (26.1) | 15.6/14.1 → 16 (8–24) | 4.8/6 → 5 (2–9) | 5.8/4.5 → 5 (2–8) | 2/1.7 → 2 (0–4) | 26 (14–38) |
-| Tyrese Maxey | – | 32.6 (3.5) → 33.9 (26.2) | 23.2/25.1 → 24 (14–35) | 4/3.4 → 4 (1–7) | 6/5.7 → 6 (3–10) | 1.6/2.3 → 2 (0–4) | 34 (20–49) |
-| Dean Wade | Out | 31 (5.5) | 6.6/4.7 | 5.8/4.4 | 1.6/1.7 | 1.4/0.9 | – |
-| Jaylen Brown | Out | 29.4 (5.7) | 21.2/21.4 | 4.8/6 | 2.6/3.4 | 1.4/1.8 | – |
-| Kentavious Caldwell-Pope | – | 25.8 (6) → 25.6 (17.6) | 8.2/6.3 → 8 (2–15) | 2.2/2.7 → 3 (1–5) | 1.6/1.6 → 2 (0–4) | 1.6/1.4 → 1 (0–3) | 13 (5–22) |
-| Anfernee Simons | – | 20.2 (6.6) → 21.8 (13.2) | 9.4/10.4 → 11 (4–19) | 1/1.6 → 1 (0–3) | 1.2/1.2 → 1 (0–3) | 2.6/2.3 → 2 (0–5) | 14 (5–24) |
-| Jabari Walker | – | 19.4 (4.7) → 18.1 (10.4) | 5.6/6.5 → 6 (1–12) | 4.2/4.6 → 4 (1–8) | 0.6/0.9 → 1 (0–2) | 0.4/0.5 → 0 (0–2) | 12 (4–21) |
-| Adem Bona | – | 18.2 (6.8) → 17.3 (8.5) | 4.4/3 → 5 (0–10) | 7/4.8 → 5 (2–10) | 1/0.8 → 0 (0–2) | 0/0 → 0 (0–0) | 10 (3–20) |
-| Dominick Barlow | – | 18.2 (6.3) → 20.5 (11.9) | 11/11 → 8 (2–16) | 6.2/6.2 → 5 (2–9) | 0.6/0.6 → 1 (0–2) | 0.2/0.2 → 0 (0–1) | 14 (5–25) |
+| Jayson Tatum | – | 35.4 (2.9) → 35 (27.3) | 24.6/25.9 → 23 (13–34) | 8/7.2 → 9 (5–14) | 7.4/6.9 → 6 (3–10) | 2/2.5 → 2 (0–5) | 39 (24–55) |
+| Paul George | – | 31.6 (4.4) → 30.3 (22.6) | 17.6/19.3 → 17 (8–27) | 3.8/5 → 4 (2–8) | 4.8/4 → 4 (1–7) | 2.8/3.2 → 3 (1–5) | 25 (14–38) |
+| Derrick White | – | 28.8 (4) → 29.7 (22) | 12.6/12.7 → 14 (6–22) | 3.8/3.2 → 3 (1–6) | 4.4/4.9 → 4 (2–8) | 2.4/1.9 → 2 (0–5) | 22 (11–34) |
+| Payton Pritchard | – | 28.6 (4.3) → 28.7 (21) | 13.2/13 → 14 (6–22) | 2.6/3 → 3 (1–6) | 4.4/4.1 → 4 (2–8) | 3/2.4 → 2 (0–5) | 21 (11–33) |
+| Neemias Queta | – | 24.8 (5.3) → 24.7 (17) | 13.6/10.7 → 11 (4–19) | 8.6/7.5 → 8 (4–13) | 1.4/1.9 → 1 (0–3) | 0/0.2 → 0 (0–0) | 20 (10–32) |
+| Sam Hauser | – | 21.4 (5.8) → 21.4 (13.6) | 7/8.1 → 8 (2–14) | 2.8/3.1 → 3 (1–6) | 1/1.2 → 1 (0–3) | 2/2.3 → 2 (0–5) | 12 (4–21) |
+| Mitchell Robinson | – | 17.4 (2.6) → 17.5 (9.8) | 3.4/4.9 → 4 (0–9) | 5.8/5.5 → 6 (3–12) | 1/0.8 → 1 (0–2) | 0/0 → 0 (0–0) | 12 (4–22) |
+| Baylor Scheierman | – | 17.2 (3.1) → 17.4 (9.7) | 8.4/6.1 → 6 (1–12) | 3.6/3.6 → 3 (1–6) | 1/1.3 → 1 (0–3) | 1.6/1.3 → 1 (0–3) | 10 (3–19) |
+| Hugo Gonzalez | – | 16.4 (6.8) → 16.2 (7.3) | 3.6/4 → 4 (0–9) | 3.2/2.7 → 3 (1–7) | 1.6/0.8 → 1 (0–2) | 0.6/0.6 → 0 (0–2) | 8 (1–16) |
+| Luka Garza | – | 12.2 (4.9) → 12.2 (4.5) | 3.8/5.3 → 5 (0–11) | 1.4/2.7 → 2 (0–5) | 0/1.2 → 0 (0–2) | 0.6/0.8 → 0 (0–2) | 8 (1–17) |
 
-**ATL** (1 rest day). Out: Luguentz Dort, CJ McCollum, Asa Newell. Freed minutes: 62.8. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
-- Without Asa Newell: Corey Kispert min +7.6, pts +2.1, reb +2.4, ast +0.7 (n=9 vs 5)
-- Without CJ McCollum: Corey Kispert min +5.4, pts +1.1, reb +1.9, ast +0.7 (n=7 vs 7)
-- Without CJ McCollum: Dyson Daniels min +4.9, pts -0.4, reb +1.7, ast +0.7 (n=7 vs 14)
-- Without CJ McCollum: Zuby Ejiofor min +4.8, pts +0.6, reb +0.6, ast +0.5 (n=7 vs 8)
-
-| Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
-|---|---|---|---|---|---|---|---|
-| Dyson Daniels | – | 35.2 (3.7) → 34.2 (26.5) | 8.6/9.4 → 10 (4–17) | 9.2/8 → 8 (4–13) | 6/5.8 → 6 (3–10) | 1/0.4 → 0 (0–2) | 24 (13–36) |
-| Jalen Johnson | – | 33.2 (3.2) → 34.1 (26.5) | 23.4/20.7 → 22 (12–33) | 10.4/9.4 → 9 (5–15) | 4.2/6.6 → 6 (3–10) | 1.2/1 → 1 (0–3) | 38 (24–54) |
-| Onyeka Okongwu | – | 30.8 (2.9) → 31.7 (24) | 9.4/13.7 → 14 (6–22) | 7.8/8 → 7 (4–12) | 2.4/2.4 → 2 (1–5) | 1/1.7 → 1 (0–4) | 24 (13–36) |
-| Nickeil Alexander-Walker | – | 30 (3.6) → 31.4 (23.7) | 18.4/20.3 → 18 (9–28) | 2.4/3.3 → 3 (1–6) | 2.4/2.9 → 3 (1–6) | 2.6/3.2 → 2 (1–5) | 24 (13–37) |
-| Luguentz Dort | Out | 28.8 (5.2) | 14/10.1 | 3.8/3.2 | 1/1.3 | 2/1.7 | – |
-| CJ McCollum | Out | 26 (4.4) | 14.8/14.5 | 3.2/3.1 | 3.6/3.9 | 1.4/1.8 | – |
-| Kingston Flemings | – | 25.6 (3.4) → 24.3 (16.6) | 5.8/7.2 → 7 (2–14) | 3.8/2.9 → 4 (1–7) | 4.4/4.2 → 3 (1–6) | 0.2/0.6 → 0 (0–2) | 14 (6–24) |
-| Aaron Wiggins | – | 21.8 (4) → 23.8 (16.1) | 12.4/13.8 → 12 (4–20) | 2.8/3.3 → 3 (1–6) | 1.8/2.3 → 2 (0–4) | 2.4/2.8 → 2 (0–4) | 17 (7–27) |
-| Zuby Ejiofor | – | 17.2 (4.5) → 15.5 (7.8) | 6/5.1 → 5 (1–11) | 4/3.3 → 3 (1–6) | 1.8/1.3 → 1 (0–3) | 0.4/0.5 → 0 (0–2) | 10 (3–19) |
-| Corey Kispert | – | 15.8 (3.1) → 15.4 (7.7) | 10.6/9.1 → 8 (2–16) | 3.2/1.9 → 2 (0–5) | 1.6/1.1 → 1 (0–3) | 2.2/1.9 → 1 (0–4) | 12 (3–22) |
-| Jock Landale | – | 13 (5.4) → 15.2 (7.5) | 6.6/6.8 → 7 (1–14) | 5.2/4.9 → 4 (1–8) | 0.4/1.7 → 1 (0–3) | 0.8/0.6 → 0 (0–2) | 12 (3–23) |
-
-## SA @ DAL, 21:30 ET
-Line: SA -8.5, total 224.5 (DraftKings).
-**SA** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
+**DET** (2 rest days). Out: Cade Cunningham, Jalen Duren, Taurean Prince, Ebuka Okorie. Freed minutes: 65.1.
+- Without Jalen Duren: Daniss Jenkins min +13.9, pts +5.3, reb +0.2, ast +0.5 (n=19 vs 2)
+- Without Cade Cunningham: Elijah Harkless min +13.2, pts +5.3, reb +1.9, ast +4.2 (n=6 vs 3)
+- Without Taurean Prince: Elijah Harkless min +11.9, pts +4.1, reb +2, ast +4 (n=7 vs 2)
+- Without Cade Cunningham: Isaiah Joe min +11.8, pts +8.3, reb +1.2, ast +2.1 (n=6 vs 5)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Stephon Castle | – | 34.8 (3.6) → 32.9 (25.2) | 23.6/17.6 → 20 (10–30) | 6.6/5.5 → 6 (3–10) | 9.2/6.6 → 8 (4–13) | 3.6/2.5 → 2 (1–5) | 34 (20–49) |
-| Victor Wembanyama | – | 33.6 (4) → 32.3 (24.6) | 38.6/31 → 31 (19–45) | 14.4/12.5 → 12 (7–19) | 2.8/3.2 → 3 (1–6) | 2.8/2.1 → 2 (0–4) | 47 (30–66) |
-| Devin Vassell | – | 32.8 (4.4) → 31.7 (24) | 13/11.9 → 13 (6–22) | 3.4/3.9 → 4 (1–7) | 3.8/3.1 → 3 (1–6) | 2.6/1.8 → 2 (0–5) | 20 (10–31) |
-| Julian Champagnie | – | 32.2 (3.8) → 30 (22.3) | 11.8/11.2 → 12 (5–19) | 5.6/4.6 → 5 (2–9) | 2/1.7 → 2 (0–4) | 2.2/2.8 → 2 (1–5) | 19 (9–30) |
-| Dylan Harper | – | 30 (4.1) → 28.9 (21.2) | 23.4/19 → 18 (9–28) | 5.2/5.2 → 4 (2–8) | 3.8/4.4 → 4 (2–8) | 1/1.1 → 1 (0–3) | 27 (15–41) |
-| De'Aaron Fox | – | 29.8 (4.9) → 30 (22.3) | 11/12.4 → 14 (6–23) | 2.8/3.8 → 3 (1–6) | 5/5.3 → 5 (2–9) | 0.6/0.8 → 1 (0–3) | 23 (12–34) |
-| Keldon Johnson | – | 22.4 (5.2) → 22.4 (14.7) | 6.6/8.4 → 10 (3–17) | 5/5.3 → 5 (2–8) | 1.4/2.3 → 1 (0–4) | 0.8/0.5 → 1 (0–2) | 16 (7–27) |
-| Carter Bryant | – | 20.4 (7.7) → 18.1 (8.2) | 6.2/4.1 → 6 (1–12) | 5.8/2.2 → 4 (1–8) | 1.4/0.8 → 1 (0–3) | 1.6/1 → 1 (0–3) | 11 (3–21) |
-| Luke Kornet | – | 14.6 (5.6) → 16.1 (8.4) | 3.4/3.9 → 5 (0–10) | 2.8/3.9 → 4 (1–8) | 1.8/1.3 → 1 (0–3) | 0/0 → 0 (0–0) | 10 (3–19) |
-| Tobias Harris | Out | none this season; last season 27.8 min, 13.3 pts | | | | |
-| Jayden Quaintance | Out | no games | | | | |
+| Cade Cunningham | Out | 38.2 (6.3) | 28/24.2 | 4.8/5.1 | 9.8/8.3 | 2/1.9 | – |
+| Daniss Jenkins | – | 33 (3) → 32.7 (25) | 13/13.8 → 14 (6–22) | 3.4/3.7 → 3 (1–6) | 4.6/4.4 → 5 (2–8) | 1.4/2 → 1 (0–3) | 22 (12–34) |
+| Isaiah Joe | – | 31.4 (9.3) → 27.7 (16.1) | 19.8/14.5 → 15 (6–26) | 3/2.3 → 3 (1–6) | 3.6/2.4 → 2 (0–5) | 4.4/2.9 → 3 (1–7) | 20 (9–34) |
+| Ausar Thompson | – | 31 (5.4) → 31 (23.3) | 10/10.8 → 11 (4–18) | 6/7.9 → 6 (3–11) | 6/5.5 → 5 (2–8) | 0/0 → 0 (0–0) | 22 (12–34) |
+| Duncan Robinson | – | 28 (6.9) → 27.8 (18.9) | 12.6/16.2 → 13 (5–21) | 2/1.8 → 2 (0–4) | 1.4/2 → 2 (0–4) | 2.4/3.6 → 3 (1–5) | 17 (7–27) |
+| Kevin Huerter | – | 27.8 (5.1) → 28.2 (20.5) | 7.8/9.9 → 11 (4–18) | 4.2/3.1 → 4 (1–7) | 3.8/3 → 3 (1–6) | 0.6/1.4 → 1 (0–3) | 18 (9–29) |
+| John Collins | – | 25.6 (3.1) → 25.4 (17.7) | 14/11.8 → 13 (5–22) | 4.4/5.4 → 4 (2–8) | 0.8/0.7 → 1 (0–2) | 1.8/1.5 → 1 (0–3) | 19 (9–30) |
+| Paul Reed | – | 24.8 (4.7) → 24.2 (16.5) | 12.8/11.8 → 12 (5–20) | 5.8/7.2 → 7 (3–11) | 1.6/2.1 → 2 (0–4) | 0.6/0.4 → 0 (0–1) | 21 (10–33) |
+| Javonte Green | – | 20.2 (7.5) → 18.8 (9.2) | 7.8/7.3 → 7 (1–14) | 4/3 → 3 (1–6) | 0.4/0.4 → 0 (0–2) | 1.2/1.2 → 1 (0–3) | 11 (3–21) |
+| Jalen Duren | Out | 19 (9) | 13/13 | 7.5/7.5 | 2/2 | 0/0 | – |
+| Ronald Holland II | – | 18.4 (3.9) → 17.4 (9.7) | 9/5.9 → 7 (1–13) | 3.6/3.8 → 3 (1–7) | 2/1.8 → 1 (0–3) | 1/0.7 → 0 (0–2) | 12 (4–21) |
 
-**DAL** (1 rest day). Out: Caleb Martin, Sergio de Larrea, Marcus Sasser. Freed minutes: 47.6. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
-- Without Sergio de Larrea: Max Christie min -15.8, pts -3.2, reb -2.1, ast -1.9 (n=14 vs 4)
-- Without Caleb Martin: Max Christie min +13, pts +5.2, reb +1.3, ast +1.2 (n=6 vs 12)
-- Without Sergio de Larrea: Walter Clayton Jr. min +8.2, pts +1.4, reb +0.3, ast +0.2 (n=17 vs 3)
-- Without Sergio de Larrea: Zaccharie Risacher min -7.5, pts +0.9, reb -1.5, ast -0.4 (n=17 vs 4)
+## MEM @ POR, 22:00 ET
+Line: POR -4.5, total 223.5 (Draft Kings).
+**MEM** (2 rest days). Out: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 84.1. Out all season so far (already in the lines): Richie Saunders.
+- Without Cameron Boozer: Kris Murray min +18.2, pts +6.5, reb +2.6, ast +1 (n=7 vs 12)
+- Without Jerami Grant: Kris Murray min +17.8, pts +5.9, reb +2.4, ast +1.4 (n=8 vs 11)
+- Without Scotty Pippen Jr.: Taylor Hendricks min +14.2, pts +9.7, reb +2.9, ast +1 (n=16 vs 2)
+- Without Jerami Grant: Taylor Hendricks min +11.7, pts +2.7, reb +0.8, ast +0.6 (n=8 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Cooper Flagg | – | 35 (4.9) → 34.9 (27.3) | 26.2/24.6 → 24 (13–35) | 6.2/6.5 → 6 (3–11) | 7.8/6.8 → 6 (3–11) | 1.6/1.6 → 1 (0–3) | 37 (23–52) |
-| Kyrie Irving | – | 32.4 (4.2) → 32.4 (24.7) | 16.4/20.5 → 15 (7–24) | 3.8/3.7 → 5 (2–8) | 5.6/4.8 → 4 (2–7) | 1.8/2.9 → 2 (0–4) | 24 (13–37) |
-| P.J. Washington | – | 28 (7.3) → 29.3 (19.9) | 14.4/13.7 → 13 (5–22) | 6.4/6.7 → 6 (3–11) | 1/1.2 → 1 (0–3) | 2.4/2.2 → 2 (0–4) | 21 (10–33) |
-| Daniel Gafford | – | 25.4 (5.8) → 24.4 (16.6) | 7.6/8.4 → 8 (3–15) | 5.4/5.4 → 6 (3–11) | 2.2/2 → 1 (0–3) | 0/0.1 → 0 (0–0) | 16 (7–27) |
-| Zaccharie Risacher | – | 25.4 (5) → 24 (16.3) | 9.2/8.7 → 9 (3–16) | 4.8/4.8 → 4 (1–7) | 1/1.1 → 1 (0–2) | 0.6/1 → 1 (0–3) | 14 (6–24) |
-| Naji Marshall | – | 23.4 (4.9) → 23.3 (15.6) | 9.4/10.6 → 10 (4–18) | 1.8/2.6 → 3 (1–6) | 2.6/3.5 → 2 (0–5) | 0.8/0.9 → 1 (0–2) | 16 (7–26) |
-| Caleb Martin | Out | 22.6 (6.6) | 7.8/6.5 | 4.4/3.5 | 3.6/2.7 | 1.8/1.3 | – |
-| Morez Johnson Jr. | – | 20.6 (4.5) → 19.4 (11.7) | 7.6/6.6 → 7 (2–13) | 5.4/4.8 → 4 (1–8) | 2/1.5 → 2 (0–4) | 0.4/0.2 → 0 (0–2) | 13 (4–23) |
-| Walter Clayton Jr. | – | 16.6 (4.9) → 18.1 (10.4) | 5.4/7.2 → 6 (1–12) | 1.2/2.6 → 2 (0–4) | 2.6/3.2 → 3 (1–6) | 0.8/1.2 → 1 (0–2) | 11 (4–21) |
-| Max Christie | – | 15.6 (6.9) → 17 (8) | 9/6.7 → 8 (2–15) | 2/2.6 → 2 (0–4) | 0.6/1 → 1 (0–2) | 1.8/1.4 → 1 (0–4) | 10 (3–20) |
-| Santi Aldama | – | 12.4 (5.8) → 13.1 (5.4) | 7/6.2 → 6 (1–13) | 2.4/2.6 → 3 (0–6) | 0.6/0.6 → 1 (0–3) | 0.6/0.8 → 0 (0–2) | 10 (2–20) |
+| Kris Murray | – | 30.8 (12) → 25.1 (10.5) | 7.8/3.8 → 6 (1–12) | 5/2.4 → 4 (1–8) | 2.2/1.1 → 1 (0–3) | 0.4/0.4 → 0 (0–2) | 11 (2–22) |
+| Cedric Coward | – | 29.2 (2.5) → 29.2 (21.5) | 17.6/15.9 → 16 (8–26) | 7.8/8 → 7 (3–12) | 3/3.3 → 3 (1–6) | 1.8/2.3 → 2 (0–4) | 27 (15–40) |
+| Cameron Boozer | Out | 27.6 (3.6) | 18/16.6 | 7.8/9.2 | 5/5.3 | 1.8/1.8 | – |
+| Ty Jerome | – | 26.8 (2.1) → 27.4 (19.7) | 15/22.3 → 20 (10–30) | 3.4/3.4 → 3 (1–6) | 4.4/4.9 → 5 (2–9) | 1/2.4 → 2 (0–5) | 28 (16–43) |
+| Cam Spencer | – | 26.6 (2.9) → 26.3 (18.6) | 13.8/12.3 → 13 (5–21) | 3.4/3.1 → 3 (1–6) | 5.2/5.6 → 6 (2–10) | 1.6/1.9 → 2 (0–4) | 22 (11–34) |
+| Jaylen Wells | – | 25.8 (2.2) → 25.3 (17.6) | 11.4/11.1 → 11 (4–19) | 4/3.2 → 3 (1–6) | 1.2/1.2 → 1 (0–3) | 2/2 → 2 (0–4) | 15 (7–25) |
+| Taylor Hendricks | – | 22.6 (2.4) → 21.7 (14) | 10.2/8.6 → 9 (3–16) | 3.2/3.6 → 4 (1–7) | 0.6/0.9 → 1 (0–2) | 1.8/1.1 → 1 (0–3) | 14 (5–24) |
+| Isaiah Stewart | – | 19 (2.6) → 19.3 (11.6) | 10/10.4 → 9 (3–16) | 5.2/3.8 → 4 (1–8) | 0.2/0.7 → 1 (0–2) | 1.2/0.9 → 0 (0–2) | 14 (5–24) |
+| Jerami Grant | Out | 18.8 (5.6) | 11/10.6 | 0.8/1.7 | 1.2/1.8 | 1.8/1.7 | – |
+| Zach Edey | – | 17.8 (4.6) → 19.2 (11.5) | 7.2/8.6 → 9 (3–17) | 5.6/6.9 → 7 (3–12) | 0.6/0.8 → 1 (0–2) | 0/0.1 → 0 (0–0) | 17 (7–29) |
+| Scotty Pippen Jr. | Out | 16.2 (2.5) | 6.4/6.4 | 2.2/2.2 | 2.2/2.2 | 0.4/0.4 | – |
+
+**POR** (1 rest day). Out: Damian Lillard, Robert Williams III, Vit Krejci, Yang Hansen. Freed minutes: 65.4. Out all season so far (already in the lines): Shaedon Sharpe.
+- Without Robert Williams III: Chris Youngblood min +8.8, pts +0.5, reb +2.2, ast +1.6 (n=2 vs 5)
+- Without Damian Lillard: Scoot Henderson min +8.3, pts +8.9, reb +1.9, ast +2.3 (n=4 vs 18)
+- Without Damian Lillard: Micah Potter min +8.2, pts +2.8, reb +2.6, ast +1 (n=4 vs 9)
+- Without Robert Williams III: Micah Potter min +7.7, pts +0.5, reb +1.8, ast +1.1 (n=5 vs 8)
+
+| Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
+|---|---|---|---|---|---|---|---|
+| Toumani Camara | – | 33.4 (3.4) → 33.3 (25.6) | 15.6/12.6 → 14 (6–22) | 5.8/4.2 → 5 (2–9) | 1.2/1.4 → 1 (0–4) | 3/2.6 → 3 (1–5) | 21 (11–32) |
+| Damian Lillard | Out | 32.4 (4.8) | 24/20.9 | 3.6/3.2 | 4/4.2 | 3.4/3.1 | – |
+| Jrue Holiday | Day-To-Day | 31.4 (2.8) → 30 (22.3) | 13/13.8 → 15 (7–23) | 4.2/3.8 → 4 (2–7) | 4.8/4.5 → 5 (2–9) | 2/2.4 → 2 (0–5) | 24 (13–37) |
+| Deni Avdija | – | 31.2 (6.2) → 31.7 (23.5) | 22.6/23.9 → 23 (12–34) | 9.8/7.1 → 7 (4–12) | 6.2/6.1 → 6 (3–10) | 1.6/2.1 → 2 (0–4) | 37 (22–53) |
+| Donovan Clingan | – | 30.8 (4.8) → 30.2 (22.5) | 11.2/11.5 → 13 (5–20) | 12/11.5 → 12 (7–19) | 2/2.1 → 2 (0–4) | 0.6/0.9 → 1 (0–2) | 27 (15–41) |
+| Scoot Henderson | – | 29.8 (5) → 28.3 (20.6) | 17/11.5 → 16 (7–25) | 4.4/2.6 → 3 (1–6) | 3.2/1.9 → 3 (1–6) | 1.8/1.3 → 2 (0–4) | 22 (11–34) |
+| Sidy Cissoko | – | 29.8 (3.8) → 27.5 (19.8) | 8.8/8.1 → 7 (2–13) | 4/3.8 → 3 (1–6) | 1.4/1.7 → 1 (0–3) | 1.2/1.4 → 1 (0–3) | 12 (5–21) |
+| Ja Morant | – | 27.4 (2.8) → 27.1 (19.4) | 17.4/16.1 → 17 (8–27) | 2/2.6 → 3 (1–5) | 4.8/5.6 → 6 (3–11) | 1.6/1.6 → 1 (0–3) | 26 (14–40) |
+| Robert Williams III | Out | 17.2 (1.6) | 6.4/6.5 | 5.6/6.2 | 1/1 | 0/0 | – |
+| Chris Youngblood | – | 13.4 (7.9) → 12.4 (2.3) | 5.2/5.1 → 4 (0–11) | 1.6/1.4 → 1 (0–4) | 1/0.9 → 0 (0–2) | 1.2/1.1 → 1 (0–3) | 7 (0–16) |
+| Micah Potter | – | 12.2 (5.8) → 11.8 (4.1) | 4/3.1 → 5 (0–11) | 3.6/2.7 → 3 (0–7) | 1/0.5 → 1 (0–2) | 0.8/0.5 → 1 (0–2) | 9 (1–18) |
 
