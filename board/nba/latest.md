@@ -1,8 +1,12 @@
 # NBA board, 2026-12-04
 
-Slate updated 2026-12-04 17:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-04 20:46 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
+
+## Status changes today
+
+- 20:46 Atlanta Hawks: Luguentz Dort not listed → Out
 
 ## PHI @ ATL, 19:00 ET
 Line: PHI -1.5, total 226.5 (Draft Kings).
@@ -26,7 +30,7 @@ Line: PHI -1.5, total 226.5 (Draft Kings).
 | Adem Bona | – | 18.2 (6.8) → 17.3 (8.5) | 4.4/3 → 5 (0–10) | 7/4.8 → 5 (2–10) | 1/0.8 → 0 (0–2) | 0/0 → 0 (0–0) | 10 (3–20) |
 | Dominick Barlow | – | 18.2 (6.3) → 20.5 (11.9) | 11/11 → 8 (2–16) | 6.2/6.2 → 5 (2–9) | 0.6/0.6 → 1 (0–2) | 0.2/0.2 → 0 (0–1) | 14 (5–25) |
 
-**ATL** (1 rest day). Out: CJ McCollum, Asa Newell. Freed minutes: 37.4. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
+**ATL** (1 rest day). Out: Luguentz Dort, CJ McCollum, Asa Newell. Freed minutes: 62.8. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Asa Newell: Corey Kispert min +7.6, pts +2.1, reb +2.4, ast +0.7 (n=9 vs 5)
 - Without CJ McCollum: Corey Kispert min +5.4, pts +1.1, reb +1.9, ast +0.7 (n=7 vs 7)
 - Without CJ McCollum: Dyson Daniels min +4.9, pts -0.4, reb +1.7, ast +0.7 (n=7 vs 14)
@@ -38,7 +42,7 @@ Line: PHI -1.5, total 226.5 (Draft Kings).
 | Jalen Johnson | – | 33.2 (3.2) → 34.1 (26.5) | 23.4/20.7 → 22 (12–33) | 10.4/9.4 → 9 (5–15) | 4.2/6.6 → 6 (3–10) | 1.2/1 → 1 (0–3) | 38 (24–54) |
 | Onyeka Okongwu | – | 30.8 (2.9) → 31.7 (24) | 9.4/13.7 → 14 (6–22) | 7.8/8 → 7 (4–12) | 2.4/2.4 → 2 (1–5) | 1/1.7 → 1 (0–4) | 24 (13–36) |
 | Nickeil Alexander-Walker | – | 30 (3.6) → 31.4 (23.7) | 18.4/20.3 → 18 (9–28) | 2.4/3.3 → 3 (1–6) | 2.4/2.9 → 3 (1–6) | 2.6/3.2 → 2 (1–5) | 24 (13–37) |
-| Luguentz Dort | – | 28.8 (5.2) → 26.9 (19.2) | 14/10.1 → 10 (4–17) | 3.8/3.2 → 3 (1–6) | 1/1.3 → 1 (0–3) | 2/1.7 → 2 (0–4) | 14 (6–24) |
+| Luguentz Dort | Out | 28.8 (5.2) | 14/10.1 | 3.8/3.2 | 1/1.3 | 2/1.7 | – |
 | CJ McCollum | Out | 26 (4.4) | 14.8/14.5 | 3.2/3.1 | 3.6/3.9 | 1.4/1.8 | – |
 | Kingston Flemings | – | 25.6 (3.4) → 24.3 (16.6) | 5.8/7.2 → 7 (2–14) | 3.8/2.9 → 4 (1–7) | 4.4/4.2 → 3 (1–6) | 0.2/0.6 → 0 (0–2) | 14 (6–24) |
 | Aaron Wiggins | – | 21.8 (4) → 23.8 (16.1) | 12.4/13.8 → 12 (4–20) | 2.8/3.3 → 3 (1–6) | 1.8/2.3 → 2 (0–4) | 2.4/2.8 → 2 (0–4) | 17 (7–27) |
@@ -47,7 +51,7 @@ Line: PHI -1.5, total 226.5 (Draft Kings).
 | Jock Landale | – | 13 (5.4) → 15.2 (7.5) | 6.6/6.8 → 7 (1–14) | 5.2/4.9 → 4 (1–8) | 0.4/1.7 → 1 (0–3) | 0.8/0.6 → 0 (0–2) | 12 (3–23) |
 
 ## SA @ DAL, 21:30 ET
-Line: SA -8.5, total 224.5 (Draft Kings).
+Line: SA -8.5, total 224.5 (DraftKings).
 **SA** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
