@@ -1,6 +1,6 @@
 # NBA board, 2026-12-06
 
-Slate updated 2026-12-06 13:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-06 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -45,7 +45,7 @@ Line: HOU -9.5, total 221.5 (DraftKings).
 | Isaiah Crawford | Day-To-Day | 7.6 (7.1) → 6.7 (0) | 3.4/2.6 → 2 (0–7) | 2.8/1.2 → 1 (0–4) | 0.6/0.2 → 0 (0–1) | 0.2/0.4 → 0 (0–1) | 3 (0–11) |
 
 ## MIL @ UTAH, 17:00 ET
-Line: UTAH -2.5, total 232.5 (DraftKings).
+Line: UTAH -2.5, total 231.5 (DraftKings).
 **MIL** (3 rest days). Out: Myles Turner, Kasparas Jakucionis. Freed minutes: 43.8.
 - Without Myles Turner: Ousmane Dieng min +10.7, pts +6.7, reb +2.1, ast +3.5 (n=3 vs 10)
 - Without Kasparas Jakucionis: Ryan Rollins min +9.6, pts +6.4, reb +0.7, ast +1.7 (n=5 vs 16)
@@ -87,7 +87,7 @@ Line: UTAH -2.5, total 232.5 (DraftKings).
 | Josh Green | Out | 19.6 (8.1) | 3.2/4.4 | 1.8/1.8 | 1/0.9 | 0.6/0.8 | – |
 
 ## ORL @ CLE, 18:00 ET
-Line: CLE -1.5, total 222.5 (DraftKings).
+Line: CLE -1.5, total 221.5 (DraftKings).
 **ORL** (3 rest days). Out: Paolo Banchero. Freed minutes: 33.5. Out all season so far (already in the lines): Izaiyah Nelson, Noah Penda, Jonathan Isaac.
 - Without Paolo Banchero: Nikola Vucevic min +9.6, pts +5.1, reb +2.3, ast +0.8 (n=15 vs 2)
 - Without Paolo Banchero: Franz Wagner min +5.8, pts +5.1, reb +1.2, ast +3.2 (n=18 vs 2)
