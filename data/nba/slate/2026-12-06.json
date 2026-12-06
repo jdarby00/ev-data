@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_et": "2026-12-06 14:45",
+ "updated_et": "2026-12-06 17:29",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "HOU",
    "away_name": "Phoenix Suns",
    "home_name": "Houston Rockets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "HOU -9.5",
    "spread": -9.5,
    "total": 219.5,
@@ -25,7 +25,7 @@
    "home": "UTAH",
    "away_name": "Milwaukee Bucks",
    "home_name": "Utah Jazz",
-   "state": "pre",
+   "state": "in",
    "spread_text": "UTAH -2.5",
    "spread": -2.5,
    "total": 231.5,
@@ -54,8 +54,8 @@
    "away_name": "Washington Wizards",
    "home_name": "New York Knicks",
    "state": "pre",
-   "spread_text": "NY -10.5",
-   "spread": -10.5,
+   "spread_text": "NY -9.5",
+   "spread": -9.5,
    "total": 216.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -68,8 +68,8 @@
    "away_name": "LA Clippers",
    "home_name": "Minnesota Timberwolves",
    "state": "pre",
-   "spread_text": "MIN -7.5",
-   "spread": -7.5,
+   "spread_text": "MIN -6.5",
+   "spread": -6.5,
    "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -107,17 +107,10 @@
   "Cleveland Cavaliers": [
    {
     "player": "Meleek Thomas",
-    "status": "Day-To-Day",
-    "detail": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-    "type": "day-to-day",
-    "updated": "2026-12-06T17:49Z"
-   },
-   {
-    "player": "Jarrett Allen",
-    "status": "Day-To-Day",
-    "detail": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
-    "type": "day-to-day",
-    "updated": "2026-12-05T22:07Z"
+    "status": "Out",
+    "detail": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+    "type": "out",
+    "updated": "2026-12-06T22:12Z"
    },
    {
     "player": "Norchad Omier",
@@ -150,22 +143,6 @@
     "updated": "2026-12-02T22:45Z"
    }
   ],
-  "Houston Rockets": [
-   {
-    "player": "Tari Eason",
-    "status": "Day-To-Day",
-    "detail": "Eason (illness) is questionable for Sunday's game against the Suns.",
-    "type": "day-to-day",
-    "updated": "2026-12-05T23:21Z"
-   },
-   {
-    "player": "Isaiah Crawford",
-    "status": "Day-To-Day",
-    "detail": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
-    "type": "day-to-day",
-    "updated": "2026-12-05T23:18Z"
-   }
-  ],
   "LA Clippers": [
    {
     "player": "Yanic Konan Niederhauser",
@@ -191,13 +168,6 @@
   ],
   "Milwaukee Bucks": [
    {
-    "player": "Kasparas Jakucionis",
-    "status": "Out",
-    "detail": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
-    "type": "out",
-    "updated": "2026-12-05T23:55Z"
-   },
-   {
     "player": "Myles Turner",
     "status": "Out",
     "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
@@ -208,10 +178,10 @@
   "Minnesota Timberwolves": [
    {
     "player": "Jaden McDaniels",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-    "type": "day-to-day",
-    "updated": "2026-12-06T17:27Z"
+    "type": "out",
+    "updated": "2026-12-06T22:24Z"
    },
    {
     "player": "LaMelo Ball",
@@ -244,18 +214,18 @@
   ],
   "New York Knicks": [
    {
+    "player": "OG Anunoby",
+    "status": "Out",
+    "detail": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
+    "type": "out",
+    "updated": "2026-12-06T21:31Z"
+   },
+   {
     "player": "Jordan Clarkson",
     "status": "Out",
     "detail": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
     "type": "out",
     "updated": "2026-12-05T22:13Z"
-   },
-   {
-    "player": "OG Anunoby",
-    "status": "Day-To-Day",
-    "detail": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
-    "type": "day-to-day",
-    "updated": "2026-12-05T22:06Z"
    },
    {
     "player": "Jaden Akins",
@@ -451,6 +421,41 @@
    "at_et": "2026-12-06 13:44",
    "team": "Washington Wizards",
    "player": "Deandre Ayton",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-06 17:29",
+   "team": "Cleveland Cavaliers",
+   "player": "Meleek Thomas",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-06 17:29",
+   "team": "Cleveland Cavaliers",
+   "player": "Jarrett Allen",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-06 17:29",
+   "team": "Milwaukee Bucks",
+   "player": "Kasparas Jakucionis",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-06 17:29",
+   "team": "Minnesota Timberwolves",
+   "player": "Jaden McDaniels",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-06 17:29",
+   "team": "New York Knicks",
+   "player": "OG Anunoby",
    "from": "Day-To-Day",
    "to": "Out"
   }
