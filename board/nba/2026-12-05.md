@@ -1,6 +1,6 @@
 # NBA board, 2026-12-05
 
-Slate updated 2026-12-05 21:23 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-05 22:28 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -10,6 +10,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 16:15 Portland Trail Blazers: Jrue Holiday Day-To-Day → Out
 - 16:15 Portland Trail Blazers: Robert Williams III Out → removed from report
 - 21:23 Detroit Pistons: Javonte Green not listed → Out
+- 22:28 Detroit Pistons: Paul Reed not listed → Day-To-Day
 
 ## BOS @ DET, 19:30 ET
 Line: BOS -5.5, total 206.5 (Draft Kings).
@@ -43,7 +44,7 @@ Line: BOS -5.5, total 206.5 (Draft Kings).
 | Duncan Robinson | – | 28 (6.9) → 27.8 (18.9) | 12.6/16.2 → 13 (5–21) | 2/1.8 → 2 (0–4) | 1.4/2 → 2 (0–4) | 2.4/3.6 → 3 (1–5) | 17 (7–27) |
 | Kevin Huerter | – | 27.8 (5.1) → 28.2 (20.5) | 7.8/9.9 → 11 (4–18) | 4.2/3.1 → 4 (1–7) | 3.8/3 → 3 (1–6) | 0.6/1.4 → 1 (0–3) | 18 (9–29) |
 | John Collins | – | 25.6 (3.1) → 25.4 (17.7) | 14/11.8 → 13 (5–22) | 4.4/5.4 → 4 (2–8) | 0.8/0.7 → 1 (0–2) | 1.8/1.5 → 1 (0–3) | 19 (9–30) |
-| Paul Reed | – | 24.8 (4.7) → 24.2 (16.5) | 12.8/11.8 → 12 (5–20) | 5.8/7.2 → 7 (3–11) | 1.6/2.1 → 2 (0–4) | 0.6/0.4 → 0 (0–1) | 21 (10–33) |
+| Paul Reed | Day-To-Day | 24.8 (4.7) → 24.2 (16.5) | 12.8/11.8 → 12 (5–20) | 5.8/7.2 → 7 (3–11) | 1.6/2.1 → 2 (0–4) | 0.6/0.4 → 0 (0–1) | 21 (10–33) |
 | Javonte Green | Out | 20.2 (7.5) | 7.8/7.3 | 4/3 | 0.4/0.4 | 1.2/1.2 | – |
 | Jalen Duren | Out | 19 (9) | 13/13 | 7.5/7.5 | 2/2 | 0/0 | – |
 | Ronald Holland II | – | 18.4 (3.9) → 17.4 (9.7) | 9/5.9 → 7 (1–13) | 3.6/3.8 → 3 (1–7) | 2/1.8 → 1 (0–3) | 1/0.7 → 0 (0–2) | 12 (4–21) |

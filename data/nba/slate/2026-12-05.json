@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated_et": "2026-12-05 21:23",
+ "updated_et": "2026-12-05 22:28",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "DET",
    "away_name": "Boston Celtics",
    "home_name": "Detroit Pistons",
-   "state": "in",
+   "state": "post",
    "spread_text": "BOS -5.5",
    "spread": 5.5,
    "total": 206.5,
@@ -25,7 +25,7 @@
    "home": "POR",
    "away_name": "Memphis Grizzlies",
    "home_name": "Portland Trail Blazers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "POR -3.5",
    "spread": -3.5,
    "total": 222.5,
@@ -35,6 +35,13 @@
  ],
  "injuries": {
   "Detroit Pistons": [
+   {
+    "player": "Paul Reed",
+    "status": "Day-To-Day",
+    "detail": "Reed headed back to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-06T02:16Z"
+   },
    {
     "player": "Javonte Green",
     "status": "Out",
@@ -167,6 +174,13 @@
    "player": "Javonte Green",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-05 22:28",
+   "team": "Detroit Pistons",
+   "player": "Paul Reed",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }
