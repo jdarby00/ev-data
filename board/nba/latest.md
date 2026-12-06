@@ -1,6 +1,6 @@
 # NBA board, 2026-12-05
 
-Slate updated 2026-12-05 19:57 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-05 21:23 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -9,6 +9,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 13:48 Detroit Pistons: Ebuka Okorie Out → removed from report
 - 16:15 Portland Trail Blazers: Jrue Holiday Day-To-Day → Out
 - 16:15 Portland Trail Blazers: Robert Williams III Out → removed from report
+- 21:23 Detroit Pistons: Javonte Green not listed → Out
 
 ## BOS @ DET, 19:30 ET
 Line: BOS -5.5, total 206.5 (Draft Kings).
@@ -27,7 +28,7 @@ Line: BOS -5.5, total 206.5 (Draft Kings).
 | Hugo Gonzalez | – | 16.4 (6.8) → 16.2 (7.3) | 3.6/4 → 4 (0–9) | 3.2/2.7 → 3 (1–7) | 1.6/0.8 → 1 (0–2) | 0.6/0.6 → 0 (0–2) | 8 (1–16) |
 | Luka Garza | – | 12.2 (4.9) → 12.2 (4.5) | 3.8/5.3 → 5 (0–11) | 1.4/2.7 → 2 (0–5) | 0/1.2 → 0 (0–2) | 0.6/0.8 → 0 (0–2) | 8 (1–17) |
 
-**DET** (2 rest days). Out: Cade Cunningham, Jalen Duren, Taurean Prince. Freed minutes: 60.9.
+**DET** (2 rest days). Out: Cade Cunningham, Javonte Green, Jalen Duren, Taurean Prince. Freed minutes: 80.1.
 - Without Jalen Duren: Daniss Jenkins min +13.9, pts +5.3, reb +0.2, ast +0.5 (n=19 vs 2)
 - Without Cade Cunningham: Elijah Harkless min +13.2, pts +5.3, reb +1.9, ast +4.2 (n=6 vs 3)
 - Without Taurean Prince: Elijah Harkless min +11.9, pts +4.1, reb +2, ast +4 (n=7 vs 2)
@@ -43,7 +44,7 @@ Line: BOS -5.5, total 206.5 (Draft Kings).
 | Kevin Huerter | – | 27.8 (5.1) → 28.2 (20.5) | 7.8/9.9 → 11 (4–18) | 4.2/3.1 → 4 (1–7) | 3.8/3 → 3 (1–6) | 0.6/1.4 → 1 (0–3) | 18 (9–29) |
 | John Collins | – | 25.6 (3.1) → 25.4 (17.7) | 14/11.8 → 13 (5–22) | 4.4/5.4 → 4 (2–8) | 0.8/0.7 → 1 (0–2) | 1.8/1.5 → 1 (0–3) | 19 (9–30) |
 | Paul Reed | – | 24.8 (4.7) → 24.2 (16.5) | 12.8/11.8 → 12 (5–20) | 5.8/7.2 → 7 (3–11) | 1.6/2.1 → 2 (0–4) | 0.6/0.4 → 0 (0–1) | 21 (10–33) |
-| Javonte Green | – | 20.2 (7.5) → 18.8 (9.2) | 7.8/7.3 → 7 (1–14) | 4/3 → 3 (1–6) | 0.4/0.4 → 0 (0–2) | 1.2/1.2 → 1 (0–3) | 11 (3–21) |
+| Javonte Green | Out | 20.2 (7.5) | 7.8/7.3 | 4/3 | 0.4/0.4 | 1.2/1.2 | – |
 | Jalen Duren | Out | 19 (9) | 13/13 | 7.5/7.5 | 2/2 | 0/0 | – |
 | Ronald Holland II | – | 18.4 (3.9) → 17.4 (9.7) | 9/5.9 → 7 (1–13) | 3.6/3.8 → 3 (1–7) | 2/1.8 → 1 (0–3) | 1/0.7 → 0 (0–2) | 12 (4–21) |
 

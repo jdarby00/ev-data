@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated_et": "2026-12-05 19:57",
+ "updated_et": "2026-12-05 21:23",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -35,6 +35,13 @@
  ],
  "injuries": {
   "Detroit Pistons": [
+   {
+    "player": "Javonte Green",
+    "status": "Out",
+    "detail": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+    "type": "out",
+    "updated": "2026-12-06T02:03Z"
+   },
    {
     "player": "Cade Cunningham",
     "status": "Out",
@@ -153,6 +160,13 @@
    "player": "Robert Williams III",
    "from": "Out",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-05 21:23",
+   "team": "Detroit Pistons",
+   "player": "Javonte Green",
+   "from": "not listed",
+   "to": "Out"
   }
  ]
 }
