@@ -1,6 +1,6 @@
 # NBA board, 2026-12-06
 
-Slate updated 2026-12-06 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-06 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,7 +11,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 13:44 Washington Wizards: Deandre Ayton Day-To-Day → Out
 
 ## PHX @ HOU, 15:30 ET
-Line: HOU -9.5, total 221.5 (DraftKings).
+Line: HOU -9.5, total 219.5 (DraftKings).
 **PHX** (3 rest days). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Dejounte Murray, Mark Williams.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -129,7 +129,7 @@ Line: CLE -1.5, total 221.5 (DraftKings).
 | Riley Minix | – | 13.8 (6.2) → 14 (5.5) | 3/3 → 6 (1–13) | 2/2 → 1 (0–3) | 0/0 → 1 (0–2) | 0.5/0.5 → 1 (0–2) | 8 (1–17) |
 
 ## WSH @ NY, 18:00 ET
-Line: NY -10.5, total 217.5 (DraftKings).
+Line: NY -10.5, total 216.5 (DraftKings).
 **WSH** (2 rest days). Out: Justin Champagnie, Deandre Ayton. Freed minutes: 30.8. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
 - Without Justin Champagnie: Will Riley min +6.5, pts +2.1, reb +1.2, ast +0.4 (n=16 vs 3)
 - Without Justin Champagnie: Bub Carrington min -5.5, pts -3.7, reb +0.4, ast -0.4 (n=15 vs 4)
@@ -171,7 +171,7 @@ Line: NY -10.5, total 217.5 (DraftKings).
 | James Wiseman | – | 13.4 (7.2) → 13.3 (4.1) | 6/3.6 → 3 (0–8) | 4.6/3.7 → 2 (0–6) | 0.2/0.2 → 0 (0–2) | 0/0 → 0 (0–0) | 6 (0–14) |
 
 ## LAC @ MIN, 19:00 ET
-Line: MIN -8.5, total 217.5 (DraftKings).
+Line: MIN -7.5, total 217.5 (DraftKings).
 **LAC** (3 rest days). Out: Yanic Konan Niederhauser. Freed minutes: 12.6. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Yanic Konan Niederhauser: Kobe Sanders min +11.5, pts +4.8, reb +2.1, ast +2.1 (n=15 vs 5)
 - Without Yanic Konan Niederhauser: Isaiah Jackson min +9.3, pts +3.7, reb +2, ast +0.8 (n=15 vs 5)
