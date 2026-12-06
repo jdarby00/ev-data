@@ -1,365 +1,84 @@
 {
- "date": "2026-12-05",
- "built_at": "2026-12-06T04:18:29Z",
- "code_card": [],
+ "date": "2026-12-06",
+ "built_at": "2026-12-06T11:41:26Z",
+ "code_card": [
+  {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "UDI @ JUV",
+   "start_utc": "2026-12-06T17:00Z",
+   "event_id": "401875006",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "JUV to win",
+   "book": "draftkings",
+   "price": -240,
+   "p": 0.6644,
+   "p_mkt": 0.6644,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.417,
+   "edge": -0.0585,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false,
+   "role": "Likely to win"
+  }
+ ],
  "value": [],
- "likely": [],
- "boost_plays": [
+ "likely": [
   {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "UDI @ JUV",
+   "start_utc": "2026-12-06T17:00Z",
+   "event_id": "401875006",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "JUV to win",
    "book": "draftkings",
-   "sgp": "SGP",
-   "same_game": "BOS @ DET",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Paul George 15+ points",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "BOS"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Kevin Huerter 10+ pts+ast",
-     "price": -233,
-     "p": 0.6601,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "DET"
-    }
-   ],
-   "p": 0.439,
-   "decimal": 2.026,
-   "american": 103,
-   "ev": -0.1104,
-   "ev_boost30": 0.0248,
-   "ev_boost50": 0.1149,
-   "min_price_boost30": 104,
-   "min_price_boost50": -111,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Paul George 15+ points; Kevin Huerter 10+ pts+ast"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 3",
-   "same_game": "BOS @ DET",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Paul George 15+ points",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "BOS"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Kevin Huerter 10+ pts+ast",
-     "price": -233,
-     "p": 0.6601,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "DET"
-    },
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Sidy Cissoko 3+ rebounds",
-     "price": -244,
-     "p": 0.6692,
-     "tier": "Best bet",
-     "event_id": "401909453",
-     "team": "POR"
-    }
-   ],
-   "p": 0.2938,
-   "decimal": 2.857,
-   "american": 186,
-   "ev": -0.1606,
-   "ev_boost30": 0.0031,
-   "ev_boost50": 0.1122,
-   "min_price_boost30": 193,
-   "min_price_boost50": 167,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Paul George 15+ points; Kevin Huerter 10+ pts+ast; Sidy Cissoko 3+ rebounds"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 4",
-   "same_game": "BOS @ DET",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Paul George 15+ points",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "BOS"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Kevin Huerter 10+ pts+ast",
-     "price": -233,
-     "p": 0.6601,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "DET"
-    },
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Sidy Cissoko 3+ rebounds",
-     "price": -244,
-     "p": 0.6692,
-     "tier": "Best bet",
-     "event_id": "401909453",
-     "team": "POR"
-    },
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Deni Avdija 35+ pts+reb+ast",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909453",
-     "team": "POR"
-    }
-   ],
-   "p": 0.1954,
-   "decimal": 4.051,
-   "american": 305,
-   "ev": -0.2083,
-   "ev_boost30": -0.0295,
-   "ev_boost50": 0.0898,
-   "min_price_boost30": 329,
-   "min_price_boost50": 285,
-   "boost_needed": "50% only",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Paul George 15+ points; Kevin Huerter 10+ pts+ast; Sidy Cissoko 3+ rebounds; Deni Avdija 35+ pts+reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Jrue Holiday 2+ threes",
-     "price": -191,
-     "p": 0.6192,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Duncan Robinson 15+ pts+reb+ast",
-     "price": -195,
-     "p": 0.6236,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.3861,
-   "decimal": 2.306,
-   "american": 131,
-   "ev": -0.1096,
-   "ev_boost30": 0.0416,
-   "ev_boost50": 0.1425,
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Jrue Holiday 2+ threes; Duncan Robinson 15+ pts+reb+ast"
+   "price": -240,
+   "p": 0.6644,
+   "p_mkt": 0.6644,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.417,
+   "edge": -0.0585,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   }
  ],
- "candidates": [],
- "parlays": [
+ "boost_plays": [],
+ "candidates": [
   {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "UDI @ JUV",
+   "start_utc": "2026-12-06T17:00Z",
+   "event_id": "401875006",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "JUV to win",
    "book": "draftkings",
-   "sgp": "SGP",
-   "same_game": "BOS @ DET",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Paul George 15+ points",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "BOS"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Kevin Huerter 10+ pts+ast",
-     "price": -233,
-     "p": 0.6601,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "DET"
-    }
-   ],
-   "p": 0.439,
-   "decimal": 2.026,
-   "american": 103,
-   "ev": -0.1104,
-   "ev_boost30": 0.0248,
-   "ev_boost50": 0.1149,
-   "min_price_boost30": 104,
-   "min_price_boost50": -111,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Paul George 15+ points; Kevin Huerter 10+ pts+ast"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 3",
-   "same_game": "BOS @ DET",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Paul George 15+ points",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "BOS"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Kevin Huerter 10+ pts+ast",
-     "price": -233,
-     "p": 0.6601,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "DET"
-    },
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Sidy Cissoko 3+ rebounds",
-     "price": -244,
-     "p": 0.6692,
-     "tier": "Best bet",
-     "event_id": "401909453",
-     "team": "POR"
-    }
-   ],
-   "p": 0.2938,
-   "decimal": 2.857,
-   "american": 186,
-   "ev": -0.1606,
-   "ev_boost30": 0.0031,
-   "ev_boost50": 0.1122,
-   "min_price_boost30": 193,
-   "min_price_boost50": 167,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Paul George 15+ points; Kevin Huerter 10+ pts+ast; Sidy Cissoko 3+ rebounds"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 4",
-   "same_game": "BOS @ DET",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Paul George 15+ points",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "BOS"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Kevin Huerter 10+ pts+ast",
-     "price": -233,
-     "p": 0.6601,
-     "tier": "Best bet",
-     "event_id": "401909452",
-     "team": "DET"
-    },
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Sidy Cissoko 3+ rebounds",
-     "price": -244,
-     "p": 0.6692,
-     "tier": "Best bet",
-     "event_id": "401909453",
-     "team": "POR"
-    },
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Deni Avdija 35+ pts+reb+ast",
-     "price": -239,
-     "p": 0.6651,
-     "tier": "Best bet",
-     "event_id": "401909453",
-     "team": "POR"
-    }
-   ],
-   "p": 0.1954,
-   "decimal": 4.051,
-   "american": 305,
-   "ev": -0.2083,
-   "ev_boost30": -0.0295,
-   "ev_boost50": 0.0898,
-   "min_price_boost30": 329,
-   "min_price_boost50": 285,
-   "boost_needed": "50% only",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Paul George 15+ points; Kevin Huerter 10+ pts+ast; Sidy Cissoko 3+ rebounds; Deni Avdija 35+ pts+reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "MEM @ POR",
-     "bet": "Jrue Holiday 2+ threes",
-     "price": -191,
-     "p": 0.6192,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "BOS @ DET",
-     "bet": "Duncan Robinson 15+ pts+reb+ast",
-     "price": -195,
-     "p": 0.6236,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.3861,
-   "decimal": 2.306,
-   "american": 131,
-   "ev": -0.1096,
-   "ev_boost30": 0.0416,
-   "ev_boost50": 0.1425,
-   "first_shown": "2026-12-05T15:07:13Z",
-   "changed": "no longer passes the checks, moved price or has started: Jrue Holiday 2+ threes; Duncan Robinson 15+ pts+reb+ast"
+   "price": -240,
+   "p": 0.6644,
+   "p_mkt": 0.6644,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.417,
+   "edge": -0.0585,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   }
  ],
+ "parlays": [],
  "cut_by_checks": []
 }
