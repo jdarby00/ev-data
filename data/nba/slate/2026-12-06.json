@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated_et": "2026-12-06 17:29",
+ "updated_et": "2026-12-06 20:10",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "HOU",
    "away_name": "Phoenix Suns",
    "home_name": "Houston Rockets",
-   "state": "in",
+   "state": "post",
    "spread_text": "HOU -9.5",
    "spread": -9.5,
    "total": 219.5,
@@ -25,7 +25,7 @@
    "home": "UTAH",
    "away_name": "Milwaukee Bucks",
    "home_name": "Utah Jazz",
-   "state": "in",
+   "state": "post",
    "spread_text": "UTAH -2.5",
    "spread": -2.5,
    "total": 231.5,
@@ -39,7 +39,7 @@
    "home": "CLE",
    "away_name": "Orlando Magic",
    "home_name": "Cleveland Cavaliers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "CLE -1.5",
    "spread": -1.5,
    "total": 221.5,
@@ -53,7 +53,7 @@
    "home": "NY",
    "away_name": "Washington Wizards",
    "home_name": "New York Knicks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "NY -9.5",
    "spread": -9.5,
    "total": 216.5,
@@ -67,7 +67,7 @@
    "home": "MIN",
    "away_name": "LA Clippers",
    "home_name": "Minnesota Timberwolves",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIN -6.5",
    "spread": -6.5,
    "total": 217.5,
@@ -81,7 +81,7 @@
    "home": "OKC",
    "away_name": "Los Angeles Lakers",
    "home_name": "Oklahoma City Thunder",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -1.5",
    "spread": -1.5,
    "total": 224.5,
@@ -179,9 +179,9 @@
    {
     "player": "Jaden McDaniels",
     "status": "Out",
-    "detail": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+    "detail": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
     "type": "out",
-    "updated": "2026-12-06T22:24Z"
+    "updated": "2026-12-06T22:25Z"
    },
    {
     "player": "LaMelo Ball",
