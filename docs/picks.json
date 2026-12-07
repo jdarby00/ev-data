@@ -1,439 +1,84 @@
 {
- "date": "2026-12-06",
- "built_at": "2026-12-07T04:37:36Z",
- "code_card": [],
+ "date": "2026-12-07",
+ "built_at": "2026-12-07T11:41:01Z",
+ "code_card": [
+  {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "MCF @ SEV",
+   "start_utc": "2026-12-07T20:00Z",
+   "event_id": "401882778",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "SEV to win",
+   "book": "draftkings",
+   "price": -220,
+   "p": 0.6596,
+   "p_mkt": 0.6596,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.455,
+   "edge": -0.0403,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false,
+   "role": "Likely to win"
+  }
+ ],
  "value": [],
- "likely": [],
- "boost_plays": [
+ "likely": [
   {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "MCF @ SEV",
+   "start_utc": "2026-12-07T20:00Z",
+   "event_id": "401882778",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "SEV to win",
    "book": "draftkings",
-   "sgp": "SGP",
-   "same_game": "WSH @ NY",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "Anthony Davis 20+ points",
-     "price": -199,
-     "p": 0.6279,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    }
-   ],
-   "p": 0.381,
-   "decimal": 2.393,
-   "american": 139,
-   "ev": -0.0883,
-   "ev_boost30": 0.0709,
-   "ev_boost50": 0.177,
-   "min_price_boost30": 131,
-   "min_price_boost50": 114,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: Anthony Davis 20+ points; AJ Dybantsa under 1.5 threes"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 3",
-   "same_game": "WSH @ NY",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "Anthony Davis 20+ points",
-     "price": -199,
-     "p": 0.6279,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "SAC @ DEN",
-     "bet": "Christian Braun 10+ points",
-     "price": -237,
-     "p": 0.6635,
-     "tier": "Best bet",
-     "event_id": "401937102",
-     "team": "DEN"
-    }
-   ],
-   "p": 0.2528,
-   "decimal": 3.403,
-   "american": 240,
-   "ev": -0.1398,
-   "ev_boost30": 0.0424,
-   "ev_boost50": 0.1638,
-   "min_price_boost30": 236,
-   "min_price_boost50": 205,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: Anthony Davis 20+ points; AJ Dybantsa under 1.5 threes; Christian Braun 10+ points"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 4",
-   "same_game": "WSH @ NY",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "Anthony Davis 20+ points",
-     "price": -199,
-     "p": 0.6279,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Jaden McDaniels 3+ assists",
-     "price": -234,
-     "p": 0.6609,
-     "tier": "Best bet",
-     "event_id": "401937100",
-     "team": "MIN"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Rui Hachimura 5+ rebounds",
-     "price": -232,
-     "p": 0.6592,
-     "tier": "Best bet",
-     "event_id": "401937100",
-     "team": "LAC"
-    }
-   ],
-   "p": 0.166,
-   "decimal": 4.886,
-   "american": 389,
-   "ev": -0.1889,
-   "ev_boost30": 0.0046,
-   "ev_boost50": 0.1336,
-   "min_price_boost30": 400,
-   "min_price_boost50": 347,
-   "boost_needed": "50% only",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: Anthony Davis 20+ points; AJ Dybantsa under 1.5 threes; Jaden McDaniels 3+ assists; Rui Hachimura 5+ rebounds"
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "PHX @ HOU",
-     "bet": "Marcus Smart under 1.5 threes",
-     "price": -216,
-     "p": 0.6573,
-     "tier": "Best bet"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Jaden McDaniels 6+ rebounds",
-     "price": -180,
-     "p": 0.6065,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.2419,
-   "decimal": 3.624,
-   "american": 262,
-   "ev": -0.1233,
-   "ev_boost30": 0.0671,
-   "ev_boost50": 0.1941,
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: AJ Dybantsa under 1.5 threes; Marcus Smart under 1.5 threes; Jaden McDaniels 6+ rebounds"
-  },
-  {
-   "book": "fanduel",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "LAL @ OKC",
-     "bet": "Sandro Mamukelashvili under 1.5 threes",
-     "price": -186,
-     "p": 0.6307,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Trey Lyles under 1.5 threes",
-     "price": -186,
-     "p": 0.6107,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.3852,
-   "decimal": 2.365,
-   "american": 137,
-   "ev": -0.0889,
-   "ev_boost30": 0.0689,
-   "ev_boost50": 0.1741,
-   "first_shown": "2026-12-06T21:21:29Z",
-   "changed": "no longer passes the checks, moved price or has started: Sandro Mamukelashvili under 1.5 threes; Trey Lyles under 1.5 threes"
+   "price": -220,
+   "p": 0.6596,
+   "p_mkt": 0.6596,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.455,
+   "edge": -0.0403,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   }
  ],
- "candidates": [],
- "parlays": [
+ "boost_plays": [],
+ "candidates": [
   {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "MCF @ SEV",
+   "start_utc": "2026-12-07T20:00Z",
+   "event_id": "401882778",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "SEV to win",
    "book": "draftkings",
-   "sgp": "SGP",
-   "same_game": "WSH @ NY",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "Anthony Davis 20+ points",
-     "price": -199,
-     "p": 0.6279,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    }
-   ],
-   "p": 0.381,
-   "decimal": 2.393,
-   "american": 139,
-   "ev": -0.0883,
-   "ev_boost30": 0.0709,
-   "ev_boost50": 0.177,
-   "min_price_boost30": 131,
-   "min_price_boost50": 114,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: Anthony Davis 20+ points; AJ Dybantsa under 1.5 threes"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 3",
-   "same_game": "WSH @ NY",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "Anthony Davis 20+ points",
-     "price": -199,
-     "p": 0.6279,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "SAC @ DEN",
-     "bet": "Christian Braun 10+ points",
-     "price": -237,
-     "p": 0.6635,
-     "tier": "Best bet",
-     "event_id": "401937102",
-     "team": "DEN"
-    }
-   ],
-   "p": 0.2528,
-   "decimal": 3.403,
-   "american": 240,
-   "ev": -0.1398,
-   "ev_boost30": 0.0424,
-   "ev_boost50": 0.1638,
-   "min_price_boost30": 236,
-   "min_price_boost50": 205,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: Anthony Davis 20+ points; AJ Dybantsa under 1.5 threes; Christian Braun 10+ points"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 4",
-   "same_game": "WSH @ NY",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "Anthony Davis 20+ points",
-     "price": -199,
-     "p": 0.6279,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight",
-     "event_id": "401937099",
-     "team": "WSH"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Jaden McDaniels 3+ assists",
-     "price": -234,
-     "p": 0.6609,
-     "tier": "Best bet",
-     "event_id": "401937100",
-     "team": "MIN"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Rui Hachimura 5+ rebounds",
-     "price": -232,
-     "p": 0.6592,
-     "tier": "Best bet",
-     "event_id": "401937100",
-     "team": "LAC"
-    }
-   ],
-   "p": 0.166,
-   "decimal": 4.886,
-   "american": 389,
-   "ev": -0.1889,
-   "ev_boost30": 0.0046,
-   "ev_boost50": 0.1336,
-   "min_price_boost30": 400,
-   "min_price_boost50": 347,
-   "boost_needed": "50% only",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: Anthony Davis 20+ points; AJ Dybantsa under 1.5 threes; Jaden McDaniels 3+ assists; Rui Hachimura 5+ rebounds"
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "WSH @ NY",
-     "bet": "AJ Dybantsa under 1.5 threes",
-     "price": -169,
-     "p": 0.6068,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "PHX @ HOU",
-     "bet": "Marcus Smart under 1.5 threes",
-     "price": -216,
-     "p": 0.6573,
-     "tier": "Best bet"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Jaden McDaniels 6+ rebounds",
-     "price": -180,
-     "p": 0.6065,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.2419,
-   "decimal": 3.624,
-   "american": 262,
-   "ev": -0.1233,
-   "ev_boost30": 0.0671,
-   "ev_boost50": 0.1941,
-   "first_shown": "2026-12-06T15:06:43Z",
-   "changed": "no longer passes the checks, moved price or has started: AJ Dybantsa under 1.5 threes; Marcus Smart under 1.5 threes; Jaden McDaniels 6+ rebounds"
-  },
-  {
-   "book": "fanduel",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "LAL @ OKC",
-     "bet": "Sandro Mamukelashvili under 1.5 threes",
-     "price": -186,
-     "p": 0.6307,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "LAC @ MIN",
-     "bet": "Trey Lyles under 1.5 threes",
-     "price": -186,
-     "p": 0.6107,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.3852,
-   "decimal": 2.365,
-   "american": 137,
-   "ev": -0.0889,
-   "ev_boost30": 0.0689,
-   "ev_boost50": 0.1741,
-   "first_shown": "2026-12-06T21:21:29Z",
-   "changed": "no longer passes the checks, moved price or has started: Sandro Mamukelashvili under 1.5 threes; Trey Lyles under 1.5 threes"
+   "price": -220,
+   "p": 0.6596,
+   "p_mkt": 0.6596,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.455,
+   "edge": -0.0403,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   }
  ],
+ "parlays": [],
  "cut_by_checks": []
 }
