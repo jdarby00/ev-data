@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "built_at": "2026-12-07T21:06:46Z",
+ "built_at": "2026-12-07T21:16:59Z",
  "code_card": [
   {
    "lane": "likely",
@@ -34,7 +34,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 15 of 21 this season, 8 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 20; minutes tonight -1.5",
    "parlay_ok": true,
-   "team_spread": 3.5,
+   "team_spread": 2.5,
    "role": "Likely to win"
   },
   {
@@ -139,6 +139,31 @@
   }
  ],
  "value": [
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "DAL @ SEA",
+   "start_utc": "2026-12-08T01:15Z",
+   "bet": "Dak Prescott anytime TD",
+   "event_id": "401873108",
+   "kind": "td",
+   "player": "Dak Prescott",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 650,
+   "p": 0.1404,
+   "p_mkt": 0.1404,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 7.5,
+   "edge": 0.053,
+   "gate_evidence": "cleared 3 of 12 this season, 3 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
   {
    "lane": "value",
    "sport": "nba",
@@ -375,7 +400,7 @@
    "min_floor": 0.95,
    "gate_evidence": "cleared 16 of 21 this season, 7 of 10 in the last 10; minutes 22 a game, fewest in the last 5: 21; minutes tonight -1.4",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -547,7 +572,7 @@
    "min_floor": 0.95,
    "gate_evidence": "cleared 16 of 21 this season, 9 of 10 in the last 10; minutes 22 a game, fewest in the last 5: 21; minutes tonight -1.4",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -582,7 +607,7 @@
    "min_floor": 0.82,
    "gate_evidence": "cleared 16 of 16 this season, 10 of 10 in the last 10; minutes 23 a game, fewest in the last 5: 19; minutes tonight -1.4",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -794,6 +819,30 @@
   },
   {
    "lane": "likely",
+   "sport": "nfl",
+   "game": "DAL @ SEA",
+   "start_utc": "2026-12-08T01:15Z",
+   "event_id": "401873108",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "SEA to win",
+   "book": "fanduel",
+   "price": -260,
+   "p": 0.7056,
+   "p_mkt": 0.7056,
+   "basis": "all-books fair (8 books)",
+   "flags": [],
+   "anchor_only": true,
+   "tier": "Straight",
+   "decimal": 1.385,
+   "edge": -0.0227,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "likely",
    "sport": "nba",
    "game": "CHA @ TOR",
    "start_utc": "2026-12-08T00:30Z",
@@ -892,7 +941,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 15 of 21 this season, 8 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 20; minutes tonight -1.5",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -1216,7 +1265,7 @@
    "min_floor": 0.97,
    "gate_evidence": "cleared 14 of 18 this season, 9 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 25",
    "parlay_ok": true,
-   "team_spread": -3.5
+   "team_spread": -2.5
   },
   {
    "lane": "likely",
@@ -1484,7 +1533,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 16 of 21 this season, 6 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 20",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -1811,7 +1860,7 @@
    "min_floor": 0.73,
    "gate_evidence": "cleared 16 of 21 this season, 6 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 18; minutes tonight -4.9 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -3.5
+   "team_spread": -2.5
   },
   {
    "lane": "likely",
@@ -1946,7 +1995,7 @@
    "min_floor": 0.84,
    "gate_evidence": "cleared 13 of 19 this season, 4 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 17; minutes tonight -4.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -3.5
+   "team_spread": -2.5
   }
  ],
  "boost_plays": [
@@ -2556,6 +2605,31 @@
  "candidates": [
   {
    "lane": "value",
+   "sport": "nfl",
+   "game": "DAL @ SEA",
+   "start_utc": "2026-12-08T01:15Z",
+   "bet": "Dak Prescott anytime TD",
+   "event_id": "401873108",
+   "kind": "td",
+   "player": "Dak Prescott",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 650,
+   "p": 0.1404,
+   "p_mkt": 0.1404,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 7.5,
+   "edge": 0.053,
+   "gate_evidence": "cleared 3 of 12 this season, 3 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
    "sport": "nba",
    "game": "BKN @ CHI",
    "start_utc": "2026-12-08T01:00Z",
@@ -2788,7 +2862,7 @@
    "min_floor": 0.95,
    "gate_evidence": "cleared 16 of 21 this season, 7 of 10 in the last 10; minutes 22 a game, fewest in the last 5: 21; minutes tonight -1.4",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -2960,7 +3034,7 @@
    "min_floor": 0.95,
    "gate_evidence": "cleared 16 of 21 this season, 9 of 10 in the last 10; minutes 22 a game, fewest in the last 5: 21; minutes tonight -1.4",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -2995,7 +3069,7 @@
    "min_floor": 0.82,
    "gate_evidence": "cleared 16 of 16 this season, 10 of 10 in the last 10; minutes 23 a game, fewest in the last 5: 19; minutes tonight -1.4",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -3207,6 +3281,30 @@
   },
   {
    "lane": "likely",
+   "sport": "nfl",
+   "game": "DAL @ SEA",
+   "start_utc": "2026-12-08T01:15Z",
+   "event_id": "401873108",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "SEA to win",
+   "book": "fanduel",
+   "price": -260,
+   "p": 0.7056,
+   "p_mkt": 0.7056,
+   "basis": "all-books fair (8 books)",
+   "flags": [],
+   "anchor_only": true,
+   "tier": "Straight",
+   "decimal": 1.385,
+   "edge": -0.0227,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "likely",
    "sport": "nba",
    "game": "CHA @ TOR",
    "start_utc": "2026-12-08T00:30Z",
@@ -3305,7 +3403,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 15 of 21 this season, 8 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 20; minutes tonight -1.5",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -3629,7 +3727,7 @@
    "min_floor": 0.97,
    "gate_evidence": "cleared 14 of 18 this season, 9 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 25",
    "parlay_ok": true,
-   "team_spread": -3.5
+   "team_spread": -2.5
   },
   {
    "lane": "likely",
@@ -3897,7 +3995,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 16 of 21 this season, 6 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 20",
    "parlay_ok": true,
-   "team_spread": 3.5
+   "team_spread": 2.5
   },
   {
    "lane": "likely",
@@ -4224,7 +4322,7 @@
    "min_floor": 0.73,
    "gate_evidence": "cleared 16 of 21 this season, 6 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 18; minutes tonight -4.9 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -3.5
+   "team_spread": -2.5
   },
   {
    "lane": "likely",
@@ -4359,7 +4457,7 @@
    "min_floor": 0.84,
    "gate_evidence": "cleared 13 of 19 this season, 4 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 17; minutes tonight -4.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -3.5
+   "team_spread": -2.5
   }
  ],
  "parlays": [
@@ -4967,6 +5065,32 @@
   }
  ],
  "cut_by_checks": [
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "DAL @ SEA",
+   "start_utc": "2026-12-08T01:15Z",
+   "bet": "Rashid Shaheed anytime TD",
+   "event_id": "401873108",
+   "kind": "td",
+   "player": "Rashid Shaheed",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 320,
+   "p": 0.2598,
+   "p_mkt": 0.2598,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 4.2,
+   "edge": 0.0912,
+   "gate_evidence": "cleared 1 of 9 this season, 0 of 5 in the last 5; role check by hand",
+   "parlay_ok": false,
+   "gate_cut": "own record 11% vs 26% given (more than 10% below)"
+  },
   {
    "lane": "early",
    "sport": "nba",
