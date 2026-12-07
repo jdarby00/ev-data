@@ -1,6 +1,6 @@
 # Scoreboard
 
-Built Sun 06 Dec 2026, 10:47 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
+Built Mon 07 Dec 2026, 5:20 AM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
 
 ## Jake's real money
 
@@ -50,11 +50,11 @@ CLV is the expected value of the bet price against the de-vigged closing price (
 | boost_parlay_20 | 3 | 0–3–0–0 | $-15.00 | -100.0% | $485.00 | $15.00 | – | 0 |
 | boost_parlay_50 | 4 | 0–4–0–0 | $-20.00 | -100.0% | $480.00 | $20.00 | – | 0 |
 | always_over | 37 | 14–17–0–6 | $-24.28 | -15.7% | $475.72 | $54.49 | – | 0 |
-| card | 313 | 103–210–0–0 | $-291.60 | -18.6% | $208.40 | $358.90 | 4, -5.8%, 50% | 33 |
-| r15_pra_under | 1636 | 804–790–0–42 | $-396.72 | -5.0% | $103.28 | $415.85 | 265, -5.5%, 46% | 63 |
-| r15_ast_under | 1538 | 732–764–0–42 | $-638.78 | -8.5% | $-138.78 | $679.74 | 41, -4.8%, 42% | 56 |
-| r15_combo_under | 3341 | 1646–1610–0–85 | $-750.07 | -4.6% | $-250.07 | $841.57 | 24, -3.4%, 53% | 137 |
-| r16_avg_under | 6380 | 3318–2914–0–148 | $-798.39 | -2.6% | $-298.39 | $938.38 | 453, -4.6%, 50% | 108 |
+| card | 338 | 108–213–0–17 | $-269.10 | -16.8% | $230.90 | $358.90 | 4, -5.8%, 50% | 8 |
+| r15_pra_under | 1699 | 834–822–0–43 | $-424.37 | -5.1% | $75.63 | $443.51 | 276, -5.5%, 46% | 0 |
+| r15_ast_under | 1594 | 758–794–0–42 | $-682.99 | -8.8% | $-182.99 | $727.60 | 41, -4.8%, 42% | 0 |
+| r15_combo_under | 3478 | 1710–1681–0–87 | $-812.69 | -4.8% | $-312.69 | $905.55 | 24, -3.4%, 53% | 0 |
+| r16_avg_under | 6488 | 3372–2968–0–148 | $-840.06 | -2.7% | $-340.06 | $938.38 | 453, -4.6%, 50% | 0 |
 
 ## Calibration (real-price bets with a final win chance)
 
@@ -70,4 +70,4 @@ Brier score 0.258 (a coin flip is 0.250).
 ## Open items
 
 - a6ac9837fa5c: withdrawal after the start ignored
-- 404 pending (waiting for box scores or a manual settle).
+- 15 pending (waiting for box scores or a manual settle).
