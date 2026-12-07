@@ -1,11 +1,18 @@
 # NBA board, 2026-12-07
 
-Slate updated 2026-12-07 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-07 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 14:05 Brooklyn Nets: Egor Demin Day-To-Day → removed from report
+- 14:05 Golden State Warriors: Gary Payton II not listed → Out
+- 14:05 New Orleans Pelicans: Karlo Matkovic Day-To-Day → Out
+- 14:05 New Orleans Pelicans: Bennedict Mathurin Day-To-Day → Out
+
 ## MIA @ IND, 19:00 ET
-Line: IND -1.5, total 236.5 (Draft Kings).
+Line: IND -2.5, total 235.5 (DraftKings).
 **MIA** (3 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -38,7 +45,7 @@ Line: IND -1.5, total 236.5 (Draft Kings).
 | T.J. McConnell | – | 15.6 (3.9) → 15 (7.4) | 10/7.9 → 8 (2–16) | 2.4/2.2 → 2 (0–4) | 4/4.2 → 4 (1–8) | 0/0 → 0 (0–1) | 14 (5–26) |
 
 ## CHA @ TOR, 19:30 ET
-Line: TOR -6.5, total 208.5 (Draft Kings).
+Line: TOR -6.5, total 207.5 (DraftKings).
 **CHA** (4 rest days). Out: Kon Knueppel. Freed minutes: 6.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -76,7 +83,7 @@ Line: TOR -6.5, total 208.5 (Draft Kings).
 | Alijah Martin | – | 13.6 (7.5) → 14.1 (4.5) | 3.4/4.8 → 4 (0–10) | 1.4/1.8 → 2 (0–4) | 0.8/0.8 → 1 (0–3) | 0.2/0.7 → 0 (0–1) | 7 (0–16) |
 
 ## BKN @ CHI, 20:00 ET
-Line: CHI -3.5, total 230.5 (Draft Kings).
+Line: CHI -3.5, total 229.5 (DraftKings).
 **BKN** (4 rest days). Out: Nolan Traore, Moritz Wagner. Freed minutes: 39.4.
 - Without Moritz Wagner: Grant Nelson min +7.3, pts +0.5, reb +0, ast +1 (n=4 vs 2)
 - Without Nolan Traore: Terance Mann min -5.6, pts +1.4, reb -0.9, ast -0.2 (n=4 vs 7)
@@ -93,7 +100,7 @@ Line: CHI -3.5, total 230.5 (Draft Kings).
 | Danny Wolf | – | 23.4 (4.7) → 23.8 (16.1) | 5.4/8.7 → 8 (3–15) | 4.2/5.1 → 5 (2–9) | 1.6/1.9 → 2 (0–4) | 1.2/1.9 → 1 (0–3) | 16 (7–26) |
 | Nolan Traore | Out | 22.4 (3.8) | 13/12.9 | 0.8/1.6 | 2.8/2.7 | 1/1.5 | – |
 | Keon Ellis | – | 21.8 (6.8) → 19.8 (11) | 5/4.6 → 5 (1–11) | 2.4/1.8 → 2 (0–4) | 2.2/1.7 → 1 (0–3) | 1/1 → 1 (0–3) | 9 (2–17) |
-| Egor Demin | Day-To-Day | 20.4 (4.1) → 21.7 (14) | 10/10.7 → 9 (3–16) | 1.8/2.2 → 2 (0–5) | 3.4/3 → 3 (1–6) | 1.4/1.8 → 2 (0–4) | 15 (6–25) |
+| Egor Demin | – | 20.4 (4.1) → 21.7 (14) | 10/10.7 → 9 (3–16) | 1.8/2.2 → 2 (0–5) | 3.4/3 → 3 (1–6) | 1.4/1.8 → 2 (0–4) | 15 (6–25) |
 | Grant Nelson | – | 16.8 (5.6) → 14.7 (7) | 1.8/1.8 → 5 (0–10) | 4/3.5 → 2 (0–6) | 1.6/1.7 → 2 (0–4) | 0/0 → 0 (0–0) | 9 (2–18) |
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
@@ -118,12 +125,12 @@ Line: CHI -3.5, total 230.5 (Draft Kings).
 | Patrick Williams | – | 17.8 (4.5) → 18.2 (10.5) | 7.4/6.7 → 6 (1–12) | 3.4/3 → 3 (1–5) | 0.6/1.3 → 1 (0–2) | 1.8/1.1 → 1 (0–3) | 10 (3–18) |
 
 ## GS @ NO, 20:00 ET
-Line: GS -3.5, total 231.5 (Draft Kings).
-**GS** (5 rest days). Out: Stephen Curry. Freed minutes: 26.5. Out all season so far (already in the lines): Kristaps Porzingis, Moses Moody, Jimmy Butler III.
+Line: GS -3.5, total 232.5 (DraftKings).
+**GS** (5 rest days). Out: Stephen Curry, Gary Payton II. Freed minutes: 40.6. Out all season so far (already in the lines): Kristaps Porzingis, Moses Moody, Jimmy Butler III.
 - Without Stephen Curry: Charles Bassey min +9.6, pts +3, reb +2.5, ast +0.9 (n=11 vs 8)
+- Without Gary Payton II: LJ Cryer min +8.8, pts +5.8, reb +0.1, ast +0.3 (n=2 vs 12)
 - Without Stephen Curry: Will Richard min +6.3, pts +2, reb -0.2, ast +0.8 (n=11 vs 9)
 - Without Stephen Curry: LJ Cryer min +4.8, pts +0.3, reb +0.2, ast +0.4 (n=8 vs 6)
-- Without Stephen Curry: Graham Ike min +4.7, pts +0.7, reb +2.1, ast +0.4 (n=6 vs 7)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -137,9 +144,13 @@ Line: GS -3.5, total 231.5 (Draft Kings).
 | Al Horford | – | 16.6 (3.1) → 16.8 (9.1) | 4.4/4 → 5 (1–11) | 5.2/4.1 → 4 (1–8) | 2.4/2 → 2 (0–4) | 0.8/0.8 → 1 (0–3) | 11 (3–21) |
 | Will Richard | – | 15.4 (6.4) → 17.6 (9.1) | 2.2/6.2 → 5 (0–11) | 2.4/2.3 → 2 (0–5) | 1.6/1.1 → 1 (0–3) | 0.6/0.9 → 1 (0–2) | 9 (2–17) |
 | Georges Niang | – | 15 (3.3) → 15.9 (8.2) | 5/6.8 → 6 (1–11) | 1.6/2.6 → 2 (0–5) | 0.8/1.3 → 1 (0–3) | 1.4/1.3 → 1 (0–3) | 9 (2–18) |
-| Gary Payton II | – | 14.6 (4) → 14.8 (7.1) | 6.4/5.1 → 6 (1–12) | 2/1.9 → 3 (0–6) | 0.8/0.6 → 1 (0–3) | 0.4/0.4 → 0 (0–1) | 10 (2–19) |
+| Gary Payton II | Out | 14.6 (4) | 6.4/5.1 | 2/1.9 | 0.8/0.6 | 0.4/0.4 | – |
 
-**NO** (4 rest days). Out: none listed. Freed minutes: 0.
+**NO** (4 rest days). Out: Bennedict Mathurin, Karlo Matkovic. Freed minutes: 30.5.
+- Without Bennedict Mathurin: DeAndre Jordan min -8.5, pts -1.2, reb -5.5, ast -0.5 (n=2 vs 4)
+- Without Bennedict Mathurin: Saddiq Bey min +6.7, pts -2.1, reb +1.2, ast +1.4 (n=10 vs 13)
+- Without Karlo Matkovic: Yves Missi min +5.6, pts +0.9, reb +4.1, ast +2.7 (n=3 vs 8)
+- Without Bennedict Mathurin: Herbert Jones min +4.6, pts +0.6, reb +0, ast +1.6 (n=9 vs 12)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
