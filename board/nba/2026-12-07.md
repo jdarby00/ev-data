@@ -1,6 +1,6 @@
 # NBA board, 2026-12-07
 
-Slate updated 2026-12-07 18:50 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-07 23:38 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -15,17 +15,19 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 18:50 Golden State Warriors: Stephen Curry Out → removed from report
 - 18:50 Miami Heat: Giannis Antetokounmpo Day-To-Day → Out
 - 18:50 Miami Heat: Pelle Larsson Day-To-Day → removed from report
+- 23:38 Miami Heat: Giannis Antetokounmpo Out → Day-To-Day
+- 23:38 Miami Heat: Klay Thompson not listed → Day-To-Day
 
 ## MIA @ IND, 19:00 ET
 Line: IND -3.5, total 232.5 (DraftKings).
-**MIA** (3 rest days). Out: Giannis Antetokounmpo. Freed minutes: 32.5.
+**MIA** (3 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Davion Mitchell | – | 37.4 (2.4) → 35.8 (28.2) | 15.6/16.7 → 14 (7–22) | 2/2.4 → 2 (1–5) | 9.8/8.9 → 8 (4–14) | 2/2.3 → 2 (0–4) | 26 (14–38) |
 | Bam Adebayo | – | 36.2 (6.3) → 34.6 (26.3) | 18.4/19 → 20 (10–30) | 10/8.6 → 10 (5–15) | 4/3.8 → 4 (1–7) | 1.2/0.9 → 1 (0–3) | 34 (20–49) |
-| Giannis Antetokounmpo | Out | 33.2 (1.8) | 29.2/28.4 | 13.6/12.8 | 3.8/5 | 0.6/0.6 | – |
-| Klay Thompson | – | 27.8 (4.1) → 26.3 (18.6) | 15/14.9 → 15 (7–24) | 2.4/1.9 → 2 (1–5) | 2.2/2.1 → 2 (0–4) | 3.2/3.8 → 3 (1–7) | 19 (9–31) |
+| Giannis Antetokounmpo | Day-To-Day | 33.2 (1.8) → 32.3 (24.6) | 29.2/28.4 → 29 (17–42) | 13.6/12.8 → 12 (7–18) | 3.8/5 → 5 (2–9) | 0.6/0.6 → 0 (0–2) | 46 (29–65) |
+| Klay Thompson | Day-To-Day | 27.8 (4.1) → 26.3 (18.6) | 15/14.9 → 15 (7–24) | 2.4/1.9 → 2 (1–5) | 2.2/2.1 → 2 (0–4) | 3.2/3.8 → 3 (1–7) | 19 (9–31) |
 | Pelle Larsson | – | 26.8 (5.6) → 26.1 (18.4) | 8.8/10.8 → 10 (4–17) | 2.2/3 → 3 (1–5) | 2.8/3.3 → 3 (1–6) | 1/1.3 → 1 (0–3) | 16 (7–26) |
 | Andrew Wiggins | – | 22.2 (4.6) → 23.7 (16) | 7.4/8.8 → 10 (3–17) | 2.6/2.8 → 3 (1–6) | 1.4/1.5 → 1 (0–4) | 0.8/1.2 → 1 (0–3) | 14 (6–24) |
 | Ryan Conwell | – | 22.2 (4.6) → 23.6 (15.9) | 7.6/7.5 → 9 (3–15) | 2.4/2 → 3 (1–6) | 2/1.5 → 2 (0–4) | 1.6/1.5 → 1 (0–3) | 14 (6–23) |

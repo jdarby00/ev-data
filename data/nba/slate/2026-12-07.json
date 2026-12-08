@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated_et": "2026-12-07 18:50",
+ "updated_et": "2026-12-07 23:38",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "IND",
    "away_name": "Miami Heat",
    "home_name": "Indiana Pacers",
-   "state": "pre",
+   "state": "post",
    "spread_text": "IND -3.5",
    "spread": -3.5,
    "total": 232.5,
@@ -25,7 +25,7 @@
    "home": "TOR",
    "away_name": "Charlotte Hornets",
    "home_name": "Toronto Raptors",
-   "state": "pre",
+   "state": "post",
    "spread_text": "TOR -5.5",
    "spread": -5.5,
    "total": 207.5,
@@ -39,7 +39,7 @@
    "home": "CHI",
    "away_name": "Brooklyn Nets",
    "home_name": "Chicago Bulls",
-   "state": "pre",
+   "state": "post",
    "spread_text": "CHI -1.5",
    "spread": -1.5,
    "total": 226.5,
@@ -53,7 +53,7 @@
    "home": "NO",
    "away_name": "Golden State Warriors",
    "home_name": "New Orleans Pelicans",
-   "state": "pre",
+   "state": "post",
    "spread_text": "GS -2.5",
    "spread": 2.5,
    "total": 234.5,
@@ -166,10 +166,17 @@
   "Miami Heat": [
    {
     "player": "Giannis Antetokounmpo",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-    "type": "out",
-    "updated": "2026-12-07T23:03Z"
+    "type": "day-to-day",
+    "updated": "2026-12-08T02:33Z"
+   },
+   {
+    "player": "Klay Thompson",
+    "status": "Day-To-Day",
+    "detail": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+    "type": "day-to-day",
+    "updated": "2026-12-08T02:21Z"
    }
   ],
   "New Orleans Pelicans": [
@@ -282,6 +289,20 @@
    "player": "Pelle Larsson",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-07 23:38",
+   "team": "Miami Heat",
+   "player": "Giannis Antetokounmpo",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-07 23:38",
+   "team": "Miami Heat",
+   "player": "Klay Thompson",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }
