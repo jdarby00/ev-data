@@ -6,13 +6,15 @@
   "escreen_1040": "2026-12-08T15:40:03Z",
   "lab_0610": "2026-12-08T11:10:00Z",
   "mscreen_1040": "2026-12-08T15:40:07Z",
-  "record_0640": "2026-12-08T11:40:00Z"
+  "record_0640": "2026-12-08T11:40:00Z",
+  "sgo_1045": "2026-12-08T15:45:00Z"
  },
  "log": [
   "2026-12-08T08:54:42Z hand-over to a fresh clock run",
   "2026-12-08T10:20:00Z box_0520: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
   "2026-12-08T15:40:00Z boosts_1040: dispatched jdarby00/dk-odds boosts.yml (HTTP 204)",
   "2026-12-08T15:40:03Z escreen_1040: dispatched jdarby00/dk-odds espn-screen.yml (HTTP 204)",
-  "2026-12-08T15:40:07Z mscreen_1040: dispatched jdarby00/dk-odds market-screen.yml (HTTP 204)"
+  "2026-12-08T15:40:07Z mscreen_1040: dispatched jdarby00/dk-odds market-screen.yml (HTTP 204)",
+  "2026-12-08T15:45:00Z sgo_1045: dispatched jdarby00/dk-odds sgo-links.yml (HTTP 204)"
  ]
 }
