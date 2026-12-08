@@ -1,6 +1,6 @@
 # NBA board, 2026-12-08
 
-Slate updated 2026-12-08 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-08 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -10,7 +10,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 San Antonio Spurs: Luke Kornet not listed → Out
 
 ## BOS @ ATL, 19:00 ET
-Line: BOS -5.5, total 217.5 (DraftKings).
+Line: BOS -5.5, total 216.5 (Draft Kings).
 **BOS** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -47,7 +47,7 @@ Line: BOS -5.5, total 217.5 (DraftKings).
 | Asa Newell | Out | 11 (6.5) | 3.6/3.6 | 2.6/2.6 | 1/1 | 0.4/0.4 | – |
 
 ## SA @ MEM, 21:30 ET
-Line: SA -9.5, total 217.5 (DraftKings).
+Line: SA -9.5, total 217.5 (Draft Kings).
 **SA** (3 rest days). Out: Luke Kornet. Freed minutes: 15. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
