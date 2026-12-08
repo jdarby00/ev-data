@@ -1,11 +1,16 @@
 # NBA board, 2026-12-08
 
-Slate updated 2026-12-08 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-08 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 14:05 Memphis Grizzlies: Ty Jerome Day-To-Day → Out
+- 14:05 San Antonio Spurs: Luke Kornet not listed → Out
+
 ## BOS @ ATL, 19:00 ET
-Line: BOS -5.5, total 216.5 (Draft Kings).
+Line: BOS -5.5, total 217.5 (Draft Kings).
 **BOS** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -42,8 +47,8 @@ Line: BOS -5.5, total 216.5 (Draft Kings).
 | Asa Newell | Out | 11 (6.5) | 3.6/3.6 | 2.6/2.6 | 1/1 | 0.4/0.4 | – |
 
 ## SA @ MEM, 21:30 ET
-Line: SA -8.5, total 219.5 (Draft Kings).
-**SA** (3 rest days). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
+Line: SA -9.5, total 217.5 (Draft Kings).
+**SA** (3 rest days). Out: Luke Kornet. Freed minutes: 15. Out all season so far (already in the lines): Tobias Harris, Jayden Quaintance.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -55,11 +60,11 @@ Line: SA -8.5, total 219.5 (Draft Kings).
 | Julian Champagnie | – | 29 (4.3) → 28.3 (20.6) | 10.8/11 → 11 (4–18) | 5.2/4.5 → 5 (2–9) | 2.2/1.7 → 2 (0–4) | 2.4/2.8 → 2 (0–5) | 18 (8–28) |
 | Carter Bryant | – | 20.4 (6.9) → 17.2 (8.2) | 5.8/4 → 5 (0–11) | 4.6/2.1 → 3 (1–7) | 1.2/0.8 → 1 (0–2) | 1.6/1 → 1 (0–3) | 10 (2–19) |
 | Keldon Johnson | – | 20 (4.9) → 22.2 (14.5) | 7.6/8.4 → 10 (3–17) | 3.6/5.3 → 5 (2–8) | 1.2/2.2 → 1 (0–3) | 0.8/0.5 → 1 (0–2) | 16 (7–27) |
-| Luke Kornet | – | 14.4 (5.7) → 15.4 (7.7) | 3.4/3.9 → 4 (0–10) | 2.2/3.8 → 4 (1–7) | 1.2/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 9 (2–18) |
+| Luke Kornet | Out | 14.4 (5.7) | 3.4/3.9 | 2.2/3.8 | 1.2/1.2 | 0/0 | – |
 | Tobias Harris | Out | none this season; last season 27.8 min, 13.3 pts | | | | |
 | Jayden Quaintance | Out | no games | | | | |
 
-**MEM** (2 rest days). Out: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 84.1. Out all season so far (already in the lines): Richie Saunders.
+**MEM** (2 rest days). Out: Cameron Boozer, Ty Jerome, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 113.3. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +18, pts +6.6, reb +3, ast +1.3 (n=8 vs 12)
 - Without Jerami Grant: Kris Murray min +17.8, pts +6.1, reb +2.7, ast +1.6 (n=9 vs 11)
 - Without Scotty Pippen Jr.: Taylor Hendricks min +14.1, pts +9.6, reb +2.9, ast +0.9 (n=17 vs 2)
@@ -71,7 +76,7 @@ Line: SA -8.5, total 219.5 (Draft Kings).
 | Cedric Coward | Day-To-Day | 29.6 (2.4) → 28.9 (21.3) | 16.6/15.6 → 15 (7–24) | 7.4/8 → 7 (3–12) | 3.2/3.2 → 3 (1–6) | 2/2.3 → 2 (0–4) | 25 (14–38) |
 | Cam Spencer | – | 28.2 (2.9) → 27.3 (19.6) | 15.4/12.8 → 14 (6–23) | 4.4/3.2 → 3 (1–6) | 5.8/5.7 → 6 (3–10) | 2.2/2 → 2 (0–5) | 24 (12–36) |
 | Cameron Boozer | Out | 27.6 (3.6) | 18/16.6 | 7.8/9.2 | 5/5.3 | 1.8/1.8 | – |
-| Ty Jerome | Day-To-Day | 27.2 (1.8) → 27.2 (19.5) | 14.6/21.9 → 19 (10–30) | 3/3.4 → 3 (1–6) | 3.6/4.8 → 5 (2–9) | 1/2.3 → 2 (0–5) | 28 (15–42) |
+| Ty Jerome | Out | 27.2 (1.8) | 14.6/21.9 | 3/3.4 | 3.6/4.8 | 1/2.3 | – |
 | Jaylen Wells | – | 25.6 (2.1) → 25.5 (17.8) | 9.4/11 → 11 (4–18) | 4/3.3 → 3 (1–6) | 1.2/1.2 → 1 (0–3) | 1.8/2 → 2 (0–4) | 16 (7–26) |
 | Taylor Hendricks | – | 21.2 (2.5) → 21 (13.3) | 10.8/8.6 → 9 (3–16) | 4.2/3.6 → 4 (1–7) | 0.4/0.8 → 1 (0–2) | 2/1.1 → 1 (0–3) | 13 (5–23) |
 | Isaiah Stewart | – | 19 (2.7) → 19.7 (12) | 10.4/10.6 → 9 (3–17) | 5.8/4 → 4 (2–8) | 0.6/0.8 → 1 (0–2) | 1/0.8 → 0 (0–2) | 15 (6–25) |

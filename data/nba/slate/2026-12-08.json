@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_et": "2026-12-08 05:20",
+ "updated_et": "2026-12-08 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "BOS -5.5",
    "spread": 5.5,
-   "total": 216.5,
+   "total": 217.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -26,9 +26,9 @@
    "away_name": "San Antonio Spurs",
    "home_name": "Memphis Grizzlies",
    "state": "pre",
-   "spread_text": "SA -8.5",
-   "spread": 8.5,
-   "total": 219.5,
+   "spread_text": "SA -9.5",
+   "spread": 9.5,
+   "total": 217.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -73,6 +73,13 @@
   ],
   "Memphis Grizzlies": [
    {
+    "player": "Ty Jerome",
+    "status": "Out",
+    "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+    "type": "out",
+    "updated": "2026-12-08T17:55Z"
+   },
+   {
     "player": "Cedric Coward",
     "status": "Day-To-Day",
     "detail": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
@@ -92,13 +99,6 @@
     "detail": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
     "type": "out",
     "updated": "2026-12-07T23:08Z"
-   },
-   {
-    "player": "Ty Jerome",
-    "status": "Day-To-Day",
-    "detail": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-    "type": "day-to-day",
-    "updated": "2026-12-07T23:07Z"
    },
    {
     "player": "Cameron Boozer",
@@ -124,6 +124,13 @@
   ],
   "San Antonio Spurs": [
    {
+    "player": "Luke Kornet",
+    "status": "Out",
+    "detail": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+    "type": "out",
+    "updated": "2026-12-08T18:19Z"
+   },
+   {
     "player": "Tobias Harris",
     "status": "Out",
     "detail": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
@@ -139,5 +146,20 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-08 14:05",
+   "team": "Memphis Grizzlies",
+   "player": "Ty Jerome",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-08 14:05",
+   "team": "San Antonio Spurs",
+   "player": "Luke Kornet",
+   "from": "not listed",
+   "to": "Out"
+  }
+ ]
 }
