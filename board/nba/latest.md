@@ -1,6 +1,6 @@
 # NBA board, 2026-12-08
 
-Slate updated 2026-12-08 20:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-08 23:06 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -8,6 +8,9 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 
 - 14:05 Memphis Grizzlies: Ty Jerome Day-To-Day → Out
 - 14:05 San Antonio Spurs: Luke Kornet not listed → Out
+- 23:06 Memphis Grizzlies: Cedric Coward Day-To-Day → removed from report
+- 23:06 Memphis Grizzlies: Scotty Pippen Jr. Out → removed from report
+- 23:06 San Antonio Spurs: Dylan Harper not listed → Day-To-Day
 
 ## BOS @ ATL, 19:00 ET
 Line: BOS -5.5, total 216.5 (DraftKings).
@@ -56,7 +59,7 @@ Line: SA -9.5, total 216.5 (Draft Kings).
 | Stephon Castle | – | 34.2 (2.5) → 33 (25.3) | 20.8/17.5 → 19 (10–29) | 6.8/5.7 → 6 (3–10) | 7.8/6.5 → 7 (4–12) | 3.4/2.5 → 2 (0–5) | 33 (19–48) |
 | Devin Vassell | – | 31.6 (4.4) → 31.7 (24) | 10.8/11.7 → 13 (5–21) | 3.2/3.8 → 3 (1–6) | 4/3 → 3 (1–6) | 2.2/1.8 → 2 (0–5) | 19 (10–30) |
 | De'Aaron Fox | – | 31.4 (5.1) → 30.7 (23) | 13.8/12.7 → 15 (7–24) | 4.4/4 → 4 (1–7) | 5.6/5.7 → 6 (3–10) | 0.8/0.8 → 1 (0–3) | 25 (14–38) |
-| Dylan Harper | – | 30.4 (4.5) → 30.1 (22.4) | 23.4/19.6 → 20 (10–30) | 4/5.1 → 4 (2–8) | 3.8/4.4 → 4 (2–8) | 1/1.2 → 1 (0–3) | 28 (16–42) |
+| Dylan Harper | Day-To-Day | 30.4 (4.5) → 30.1 (22.4) | 23.4/19.6 → 20 (10–30) | 4/5.1 → 4 (2–8) | 3.8/4.4 → 4 (2–8) | 1/1.2 → 1 (0–3) | 28 (16–42) |
 | Julian Champagnie | – | 29 (4.3) → 28.3 (20.6) | 10.8/11 → 11 (4–18) | 5.2/4.5 → 5 (2–9) | 2.2/1.7 → 2 (0–4) | 2.4/2.8 → 2 (0–5) | 18 (8–28) |
 | Carter Bryant | – | 20.4 (6.9) → 17.2 (8.2) | 5.8/4 → 5 (0–11) | 4.6/2.1 → 3 (1–7) | 1.2/0.8 → 1 (0–2) | 1.6/1 → 1 (0–3) | 10 (2–19) |
 | Keldon Johnson | – | 20 (4.9) → 22.2 (14.5) | 7.6/8.4 → 10 (3–17) | 3.6/5.3 → 5 (2–8) | 1.2/2.2 → 1 (0–3) | 0.8/0.5 → 1 (0–2) | 16 (7–27) |
@@ -64,16 +67,16 @@ Line: SA -9.5, total 216.5 (Draft Kings).
 | Tobias Harris | Out | none this season; last season 27.8 min, 13.3 pts | | | | |
 | Jayden Quaintance | Out | no games | | | | |
 
-**MEM** (2 rest days). Out: Cameron Boozer, Ty Jerome, Jerami Grant, Scotty Pippen Jr., GG Jackson. Freed minutes: 113.3. Out all season so far (already in the lines): Richie Saunders.
+**MEM** (2 rest days). Out: Cameron Boozer, Ty Jerome, Jerami Grant, GG Jackson. Freed minutes: 97.1. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +18, pts +6.6, reb +3, ast +1.3 (n=8 vs 12)
 - Without Jerami Grant: Kris Murray min +17.8, pts +6.1, reb +2.7, ast +1.6 (n=9 vs 11)
-- Without Scotty Pippen Jr.: Taylor Hendricks min +14.1, pts +9.6, reb +2.9, ast +0.9 (n=17 vs 2)
 - Without GG Jackson: Jahmai Mashack min +11.1, pts +0.1, reb +2, ast +1 (n=10 vs 2)
+- Without Jerami Grant: Taylor Hendricks min +11, pts +2.5, reb +0.9, ast +0.5 (n=9 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Kris Murray | – | 29.8 (10.9) → 25.4 (12) | 8/4 → 6 (1–13) | 5.6/2.6 → 4 (1–8) | 2.4/1.2 → 2 (0–4) | 0.6/0.4 → 0 (0–2) | 12 (3–23) |
-| Cedric Coward | Day-To-Day | 29.6 (2.4) → 28.9 (21.3) | 16.6/15.6 → 15 (7–24) | 7.4/8 → 7 (3–12) | 3.2/3.2 → 3 (1–6) | 2/2.3 → 2 (0–4) | 25 (14–38) |
+| Cedric Coward | – | 29.6 (2.4) → 28.9 (21.3) | 16.6/15.6 → 15 (7–24) | 7.4/8 → 7 (3–12) | 3.2/3.2 → 3 (1–6) | 2/2.3 → 2 (0–4) | 25 (14–38) |
 | Cam Spencer | – | 28.2 (2.9) → 27.3 (19.6) | 15.4/12.8 → 14 (6–23) | 4.4/3.2 → 3 (1–6) | 5.8/5.7 → 6 (3–10) | 2.2/2 → 2 (0–5) | 24 (12–36) |
 | Cameron Boozer | Out | 27.6 (3.6) | 18/16.6 | 7.8/9.2 | 5/5.3 | 1.8/1.8 | – |
 | Ty Jerome | Out | 27.2 (1.8) | 14.6/21.9 | 3/3.4 | 3.6/4.8 | 1/2.3 | – |
@@ -82,5 +85,5 @@ Line: SA -9.5, total 216.5 (Draft Kings).
 | Isaiah Stewart | – | 19 (2.7) → 19.7 (12) | 10.4/10.6 → 9 (3–17) | 5.8/4 → 4 (2–8) | 0.6/0.8 → 1 (0–2) | 1/0.8 → 0 (0–2) | 15 (6–25) |
 | Jerami Grant | Out | 18.8 (5.6) | 11/10.6 | 0.8/1.7 | 1.2/1.8 | 1.8/1.7 | – |
 | Zach Edey | – | 17.6 (4.7) → 19.8 (12.2) | 7.4/8.6 → 9 (3–17) | 6.6/6.9 → 7 (3–12) | 0.8/0.8 → 1 (0–2) | 0/0.1 → 0 (0–0) | 17 (7–29) |
-| Scotty Pippen Jr. | Out | 16.2 (2.5) | 6.4/6.4 | 2.2/2.2 | 2.2/2.2 | 0.4/0.4 | – |
+| Scotty Pippen Jr. | – | 16.2 (2.5) → 16.3 (8.6) | 6.4/6.4 → 7 (2–15) | 2.2/2.2 → 1 (0–4) | 2.2/2.2 → 3 (1–6) | 0.4/0.4 → 0 (0–2) | 12 (4–22) |
 

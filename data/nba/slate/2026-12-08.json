@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_et": "2026-12-08 20:27",
+ "updated_et": "2026-12-08 23:06",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "ATL",
    "away_name": "Boston Celtics",
    "home_name": "Atlanta Hawks",
-   "state": "in",
+   "state": "post",
    "spread_text": "BOS -5.5",
    "spread": 5.5,
    "total": 216.5,
@@ -25,7 +25,7 @@
    "home": "MEM",
    "away_name": "San Antonio Spurs",
    "home_name": "Memphis Grizzlies",
-   "state": "pre",
+   "state": "in",
    "spread_text": "SA -9.5",
    "spread": 9.5,
    "total": 216.5,
@@ -73,32 +73,18 @@
   ],
   "Memphis Grizzlies": [
    {
+    "player": "Jerami Grant",
+    "status": "Out",
+    "detail": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
+    "type": "out",
+    "updated": "2026-12-09T01:36Z"
+   },
+   {
     "player": "Ty Jerome",
     "status": "Out",
     "detail": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
     "type": "out",
     "updated": "2026-12-08T17:55Z"
-   },
-   {
-    "player": "Cedric Coward",
-    "status": "Day-To-Day",
-    "detail": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-    "type": "day-to-day",
-    "updated": "2026-12-07T23:14Z"
-   },
-   {
-    "player": "Jerami Grant",
-    "status": "Out",
-    "detail": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
-    "type": "out",
-    "updated": "2026-12-07T23:09Z"
-   },
-   {
-    "player": "Scotty Pippen Jr.",
-    "status": "Out",
-    "detail": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-    "type": "out",
-    "updated": "2026-12-07T23:08Z"
    },
    {
     "player": "Cameron Boozer",
@@ -123,6 +109,13 @@
    }
   ],
   "San Antonio Spurs": [
+   {
+    "player": "Dylan Harper",
+    "status": "Day-To-Day",
+    "detail": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+    "type": "day-to-day",
+    "updated": "2026-12-09T03:43Z"
+   },
    {
     "player": "Luke Kornet",
     "status": "Out",
@@ -160,6 +153,27 @@
    "player": "Luke Kornet",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-08 23:06",
+   "team": "Memphis Grizzlies",
+   "player": "Cedric Coward",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-08 23:06",
+   "team": "Memphis Grizzlies",
+   "player": "Scotty Pippen Jr.",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-08 23:06",
+   "team": "San Antonio Spurs",
+   "player": "Dylan Harper",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }
