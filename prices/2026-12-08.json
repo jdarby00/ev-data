@@ -129279,7 +129279,8 @@
    "home": "Grizzlies",
    "issues": [
     "2026-12-09T02:28:27Z close skipped: daily cap reached (30/30)",
-    "2026-12-09T02:38:30Z close skipped: daily cap reached (30/30)"
+    "2026-12-09T02:38:30Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_points",
    "players": [],
@@ -132710,7 +132711,8 @@
    "home": "Grizzlies",
    "issues": [
     "2026-12-09T02:28:27Z close skipped: daily cap reached (30/30)",
-    "2026-12-09T02:38:30Z close skipped: daily cap reached (30/30)"
+    "2026-12-09T02:38:30Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -135389,7 +135391,8 @@
    "home": "Grizzlies",
    "issues": [
     "2026-12-09T02:28:27Z close skipped: daily cap reached (30/30)",
-    "2026-12-09T02:38:30Z close skipped: daily cap reached (30/30)"
+    "2026-12-09T02:38:30Z close skipped: daily cap reached (30/30)",
+    "no close snapshot before start"
    ],
    "market": "player_rebounds",
    "players": [],
@@ -137953,7 +137956,9 @@
    "event_id": "slate",
    "games": 22,
    "home": "*",
-   "issues": [],
+   "issues": [
+    "no games today"
+   ],
    "market": "h2h",
    "players": [],
    "requested_rev": 1,
@@ -147341,7 +147346,9 @@
    "event_id": "slate",
    "games": 22,
    "home": "*",
-   "issues": [],
+   "issues": [
+    "no games today"
+   ],
    "market": "spreads",
    "players": [],
    "requested_rev": 1,
@@ -160396,7 +160403,7 @@
  },
  "issues": [],
  "spent_month": 258,
- "spent_today": 30,
+ "spent_today": 0,
  "stop": null,
- "updated": "2026-12-09T02:38:30Z"
+ "updated": "2026-12-09T06:39:50Z"
 }
