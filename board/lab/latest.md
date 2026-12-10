@@ -1,6 +1,6 @@
 # Research lab report
 
-Built 2026-12-09T11:11:38Z UTC from 17837 logged code candidates (16559 settled, 6016 with a close, 280 games with a close). 90% ranges resample whole games, because props in one game move together. A slice is flagged only with 30+ bets, 10+ games and a range that excludes zero, and even then it is an in-sample signal: a finding needs a pre-registered out-of-sample check (TEST_PLAN.md). Many slices are tested at once, so expect some flags by chance. CLV includes the market EV at flag time (the vig paid, or our edge when positive); "close move" (CLV minus that) is what the close did afterwards (descriptive, not flagged). Ranges on fewer than 10 games are not shown: a bootstrap over that few games is too narrow to trust (they stay in latest.json).
+Built 2026-12-10T19:36:41Z UTC from 18707 logged code candidates (16559 settled, 6016 with a close, 280 games with a close). 90% ranges resample whole games, because props in one game move together. A slice is flagged only with 30+ bets, 10+ games and a range that excludes zero, and even then it is an in-sample signal: a finding needs a pre-registered out-of-sample check (TEST_PLAN.md). Many slices are tested at once, so expect some flags by chance. CLV includes the market EV at flag time (the vig paid, or our edge when positive); "close move" (CLV minus that) is what the close did afterwards (descriptive, not flagged). Ranges on fewer than 10 games are not shown: a bootstrap over that few games is too narrow to trust (they stay in latest.json).
 
 ## In-sample signals
 
@@ -84,74 +84,74 @@ Built 2026-12-09T11:11:38Z UTC from 17837 logged code candidates (16559 settled,
 
 | Slice | Logged | Settled (games) | Win rate | Chance given | ROI (90%) | CLV n (games) | CLV (90%) | Close move (90%) | Read |
 |---|---|---|---|---|---|---|---|---|---|
-| all | 17837 | 16559 (209) | 64% | 64% | -4.1% (-5.3% to -2.9%) | 6016 (280) | -4.5% (-4.8% to -4.2%) | -0.2% (-0.3% to -0.1%) |  |
-| sport = nba | 17333 | 16559 (209) | 64% | 64% | -4.1% (-5.3% to -2.9%) | 5633 (207) | -5.1% (-5.3% to -5.0%) | -0.1% (-0.3% to -0.0%) | IN-SAMPLE SIGNAL: negative CLV |
-| status change = no | 16643 | 15418 (208) | 65% | 65% | -4.8% (-6.2% to -3.5%) | 4940 (280) | -4.9% (-5.2% to -4.6%) | -0.2% (-0.3% to -0.0%) | IN-SAMPLE SIGNAL: negative CLV |
-| book = draftkings | 15200 | 14472 (209) | 66% | 66% | -4.0% (-5.4% to -2.6%) | 3671 (239) | -6.2% (-6.5% to -5.9%) | -0.1% (-0.3% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = likely | 14421 | 13660 (209) | 68% | 67% | -4.7% (-6.2% to -3.2%) | 2970 (257) | -8.8% (-9.0% to -8.6%) | -0.7% (-0.8% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = likely, sport = nba | 14337 | 13660 (209) | 68% | 67% | -4.7% (-6.2% to -3.2%) | 2900 (207) | -8.9% (-9.1% to -8.6%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| edge = under 0% | 14409 | 13648 (209) | 68% | 67% | -4.7% (-6.2% to -3.3%) | 2958 (257) | -8.8% (-9.1% to -8.6%) | -0.7% (-0.8% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| side = over | 13645 | 12996 (208) | 67% | 67% | -5.3% (-7.0% to -3.6%) | 2272 (224) | -7.5% (-7.9% to -7.1%) | -0.5% (-0.7% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = likely, side = over | 12844 | 12239 (202) | 68% | 68% | -5.2% (-6.9% to -3.6%) | 1510 (207) | -11.3% (-11.7% to -10.9%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| minutes moved = yes | 11644 | 11179 (209) | 65% | 64% | -2.9% (-4.4% to -1.3%) | 3706 (207) | -5.0% (-5.3% to -4.8%) | +0.0% (-0.1% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| price = -200 or shorter | 10724 | 10118 (205) | 70% | 69% | -4.9% (-6.4% to -3.4%) | 1166 (249) | -9.3% (-9.7% to -8.9%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| flagged = 6h+ before | 10474 | 9604 (181) | 66% | 65% | -3.5% (-5.0% to -2.0%) | 2760 (230) | -5.3% (-5.7% to -4.9%) | -0.1% (-0.3% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| chance = 60-70% | 8825 | 8363 (209) | 64% | 64% | -4.6% (-6.4% to -2.9%) | 2855 (241) | -8.9% (-9.1% to -8.6%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| tier = Best bet | 8294 | 7897 (196) | 71% | 71% | -4.8% (-6.3% to -3.2%) | 456 (170) | -9.2% (-9.8% to -8.6%) | -0.7% (-1.1% to -0.4%) | IN-SAMPLE SIGNAL: negative CLV |
-| tier = Straight | 6130 | 5763 (209) | 63% | 62% | -4.6% (-6.5% to -2.6%) | 2517 (257) | -8.6% (-8.9% to -8.2%) | -0.7% (-0.8% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| minutes moved = no | 6193 | 5380 (205) | 63% | 65% | -6.7% (-9.0% to -4.5%) | 2310 (277) | -3.6% (-4.1% to -3.1%) | -0.5% (-0.7% to -0.3%) | IN-SAMPLE SIGNAL: negative CLV |
-| chance = 70-80% | 5542 | 5247 (182) | 73% | 73% | -4.9% (-6.6% to -3.2%) | 116 (82) | -6.9% (-8.2% to -5.8%) | -0.3% (-0.8% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| flagged = 2-6h before | 5343 | 5009 (208) | 63% | 63% | -4.4% (-6.5% to -2.3%) | 2229 (262) | -4.0% (-4.4% to -3.7%) | -0.2% (-0.4% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| price = -199 to -130 | 3776 | 3619 (209) | 62% | 61% | -3.6% (-5.7% to -1.5%) | 1881 (208) | -8.2% (-8.4% to -7.9%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| side = under | 3564 | 3391 (208) | 56% | 55% | +0.7% (-2.7% to +4.0%) | 3232 (227) | -3.4% (-3.7% to -3.2%) | -0.0% (-0.2% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = pts | 3167 | 3045 (208) | 64% | 64% | -3.4% (-5.6% to -1.2%) | 723 (193) | -3.5% (-3.9% to -3.2%) | +0.2% (+0.1% to +0.4%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = pts | 3167 | 3045 (208) | 64% | 64% | -3.4% (-5.6% to -1.2%) | 723 (193) | -3.5% (-3.9% to -3.2%) | +0.2% (+0.1% to +0.4%) | IN-SAMPLE SIGNAL: negative CLV |
-| tier = Value | 3222 | 2712 (208) | 48% | 49% | -2.0% (-5.9% to +1.9%) | 2866 (264) | -0.3% (-0.6% to +0.0%) | +0.2% (-0.0% to +0.4%) | hypothesis (range includes zero) |
-| sport = nba, stat/market = tpm | 2712 | 2589 (209) | 61% | 62% | -7.2% (-9.5% to -4.9%) | 1809 (206) | -5.8% (-6.0% to -5.6%) | -0.3% (-0.5% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = tpm | 2712 | 2589 (209) | 61% | 62% | -7.2% (-9.5% to -4.9%) | 1809 (206) | -5.8% (-6.0% to -5.6%) | -0.3% (-0.5% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = reb | 2592 | 2499 (206) | 63% | 62% | -2.7% (-5.5% to -0.2%) | 1018 (201) | -4.7% (-5.2% to -4.3%) | +0.2% (-0.2% to +0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = reb | 2592 | 2499 (206) | 63% | 62% | -2.7% (-5.5% to -0.2%) | 1018 (201) | -4.7% (-5.2% to -4.3%) | +0.2% (-0.2% to +0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| edge = 0-3% | 2453 | 2377 (208) | 50% | 50% | +0.4% (-4.1% to +4.9%) | 2227 (206) | -1.8% (-2.0% to -1.6%) | +0.6% (+0.4% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = early | 2444 | 2368 (208) | 50% | 50% | +0.2% (-4.5% to +4.7%) | 2218 (206) | -1.8% (-2.0% to -1.6%) | +0.6% (+0.4% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = early, sport = nba | 2444 | 2368 (208) | 50% | 50% | +0.2% (-4.5% to +4.7%) | 2218 (206) | -1.8% (-2.0% to -1.6%) | +0.6% (+0.4% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
-| book = fanduel | 2637 | 2087 (209) | 52% | 54% | -4.7% (-8.5% to -0.9%) | 2345 (265) | -1.8% (-2.1% to -1.5%) | -0.3% (-0.5% to -0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = pra | 2105 | 2007 (203) | 66% | 65% | -3.1% (-5.5% to -0.5%) | 409 (165) | -4.2% (-4.7% to -3.7%) | +0.4% (+0.1% to +0.6%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = pra | 2105 | 2007 (203) | 66% | 65% | -3.1% (-5.5% to -0.5%) | 409 (165) | -4.2% (-4.7% to -3.7%) | +0.4% (+0.1% to +0.6%) | IN-SAMPLE SIGNAL: negative CLV |
+| all | 18707 | 16559 (209) | 64% | 64% | -4.1% (-5.3% to -2.9%) | 6016 (280) | -4.5% (-4.8% to -4.2%) | -0.2% (-0.3% to -0.1%) |  |
+| sport = nba | 18203 | 16559 (209) | 64% | 64% | -4.1% (-5.3% to -2.9%) | 5633 (207) | -5.1% (-5.3% to -5.0%) | -0.1% (-0.3% to -0.0%) | IN-SAMPLE SIGNAL: negative CLV |
+| status change = no | 17505 | 15418 (208) | 65% | 65% | -4.8% (-6.2% to -3.5%) | 4940 (280) | -4.9% (-5.2% to -4.6%) | -0.2% (-0.3% to -0.0%) | IN-SAMPLE SIGNAL: negative CLV |
+| book = draftkings | 15996 | 14472 (209) | 66% | 66% | -4.0% (-5.4% to -2.6%) | 3671 (239) | -6.2% (-6.5% to -5.9%) | -0.1% (-0.3% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = likely | 15181 | 13660 (209) | 68% | 67% | -4.7% (-6.2% to -3.2%) | 2970 (257) | -8.8% (-9.0% to -8.6%) | -0.7% (-0.8% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = likely, sport = nba | 15097 | 13660 (209) | 68% | 67% | -4.7% (-6.2% to -3.2%) | 2900 (207) | -8.9% (-9.1% to -8.6%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| edge = under 0% | 15170 | 13648 (209) | 68% | 67% | -4.7% (-6.2% to -3.3%) | 2958 (257) | -8.8% (-9.1% to -8.6%) | -0.7% (-0.8% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| side = over | 14367 | 12996 (208) | 67% | 67% | -5.3% (-7.0% to -3.6%) | 2272 (224) | -7.5% (-7.9% to -7.1%) | -0.5% (-0.7% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = likely, side = over | 13544 | 12239 (202) | 68% | 68% | -5.2% (-6.9% to -3.6%) | 1510 (207) | -11.3% (-11.7% to -10.9%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| minutes moved = yes | 12295 | 11179 (209) | 65% | 64% | -2.9% (-4.4% to -1.3%) | 3706 (207) | -5.0% (-5.3% to -4.8%) | +0.0% (-0.1% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| price = -200 or shorter | 11306 | 10118 (205) | 70% | 69% | -4.9% (-6.4% to -3.4%) | 1166 (249) | -9.3% (-9.7% to -8.9%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| flagged = 6h+ before | 11300 | 9604 (181) | 66% | 65% | -3.5% (-5.0% to -2.0%) | 2760 (230) | -5.3% (-5.7% to -4.9%) | -0.1% (-0.3% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| chance = 60-70% | 9254 | 8363 (209) | 64% | 64% | -4.6% (-6.4% to -2.9%) | 2855 (241) | -8.9% (-9.1% to -8.6%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| tier = Best bet | 8755 | 7897 (196) | 71% | 71% | -4.8% (-6.3% to -3.2%) | 456 (170) | -9.2% (-9.8% to -8.6%) | -0.7% (-1.1% to -0.4%) | IN-SAMPLE SIGNAL: negative CLV |
+| tier = Straight | 6429 | 5763 (209) | 63% | 62% | -4.6% (-6.5% to -2.6%) | 2517 (257) | -8.6% (-8.9% to -8.2%) | -0.7% (-0.8% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| minutes moved = no | 6412 | 5380 (205) | 63% | 65% | -6.7% (-9.0% to -4.5%) | 2310 (277) | -3.6% (-4.1% to -3.1%) | -0.5% (-0.7% to -0.3%) | IN-SAMPLE SIGNAL: negative CLV |
+| chance = 70-80% | 5873 | 5247 (182) | 73% | 73% | -4.9% (-6.6% to -3.2%) | 116 (82) | -6.9% (-8.2% to -5.8%) | -0.3% (-0.8% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| flagged = 2-6h before | 5387 | 5009 (208) | 63% | 63% | -4.4% (-6.5% to -2.3%) | 2229 (262) | -4.0% (-4.4% to -3.7%) | -0.2% (-0.4% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| price = -199 to -130 | 3957 | 3619 (209) | 62% | 61% | -3.6% (-5.7% to -1.5%) | 1881 (208) | -8.2% (-8.4% to -7.9%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| side = under | 3702 | 3391 (208) | 56% | 55% | +0.7% (-2.7% to +4.0%) | 3232 (227) | -3.4% (-3.7% to -3.2%) | -0.0% (-0.2% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = pts | 3326 | 3045 (208) | 64% | 64% | -3.4% (-5.6% to -1.2%) | 723 (193) | -3.5% (-3.9% to -3.2%) | +0.2% (+0.1% to +0.4%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = pts | 3326 | 3045 (208) | 64% | 64% | -3.4% (-5.6% to -1.2%) | 723 (193) | -3.5% (-3.9% to -3.2%) | +0.2% (+0.1% to +0.4%) | IN-SAMPLE SIGNAL: negative CLV |
+| tier = Value | 3326 | 2712 (208) | 48% | 49% | -2.0% (-5.9% to +1.9%) | 2866 (264) | -0.3% (-0.6% to +0.0%) | +0.2% (-0.0% to +0.4%) | hypothesis (range includes zero) |
+| sport = nba, stat/market = tpm | 2824 | 2589 (209) | 61% | 62% | -7.2% (-9.5% to -4.9%) | 1809 (206) | -5.8% (-6.0% to -5.6%) | -0.3% (-0.5% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = tpm | 2824 | 2589 (209) | 61% | 62% | -7.2% (-9.5% to -4.9%) | 1809 (206) | -5.8% (-6.0% to -5.6%) | -0.3% (-0.5% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = reb | 2729 | 2499 (206) | 63% | 62% | -2.7% (-5.5% to -0.2%) | 1018 (201) | -4.7% (-5.2% to -4.3%) | +0.2% (-0.2% to +0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = reb | 2729 | 2499 (206) | 63% | 62% | -2.7% (-5.5% to -0.2%) | 1018 (201) | -4.7% (-5.2% to -4.3%) | +0.2% (-0.2% to +0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| edge = 0-3% | 2547 | 2377 (208) | 50% | 50% | +0.4% (-4.1% to +4.9%) | 2227 (206) | -1.8% (-2.0% to -1.6%) | +0.6% (+0.4% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = early | 2539 | 2368 (208) | 50% | 50% | +0.2% (-4.5% to +4.7%) | 2218 (206) | -1.8% (-2.0% to -1.6%) | +0.6% (+0.4% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = early, sport = nba | 2539 | 2368 (208) | 50% | 50% | +0.2% (-4.5% to +4.7%) | 2218 (206) | -1.8% (-2.0% to -1.6%) | +0.6% (+0.4% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
+| book = fanduel | 2711 | 2087 (209) | 52% | 54% | -4.7% (-8.5% to -0.9%) | 2345 (265) | -1.8% (-2.1% to -1.5%) | -0.3% (-0.5% to -0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = pra | 2212 | 2007 (203) | 66% | 65% | -3.1% (-5.5% to -0.5%) | 409 (165) | -4.2% (-4.7% to -3.7%) | +0.4% (+0.1% to +0.6%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = pra | 2212 | 2007 (203) | 66% | 65% | -3.1% (-5.5% to -0.5%) | 409 (165) | -4.2% (-4.7% to -3.7%) | +0.4% (+0.1% to +0.6%) | IN-SAMPLE SIGNAL: negative CLV |
 | flagged = under 2h before | 2020 | 1946 (173) | 59% | 61% | -6.3% (-9.5% to -3.2%) | 1027 (180) | -3.4% (-3.7% to -3.0%) | -0.3% (-0.5% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = ast | 2012 | 1910 (208) | 62% | 61% | -2.5% (-5.5% to +0.7%) | 1010 (203) | -5.2% (-5.5% to -4.8%) | -0.3% (-0.6% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = ast | 2012 | 1910 (208) | 62% | 61% | -2.5% (-5.5% to +0.7%) | 1010 (203) | -5.2% (-5.5% to -4.8%) | -0.3% (-0.6% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = early, side = under | 1946 | 1887 (201) | 51% | 51% | +2.0% (-2.9% to +7.2%) | 1746 (199) | -1.9% (-2.1% to -1.7%) | +0.7% (+0.4% to +0.9%) | IN-SAMPLE SIGNAL: negative CLV |
-| chance = 50-60% | 1812 | 1749 (202) | 51% | 53% | -1.5% (-6.6% to +3.6%) | 1594 (205) | -2.1% (-2.4% to -1.9%) | -0.1% (-0.3% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = pr | 1640 | 1563 (181) | 68% | 68% | -5.6% (-8.3% to -2.6%) | 31 (23) | -20.9% (-22.5% to -19.2%) | -2.9% (2 games) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = pr | 1640 | 1563 (181) | 68% | 68% | -5.6% (-8.3% to -2.6%) | 31 (23) | -20.9% (-22.5% to -19.2%) | -2.9% (2 games) | IN-SAMPLE SIGNAL: negative CLV |
-| price = -129 to +100 | 1590 | 1536 (202) | 51% | 53% | -2.2% (-7.5% to +3.1%) | 1381 (201) | -2.4% (-2.6% to -2.2%) | -0.0% (-0.2% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| price = +101 or longer | 1747 | 1286 (206) | 44% | 46% | -1.6% (-7.0% to +3.8%) | 1588 (262) | +1.6% (+1.1% to +2.0%) | +0.2% (-0.1% to +0.5%) | IN-SAMPLE SIGNAL: positive CLV |
-| sport = nba, stat/market = pa | 1320 | 1255 (182) | 69% | 68% | -4.7% (-7.8% to -1.8%) | 12 (12) | -17.6% (-21.0% to -13.6%) | -4.4% (2 games) | IN-SAMPLE SIGNAL: negative ROI |
-| stat/market = pa | 1320 | 1255 (182) | 69% | 68% | -4.7% (-7.8% to -1.8%) | 12 (12) | -17.6% (-21.0% to -13.6%) | -4.4% (2 games) | IN-SAMPLE SIGNAL: negative ROI |
-| lane = likely, side = under | 1345 | 1249 (208) | 66% | 62% | +0.7% (-3.4% to +4.8%) | 1241 (219) | -6.6% (-6.8% to -6.4%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = ra | 1215 | 1159 (189) | 67% | 68% | -7.3% (-11.2% to -3.7%) | 89 (61) | -8.5% (-10.8% to -6.2%) | -2.5% (-3.6% to -1.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = ra | 1215 | 1159 (189) | 67% | 68% | -7.3% (-11.2% to -3.7%) | 89 (61) | -8.5% (-10.8% to -6.2%) | -2.5% (-3.6% to -1.5%) | IN-SAMPLE SIGNAL: negative CLV |
-| status change = yes | 1194 | 1141 (123) | 56% | 53% | +5.2% (+0.1% to +9.9%) | 1076 (121) | -2.6% (-2.9% to -2.3%) | -0.2% (-0.5% to +0.0%) | IN-SAMPLE SIGNAL: negative CLV |
-| chance = 40-50% | 1141 | 1079 (204) | 45% | 46% | -0.6% (-6.0% to +4.9%) | 1091 (215) | +0.0% (-0.3% to +0.3%) | +0.5% (+0.3% to +0.8%) | hypothesis (range includes zero) |
-| lane = value | 972 | 531 (179) | 42% | 48% | -8.3% (-16.1% to -0.5%) | 828 (234) | +3.7% (+3.0% to +4.6%) | -1.3% (-1.7% to -0.8%) | IN-SAMPLE SIGNAL: positive CLV |
-| lane = value, sport = nba | 552 | 531 (179) | 42% | 48% | -8.3% (-16.1% to -0.5%) | 515 (175) | +1.4% (+1.0% to +1.8%) | -1.4% (-1.8% to -1.0%) | IN-SAMPLE SIGNAL: positive CLV |
-| lane = early, side = over | 498 | 481 (152) | 45% | 49% | -6.9% (-16.7% to +2.7%) | 472 (151) | -1.4% (-1.8% to -0.9%) | +0.5% (+0.1% to +0.9%) | IN-SAMPLE SIGNAL: negative CLV |
-| edge = 3-6% | 616 | 471 (173) | 42% | 48% | -8.8% (-17.1% to -0.6%) | 554 (213) | +1.7% (+1.3% to +2.0%) | -1.2% (-1.5% to -0.9%) | IN-SAMPLE SIGNAL: positive CLV |
-| sport = nba, stat/market = stl | 299 | 279 (134) | 72% | 63% | +9.3% (+1.7% to +16.8%) | 279 (134) | -5.6% (-6.0% to -5.3%) | -0.4% (-0.7% to -0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = stl | 299 | 279 (134) | 72% | 63% | +9.3% (+1.7% to +16.8%) | 279 (134) | -5.6% (-6.0% to -5.3%) | -0.4% (-0.7% to -0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = value, side = over | 303 | 276 (135) | 41% | 46% | -7.5% (-19.2% to +5.2%) | 290 (143) | +2.2% (+1.6% to +2.9%) | -1.8% (-2.3% to -1.2%) | IN-SAMPLE SIGNAL: positive CLV |
-| lane = value, side = under | 273 | 255 (127) | 44% | 50% | -9.2% (-20.8% to +2.4%) | 245 (132) | +1.7% (+0.4% to +3.6%) | -1.1% (-1.7% to -0.5%) | IN-SAMPLE SIGNAL: positive CLV |
-| tier = Lean | 191 | 187 (118) | 60% | 57% | +7.6% (-2.9% to +18.0%) | 177 (115) | -2.3% (-3.0% to -1.6%) | -0.9% (-1.5% to -0.4%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = moneyline | 178 | 172 (107) | 63% | 68% | -9.6% (-21.5% to +1.4%) | 172 (107) | -4.0% (-4.6% to -3.3%) | -0.6% (-1.2% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = moneyline | 232 | 172 (107) | 63% | 68% | -9.6% (-21.5% to +1.4%) | 219 (148) | -3.8% (-4.3% to -3.3%) | -0.3% (-0.8% to +0.3%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = likely, side = home | 125 | 99 (63) | 63% | 68% | -9.8% (-25.2% to +4.7%) | 122 (83) | -4.0% (-4.6% to -3.4%) | -0.5% (-1.1% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| side = home | 125 | 99 (63) | 63% | 68% | -9.8% (-25.2% to +4.7%) | 122 (83) | -4.0% (-4.6% to -3.4%) | -0.5% (-1.1% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
-| sport = nba, stat/market = blk | 93 | 81 (51) | 73% | 62% | +10.7% (-4.9% to +24.6%) | 81 (51) | -5.2% (-5.8% to -4.7%) | -0.6% (-1.0% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| stat/market = blk | 93 | 81 (51) | 73% | 62% | +10.7% (-4.9% to +24.6%) | 81 (51) | -5.2% (-5.8% to -4.7%) | -0.6% (-1.0% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
-| lane = likely, side = away | 107 | 73 (44) | 63% | 68% | -9.2% (-27.9% to +8.5%) | 97 (65) | -3.6% (-4.4% to -2.8%) | -0.1% (-0.9% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
-| side = away | 107 | 73 (44) | 63% | 68% | -9.2% (-27.9% to +8.5%) | 97 (65) | -3.6% (-4.4% to -2.8%) | -0.1% (-0.9% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
-| chance = 30-40% | 113 | 71 (57) | 34% | 38% | -8.2% (-33.9% to +18.6%) | 102 (81) | +4.3% (+3.3% to +5.3%) | +1.1% (+0.1% to +2.1%) | IN-SAMPLE SIGNAL: positive CLV |
-| edge = 6%+ | 359 | 63 (41) | 43% | 48% | -2.7% (-28.5% to +23.4%) | 277 (99) | +7.8% (+6.0% to +10.0%) | -1.5% (-2.6% to -0.3%) | IN-SAMPLE SIGNAL: positive CLV |
+| sport = nba, stat/market = ast | 2114 | 1910 (208) | 62% | 61% | -2.5% (-5.5% to +0.7%) | 1010 (203) | -5.2% (-5.5% to -4.8%) | -0.3% (-0.6% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = ast | 2114 | 1910 (208) | 62% | 61% | -2.5% (-5.5% to +0.7%) | 1010 (203) | -5.2% (-5.5% to -4.8%) | -0.3% (-0.6% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = early, side = under | 2031 | 1887 (201) | 51% | 51% | +2.0% (-2.9% to +7.2%) | 1746 (199) | -1.9% (-2.1% to -1.7%) | +0.7% (+0.4% to +0.9%) | IN-SAMPLE SIGNAL: negative CLV |
+| chance = 50-60% | 1875 | 1749 (202) | 51% | 53% | -1.5% (-6.6% to +3.6%) | 1594 (205) | -2.1% (-2.4% to -1.9%) | -0.1% (-0.3% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = pr | 1724 | 1563 (181) | 68% | 68% | -5.6% (-8.3% to -2.6%) | 31 (23) | -20.9% (-22.5% to -19.2%) | -2.9% (2 games) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = pr | 1724 | 1563 (181) | 68% | 68% | -5.6% (-8.3% to -2.6%) | 31 (23) | -20.9% (-22.5% to -19.2%) | -2.9% (2 games) | IN-SAMPLE SIGNAL: negative CLV |
+| price = -129 to +100 | 1648 | 1536 (202) | 51% | 53% | -2.2% (-7.5% to +3.1%) | 1381 (201) | -2.4% (-2.6% to -2.2%) | -0.0% (-0.2% to +0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| price = +101 or longer | 1796 | 1286 (206) | 44% | 46% | -1.6% (-7.0% to +3.8%) | 1588 (262) | +1.6% (+1.1% to +2.0%) | +0.2% (-0.1% to +0.5%) | IN-SAMPLE SIGNAL: positive CLV |
+| sport = nba, stat/market = pa | 1393 | 1255 (182) | 69% | 68% | -4.7% (-7.8% to -1.8%) | 12 (12) | -17.6% (-21.0% to -13.6%) | -4.4% (2 games) | IN-SAMPLE SIGNAL: negative ROI |
+| stat/market = pa | 1393 | 1255 (182) | 69% | 68% | -4.7% (-7.8% to -1.8%) | 12 (12) | -17.6% (-21.0% to -13.6%) | -4.4% (2 games) | IN-SAMPLE SIGNAL: negative ROI |
+| lane = likely, side = under | 1395 | 1249 (208) | 66% | 62% | +0.7% (-3.4% to +4.8%) | 1241 (219) | -6.6% (-6.8% to -6.4%) | -0.7% (-0.9% to -0.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = ra | 1287 | 1159 (189) | 67% | 68% | -7.3% (-11.2% to -3.7%) | 89 (61) | -8.5% (-10.8% to -6.2%) | -2.5% (-3.6% to -1.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = ra | 1287 | 1159 (189) | 67% | 68% | -7.3% (-11.2% to -3.7%) | 89 (61) | -8.5% (-10.8% to -6.2%) | -2.5% (-3.6% to -1.5%) | IN-SAMPLE SIGNAL: negative CLV |
+| status change = yes | 1202 | 1141 (123) | 56% | 53% | +5.2% (+0.1% to +9.9%) | 1076 (121) | -2.6% (-2.9% to -2.3%) | -0.2% (-0.5% to +0.0%) | IN-SAMPLE SIGNAL: negative CLV |
+| chance = 40-50% | 1184 | 1079 (204) | 45% | 46% | -0.6% (-6.0% to +4.9%) | 1091 (215) | +0.0% (-0.3% to +0.3%) | +0.5% (+0.3% to +0.8%) | hypothesis (range includes zero) |
+| lane = value | 987 | 531 (179) | 42% | 48% | -8.3% (-16.1% to -0.5%) | 828 (234) | +3.7% (+3.0% to +4.6%) | -1.3% (-1.7% to -0.8%) | IN-SAMPLE SIGNAL: positive CLV |
+| lane = value, sport = nba | 567 | 531 (179) | 42% | 48% | -8.3% (-16.1% to -0.5%) | 515 (175) | +1.4% (+1.0% to +1.8%) | -1.4% (-1.8% to -1.0%) | IN-SAMPLE SIGNAL: positive CLV |
+| lane = early, side = over | 508 | 481 (152) | 45% | 49% | -6.9% (-16.7% to +2.7%) | 472 (151) | -1.4% (-1.8% to -0.9%) | +0.5% (+0.1% to +0.9%) | IN-SAMPLE SIGNAL: negative CLV |
+| edge = 3-6% | 629 | 471 (173) | 42% | 48% | -8.8% (-17.1% to -0.6%) | 554 (213) | +1.7% (+1.3% to +2.0%) | -1.2% (-1.5% to -0.9%) | IN-SAMPLE SIGNAL: positive CLV |
+| sport = nba, stat/market = stl | 311 | 279 (134) | 72% | 63% | +9.3% (+1.7% to +16.8%) | 279 (134) | -5.6% (-6.0% to -5.3%) | -0.4% (-0.7% to -0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = stl | 311 | 279 (134) | 72% | 63% | +9.3% (+1.7% to +16.8%) | 279 (134) | -5.6% (-6.0% to -5.3%) | -0.4% (-0.7% to -0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = value, side = over | 315 | 276 (135) | 41% | 46% | -7.5% (-19.2% to +5.2%) | 290 (143) | +2.2% (+1.6% to +2.9%) | -1.8% (-2.3% to -1.2%) | IN-SAMPLE SIGNAL: positive CLV |
+| lane = value, side = under | 276 | 255 (127) | 44% | 50% | -9.2% (-20.8% to +2.4%) | 245 (132) | +1.7% (+0.4% to +3.6%) | -1.1% (-1.7% to -0.5%) | IN-SAMPLE SIGNAL: positive CLV |
+| tier = Lean | 197 | 187 (118) | 60% | 57% | +7.6% (-2.9% to +18.0%) | 177 (115) | -2.3% (-3.0% to -1.6%) | -0.9% (-1.5% to -0.4%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = moneyline | 188 | 172 (107) | 63% | 68% | -9.6% (-21.5% to +1.4%) | 172 (107) | -4.0% (-4.6% to -3.3%) | -0.6% (-1.2% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = moneyline | 242 | 172 (107) | 63% | 68% | -9.6% (-21.5% to +1.4%) | 219 (148) | -3.8% (-4.3% to -3.3%) | -0.3% (-0.8% to +0.3%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = likely, side = home | 129 | 99 (63) | 63% | 68% | -9.8% (-25.2% to +4.7%) | 122 (83) | -4.0% (-4.6% to -3.4%) | -0.5% (-1.1% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| side = home | 129 | 99 (63) | 63% | 68% | -9.8% (-25.2% to +4.7%) | 122 (83) | -4.0% (-4.6% to -3.4%) | -0.5% (-1.1% to +0.1%) | IN-SAMPLE SIGNAL: negative CLV |
+| sport = nba, stat/market = blk | 95 | 81 (51) | 73% | 62% | +10.7% (-4.9% to +24.6%) | 81 (51) | -5.2% (-5.8% to -4.7%) | -0.6% (-1.0% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| stat/market = blk | 95 | 81 (51) | 73% | 62% | +10.7% (-4.9% to +24.6%) | 81 (51) | -5.2% (-5.8% to -4.7%) | -0.6% (-1.0% to -0.2%) | IN-SAMPLE SIGNAL: negative CLV |
+| lane = likely, side = away | 113 | 73 (44) | 63% | 68% | -9.2% (-27.9% to +8.5%) | 97 (65) | -3.6% (-4.4% to -2.8%) | -0.1% (-0.9% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
+| side = away | 113 | 73 (44) | 63% | 68% | -9.2% (-27.9% to +8.5%) | 97 (65) | -3.6% (-4.4% to -2.8%) | -0.1% (-0.9% to +0.8%) | IN-SAMPLE SIGNAL: negative CLV |
+| chance = 30-40% | 117 | 71 (57) | 34% | 38% | -8.2% (-33.9% to +18.6%) | 102 (81) | +4.3% (+3.3% to +5.3%) | +1.1% (+0.1% to +2.1%) | IN-SAMPLE SIGNAL: positive CLV |
+| edge = 6%+ | 361 | 63 (41) | 43% | 48% | -2.7% (-28.5% to +23.4%) | 277 (99) | +7.8% (+6.0% to +10.0%) | -1.5% (-2.6% to -0.3%) | IN-SAMPLE SIGNAL: positive CLV |
 | chance = 80-90% | 56 | 50 (10) | 80% | 81% | -7.3% (-17.7% to +3.7%) | 1 (1) | +162.8% (–) | +4.8% (–) | hypothesis (range includes zero) |
 | chance = 10-20% | 217 | 0 (0) | – | – | – (–) | 154 (53) | +8.0% (+6.3% to +10.0%) | -0.5% (-2.1% to +1.5%) | IN-SAMPLE SIGNAL: positive CLV |
 | chance = 20-30% | 129 | 0 (0) | – | – | – (–) | 101 (48) | +5.7% (+4.7% to +6.7%) | -1.6% (-2.4% to -0.9%) | IN-SAMPLE SIGNAL: positive CLV |
