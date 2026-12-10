@@ -1,6 +1,6 @@
 # NBA board, 2026-12-10
 
-Slate updated 2026-12-10 03:16 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-10 04:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -127,7 +127,7 @@ Line: PHI -5.5, total 213.5 (DraftKings).
 | Adem Bona | Day-To-Day | 18.2 (6.8) → 16.5 (7.6) | 4.4/2.8 → 4 (0–9) | 6.2/4.6 → 4 (1–9) | 1/0.8 → 0 (0–2) | 0/0 → 0 (0–0) | 9 (2–18) |
 
 ## IND @ WSH, 19:00 ET
-Line: IND -5.5, total 232.5 (DraftKings).
+Line: IND -4.5, total 232.5 (DraftKings).
 **IND** (2 rest days). Out: Quenton Jackson, Ben Sheppard. Freed minutes: 33. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Kelly Oubre Jr. min +9.9, pts +5.1, reb +1.1, ast -0.7 (n=2 vs 19)
 - Without Quenton Jackson: Jarace Walker min -9.1, pts -3.7, reb -3.3, ast -1.3 (n=2 vs 18)
