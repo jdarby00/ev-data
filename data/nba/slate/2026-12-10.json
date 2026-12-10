@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_et": "2026-12-10 05:47",
+ "updated_et": "2026-12-10 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "NY -4.5",
    "spread": 4.5,
-   "total": 208.5,
+   "total": 207.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,8 +26,8 @@
    "away_name": "Chicago Bulls",
    "home_name": "Orlando Magic",
    "state": "pre",
-   "spread_text": "ORL -7.5",
-   "spread": -7.5,
+   "spread_text": "ORL -8.5",
+   "spread": -8.5,
    "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -40,9 +40,9 @@
    "away_name": "Detroit Pistons",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "PHI -5.5",
-   "spread": -5.5,
-   "total": 213.5,
+   "spread_text": "PHI -4.5",
+   "spread": -4.5,
+   "total": 214.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -54,9 +54,9 @@
    "away_name": "Indiana Pacers",
    "home_name": "Washington Wizards",
    "state": "pre",
-   "spread_text": "IND -4.5",
-   "spread": 4.5,
-   "total": 232.5,
+   "spread_text": "IND -5.5",
+   "spread": 5.5,
+   "total": 233.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -68,9 +68,9 @@
    "away_name": "New Orleans Pelicans",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "BKN -1.5",
-   "spread": -1.5,
-   "total": 231.5,
+   "spread_text": "NO -1.5",
+   "spread": 1.5,
+   "total": 229.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "MIA -1.5",
    "spread": -1.5,
-   "total": 235.5,
+   "total": 233.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "TOR -6.5",
    "spread": 6.5,
-   "total": 226.5,
+   "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -126,7 +126,7 @@
    "state": "pre",
    "spread_text": "OKC -3.5",
    "spread": 3.5,
-   "total": 220.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "DEN -1.5",
    "spread": 1.5,
-   "total": 231.5,
+   "total": 233.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -168,7 +168,7 @@
    "state": "pre",
    "spread_text": "MIN -9.5",
    "spread": 9.5,
-   "total": 216.5,
+   "total": 215.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -180,8 +180,8 @@
    "away_name": "Houston Rockets",
    "home_name": "LA Clippers",
    "state": "pre",
-   "spread_text": "HOU -8.5",
-   "spread": 8.5,
+   "spread_text": "HOU -9.5",
+   "spread": 9.5,
    "total": 220.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -215,34 +215,27 @@
   ],
   "Chicago Bulls": [
    {
-    "player": "Josh Giddey",
-    "status": "Day-To-Day",
-    "detail": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
-    "type": "day-to-day",
-    "updated": "2026-12-09T19:35Z"
-   },
-   {
     "player": "Caleb Wilson",
     "status": "Out",
-    "detail": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
+    "detail": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
     "type": "out",
-    "updated": "2026-11-12T21:35Z"
+    "updated": "2026-12-10T16:41Z"
    }
   ],
   "Cleveland Cavaliers": [
+   {
+    "player": "Meleek Thomas",
+    "status": "Day-To-Day",
+    "detail": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+    "type": "day-to-day",
+    "updated": "2026-12-10T18:04Z"
+   },
    {
     "player": "Craig Porter Jr.",
     "status": "Out",
     "detail": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
     "type": "out",
     "updated": "2026-12-09T22:09Z"
-   },
-   {
-    "player": "Meleek Thomas",
-    "status": "Day-To-Day",
-    "detail": "Thomas (illness) is questionable for Thursday's game in Miami.",
-    "type": "day-to-day",
-    "updated": "2026-12-09T22:05Z"
    },
    {
     "player": "Evan Mobley",
@@ -385,7 +378,7 @@
     "status": "Out",
     "detail": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
     "type": "out",
-    "updated": "2026-12-09T22:17Z"
+    "updated": "2026-12-10T16:43Z"
    },
    {
     "player": "Quenton Jackson",
@@ -442,13 +435,6 @@
    }
   ],
   "Miami Heat": [
-   {
-    "player": "Klay Thompson",
-    "status": "Day-To-Day",
-    "detail": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-09T18:28Z"
-   },
    {
     "player": "Giannis Antetokounmpo",
     "status": "Day-To-Day",
@@ -512,18 +498,25 @@
   ],
   "New Orleans Pelicans": [
    {
+    "player": "DeAndre Jordan",
+    "status": "Day-To-Day",
+    "detail": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+    "type": "day-to-day",
+    "updated": "2026-12-10T15:43Z"
+   },
+   {
+    "player": "Karlo Matkovic",
+    "status": "Day-To-Day",
+    "detail": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+    "type": "day-to-day",
+    "updated": "2026-12-10T15:39Z"
+   },
+   {
     "player": "Bennedict Mathurin",
     "status": "Day-To-Day",
     "detail": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
     "type": "day-to-day",
     "updated": "2026-12-09T22:00Z"
-   },
-   {
-    "player": "Karlo Matkovic",
-    "status": "Day-To-Day",
-    "detail": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
-    "type": "day-to-day",
-    "updated": "2026-12-09T21:57Z"
    },
    {
     "player": "Julian Reese",
@@ -678,13 +671,6 @@
     "updated": "2026-12-09T22:58Z"
    },
    {
-    "player": "Yang Hansen",
-    "status": "Out",
-    "detail": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-    "type": "out",
-    "updated": "2026-12-05T01:11Z"
-   },
-   {
     "player": "Vit Krejci",
     "status": "Out",
     "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
@@ -770,6 +756,13 @@
   ],
   "Washington Wizards": [
    {
+    "player": "AJ Dybantsa",
+    "status": "Day-To-Day",
+    "detail": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+    "type": "day-to-day",
+    "updated": "2026-12-10T17:36Z"
+   },
+   {
     "player": "Tristan Vukcevic",
     "status": "Out",
     "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
@@ -799,5 +792,41 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-10 14:05",
+   "team": "Chicago Bulls",
+   "player": "Josh Giddey",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-10 14:05",
+   "team": "Miami Heat",
+   "player": "Klay Thompson",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-10 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "DeAndre Jordan",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-10 14:05",
+   "team": "Portland Trail Blazers",
+   "player": "Yang Hansen",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-10 14:05",
+   "team": "Washington Wizards",
+   "player": "AJ Dybantsa",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  }
+ ]
 }
