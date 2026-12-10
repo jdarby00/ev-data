@@ -1,11 +1,11 @@
 # NBA board, 2026-12-10
 
-Slate updated 2026-12-10 00:56 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-10 03:16 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## NY @ CHA, 19:00 ET
-Line: NY -4.5, total 207.5 (DraftKings).
+Line: NY -4.5, total 208.5 (DraftKings).
 **NY** (3 rest days). Out: Jordan Clarkson. Freed minutes: 9.6.
 - Without Jordan Clarkson: Landry Shamet min +5.8, pts +2.9, reb +1.2, ast +1.4 (n=10 vs 13)
 - Without Jordan Clarkson: Mikal Bridges min +5.2, pts +5.1, reb -0.2, ast +1.2 (n=10 vs 13)
@@ -85,7 +85,7 @@ Line: ORL -7.5, total 220.5 (DraftKings).
 | Jevon Carter | – | 13.2 (7.9) → 12.5 (2.5) | 6.8/5.1 → 5 (0–12) | 1.6/1.2 → 1 (0–3) | 1.4/1.6 → 1 (0–3) | 2/1.5 → 1 (0–3) | 7 (0–17) |
 
 ## DET @ PHI, 19:00 ET
-Line: PHI -5.5, total 214.5 (DraftKings).
+Line: PHI -5.5, total 213.5 (DraftKings).
 **DET** (4 rest days). Out: Cade Cunningham, Paul Reed, Jalen Duren, Javonte Green, Taurean Prince. Freed minutes: 104.6.
 - Without Jalen Duren: Daniss Jenkins min +14.1, pts +5.7, reb +0.1, ast +0.4 (n=20 vs 2)
 - Without Cade Cunningham: Elijah Harkless min +12.7, pts +4.4, reb +1.7, ast +3.8 (n=7 vs 3)
