@@ -1,11 +1,11 @@
 # NBA board, 2026-12-10
 
-Slate updated 2026-12-10 04:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-10 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## NY @ CHA, 19:00 ET
-Line: NY -4.5, total 208.5 (DraftKings).
+Line: NY -4.5, total 208.5 (Draft Kings).
 **NY** (3 rest days). Out: Jordan Clarkson. Freed minutes: 9.6.
 - Without Jordan Clarkson: Landry Shamet min +5.8, pts +2.9, reb +1.2, ast +1.4 (n=10 vs 13)
 - Without Jordan Clarkson: Mikal Bridges min +5.2, pts +5.1, reb -0.2, ast +1.2 (n=10 vs 13)
@@ -43,7 +43,7 @@ Line: NY -4.5, total 208.5 (DraftKings).
 | Ryan Kalkbrenner | – | 16 (7.1) → 16.9 (7.7) | 3.6/4.5 → 5 (0–10) | 3.8/4.9 → 4 (1–8) | 1.6/1.4 → 1 (0–3) | 0/0 → 0 (0–0) | 10 (2–20) |
 
 ## CHI @ ORL, 19:00 ET
-Line: ORL -7.5, total 220.5 (DraftKings).
+Line: ORL -7.5, total 221.5 (Draft Kings).
 **CHI** (2 rest days). Out: Caleb Wilson. Freed minutes: 30.7.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Caleb Wilson: Buddy Hield min +11.6, pts +8.7, reb +2.2, ast +0.7 (n=12 vs 8)
@@ -85,7 +85,7 @@ Line: ORL -7.5, total 220.5 (DraftKings).
 | Jevon Carter | – | 13.2 (7.9) → 12.5 (2.5) | 6.8/5.1 → 5 (0–12) | 1.6/1.2 → 1 (0–3) | 1.4/1.6 → 1 (0–3) | 2/1.5 → 1 (0–3) | 7 (0–17) |
 
 ## DET @ PHI, 19:00 ET
-Line: PHI -5.5, total 213.5 (DraftKings).
+Line: PHI -5.5, total 213.5 (Draft Kings).
 **DET** (4 rest days). Out: Cade Cunningham, Paul Reed, Jalen Duren, Javonte Green, Taurean Prince. Freed minutes: 104.6.
 - Without Jalen Duren: Daniss Jenkins min +14.1, pts +5.7, reb +0.1, ast +0.4 (n=20 vs 2)
 - Without Cade Cunningham: Elijah Harkless min +12.7, pts +4.4, reb +1.7, ast +3.8 (n=7 vs 3)
@@ -127,7 +127,7 @@ Line: PHI -5.5, total 213.5 (DraftKings).
 | Adem Bona | Day-To-Day | 18.2 (6.8) → 16.5 (7.6) | 4.4/2.8 → 4 (0–9) | 6.2/4.6 → 4 (1–9) | 1/0.8 → 0 (0–2) | 0/0 → 0 (0–0) | 9 (2–18) |
 
 ## IND @ WSH, 19:00 ET
-Line: IND -4.5, total 232.5 (DraftKings).
+Line: IND -4.5, total 232.5 (Draft Kings).
 **IND** (2 rest days). Out: Quenton Jackson, Ben Sheppard. Freed minutes: 33. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Kelly Oubre Jr. min +9.9, pts +5.1, reb +1.1, ast -0.7 (n=2 vs 19)
 - Without Quenton Jackson: Jarace Walker min -9.1, pts -3.7, reb -3.3, ast -1.3 (n=2 vs 18)
@@ -169,7 +169,7 @@ Line: IND -4.5, total 232.5 (DraftKings).
 | Tristan Vukcevic | Out | none this season; last season 13.7 min, 9 pts | | | | |
 
 ## NO @ BKN, 19:30 ET
-Line: BKN -1.5, total 231.5 (DraftKings).
+Line: BKN -1.5, total 231.5 (Draft Kings).
 **NO** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -207,7 +207,7 @@ Line: BKN -1.5, total 231.5 (DraftKings).
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
 ## CLE @ MIA, 19:30 ET
-Line: MIA -1.5, total 235.5 (DraftKings).
+Line: MIA -1.5, total 235.5 (Draft Kings).
 **CLE** (3 rest days). Out: Evan Mobley, Norchad Omier, Craig Porter Jr.. Freed minutes: 54.5. Out all season so far (already in the lines): Nae'Qwan Tomlin.
 - Without Norchad Omier: Riley Minix min -11.5, pts +2, reb +2, ast +0 (n=2 vs 2)
 - Without Norchad Omier: Tyrese Proctor min -7.3, pts -2.1, reb -1.3, ast -1.5 (n=15 vs 7)
@@ -245,7 +245,7 @@ Line: MIA -1.5, total 235.5 (DraftKings).
 | Myron Gardner | – | 12.2 (6.3) → 12.2 (3.9) | 5.2/3.6 → 4 (0–10) | 1.6/2 → 3 (0–6) | 0/0.6 → 1 (0–2) | 0.8/0.6 → 0 (0–2) | 8 (1–18) |
 
 ## POR @ DAL, 20:00 ET
-Line: DAL -1.5, total 226.5 (DraftKings).
+Line: DAL -1.5, total 226.5 (Draft Kings).
 **POR** (4 rest days). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Damian Lillard: Scoot Henderson min +8.8, pts +8.1, reb +1.7, ast +2.1 (n=5 vs 18)
 - Without Damian Lillard: Micah Potter min +7.3, pts +1.8, reb +2.1, ast +1 (n=5 vs 9)
@@ -287,7 +287,7 @@ Line: DAL -1.5, total 226.5 (DraftKings).
 | Walter Clayton Jr. | Day-To-Day | 13.4 (6.4) → 15.7 (7.3) | 3.6/6.8 → 5 (0–11) | 1.2/2.5 → 1 (0–4) | 2.2/3.1 → 3 (0–6) | 0.4/1.1 → 1 (0–2) | 10 (2–19) |
 
 ## TOR @ MIL, 20:00 ET
-Line: TOR -6.5, total 226.5 (DraftKings).
+Line: TOR -6.5, total 226.5 (Draft Kings).
 **TOR** (2 rest days). Out: RJ Barrett, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 68.8.
 - Without RJ Barrett: Allen Graves min +15.9, pts +6.8, reb +3.3, ast -0.1 (n=8 vs 14)
 - Without Kawhi Leonard: Alijah Martin min +11.1, pts +3.9, reb +1.9, ast +0.9 (n=18 vs 2)
@@ -329,7 +329,7 @@ Line: TOR -6.5, total 226.5 (DraftKings).
 | Gary Trent Jr. | – | 15.6 (8.1) → 13.9 (3.6) | 4.6/4.1 → 4 (0–11) | 1.2/0.8 → 1 (0–2) | 0.4/0.3 → 0 (0–2) | 0.8/0.9 → 1 (0–3) | 6 (0–13) |
 
 ## OKC @ PHX, 21:00 ET
-Line: OKC -3.5, total 220.5 (DraftKings).
+Line: OKC -3.5, total 220.5 (Draft Kings).
 **OKC** (3 rest days). Out: Jalen Williams, Chet Holmgren, Jaylin Williams, Cason Wallace. Freed minutes: 95.1. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +17.5, pts +6.4, reb +3.2, ast +1.3 (n=20 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +17.5, pts +6.4, reb +3.2, ast +1.3 (n=20 vs 3)
@@ -366,7 +366,7 @@ Line: OKC -3.5, total 220.5 (DraftKings).
 | Mark Williams | Out | none this season; last season 23.6 min, 11.7 pts | | | | |
 
 ## DEN @ GS, 22:00 ET
-Line: DEN -1.5, total 231.5 (DraftKings).
+Line: DEN -1.5, total 231.5 (Draft Kings).
 **DEN** (3 rest days). Out: Spencer Jones. Freed minutes: 17.7.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without Spencer Jones: Trevon Brazile min +8.8, pts +3.4, reb +2.8, ast +0.1 (n=10 vs 11)
@@ -404,7 +404,7 @@ Line: DEN -1.5, total 231.5 (DraftKings).
 | Al Horford | – | 14.4 (4.1) → 15.1 (7.4) | 3/3.8 → 4 (0–10) | 5.2/4 → 4 (1–7) | 2/1.9 → 2 (0–4) | 0.6/0.8 → 1 (0–2) | 10 (2–19) |
 
 ## UTAH @ LAL, 22:00 ET
-Line: LAL -6.5, total 222.5 (DraftKings).
+Line: LAL -6.5, total 222.5 (Draft Kings).
 **UTAH** (3 rest days). Out: Svi Mykhailiuk, Lauri Markkanen, Jaren Jackson Jr., Josh Green. Freed minutes: 96.8.
 - Without Svi Mykhailiuk: Mo Bamba min -18, pts -7.5, reb -5.9, ast -1.1 (n=2 vs 15)
 - Without Svi Mykhailiuk: Brice Sensabaugh min +12.3, pts +4.6, reb -1.4, ast +1.4 (n=4 vs 20)
@@ -445,7 +445,7 @@ Line: LAL -6.5, total 222.5 (DraftKings).
 | Adou Thiero | Day-To-Day | 7.2 (2.8) → 6.5 (0) | 0.4/1.2 → 1 (0–5) | 0.8/1.5 → 1 (0–3) | 0.6/0.8 → 0 (0–2) | 0/0 → 0 (0–0) | 3 (0–9) |
 
 ## MIN @ SAC, 22:00 ET
-Line: MIN -9.5, total 217.5 (DraftKings).
+Line: MIN -9.5, total 216.5 (Draft Kings).
 **MIN** (3 rest days). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without LaMelo Ball: Bones Hyland min +11, pts +9.5, reb +2.7, ast +1.7 (n=5 vs 19)
 - Without Anthony Edwards: Bones Hyland min +10.4, pts +11.4, reb +0.4, ast +2.8 (n=20 vs 4)
@@ -487,7 +487,7 @@ Line: MIN -9.5, total 217.5 (DraftKings).
 | Maxime Raynaud | – | 13 (2) → 16.1 (8.4) | 5/5 → 7 (1–14) | 2/2 → 4 (1–8) | 3.5/3.5 → 1 (0–3) | 0/0 → 0 (0–1) | 12 (4–23) |
 
 ## HOU @ LAC, 22:30 ET
-Line: HOU -8.5, total 221.5 (DraftKings).
+Line: HOU -9.5, total 220.5 (Draft Kings).
 **HOU** (3 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
