@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_et": "2026-12-11 06:45",
+ "updated_et": "2026-12-11 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,15 +12,22 @@
    "away_name": "San Antonio Spurs",
    "home_name": "Boston Celtics",
    "state": "pre",
-   "spread_text": "SA -2.5",
-   "spread": 2.5,
+   "spread_text": "SA -1.5",
+   "spread": 1.5,
    "total": 213.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
  "injuries": {
   "San Antonio Spurs": [
+   {
+    "player": "Victor Wembanyama",
+    "status": "Day-To-Day",
+    "detail": "Wembanyama (knee) went through shootaround, and there's \"optimism\" that he'll play Friday against the Celtics in the NBA Cup Final, Maxime Aubin of L'Equipe reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-11T17:45Z"
+   },
    {
     "player": "Luke Kornet",
     "status": "Out",
@@ -41,13 +48,6 @@
     "detail": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
     "type": "day-to-day",
     "updated": "2026-12-10T17:26Z"
-   },
-   {
-    "player": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "detail": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
-    "type": "day-to-day",
-    "updated": "2026-12-10T17:25Z"
    },
    {
     "player": "Keldon Johnson",
