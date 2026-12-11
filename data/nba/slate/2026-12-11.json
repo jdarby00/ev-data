@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_et": "2026-12-11 14:05",
+ "updated_et": "2026-12-11 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,18 +15,25 @@
    "spread_text": "SA -1.5",
    "spread": 1.5,
    "total": 213.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
  "injuries": {
   "San Antonio Spurs": [
    {
+    "player": "Dylan Harper",
+    "status": "Day-To-Day",
+    "detail": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+    "type": "day-to-day",
+    "updated": "2026-12-11T19:09Z"
+   },
+   {
     "player": "Victor Wembanyama",
     "status": "Day-To-Day",
-    "detail": "Wembanyama (knee) went through shootaround, and there's \"optimism\" that he'll play Friday against the Celtics in the NBA Cup Final, Maxime Aubin of L'Equipe reports.",
+    "detail": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
     "type": "day-to-day",
-    "updated": "2026-12-11T17:45Z"
+    "updated": "2026-12-11T19:05Z"
    },
    {
     "player": "Luke Kornet",
@@ -41,13 +48,6 @@
     "detail": "Harris (calf) has been ruled out for Friday's game against Boston.",
     "type": "out",
     "updated": "2026-12-10T17:28Z"
-   },
-   {
-    "player": "Dylan Harper",
-    "status": "Day-To-Day",
-    "detail": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-    "type": "day-to-day",
-    "updated": "2026-12-10T17:26Z"
    },
    {
     "player": "Keldon Johnson",
