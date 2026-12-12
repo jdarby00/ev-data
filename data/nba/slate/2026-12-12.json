@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated_et": "2026-12-12 06:58",
+ "updated_et": "2026-12-12 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -26,9 +26,9 @@
    "away_name": "Charlotte Hornets",
    "home_name": "Washington Wizards",
    "state": "pre",
-   "spread_text": "WSH -1.5",
-   "spread": -1.5,
-   "total": 218.5,
+   "spread_text": "CHA -1.5",
+   "spread": 1.5,
+   "total": 215.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -40,9 +40,9 @@
    "away_name": "Orlando Magic",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "PHI -3.5",
-   "spread": -3.5,
-   "total": 214.5,
+   "spread_text": "PHI -2.5",
+   "spread": -2.5,
+   "total": 213.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "CLE -2.5",
    "spread": -2.5,
-   "total": 232.5,
+   "total": 234.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "MIA -2.5",
    "spread": -2.5,
-   "total": 223.5,
+   "total": 221.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "MIN -1.5",
    "spread": 1.5,
-   "total": 215.5,
+   "total": 216.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "POR -1.5",
    "spread": -1.5,
-   "total": 228.5,
+   "total": 227.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -207,9 +207,16 @@
    {
     "player": "De'Anthony Melton",
     "status": "Day-To-Day",
-    "detail": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
+    "detail": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
     "type": "day-to-day",
-    "updated": "2026-12-11T18:39Z"
+    "updated": "2026-12-12T17:50Z"
+   },
+   {
+    "player": "Draymond Green",
+    "status": "Out",
+    "detail": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+    "type": "out",
+    "updated": "2026-12-12T17:43Z"
    },
    {
     "player": "Charles Bassey",
@@ -217,13 +224,6 @@
     "detail": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
     "type": "day-to-day",
     "updated": "2026-12-11T18:36Z"
-   },
-   {
-    "player": "Draymond Green",
-    "status": "Day-To-Day",
-    "detail": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
-    "type": "day-to-day",
-    "updated": "2026-12-11T18:33Z"
    },
    {
     "player": "Moses Moody",
@@ -280,10 +280,10 @@
   "Miami Heat": [
    {
     "player": "Pelle Larsson",
-    "status": "Day-To-Day",
-    "detail": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-    "type": "day-to-day",
-    "updated": "2026-12-11T21:52Z"
+    "status": "Out",
+    "detail": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+    "type": "out",
+    "updated": "2026-12-12T17:58Z"
    }
   ],
   "Milwaukee Bucks": [
@@ -310,6 +310,13 @@
    }
   ],
   "Minnesota Timberwolves": [
+   {
+    "player": "Terrence Shannon Jr.",
+    "status": "Day-To-Day",
+    "detail": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
+    "type": "day-to-day",
+    "updated": "2026-12-12T18:10Z"
+   },
    {
     "player": "Joan Beringer",
     "status": "Day-To-Day",
@@ -435,7 +442,7 @@
     "status": "Day-To-Day",
     "detail": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
     "type": "day-to-day",
-    "updated": "2026-12-12T11:01Z"
+    "updated": "2026-12-12T19:01Z"
    },
    {
     "player": "Mark Williams",
@@ -507,18 +514,18 @@
   ],
   "Washington Wizards": [
    {
+    "player": "Deandre Ayton",
+    "status": "Day-To-Day",
+    "detail": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+    "type": "day-to-day",
+    "updated": "2026-12-12T17:33Z"
+   },
+   {
     "player": "Tristan Vukcevic",
     "status": "Out",
     "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
     "type": "out",
     "updated": "2026-12-02T20:48Z"
-   },
-   {
-    "player": "Felix Okpara",
-    "status": "Suspension",
-    "detail": "Okpara (illness) is available for Friday's game against Toronto.",
-    "type": "Suspension",
-    "updated": "2026-11-29T22:24Z"
    },
    {
     "player": "Justin Champagnie",
@@ -536,5 +543,41 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-12 14:05",
+   "team": "Golden State Warriors",
+   "player": "Draymond Green",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-12 14:05",
+   "team": "Miami Heat",
+   "player": "Pelle Larsson",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-12 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Terrence Shannon Jr.",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-12 14:05",
+   "team": "Washington Wizards",
+   "player": "Deandre Ayton",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-12 14:05",
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "removed from report"
+  }
+ ]
 }

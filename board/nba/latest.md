@@ -1,8 +1,16 @@
 # NBA board, 2026-12-12
 
-Slate updated 2026-12-12 06:58 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-12 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
+
+## Status changes today
+
+- 14:05 Golden State Warriors: Draymond Green Day-To-Day → Out
+- 14:05 Miami Heat: Pelle Larsson Day-To-Day → Out
+- 14:05 Minnesota Timberwolves: Terrence Shannon Jr. not listed → Day-To-Day
+- 14:05 Washington Wizards: Deandre Ayton not listed → Day-To-Day
+- 14:05 Washington Wizards: Felix Okpara Suspension → removed from report
 
 ## MIL @ MEM, 17:00 ET
 Line: MEM -8.5, total 226.5 (Draft Kings).
@@ -47,7 +55,7 @@ Line: MEM -8.5, total 226.5 (Draft Kings).
 | Jahmai Mashack | – | 16.2 (7.5) → 15.3 (5.7) | 1.6/1 → 3 (0–7) | 3/1.7 → 2 (0–5) | 1.4/1.4 → 1 (0–4) | 0.2/0.2 → 0 (0–1) | 6 (0–14) |
 
 ## CHA @ WSH, 19:00 ET
-Line: WSH -1.5, total 218.5 (Draft Kings).
+Line: CHA -1.5, total 215.5 (Draft Kings).
 **CHA** (1 rest day). Out: Kon Knueppel. Freed minutes: 6.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -81,11 +89,11 @@ Line: WSH -1.5, total 218.5 (Draft Kings).
 | Justin Champagnie | Out | 18.5 (8.6) | 7.2/7.2 | 7.5/7.5 | 1.2/1.2 | 0.5/0.5 | – |
 | Will Riley | – | 18.2 (6.5) → 15.4 (6.8) | 6/3.5 → 6 (1–13) | 2/1.1 → 2 (0–4) | 1/0.5 → 1 (0–3) | 0.6/0.4 → 0 (0–2) | 9 (2–18) |
 | Tre Johnson | – | 17.8 (6) → 17.9 (9.9) | 9.2/8.4 → 8 (2–16) | 1.2/1.7 → 2 (0–4) | 0.8/0.8 → 1 (0–3) | 2.2/1.5 → 1 (0–4) | 11 (3–21) |
-| Felix Okpara | Suspension | 2 (0.8) → 2.1 (0) | 1/1 → 1 (0–5) | 0.7/0.7 → 0 (0–2) | 0/0 → 0 (0–1) | 0/0 → 0 (0–1) | 1 (0–8) |
+| Deandre Ayton | Day-To-Day | 10.2 (4.2) → 12.2 (4.5) | 2.4/3.5 → 4 (0–10) | 3/3.9 → 3 (0–7) | 0.4/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 8 (1–17) |
 | Tristan Vukcevic | Out | none this season; last season 13.7 min, 9 pts | | | | |
 
 ## ORL @ PHI, 19:30 ET
-Line: PHI -3.5, total 214.5 (Draft Kings).
+Line: PHI -2.5, total 213.5 (Draft Kings).
 **ORL** (1 rest day). Out: Paolo Banchero. Freed minutes: 33.5. Out all season so far (already in the lines): Izaiyah Nelson, Noah Penda, Jonathan Isaac.
 - Without Paolo Banchero: Nikola Vucevic min +9, pts +4.5, reb +2.1, ast +0.6 (n=17 vs 2)
 - Without Paolo Banchero: Franz Wagner min +5.9, pts +5.5, reb +1, ast +3.1 (n=20 vs 2)
@@ -127,15 +135,19 @@ Line: PHI -3.5, total 214.5 (Draft Kings).
 | Jabari Walker | – | 15.6 (5.4) → 15.4 (7.7) | 4.2/6.1 → 5 (0–10) | 4.2/4.5 → 4 (1–7) | 0.2/0.9 → 0 (0–2) | 0/0.5 → 0 (0–1) | 9 (2–18) |
 
 ## GS @ CLE, 20:00 ET
-Line: CLE -2.5, total 232.5 (Draft Kings).
-**GS** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
+Line: CLE -2.5, total 234.5 (Draft Kings).
+**GS** (1 rest day). Out: Draymond Green. Freed minutes: 25.7. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
+- Without Draymond Green: Brandon Williams min +8, pts +6.8, reb +0.9, ast +1.1 (n=3 vs 13)
+- Without Draymond Green: Will Richard min +7.7, pts +2.5, reb -0.1, ast -0.2 (n=4 vs 18)
+- Without Draymond Green: Al Horford min +4.4, pts +4.5, reb -0.4, ast +0.8 (n=3 vs 17)
+- Without Draymond Green: Gary Payton II min +4.3, pts -3.2, reb -0.3, ast +0.5 (n=4 vs 16)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Brandin Podziemski | – | 35 (2.8) → 33.5 (25.9) | 19.2/16.6 → 17 (8–26) | 5/4.8 → 5 (2–9) | 3.8/3.7 → 4 (1–7) | 3.4/2.8 → 2 (1–5) | 26 (15–39) |
 | Yaxel Lendeborg | – | 32.2 (3) → 31.8 (24.1) | 19.8/19.2 → 16 (7–25) | 8.2/7.6 → 7 (3–12) | 4.6/3.8 → 4 (1–7) | 1.6/1.8 → 1 (0–3) | 27 (15–40) |
 | De'Anthony Melton | Day-To-Day | 26 (3.7) → 24.4 (16.8) | 12.6/9.6 → 11 (4–19) | 4.6/3.9 → 3 (1–7) | 5/3.2 → 3 (1–6) | 3/2.1 → 1 (0–4) | 18 (8–29) |
-| Draymond Green | Day-To-Day | 25.8 (3.2) → 25.6 (17.9) | 5.4/4.1 → 6 (1–12) | 4.8/4.8 → 5 (2–9) | 5/5.9 → 5 (2–9) | 1/0.6 → 1 (0–3) | 16 (7–26) |
+| Draymond Green | Out | 25.8 (3.2) | 5.4/4.1 | 4.8/4.8 | 5/5.9 | 1/0.6 | – |
 | Stephen Curry | – | 24.2 (8.1) → 26.2 (15.9) | 27.8/29 → 25 (12–40) | 2.8/3.3 → 3 (1–5) | 3.4/4 → 4 (1–7) | 5/4.8 → 4 (1–8) | 32 (16–51) |
 | Charles Bassey | Day-To-Day | 21.4 (2.8) → 20 (12.3) | 12.8/9.7 → 10 (4–19) | 8.6/6.8 → 7 (3–13) | 1.2/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 19 (8–32) |
 | Georges Niang | – | 19.4 (5) → 19 (11.3) | 5/6.7 → 6 (1–12) | 2.2/2.7 → 3 (1–6) | 1.2/1.3 → 1 (0–3) | 1/1.2 → 1 (0–2) | 11 (3–19) |
@@ -165,7 +177,7 @@ Line: CLE -2.5, total 232.5 (Draft Kings).
 | Riley Minix | – | 13.8 (6.2) → 14 (5.5) | 3/3 → 6 (1–13) | 2/2 → 1 (0–3) | 0/0 → 1 (0–2) | 0.5/0.5 → 1 (0–2) | 8 (1–17) |
 
 ## NY @ MIA, 20:30 ET
-Line: MIA -2.5, total 223.5 (Draft Kings).
+Line: MIA -2.5, total 221.5 (Draft Kings).
 **NY** (1 rest day). Out: Miles McBride, Jordan Clarkson. Freed minutes: 27.6.
 - Without Miles McBride: Pacome Dadiet min +10.3, pts +2.2, reb +1.4, ast +0.4 (n=3 vs 8)
 - Without Miles McBride: Jose Alvarado min +8.3, pts +10.4, reb +0.2, ast +1 (n=3 vs 14)
@@ -186,7 +198,11 @@ Line: MIA -2.5, total 223.5 (Draft Kings).
 | James Wiseman | – | 12.6 (7) → 11.2 (2.1) | 4.8/3.3 → 3 (0–7) | 3.4/3.5 → 2 (0–5) | 0.2/0.2 → 0 (0–1) | 0/0 → 0 (0–0) | 5 (0–13) |
 | Pacome Dadiet | – | 12.6 (6.5) → 9.9 (1.3) | 3.8/3.7 → 3 (0–8) | 1.2/1 → 1 (0–4) | 1.2/0.7 → 1 (0–2) | 0.6/0.5 → 0 (0–2) | 5 (0–13) |
 
-**MIA** (1 rest day). Out: none listed. Freed minutes: 0.
+**MIA** (1 rest day). Out: Pelle Larsson. Freed minutes: 27.8.
+- Without Pelle Larsson: Myron Gardner min +15.9, pts +3.6, reb +3.8, ast +2.6 (n=3 vs 14)
+- Without Pelle Larsson: Ryan Conwell min +12.1, pts +7.3, reb +2, ast +0.6 (n=3 vs 18)
+- Without Pelle Larsson: Andrew Wiggins min +5.5, pts +3.1, reb +0.5, ast +0.4 (n=3 vs 20)
+- Without Pelle Larsson: Simone Fontecchio min +4.9, pts +1.8, reb +2.6, ast +0.9 (n=3 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -194,7 +210,7 @@ Line: MIA -2.5, total 223.5 (Draft Kings).
 | Bam Adebayo | – | 33.2 (6.8) → 32.3 (23.4) | 18/19.1 → 19 (10–30) | 8.8/8.4 → 9 (4–14) | 4.8/3.7 → 4 (1–7) | 1.6/1 → 1 (0–3) | 32 (18–48) |
 | Giannis Antetokounmpo | – | 31.4 (2.3) → 31.3 (23.6) | 27/28.1 → 28 (16–41) | 11.6/12.4 → 10 (6–16) | 4.4/5.1 → 5 (2–9) | 0.6/0.5 → 0 (0–1) | 44 (27–62) |
 | Klay Thompson | – | 25.8 (4) → 24.5 (16.8) | 16/14.4 → 13 (5–22) | 3/1.9 → 2 (0–5) | 2.4/2.4 → 2 (0–5) | 3.4/3.6 → 3 (1–6) | 18 (8–29) |
-| Pelle Larsson | Day-To-Day | 25.6 (5.5) → 26 (18.3) | 9.8/10.9 → 10 (4–18) | 2.6/3 → 3 (1–6) | 2.6/3.1 → 3 (1–5) | 0.6/1.2 → 1 (0–2) | 16 (7–26) |
+| Pelle Larsson | Out | 25.6 (5.5) | 9.8/10.9 | 2.6/3 | 2.6/3.1 | 0.6/1.2 | – |
 | Ryan Conwell | – | 21.4 (4.3) → 22.1 (14.4) | 10/8 → 9 (3–16) | 2.4/2 → 3 (1–6) | 2/1.5 → 2 (0–4) | 2.4/1.7 → 2 (0–4) | 14 (5–24) |
 | Andrew Wiggins | – | 21.2 (4) → 23.2 (15.5) | 8.8/9 → 10 (4–18) | 3/2.9 → 3 (1–6) | 1.6/1.6 → 2 (0–4) | 1.4/1.3 → 1 (0–3) | 15 (6–26) |
 | Bobby Portis | – | 17.4 (2.8) → 18.3 (10.6) | 7.8/7.6 → 9 (3–17) | 6.6/5.6 → 5 (2–9) | 0.4/1.2 → 1 (0–2) | 1.4/1.3 → 1 (0–3) | 15 (6–26) |
@@ -202,7 +218,7 @@ Line: MIA -2.5, total 223.5 (Draft Kings).
 | Simone Fontecchio | – | 12.8 (5.2) → 12 (4.3) | 6.6/4.3 → 6 (0–13) | 1.8/1.7 → 2 (0–4) | 0.8/0.6 → 1 (0–2) | 1.4/0.8 → 1 (0–3) | 9 (1–18) |
 
 ## MIN @ PHX, 21:00 ET
-Line: MIN -1.5, total 215.5 (Draft Kings).
+Line: MIN -1.5, total 216.5 (Draft Kings).
 **MIN** (1 rest day). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without LaMelo Ball: Bones Hyland min +10.9, pts +9.8, reb +2.5, ast +1.1 (n=6 vs 19)
 - Without Anthony Edwards: Bones Hyland min +10.7, pts +11.7, reb +0.5, ast +2.6 (n=21 vs 4)
@@ -217,7 +233,7 @@ Line: MIN -1.5, total 215.5 (Draft Kings).
 | Jaden McDaniels | – | 32.8 (3.8) → 34.2 (26.5) | 10.8/17.4 → 15 (7–24) | 7/6.5 → 6 (3–10) | 4/3.8 → 4 (1–7) | 1/1.6 → 1 (0–3) | 25 (14–37) |
 | Rudy Gobert | – | 31.6 (4.3) → 31.3 (23.6) | 12.2/8.7 → 10 (4–18) | 9.6/10.2 → 10 (5–16) | 2.8/1.9 → 2 (0–4) | 0/0 → 0 (0–0) | 23 (12–34) |
 | LaMelo Ball | Out | 31.4 (3.4) | 16.2/17.3 | 6.2/4.4 | 5.6/5.7 | 2.8/3.3 | – |
-| Terrence Shannon Jr. | – | 29.8 (4.6) → 26.5 (18.8) | 16.2/13.6 → 13 (6–22) | 1.8/3 → 2 (0–4) | 2.8/3 → 2 (0–5) | 2.4/1.5 → 2 (0–4) | 18 (8–28) |
+| Terrence Shannon Jr. | Day-To-Day | 29.8 (4.6) → 26.5 (18.8) | 16.2/13.6 → 13 (6–22) | 1.8/3 → 2 (0–4) | 2.8/3 → 2 (0–5) | 2.4/1.5 → 2 (0–4) | 18 (8–28) |
 | Bones Hyland | – | 24.8 (4.9) → 22.4 (14.7) | 20.2/12 → 14 (6–24) | 3.8/1.9 → 2 (1–5) | 4/3.2 → 3 (1–6) | 4.6/2.4 → 3 (1–6) | 20 (9–33) |
 | Trey Lyles | – | 24.8 (5.9) → 24 (16.1) | 10.4/7.2 → 9 (3–16) | 7/4.7 → 5 (2–9) | 1.2/1.2 → 1 (0–3) | 2/1.3 → 1 (0–3) | 16 (7–26) |
 | Joan Beringer | Day-To-Day | 21.8 (7.7) → 19.6 (9.8) | 8.6/5.5 → 8 (2–16) | 7.4/6.3 → 6 (2–11) | 1.4/0.6 → 1 (0–2) | 0/0 → 0 (0–0) | 15 (5–27) |
@@ -282,7 +298,7 @@ Line: DEN -5.5, total 236.5 (Draft Kings).
 | Cam Thomas | – | 16.8 (1.9) → 17.4 (9.7) | 8.5/8.5 → 10 (3–18) | 1.8/1.8 → 1 (0–4) | 2.5/2.5 → 2 (0–5) | 1/1 → 1 (0–2) | 14 (5–25) |
 
 ## ATL @ POR, 22:00 ET
-Line: POR -1.5, total 228.5 (Draft Kings).
+Line: POR -1.5, total 227.5 (Draft Kings).
 **ATL** (3 rest days). Out: CJ McCollum, Luguentz Dort, Asa Newell. Freed minutes: 61.9. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Asa Newell: Corey Kispert min +8.6, pts +1.9, reb +3.1, ast +0.6 (n=11 vs 5)
 - Without CJ McCollum: Corey Kispert min +6.6, pts +1, reb +2.8, ast +0.5 (n=9 vs 7)
