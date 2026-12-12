@@ -1,11 +1,11 @@
 # NBA board, 2026-12-12
 
-Slate updated 2026-12-12 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-12 06:12 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## MIL @ MEM, 17:00 ET
-Line: MEM -9.5, total 226.5 (DraftKings).
+Line: MEM -8.5, total 226.5 (DraftKings).
 **MIL** (1 rest day). Out: Kyle Kuzma, Myles Turner. Freed minutes: 53.6.
 - Without Kyle Kuzma: Pete Nance min +13.8, pts +2.5, reb +0.8, ast +1.8 (n=2 vs 6)
 - Without Kyle Kuzma: Nate Ament min +10, pts +3.7, reb +5.4, ast -0.2 (n=2 vs 21)
