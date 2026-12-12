@@ -1,13 +1,2599 @@
 {
- "credits_remaining": 201,
+ "credits_remaining": 200,
  "date": "2026-12-12",
  "groups": {
+  "basketball_nba|bucks@grizzlies|player_points": {
+   "api_away": "Milwaukee Bucks",
+   "api_home": "Memphis Grizzlies",
+   "away": "Bucks",
+   "close": true,
+   "commence_time": "2026-12-12T22:10:00Z",
+   "event_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+   "home": "Grizzlies",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|bucks@grizzlies|player_points_rebounds_assists": {
+   "api_away": "Milwaukee Bucks",
+   "api_home": "Memphis Grizzlies",
+   "away": "Bucks",
+   "close": true,
+   "commence_time": "2026-12-12T22:10:00Z",
+   "event_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+   "home": "Grizzlies",
+   "issues": [],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754392",
+       "event_sid": "1028754392",
+       "last_update": "2026-12-12T19:24:13Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": 115,
+         "sid": "4453547616",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -113,
+         "sid": "4453547808",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -112,
+         "sid": "4453506331",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -109,
+         "sid": "4453542010",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -125,
+         "sid": "4453796994",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -117,
+         "sid": "4454018905",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -115,
+         "sid": "4453939061",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -106,
+         "sid": "4454248362",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -113,
+         "sid": "4454219356",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/milwaukee-bucks-@-memphis-grizzlies-6%3A52463",
+       "event_sid": "6:52463",
+       "last_update": "2026-12-12T19:25:05Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 21.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989063-8410042&type=Single",
+         "player": "Jaime Jaquez Jr",
+         "price": -125,
+         "sid": "8410042",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989063-8410043&type=Single",
+         "player": "Jaime Jaquez Jr",
+         "price": -105,
+         "sid": "8410043",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989073-8410060&type=Single",
+         "player": "Jaylen Wells",
+         "price": -110,
+         "sid": "8410060",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989073-8410061&type=Single",
+         "player": "Jaylen Wells",
+         "price": -120,
+         "sid": "8410061",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989089-8410090&type=Single",
+         "player": "Ryan Rollins",
+         "price": -110,
+         "sid": "8410090",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989089-8410091&type=Single",
+         "player": "Ryan Rollins",
+         "price": -120,
+         "sid": "8410091",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989183-8410278&type=Single",
+         "player": "Cedric Coward",
+         "price": -120,
+         "sid": "8410278",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-4989183-8410279&type=Single",
+         "player": "Cedric Coward",
+         "price": -111,
+         "sid": "8410279",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5001614-8436593&type=Single",
+         "player": "Tyler Herro",
+         "price": -125,
+         "sid": "8436593",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5001614-8436594&type=Single",
+         "player": "Tyler Herro",
+         "price": -105,
+         "sid": "8436594",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5001620-8436605&type=Single",
+         "player": "Cam Spencer",
+         "price": -125,
+         "sid": "8436605",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5001620-8436606&type=Single",
+         "player": "Cam Spencer",
+         "price": -105,
+         "sid": "8436606",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5002645-8438905&type=Single",
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": "8438905",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5002645-8438906&type=Single",
+         "player": "Brayden Burries",
+         "price": -110,
+         "sid": "8438906",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5002748-8439103&type=Single",
+         "player": "Ousmane Dieng",
+         "price": -135,
+         "sid": "8439103",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52463-5002748-8439104&type=Single",
+         "player": "Ousmane Dieng",
+         "price": 100,
+         "sid": "8439104",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491204995",
+       "event_sid": "491204995",
+       "last_update": "2026-12-12T19:25:03Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -112,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -116,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -111,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -119,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -109,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -111,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -116,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -108,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -116,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -111,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -108,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -120,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -123,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -104,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -120,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -108,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754392",
+       "event_sid": "1028754392",
+       "last_update": "2026-12-12T19:24:23Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": 115,
+         "sid": "4453547616",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -157,
+         "sid": "4453547617",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -113,
+         "sid": "4453547808",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "4453547809",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -112,
+         "sid": "4453506331",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -122,
+         "sid": "4453506332",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -109,
+         "sid": "4453542010",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -124,
+         "sid": "4453542011",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -125,
+         "sid": "4453796994",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -108,
+         "sid": "4453796995",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -117,
+         "sid": "4454018905",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -115,
+         "sid": "4454018906",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -115,
+         "sid": "4453939061",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -117,
+         "sid": "4453939062",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -106,
+         "sid": "4454248362",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -129,
+         "sid": "4454248363",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -113,
+         "sid": "4454219356",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -120,
+         "sid": "4454219357",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392",
+       "event_sid": "1028754392",
+       "last_update": "2026-12-12T19:25:18Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 16.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4454219356|{wagerAmount}",
+         "player": "Jaylen Wells",
+         "price": -113,
+         "sid": "4454219356",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4454219357|{wagerAmount}",
+         "player": "Jaylen Wells",
+         "price": -120,
+         "sid": "4454219357",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453796994|{wagerAmount}",
+         "player": "Ousmane Dieng",
+         "price": -125,
+         "sid": "4453796994",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453796995|{wagerAmount}",
+         "player": "Ousmane Dieng",
+         "price": -108,
+         "sid": "4453796995",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4454248362|{wagerAmount}",
+         "player": "Jaime Jaquez Jr",
+         "price": -106,
+         "sid": "4454248362",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4454248363|{wagerAmount}",
+         "player": "Jaime Jaquez Jr",
+         "price": -129,
+         "sid": "4454248363",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453506331|{wagerAmount}",
+         "player": "Cam Spencer",
+         "price": -112,
+         "sid": "4453506331",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453506332|{wagerAmount}",
+         "player": "Cam Spencer",
+         "price": -122,
+         "sid": "4453506332",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453547808|{wagerAmount}",
+         "player": "Tyler Herro",
+         "price": -113,
+         "sid": "4453547808",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453547809|{wagerAmount}",
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "4453547809",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453547616|{wagerAmount}",
+         "player": "Kris Murray",
+         "price": 115,
+         "sid": "4453547616",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453547617|{wagerAmount}",
+         "player": "Kris Murray",
+         "price": -157,
+         "sid": "4453547617",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4454018905|{wagerAmount}",
+         "player": "Cedric Coward",
+         "price": -117,
+         "sid": "4454018905",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4454018906|{wagerAmount}",
+         "player": "Cedric Coward",
+         "price": -115,
+         "sid": "4454018906",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453542010|{wagerAmount}",
+         "player": "Ryan Rollins",
+         "price": -109,
+         "sid": "4453542010",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453542011|{wagerAmount}",
+         "player": "Ryan Rollins",
+         "price": -124,
+         "sid": "4453542011",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453939061|{wagerAmount}",
+         "player": "Brayden Burries",
+         "price": -115,
+         "sid": "4453939061",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754392?coupon={pickType}|4453939062|{wagerAmount}",
+         "player": "Brayden Burries",
+         "price": -117,
+         "sid": "4453939062",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/milwaukee-bucks-memphis-grizzlies-202612121700",
+       "event_sid": "34609656",
+       "last_update": "2026-12-12T19:23:38Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -220,
+         "sid": "2507312571",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 165,
+         "sid": "2507312572",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -170,
+         "sid": "2507312573",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 130,
+         "sid": "2507312574",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -135,
+         "sid": "2507312575",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 105,
+         "sid": "2507312576",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -110,
+         "sid": "2507053697",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": "2507053698",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 115,
+         "sid": "2507312577",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -150,
+         "sid": "2507312578",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -170,
+         "sid": "2507114691",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": 130,
+         "sid": "2507114692",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -145,
+         "sid": "2507114693",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": 110,
+         "sid": "2507114694",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -120,
+         "sid": "2507053699",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -110,
+         "sid": "2507053700",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": 100,
+         "sid": "2507114695",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -130,
+         "sid": "2507114696",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": 120,
+         "sid": "2507114697",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Cam Spencer",
+         "price": -160,
+         "sid": "2507114698",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -180,
+         "sid": "2507065493",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": 135,
+         "sid": "2507065494",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -150,
+         "sid": "2507065495",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": 115,
+         "sid": "2507065496",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -125,
+         "sid": "2507052861",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -105,
+         "sid": "2507052862",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -105,
+         "sid": "2507065497",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -125,
+         "sid": "2507065498",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": 115,
+         "sid": "2507065499",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Cedric Coward",
+         "price": -150,
+         "sid": "2507065500",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -200,
+         "sid": "2507067171",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": 150,
+         "sid": "2507067172",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -150,
+         "sid": "2507067173",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": 115,
+         "sid": "2507067174",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -120,
+         "sid": "2507053707",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -110,
+         "sid": "2507053708",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": 105,
+         "sid": "2507067175",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -135,
+         "sid": "2507067176",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": 130,
+         "sid": "2507067177",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Isaiah Stewart",
+         "price": -170,
+         "sid": "2507067178",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -180,
+         "sid": "2507065114",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 135,
+         "sid": "2507065115",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -145,
+         "sid": "2507066016",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 110,
+         "sid": "2507066017",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -115,
+         "sid": "2507053705",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -115,
+         "sid": "2507053706",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 105,
+         "sid": "2507065116",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -135,
+         "sid": "2507065117",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 130,
+         "sid": "2507066018",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -170,
+         "sid": "2507066019",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -230,
+         "sid": "2507065501",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": 170,
+         "sid": "2507065502",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -170,
+         "sid": "2507065503",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": 130,
+         "sid": "2507065504",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -135,
+         "sid": "2507065505",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": 105,
+         "sid": "2507065506",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -105,
+         "sid": "2507052857",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -125,
+         "sid": "2507052858",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": 120,
+         "sid": "2507065507",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Jaylen Wells",
+         "price": -160,
+         "sid": "2507065508",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -170,
+         "sid": "2507267622",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 130,
+         "sid": "2507267623",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -145,
+         "sid": "2507267624",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 110,
+         "sid": "2507267625",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "2507052855",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "2507052856",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 105,
+         "sid": "2507268487",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -135,
+         "sid": "2507268488",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 125,
+         "sid": "2507268489",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -165,
+         "sid": "2507268490",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -240,
+         "sid": "2507135683",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": 175,
+         "sid": "2507135684",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -170,
+         "sid": "2507135685",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": 130,
+         "sid": "2507135686",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -125,
+         "sid": "2507052853",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -105,
+         "sid": "2507052854",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": 105,
+         "sid": "2507135687",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -135,
+         "sid": "2507135688",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": 140,
+         "sid": "2507135689",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kris Murray",
+         "price": -185,
+         "sid": "2507135690",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -200,
+         "sid": "2507065136",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": 150,
+         "sid": "2507065137",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -150,
+         "sid": "2507065138",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": 115,
+         "sid": "2507065139",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -115,
+         "sid": "2507053691",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -115,
+         "sid": "2507053692",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": 110,
+         "sid": "2507065140",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -145,
+         "sid": "2507065141",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": 140,
+         "sid": "2507065142",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Ousmane Dieng",
+         "price": -185,
+         "sid": "2507065143",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -180,
+         "sid": "2507275693",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 135,
+         "sid": "2507275694",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -145,
+         "sid": "2507276170",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 110,
+         "sid": "2507276171",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -115,
+         "sid": "2507053701",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -115,
+         "sid": "2507053702",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 105,
+         "sid": "2507276034",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -135,
+         "sid": "2507276035",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 130,
+         "sid": "2507276041",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -170,
+         "sid": "2507276042",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -190,
+         "sid": "2507136116",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 145,
+         "sid": "2507136117",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -160,
+         "sid": "2507136118",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 120,
+         "sid": "2507136119",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -130,
+         "sid": "2507136120",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 100,
+         "sid": "2507136121",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -110,
+         "sid": "2507052859",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "2507052860",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 110,
+         "sid": "2507136122",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -145,
+         "sid": "2507136123",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -230,
+         "sid": "2507065106",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": 170,
+         "sid": "2507065107",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -180,
+         "sid": "2507066008",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": 135,
+         "sid": "2507066009",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -135,
+         "sid": "2507065108",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": 105,
+         "sid": "2507065109",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -110,
+         "sid": "2507053693",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -120,
+         "sid": "2507053694",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": 115,
+         "sid": "2507066010",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Zach Edey",
+         "price": -150,
+         "sid": "2507066011",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35173515",
+       "event_sid": "35173515",
+       "last_update": "2026-12-12T19:24:58Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397134067%232402046893_13L42648Q1-455224747Q20",
+         "player": "Tyler Herro",
+         "price": -112,
+         "sid": "0QA397134067#2402046893_13L42648Q1-455224747Q20",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397134067%232402046904_15L42648Q1-1028645666Q20",
+         "player": "Tyler Herro",
+         "price": -117,
+         "sid": "0QA397134067#2402046904_15L42648Q1-1028645666Q20",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397134007%232402147496_13L42648Q1992551795Q20",
+         "player": "Cedric Coward",
+         "price": -123,
+         "sid": "0QA397134007#2402147496_13L42648Q1992551795Q20",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397134007%232402147497_15L42648Q11314653630Q20",
+         "player": "Cedric Coward",
+         "price": -107,
+         "sid": "0QA397134007#2402147497_15L42648Q11314653630Q20",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133571%232402144756_13L42648Q11178320692Q20",
+         "player": "Cam Spencer",
+         "price": -121,
+         "sid": "0QA397133571#2402144756_13L42648Q11178320692Q20",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133571%232402144757_15L42648Q11261273411Q20",
+         "player": "Cam Spencer",
+         "price": -108,
+         "sid": "0QA397133571#2402144757_15L42648Q11261273411Q20",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133682%232402045415_13L42648Q11150749965Q20",
+         "player": "Kel'el Ware",
+         "price": -114,
+         "sid": "0QA397133682#2402045415_13L42648Q11150749965Q20",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133682%232402045467_15L42648Q1-1103599648Q20",
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "0QA397133682#2402045467_15L42648Q1-1103599648Q20",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133576%232402146701_13L42648Q11293211352Q20",
+         "player": "Jaime Jaquez Jr",
+         "price": -113,
+         "sid": "0QA397133576#2402146701_13L42648Q11293211352Q20",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133576%232402146702_15L42648Q1-746029333Q20",
+         "player": "Jaime Jaquez Jr",
+         "price": -116,
+         "sid": "0QA397133576#2402146702_15L42648Q1-746029333Q20",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133805%232402045006_13L42648Q11293211352Q20",
+         "player": "Ryan Rollins",
+         "price": -113,
+         "sid": "0QA397133805#2402045006_13L42648Q11293211352Q20",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133805%232402045057_15L42648Q1-746029333Q20",
+         "player": "Ryan Rollins",
+         "price": -116,
+         "sid": "0QA397133805#2402045057_15L42648Q1-746029333Q20",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133957%232402116102_13L42648Q1-1292882637Q20",
+         "player": "Brayden Burries",
+         "price": -111,
+         "sid": "0QA397133957#2402116102_13L42648Q1-1292882637Q20",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133957%232402116103_15L42648Q1-2119913821Q20",
+         "player": "Brayden Burries",
+         "price": -118,
+         "sid": "0QA397133957#2402116103_15L42648Q1-2119913821Q20",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397134127%232402047051_13L42648Q1725505769Q20",
+         "player": "Zach Edey",
+         "price": -108,
+         "sid": "0QA397134127#2402047051_13L42648Q1725505769Q20",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397134127%232402047052_15L42648Q11233333097Q20",
+         "player": "Zach Edey",
+         "price": -122,
+         "sid": "0QA397134127#2402047052_15L42648Q11233333097Q20",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133456%232402131962_13L42648Q12056725501Q20",
+         "player": "Isaiah Stewart",
+         "price": -119,
+         "sid": "0QA397133456#2402131962_13L42648Q12056725501Q20",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133456%232402131963_15L42648Q1-1425095255Q20",
+         "player": "Isaiah Stewart",
+         "price": -111,
+         "sid": "0QA397133456#2402131963_15L42648Q1-1425095255Q20",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133915%232402130641_13L42648Q12056725501Q20",
+         "player": "Jaylen Wells",
+         "price": -104,
+         "sid": "0QA397133915#2402130641_13L42648Q12056725501Q20",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133915%232402130642_15L42648Q1-1425095255Q20",
+         "player": "Jaylen Wells",
+         "price": -127,
+         "sid": "0QA397133915#2402130642_15L42648Q1-1425095255Q20",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133828%232402114571_13L42648Q1-1377184288Q20",
+         "player": "Ousmane Dieng",
+         "price": -116,
+         "sid": "0QA397133828#2402114571_13L42648Q1-1377184288Q20",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133828%232402114572_15L42648Q1-2057847312Q20",
+         "player": "Ousmane Dieng",
+         "price": -114,
+         "sid": "0QA397133828#2402114572_15L42648Q1-2057847312Q20",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133510%232402117633_13L42648Q11159653413Q20",
+         "player": "Kris Murray",
+         "price": -128,
+         "sid": "0QA397133510#2402117633_13L42648Q11159653413Q20",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397133510%232402117634_15L42648Q1-818994987Q20",
+         "player": "Kris Murray",
+         "price": -103,
+         "sid": "0QA397133510#2402117634_15L42648Q1-818994987Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/99c5949c-8802-4c44-b96c-5092af0294ff",
+       "event_sid": "99c5949c-8802-4c44-b96c-5092af0294ff",
+       "last_update": "2026-12-12T19:25:34Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a168dcab-4135-486d-b9a6-ba4c616741bc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cam Spencer",
+         "price": -120,
+         "sid": "a168dcab-4135-486d-b9a6-ba4c616741bc",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b27fde87-a8a5-4862-bc63-3368c6a78646&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cam Spencer",
+         "price": -110,
+         "sid": "b27fde87-a8a5-4862-bc63-3368c6a78646",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4c17ef17-ba27-4984-99bb-27628ee80b74&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Herro",
+         "price": -105,
+         "sid": "4c17ef17-ba27-4984-99bb-27628ee80b74",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bbe20624-345a-4af3-bd28-38b20ae247fc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Herro",
+         "price": -125,
+         "sid": "bbe20624-345a-4af3-bd28-38b20ae247fc",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8cf3de19-f11d-4595-98ae-b3ea4f177f42&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cedric Coward",
+         "price": -120,
+         "sid": "8cf3de19-f11d-4595-98ae-b3ea4f177f42",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8b0fba0c-fc61-41e5-a211-b8b6a99c80f2&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cedric Coward",
+         "price": -110,
+         "sid": "8b0fba0c-fc61-41e5-a211-b8b6a99c80f2",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a33b30e-b550-4cca-a95a-6f2047493568&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kel'el Ware",
+         "price": -110,
+         "sid": "2a33b30e-b550-4cca-a95a-6f2047493568",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7334b160-3b51-4878-a9a4-a47d75962d05&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kel'el Ware",
+         "price": -120,
+         "sid": "7334b160-3b51-4878-a9a4-a47d75962d05",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=07fb0b95-f7b0-41f1-a5ab-15e96594e23c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Zach Edey",
+         "price": -110,
+         "sid": "07fb0b95-f7b0-41f1-a5ab-15e96594e23c",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c8e8cc29-be30-45bc-b33a-53140c6d1143&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Zach Edey",
+         "price": -120,
+         "sid": "c8e8cc29-be30-45bc-b33a-53140c6d1143",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0e744b6e-1280-4aa3-b5ee-704e92ea56f7&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ryan Rollins",
+         "price": -105,
+         "sid": "0e744b6e-1280-4aa3-b5ee-704e92ea56f7",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=471743f2-16c3-470e-b559-9118af3cab69&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ryan Rollins",
+         "price": -125,
+         "sid": "471743f2-16c3-470e-b559-9118af3cab69",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=271821a2-f7f6-4a5e-8c62-be21408b6d43&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaime Jaquez Jr",
+         "price": -110,
+         "sid": "271821a2-f7f6-4a5e-8c62-be21408b6d43",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7c168bfc-7259-41bc-9bd4-d66af4af2901&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaime Jaquez Jr",
+         "price": -120,
+         "sid": "7c168bfc-7259-41bc-9bd4-d66af4af2901",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=28ca45ff-f2bd-4f50-88c8-b8bc553d78d7&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brayden Burries",
+         "price": -110,
+         "sid": "28ca45ff-f2bd-4f50-88c8-b8bc553d78d7",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3ad9f6d5-10bb-4dfc-879b-b56a574f9a87&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": "3ad9f6d5-10bb-4dfc-879b-b56a574f9a87",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a165479-5658-4eac-9d44-2860d3c68bc4&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Isaiah Stewart",
+         "price": -120,
+         "sid": "2a165479-5658-4eac-9d44-2860d3c68bc4",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ab44d57c-6b73-4dc7-a350-4fbeaf531a5d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Isaiah Stewart",
+         "price": -110,
+         "sid": "ab44d57c-6b73-4dc7-a350-4fbeaf531a5d",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3c8c678f-f1e3-4dca-810b-201d3d14fe20&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaylen Wells",
+         "price": -105,
+         "sid": "3c8c678f-f1e3-4dca-810b-201d3d14fe20",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=69c8cd5c-03ca-4866-8fc8-b3b3d087326f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaylen Wells",
+         "price": -125,
+         "sid": "69c8cd5c-03ca-4866-8fc8-b3b3d087326f",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bce056fb-4ba1-457f-9acb-83c0d83b4583&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Nate Ament",
+         "price": -115,
+         "sid": "bce056fb-4ba1-457f-9acb-83c0d83b4583",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1fe45547-bbd8-41ed-825f-cee2e5abfe7b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Nate Ament",
+         "price": -115,
+         "sid": "1fe45547-bbd8-41ed-825f-cee2e5abfe7b",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7aaa2fed-2f0a-4fcb-9d47-b4d0e9acc175&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kris Murray",
+         "price": -125,
+         "sid": "7aaa2fed-2f0a-4fcb-9d47-b4d0e9acc175",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6853fa98-5717-4989-9b0e-00d32913f257&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kris Murray",
+         "price": -105,
+         "sid": "6853fa98-5717-4989-9b0e-00d32913f257",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1d1c20ce-3648-4714-bd74-2722ee07deb1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Taylor Hendricks",
+         "price": -105,
+         "sid": "1d1c20ce-3648-4714-bd74-2722ee07deb1",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=db5a3c74-61f1-41c8-8054-e0aee322db03&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Taylor Hendricks",
+         "price": -125,
+         "sid": "db5a3c74-61f1-41c8-8054-e0aee322db03",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=429d2d4d-4d4a-4c4b-8c72-972a9a804598&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ousmane Dieng",
+         "price": -115,
+         "sid": "429d2d4d-4d4a-4c4b-8c72-972a9a804598",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f95f23b2-0a4c-456d-ba8a-8540770b48f9&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ousmane Dieng",
+         "price": -115,
+         "sid": "f95f23b2-0a4c-456d-ba8a-8540770b48f9",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/milwaukee-bucks-%40-memphis-grizzlies-36418357",
+       "event_sid": "36418357",
+       "last_update": "2026-12-12T19:25:04Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633271956&selectionId=92719057",
+         "player": "Brayden Burries",
+         "price": -106,
+         "sid": "92719057",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633271956&selectionId=92719056",
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": "92719056",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633265302&selectionId=26611574",
+         "player": "Tyler Herro",
+         "price": -118,
+         "sid": "26611574",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633265302&selectionId=26611575",
+         "player": "Tyler Herro",
+         "price": -108,
+         "sid": "26611575",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633270653&selectionId=53448179",
+         "player": "Ousmane Dieng",
+         "price": -125,
+         "sid": "53448179",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633270653&selectionId=53448178",
+         "player": "Ousmane Dieng",
+         "price": -102,
+         "sid": "53448178",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633265600&selectionId=43183325",
+         "player": "Ryan Rollins",
+         "price": -118,
+         "sid": "43183325",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633265600&selectionId=43183330",
+         "player": "Ryan Rollins",
+         "price": -108,
+         "sid": "43183330",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633269989&selectionId=43072643",
+         "player": "Jaime Jaquez Jr",
+         "price": 100,
+         "sid": "43072643",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633269989&selectionId=43072644",
+         "player": "Jaime Jaquez Jr",
+         "price": -128,
+         "sid": "43072644",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633273679&selectionId=65284710",
+         "player": "Jaylen Wells",
+         "price": -125,
+         "sid": "65284710",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633273679&selectionId=65284709",
+         "player": "Jaylen Wells",
+         "price": -102,
+         "sid": "65284709",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633268440&selectionId=50596621",
+         "player": "Kel'el Ware",
+         "price": -111,
+         "sid": "50596621",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633268440&selectionId=50596622",
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "50596622",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633272159&selectionId=50729407",
+         "player": "Cam Spencer",
+         "price": -113,
+         "sid": "50729407",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633272159&selectionId=50729406",
+         "player": "Cam Spencer",
+         "price": -113,
+         "sid": "50729406",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633272563&selectionId=76584720",
+         "player": "Cedric Coward",
+         "price": -115,
+         "sid": "76584720",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633272563&selectionId=76584726",
+         "player": "Cedric Coward",
+         "price": -111,
+         "sid": "76584726",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/2861386306467004848",
+       "event_sid": "2861386306467004848",
+       "last_update": "2026-12-12T19:25:30Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 22.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3390906923357438374",
+         "player": "Jaime Jaquez Jr",
+         "price": -105,
+         "sid": "3390906923357438374",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1245082438403752358",
+         "player": "Jaime Jaquez Jr",
+         "price": -125,
+         "sid": "1245082438403752358",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8552836938835558830",
+         "player": "Cam Spencer",
+         "price": -120,
+         "sid": "8552836938835558830",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5178479733656125870",
+         "player": "Cam Spencer",
+         "price": -110,
+         "sid": "5178479733656125870",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2695236227017343403",
+         "player": "Brayden Burries",
+         "price": -110,
+         "sid": "2695236227017343403",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8559397930876928427",
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": "8559397930876928427",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2661303374038827434",
+         "player": "Kris Murray",
+         "price": -125,
+         "sid": "2661303374038827434",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/609878559399477674",
+         "player": "Kris Murray",
+         "price": -105,
+         "sid": "609878559399477674",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1644940663845945762",
+         "player": "Ryan Rollins",
+         "price": -125,
+         "sid": "1644940663845945762",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2466706858352705954",
+         "player": "Ryan Rollins",
+         "price": -105,
+         "sid": "2466706858352705954",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3016516788828635568",
+         "player": "Ousmane Dieng",
+         "price": -120,
+         "sid": "3016516788828635568",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5217088156752544176",
+         "player": "Ousmane Dieng",
+         "price": -110,
+         "sid": "5217088156752544176",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7482926534901236142",
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "7482926534901236142",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6875679457020084654",
+         "player": "Tyler Herro",
+         "price": -110,
+         "sid": "6875679457020084654",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5302097997765673379",
+         "player": "Cedric Coward",
+         "price": -120,
+         "sid": "5302097997765673379",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7543448052940538275",
+         "player": "Cedric Coward",
+         "price": -110,
+         "sid": "7543448052940538275",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1476844817930650024",
+         "player": "Jaylen Wells",
+         "price": -120,
+         "sid": "1476844817930650024",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/819424825450824104",
+         "player": "Jaylen Wells",
+         "price": -110,
+         "sid": "819424825450824104",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-12T19:25:50Z",
+     "kind": "lock",
+     "minutes_to_tip": 164.2,
+     "raw": "raw/2026-12-12/2bc28d93b1ed10f1fe59e33cbcff8120-player_points_rebounds_assists-lock-20261212T192550109850Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|magic@76ers|player_points_rebounds_assists": {
+   "api_away": "Orlando Magic",
+   "api_home": "Philadelphia 76ers",
+   "away": "Magic",
+   "close": true,
+   "commence_time": "2026-12-13T00:40:00Z",
+   "event_id": "ce52f05acc97569d227181b0b9bc145d",
+   "home": "76ers",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|nuggets@jazz|player_points_rebounds_assists": {
+   "api_away": "Denver Nuggets",
+   "api_home": "Utah Jazz",
+   "away": "Nuggets",
+   "close": true,
+   "commence_time": "2026-12-13T02:40:00Z",
+   "event_id": "35922eac8c75252400466bad9209f15b",
+   "home": "Jazz",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|timberwolves@suns|player_assists": {
+   "api_away": "Minnesota Timberwolves",
+   "api_home": "Phoenix Suns",
+   "away": "Timberwolves",
+   "close": true,
+   "commence_time": "2026-12-13T02:10:00Z",
+   "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+   "home": "Suns",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|timberwolves@suns|player_points": {
+   "api_away": "Minnesota Timberwolves",
+   "api_home": "Phoenix Suns",
+   "away": "Timberwolves",
+   "close": true,
+   "commence_time": "2026-12-13T02:10:00Z",
+   "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+   "home": "Suns",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|timberwolves@suns|player_points_rebounds_assists": {
+   "api_away": "Minnesota Timberwolves",
+   "api_home": "Phoenix Suns",
+   "away": "Timberwolves",
+   "close": true,
+   "commence_time": "2026-12-13T02:10:00Z",
+   "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+   "home": "Suns",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|timberwolves@suns|player_rebounds": {
+   "api_away": "Minnesota Timberwolves",
+   "api_home": "Phoenix Suns",
+   "away": "Timberwolves",
+   "close": true,
+   "commence_time": "2026-12-13T02:10:00Z",
+   "event_id": "8a13fda6e93d0296138ec932e27ce4c7",
+   "home": "Suns",
+   "issues": [
+    "2026-12-12T19:25:50Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_rebounds",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
   "basketball_ncaab|slate|h2h": {
    "away": "*",
    "close": false,
    "commence_time": "2026-12-13T04:59:00Z",
    "event_id": "slate",
-   "games": 91,
+   "games": 88,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -21121,8 +23707,8 @@
   }
  },
  "issues": [],
- "spent_month": 299,
- "spent_today": 1,
+ "spent_month": 300,
+ "spent_today": 2,
  "stop": null,
- "updated": "2026-12-12T16:36:08Z"
+ "updated": "2026-12-12T19:25:50Z"
 }
