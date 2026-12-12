@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_et": "2026-12-11 16:15",
+ "updated_et": "2026-12-11 22:24",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "BOS",
    "away_name": "San Antonio Spurs",
    "home_name": "Boston Celtics",
-   "state": "pre",
+   "state": "in",
    "spread_text": "SA -2.5",
    "spread": 2.5,
    "total": 213.5,
@@ -22,18 +22,11 @@
  "injuries": {
   "San Antonio Spurs": [
    {
-    "player": "Dylan Harper",
-    "status": "Day-To-Day",
-    "detail": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
-    "type": "day-to-day",
-    "updated": "2026-12-11T19:09Z"
-   },
-   {
-    "player": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "detail": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
-    "type": "day-to-day",
-    "updated": "2026-12-11T19:05Z"
+    "player": "De'Aaron Fox",
+    "status": "Out",
+    "detail": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+    "type": "out",
+    "updated": "2026-12-12T02:48Z"
    },
    {
     "player": "Luke Kornet",
@@ -65,5 +58,27 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-11 22:24",
+   "team": "San Antonio Spurs",
+   "player": "De'Aaron Fox",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-11 22:24",
+   "team": "San Antonio Spurs",
+   "player": "Dylan Harper",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-11 22:24",
+   "team": "San Antonio Spurs",
+   "player": "Victor Wembanyama",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  }
+ ]
 }
