@@ -1,11 +1,11 @@
 # NBA board, 2026-12-12
 
-Slate updated 2026-12-12 06:12 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-12 06:58 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## MIL @ MEM, 17:00 ET
-Line: MEM -8.5, total 226.5 (DraftKings).
+Line: MEM -8.5, total 226.5 (Draft Kings).
 **MIL** (1 rest day). Out: Kyle Kuzma, Myles Turner. Freed minutes: 53.6.
 - Without Kyle Kuzma: Pete Nance min +13.8, pts +2.5, reb +0.8, ast +1.8 (n=2 vs 6)
 - Without Kyle Kuzma: Nate Ament min +10, pts +3.7, reb +5.4, ast -0.2 (n=2 vs 21)
@@ -47,7 +47,7 @@ Line: MEM -8.5, total 226.5 (DraftKings).
 | Jahmai Mashack | – | 16.2 (7.5) → 15.3 (5.7) | 1.6/1 → 3 (0–7) | 3/1.7 → 2 (0–5) | 1.4/1.4 → 1 (0–4) | 0.2/0.2 → 0 (0–1) | 6 (0–14) |
 
 ## CHA @ WSH, 19:00 ET
-Line: WSH -1.5, total 218.5 (DraftKings).
+Line: WSH -1.5, total 218.5 (Draft Kings).
 **CHA** (1 rest day). Out: Kon Knueppel. Freed minutes: 6.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -85,7 +85,7 @@ Line: WSH -1.5, total 218.5 (DraftKings).
 | Tristan Vukcevic | Out | none this season; last season 13.7 min, 9 pts | | | | |
 
 ## ORL @ PHI, 19:30 ET
-Line: PHI -3.5, total 215.5 (DraftKings).
+Line: PHI -3.5, total 214.5 (Draft Kings).
 **ORL** (1 rest day). Out: Paolo Banchero. Freed minutes: 33.5. Out all season so far (already in the lines): Izaiyah Nelson, Noah Penda, Jonathan Isaac.
 - Without Paolo Banchero: Nikola Vucevic min +9, pts +4.5, reb +2.1, ast +0.6 (n=17 vs 2)
 - Without Paolo Banchero: Franz Wagner min +5.9, pts +5.5, reb +1, ast +3.1 (n=20 vs 2)
@@ -127,7 +127,7 @@ Line: PHI -3.5, total 215.5 (DraftKings).
 | Jabari Walker | – | 15.6 (5.4) → 15.4 (7.7) | 4.2/6.1 → 5 (0–10) | 4.2/4.5 → 4 (1–7) | 0.2/0.9 → 0 (0–2) | 0/0.5 → 0 (0–1) | 9 (2–18) |
 
 ## GS @ CLE, 20:00 ET
-Line: CLE -3.5, total 233.5 (DraftKings).
+Line: CLE -2.5, total 232.5 (Draft Kings).
 **GS** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -165,7 +165,7 @@ Line: CLE -3.5, total 233.5 (DraftKings).
 | Riley Minix | – | 13.8 (6.2) → 14 (5.5) | 3/3 → 6 (1–13) | 2/2 → 1 (0–3) | 0/0 → 1 (0–2) | 0.5/0.5 → 1 (0–2) | 8 (1–17) |
 
 ## NY @ MIA, 20:30 ET
-Line: MIA -2.5, total 223.5 (DraftKings).
+Line: MIA -2.5, total 223.5 (Draft Kings).
 **NY** (1 rest day). Out: Miles McBride, Jordan Clarkson. Freed minutes: 27.6.
 - Without Miles McBride: Pacome Dadiet min +10.3, pts +2.2, reb +1.4, ast +0.4 (n=3 vs 8)
 - Without Miles McBride: Jose Alvarado min +8.3, pts +10.4, reb +0.2, ast +1 (n=3 vs 14)
@@ -202,7 +202,7 @@ Line: MIA -2.5, total 223.5 (DraftKings).
 | Simone Fontecchio | – | 12.8 (5.2) → 12 (4.3) | 6.6/4.3 → 6 (0–13) | 1.8/1.7 → 2 (0–4) | 0.8/0.6 → 1 (0–2) | 1.4/0.8 → 1 (0–3) | 9 (1–18) |
 
 ## MIN @ PHX, 21:00 ET
-Line: MIN -2.5, total 215.5 (DraftKings).
+Line: MIN -1.5, total 215.5 (Draft Kings).
 **MIN** (1 rest day). Out: Anthony Edwards, LaMelo Ball, Jaylen Clark. Freed minutes: 75.9. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without LaMelo Ball: Bones Hyland min +10.9, pts +9.8, reb +2.5, ast +1.1 (n=6 vs 19)
 - Without Anthony Edwards: Bones Hyland min +10.7, pts +11.7, reb +0.5, ast +2.6 (n=21 vs 4)
@@ -240,7 +240,7 @@ Line: MIN -2.5, total 215.5 (DraftKings).
 | Mark Williams | Out | none this season; last season 23.6 min, 11.7 pts | | | | |
 
 ## DEN @ UTAH, 21:30 ET
-Line: DEN -5.5, total 236.5 (DraftKings).
+Line: DEN -5.5, total 236.5 (Draft Kings).
 **DEN** (1 rest day). Out: Spencer Jones. Freed minutes: 17.7.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without Spencer Jones: Trevon Brazile min +8.7, pts +4.1, reb +2.3, ast +0.1 (n=11 vs 11)
@@ -282,7 +282,7 @@ Line: DEN -5.5, total 236.5 (DraftKings).
 | Cam Thomas | – | 16.8 (1.9) → 17.4 (9.7) | 8.5/8.5 → 10 (3–18) | 1.8/1.8 → 1 (0–4) | 2.5/2.5 → 2 (0–5) | 1/1 → 1 (0–2) | 14 (5–25) |
 
 ## ATL @ POR, 22:00 ET
-Line: POR -1.5, total 228.5 (DraftKings).
+Line: POR -1.5, total 228.5 (Draft Kings).
 **ATL** (3 rest days). Out: CJ McCollum, Luguentz Dort, Asa Newell. Freed minutes: 61.9. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Asa Newell: Corey Kispert min +8.6, pts +1.9, reb +3.1, ast +0.6 (n=11 vs 5)
 - Without CJ McCollum: Corey Kispert min +6.6, pts +1, reb +2.8, ast +0.5 (n=9 vs 7)
