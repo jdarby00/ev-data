@@ -1,6 +1,6 @@
 # Scoreboard
 
-Built Sat 12 Dec 2026, 2:51 AM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
+Built Sat 12 Dec 2026, 5:06 AM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
 
 ## Jake's real money
 
