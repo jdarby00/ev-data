@@ -1,6 +1,6 @@
 # NBA board, 2026-12-13
 
-Slate updated 2026-12-13 04:08 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-13 04:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -42,7 +42,7 @@ Line: BOS -8.5, total 212.5 (DraftKings).
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
 ## TOR @ OKC, 15:30 ET
-Line: OKC -4.5, total 223.5 (DraftKings).
+Line: OKC -4.5, total 222.5 (DraftKings).
 **TOR** (2 rest days). Out: Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 34.7.
 - Without Kawhi Leonard: Alijah Martin min +10.6, pts +3.9, reb +1.9, ast +0.8 (n=19 vs 2)
 - Without Kawhi Leonard: Jamison Battle min +9.3, pts +3.5, reb +0.1, ast +0.4 (n=21 vs 2)
@@ -163,7 +163,7 @@ Line: HOU -10.5, total 226.5 (DraftKings).
 | Patrick Williams | – | 18.2 (3.4) → 18.2 (10.5) | 4.8/6.2 → 5 (1–11) | 2.6/2.8 → 2 (0–5) | 1.2/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–3) | 9 (2–17) |
 
 ## LAC @ SA, 19:00 ET
-Line: SA -6.5, total 222.5 (DraftKings).
+Line: SA -6.5, total 221.5 (DraftKings).
 **LAC** (2 rest days). Out: Yanic Konan Niederhauser. Freed minutes: 12.6. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Yanic Konan Niederhauser: Kobe Sanders min +10.2, pts +4.4, reb +1.8, ast +1.8 (n=17 vs 5)
 - Without Yanic Konan Niederhauser: Isaiah Jackson min +9, pts +3.7, reb +1.8, ast +0.6 (n=17 vs 5)
