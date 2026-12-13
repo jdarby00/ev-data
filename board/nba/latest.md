@@ -1,20 +1,32 @@
 # NBA board, 2026-12-13
 
-Slate updated 2026-12-13 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-13 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 14:05 Boston Celtics: Neemias Queta Day-To-Day → Out
+- 14:05 Boston Celtics: Paul George Day-To-Day → Out
+- 14:05 Boston Celtics: Payton Pritchard not listed → Out
+- 14:05 Chicago Bulls: Leonard Miller Day-To-Day → Out
+- 14:05 Indiana Pacers: Johnny Furphy not listed → Out
+
 ## BOS @ BKN, 15:00 ET
-Line: BOS -8.5, total 212.5 (DraftKings).
-**BOS** (1 rest day). Out: none listed. Freed minutes: 0.
+Line: BOS -7.5, total 213.5 (Draft Kings).
+**BOS** (1 rest day). Out: Paul George, Payton Pritchard, Neemias Queta. Freed minutes: 82.6.
+- Without Paul George: Hugo Gonzalez min +6.2, pts +0.5, reb +0.8, ast +0.3 (n=4 vs 20)
+- Without Paul George: Chris Cenac Jr. min -5.6, pts -2, reb -2, ast -0.5 (n=2 vs 8)
+- Without Paul George: Baylor Scheierman min +4.9, pts +5.2, reb +1.9, ast +0.9 (n=4 vs 21)
+- Without Paul George: Mitchell Robinson min -3.8, pts -1.6, reb -1.5, ast -0.8 (n=3 vs 16)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Jayson Tatum | – | 37.2 (2.6) → 36.5 (28.8) | 22.6/25.8 → 24 (13–35) | 10.4/7.7 → 10 (6–16) | 6.6/6.7 → 6 (3–10) | 2.6/2.7 → 3 (1–5) | 40 (25–56) |
-| Paul George | Day-To-Day | 32.8 (4.5) → 32.5 (24.8) | 16/18.8 → 17 (9–27) | 5/5.3 → 5 (2–9) | 4/4 → 4 (1–7) | 1.8/3 → 2 (1–5) | 26 (15–39) |
+| Paul George | Out | 32.8 (4.5) | 16/18.8 | 5/5.3 | 4/4 | 1.8/3 | – |
 | Derrick White | – | 31.6 (2.9) → 31.9 (24.2) | 15.4/13.1 → 15 (7–24) | 3/3.2 → 3 (1–6) | 5.4/4.9 → 5 (2–8) | 2.8/2 → 2 (1–5) | 23 (12–35) |
-| Payton Pritchard | – | 29.2 (3.3) → 29.7 (22) | 16.6/13.4 → 15 (7–23) | 1.6/2.8 → 2 (1–5) | 3.8/4.1 → 4 (2–8) | 2/2.2 → 2 (0–4) | 22 (11–33) |
-| Neemias Queta | Day-To-Day | 22.6 (4.4) → 23.9 (16.2) | 9.8/10.4 → 10 (3–17) | 5.4/7.2 → 7 (3–12) | 2/2 → 2 (0–4) | 0.6/0.3 → 0 (0–1) | 19 (9–30) |
+| Payton Pritchard | Out | 29.2 (3.3) | 16.6/13.4 | 1.6/2.8 | 3.8/4.1 | 2/2.2 | – |
+| Neemias Queta | Out | 22.6 (4.4) | 9.8/10.4 | 5.4/7.2 | 2/2 | 0.6/0.3 | – |
 | Mitchell Robinson | – | 21.4 (3.9) → 20.2 (12.5) | 4.8/5.1 → 5 (1–10) | 7.8/6 → 8 (3–13) | 0.2/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 14 (5–24) |
 | Baylor Scheierman | – | 20 (4) → 19.5 (11.8) | 8.2/6.2 → 6 (1–12) | 5.2/3.9 → 4 (1–8) | 2/1.4 → 1 (0–4) | 1.4/1.3 → 1 (0–3) | 12 (4–21) |
 | Hugo Gonzalez | – | 15.2 (6.4) → 14.1 (5.6) | 4/4.1 → 4 (0–9) | 1.8/2.5 → 2 (0–6) | 1.4/0.8 → 0 (0–2) | 0.8/0.6 → 0 (0–2) | 7 (1–15) |
@@ -42,7 +54,7 @@ Line: BOS -8.5, total 212.5 (DraftKings).
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
 ## TOR @ OKC, 15:30 ET
-Line: OKC -4.5, total 222.5 (DraftKings).
+Line: OKC -4.5, total 221.5 (Draft Kings).
 **TOR** (2 rest days). Out: Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 34.7.
 - Without Kawhi Leonard: Alijah Martin min +10.6, pts +3.9, reb +1.9, ast +0.8 (n=19 vs 2)
 - Without Kawhi Leonard: Jamison Battle min +9.3, pts +3.5, reb +0.1, ast +0.4 (n=21 vs 2)
@@ -84,7 +96,7 @@ Line: OKC -4.5, total 222.5 (DraftKings).
 | Jaylin Williams | – | 18.2 (6.6) → 16.9 (8.3) | 2.4/2.9 → 5 (0–10) | 2.8/3.4 → 4 (1–7) | 1.2/1.4 → 2 (0–4) | 0.6/0.8 → 1 (0–3) | 10 (2–19) |
 
 ## DET @ IND, 17:00 ET
-Line: IND -1.5, total 218.5 (DraftKings).
+Line: IND -2.5, total 218.5 (Draft Kings).
 **DET** (2 rest days). Out: Cade Cunningham, Paul Reed, Jalen Duren, Javonte Green, Taurean Prince. Freed minutes: 104.6.
 - Without Paul Reed: Tolu Smith min +17.1, pts +9.3, reb +7.5, ast +0.4 (n=2 vs 11)
 - Without Jalen Duren: Daniss Jenkins min +13.9, pts +6, reb +0, ast +0.5 (n=21 vs 2)
@@ -105,7 +117,7 @@ Line: IND -1.5, total 218.5 (DraftKings).
 | Ronald Holland II | – | 17.6 (3.9) → 17.3 (9.6) | 7.8/6 → 7 (1–13) | 2.4/3.6 → 3 (1–6) | 2.2/1.8 → 1 (0–3) | 0.4/0.7 → 0 (0–2) | 11 (3–21) |
 | Elijah Harkless | – | 16.4 (7.1) → 14.5 (5.4) | 4.6/3.8 → 4 (0–10) | 2.2/1.5 → 1 (0–4) | 4.6/3 → 2 (0–5) | 0.8/0.6 → 0 (0–2) | 8 (1–17) |
 
-**IND** (2 rest days). Out: Quenton Jackson, Ben Sheppard. Freed minutes: 33.
+**IND** (2 rest days). Out: Quenton Jackson, Ben Sheppard. Freed minutes: 33. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Kelly Oubre Jr. min +9.4, pts +3.9, reb +1.9, ast -0.9 (n=3 vs 19)
 - Without Quenton Jackson: Jarace Walker min -9.1, pts -3.7, reb -3.3, ast -1.3 (n=2 vs 18)
 - Without Quenton Jackson: Tyrese Haliburton min -6.1, pts +3.7, reb -1.5, ast -2.8 (n=2 vs 5)
@@ -126,7 +138,7 @@ Line: IND -1.5, total 218.5 (DraftKings).
 | Jay Huff | – | 12.4 (7.5) → 13.4 (3.8) | 9/7.3 → 6 (0–15) | 2.4/2.8 → 2 (0–6) | 0.4/0.7 → 1 (0–2) | 1.2/1 → 1 (0–3) | 10 (1–21) |
 
 ## HOU @ CHI, 18:00 ET
-Line: HOU -10.5, total 226.5 (DraftKings).
+Line: HOU -10.5, total 227.5 (Draft Kings).
 **HOU** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -142,11 +154,11 @@ Line: HOU -10.5, total 226.5 (DraftKings).
 | Steven Adams | – | 14.4 (3) → 14.6 (6.9) | 4/4 → 4 (0–8) | 4.8/4.4 → 5 (1–10) | 0.4/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 10 (2–19) |
 | Clint Capela | – | 12.2 (8.5) → 10.6 (0) | 1.8/2.6 → 2 (0–8) | 4.4/4.2 → 3 (0–9) | 2/1.4 → 0 (0–2) | 0/0 → 0 (0–0) | 7 (0–18) |
 
-**CHI** (2 rest days). Out: Norman Powell, Caleb Wilson. Freed minutes: 60.
+**CHI** (2 rest days). Out: Norman Powell, Caleb Wilson, Leonard Miller. Freed minutes: 73.5.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Norman Powell: Jordan Hawkins min +14.1, pts +7.5, reb +1.6, ast +1.6 (n=9 vs 5)
 - Without Caleb Wilson: Buddy Hield min +11.4, pts +8.4, reb +2.3, ast +0.6 (n=13 vs 8)
-- Without Norman Powell: Buddy Hield min +10.4, pts +7.8, reb +2.1, ast +1.1 (n=7 vs 14)
+- Without Leonard Miller: Buddy Hield min +10.6, pts +6.9, reb +1.9, ast +1.3 (n=8 vs 13)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -163,7 +175,7 @@ Line: HOU -10.5, total 226.5 (DraftKings).
 | Patrick Williams | – | 18.2 (3.4) → 18.2 (10.5) | 4.8/6.2 → 5 (1–11) | 2.6/2.8 → 2 (0–5) | 1.2/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–3) | 9 (2–17) |
 
 ## LAC @ SA, 19:00 ET
-Line: SA -6.5, total 221.5 (DraftKings).
+Line: SA -7.5, total 220.5 (Draft Kings).
 **LAC** (2 rest days). Out: Yanic Konan Niederhauser. Freed minutes: 12.6. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Yanic Konan Niederhauser: Kobe Sanders min +10.2, pts +4.4, reb +1.8, ast +1.8 (n=17 vs 5)
 - Without Yanic Konan Niederhauser: Isaiah Jackson min +9, pts +3.7, reb +1.8, ast +0.6 (n=17 vs 5)
@@ -205,7 +217,7 @@ Line: SA -6.5, total 221.5 (DraftKings).
 | Jayden Quaintance | Out | no games | | | | |
 
 ## NO @ SAC, 21:00 ET
-Line: NO -4.5, total 231.5 (DraftKings).
+Line: NO -4.5, total 229.5 (Draft Kings).
 **NO** (2 rest days). Out: Bennedict Mathurin, Karlo Matkovic. Freed minutes: 30.5.
 - Without Karlo Matkovic: Bryce McGowens min +10.5, pts +11.1, reb +2.4, ast +0.7 (n=2 vs 10)
 - Without Bennedict Mathurin: DeAndre Jordan min -8.5, pts -1.2, reb -5.5, ast -0.5 (n=2 vs 4)

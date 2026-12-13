@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_et": "2026-12-13 05:20",
+ "updated_et": "2026-12-13 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,10 +12,10 @@
    "away_name": "Boston Celtics",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "BOS -8.5",
-   "spread": 8.5,
-   "total": 212.5,
-   "odds_source": "DraftKings",
+   "spread_text": "BOS -7.5",
+   "spread": 7.5,
+   "total": 213.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -28,8 +28,8 @@
    "state": "pre",
    "spread_text": "OKC -4.5",
    "spread": -4.5,
-   "total": 222.5,
-   "odds_source": "DraftKings",
+   "total": 221.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -40,10 +40,10 @@
    "away_name": "Detroit Pistons",
    "home_name": "Indiana Pacers",
    "state": "pre",
-   "spread_text": "IND -1.5",
-   "spread": -1.5,
+   "spread_text": "IND -2.5",
+   "spread": -2.5,
    "total": 218.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -56,8 +56,8 @@
    "state": "pre",
    "spread_text": "HOU -10.5",
    "spread": 10.5,
-   "total": 226.5,
-   "odds_source": "DraftKings",
+   "total": 227.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -68,10 +68,10 @@
    "away_name": "LA Clippers",
    "home_name": "San Antonio Spurs",
    "state": "pre",
-   "spread_text": "SA -6.5",
-   "spread": -6.5,
-   "total": 221.5,
-   "odds_source": "DraftKings",
+   "spread_text": "SA -7.5",
+   "spread": -7.5,
+   "total": 220.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -84,26 +84,33 @@
    "state": "pre",
    "spread_text": "NO -4.5",
    "spread": 4.5,
-   "total": 231.5,
-   "odds_source": "DraftKings",
+   "total": 229.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Boston Celtics": [
    {
-    "player": "Paul George",
-    "status": "Day-To-Day",
-    "detail": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T21:20Z"
+    "player": "Neemias Queta",
+    "status": "Out",
+    "detail": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+    "type": "out",
+    "updated": "2026-12-13T18:50Z"
    },
    {
-    "player": "Neemias Queta",
-    "status": "Day-To-Day",
-    "detail": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T21:16Z"
+    "player": "Paul George",
+    "status": "Out",
+    "detail": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+    "type": "out",
+    "updated": "2026-12-13T18:50Z"
+   },
+   {
+    "player": "Payton Pritchard",
+    "status": "Out",
+    "detail": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+    "type": "out",
+    "updated": "2026-12-13T15:25Z"
    }
   ],
   "Brooklyn Nets": [
@@ -132,10 +139,10 @@
   "Chicago Bulls": [
    {
     "player": "Leonard Miller",
-    "status": "Day-To-Day",
-    "detail": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T20:40Z"
+    "status": "Out",
+    "detail": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+    "type": "out",
+    "updated": "2026-12-13T18:07Z"
    },
    {
     "player": "Norman Powell",
@@ -190,6 +197,13 @@
    }
   ],
   "Indiana Pacers": [
+   {
+    "player": "Johnny Furphy",
+    "status": "Out",
+    "detail": "Furphy (knee) is out for Sunday's game against the Pistons.",
+    "type": "out",
+    "updated": "2026-12-13T16:16Z"
+   },
    {
     "player": "Tyrese Haliburton",
     "status": "Day-To-Day",
@@ -365,5 +379,41 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-13 14:05",
+   "team": "Boston Celtics",
+   "player": "Neemias Queta",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 14:05",
+   "team": "Boston Celtics",
+   "player": "Paul George",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 14:05",
+   "team": "Boston Celtics",
+   "player": "Payton Pritchard",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 14:05",
+   "team": "Chicago Bulls",
+   "player": "Leonard Miller",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 14:05",
+   "team": "Indiana Pacers",
+   "player": "Johnny Furphy",
+   "from": "not listed",
+   "to": "Out"
+  }
+ ]
 }
