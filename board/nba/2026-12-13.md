@@ -1,11 +1,11 @@
 # NBA board, 2026-12-13
 
-Slate updated 2026-12-13 01:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-13 02:57 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## BOS @ BKN, 15:00 ET
-Line: BOS -8.5, total 212.5 (Draft Kings).
+Line: BOS -8.5, total 212.5 (DraftKings).
 **BOS** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -42,7 +42,7 @@ Line: BOS -8.5, total 212.5 (Draft Kings).
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
 ## TOR @ OKC, 15:30 ET
-Line: OKC -4.5, total 223.5 (Draft Kings).
+Line: OKC -4.5, total 223.5 (DraftKings).
 **TOR** (2 rest days). Out: Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 34.7.
 - Without Kawhi Leonard: Alijah Martin min +10.6, pts +3.9, reb +1.9, ast +0.8 (n=19 vs 2)
 - Without Kawhi Leonard: Jamison Battle min +9.3, pts +3.5, reb +0.1, ast +0.4 (n=21 vs 2)
@@ -84,7 +84,7 @@ Line: OKC -4.5, total 223.5 (Draft Kings).
 | Jaylin Williams | – | 18.2 (6.6) → 16.9 (8.3) | 2.4/2.9 → 5 (0–10) | 2.8/3.4 → 4 (1–7) | 1.2/1.4 → 2 (0–4) | 0.6/0.8 → 1 (0–3) | 10 (2–19) |
 
 ## DET @ IND, 17:00 ET
-Line: IND -1.5, total 218.5 (Draft Kings).
+Line: IND -1.5, total 218.5 (DraftKings).
 **DET** (2 rest days). Out: Cade Cunningham, Paul Reed, Jalen Duren, Javonte Green, Taurean Prince. Freed minutes: 104.6.
 - Without Paul Reed: Tolu Smith min +17.1, pts +9.3, reb +7.5, ast +0.4 (n=2 vs 11)
 - Without Jalen Duren: Daniss Jenkins min +13.9, pts +6, reb +0, ast +0.5 (n=21 vs 2)
@@ -126,7 +126,7 @@ Line: IND -1.5, total 218.5 (Draft Kings).
 | Jay Huff | – | 12.4 (7.5) → 13.4 (3.8) | 9/7.3 → 6 (0–15) | 2.4/2.8 → 2 (0–6) | 0.4/0.7 → 1 (0–2) | 1.2/1 → 1 (0–3) | 10 (1–21) |
 
 ## HOU @ CHI, 18:00 ET
-Line: HOU -10.5, total 226.5 (Draft Kings).
+Line: HOU -10.5, total 226.5 (DraftKings).
 **HOU** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -163,7 +163,7 @@ Line: HOU -10.5, total 226.5 (Draft Kings).
 | Patrick Williams | – | 18.2 (3.4) → 18.2 (10.5) | 4.8/6.2 → 5 (1–11) | 2.6/2.8 → 2 (0–5) | 1.2/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–3) | 9 (2–17) |
 
 ## LAC @ SA, 19:00 ET
-Line: SA -6.5, total 221.5 (Draft Kings).
+Line: SA -6.5, total 222.5 (DraftKings).
 **LAC** (2 rest days). Out: Yanic Konan Niederhauser. Freed minutes: 12.6. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Yanic Konan Niederhauser: Kobe Sanders min +10.2, pts +4.4, reb +1.8, ast +1.8 (n=17 vs 5)
 - Without Yanic Konan Niederhauser: Isaiah Jackson min +9, pts +3.7, reb +1.8, ast +0.6 (n=17 vs 5)
@@ -205,7 +205,7 @@ Line: SA -6.5, total 221.5 (Draft Kings).
 | Jayden Quaintance | Out | no games | | | | |
 
 ## NO @ SAC, 21:00 ET
-Line: NO -4.5, total 230.5 (Draft Kings).
+Line: NO -4.5, total 231.5 (DraftKings).
 **NO** (2 rest days). Out: Bennedict Mathurin, Karlo Matkovic. Freed minutes: 30.5.
 - Without Karlo Matkovic: Bryce McGowens min +10.5, pts +11.1, reb +2.4, ast +0.7 (n=2 vs 10)
 - Without Bennedict Mathurin: DeAndre Jordan min -8.5, pts -1.2, reb -5.5, ast -0.5 (n=2 vs 4)
