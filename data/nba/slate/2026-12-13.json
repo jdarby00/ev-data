@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_et": "2026-12-13 14:05",
+ "updated_et": "2026-12-13 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "BOS -7.5",
    "spread": 7.5,
-   "total": 213.5,
+   "total": 214.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -26,9 +26,9 @@
    "away_name": "Toronto Raptors",
    "home_name": "Oklahoma City Thunder",
    "state": "pre",
-   "spread_text": "OKC -4.5",
-   "spread": -4.5,
-   "total": 221.5,
+   "spread_text": "OKC -3.5",
+   "spread": -3.5,
+   "total": 222.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "NO -4.5",
    "spread": 4.5,
-   "total": 229.5,
+   "total": 230.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -94,16 +94,16 @@
    {
     "player": "Neemias Queta",
     "status": "Out",
-    "detail": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+    "detail": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
     "type": "out",
-    "updated": "2026-12-13T18:50Z"
+    "updated": "2026-12-13T18:58Z"
    },
    {
     "player": "Paul George",
     "status": "Out",
-    "detail": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
+    "detail": "George (rest) is listed as out for Sunday's game versus the Nets.",
     "type": "out",
-    "updated": "2026-12-13T18:50Z"
+    "updated": "2026-12-13T18:54Z"
    },
    {
     "player": "Payton Pritchard",
@@ -267,6 +267,13 @@
   ],
   "Oklahoma City Thunder": [
    {
+    "player": "Isaiah Hartenstein",
+    "status": "Out",
+    "detail": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
+    "type": "out",
+    "updated": "2026-12-13T19:23Z"
+   },
+   {
     "player": "Jalen Williams",
     "status": "Out",
     "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
@@ -358,10 +365,10 @@
   "Toronto Raptors": [
    {
     "player": "Collin Murray-Boyles",
-    "status": "Day-To-Day",
-    "detail": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T22:18Z"
+    "status": "Out",
+    "detail": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
+    "type": "out",
+    "updated": "2026-12-13T19:13Z"
    },
    {
     "player": "Kawhi Leonard",
@@ -413,6 +420,20 @@
    "team": "Indiana Pacers",
    "player": "Johnny Furphy",
    "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 14:45",
+   "team": "Oklahoma City Thunder",
+   "player": "Isaiah Hartenstein",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 14:45",
+   "team": "Toronto Raptors",
+   "player": "Collin Murray-Boyles",
+   "from": "Day-To-Day",
    "to": "Out"
   }
  ]

@@ -1,6 +1,6 @@
 # NBA board, 2026-12-13
 
-Slate updated 2026-12-13 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-13 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,9 +11,11 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Boston Celtics: Payton Pritchard not listed → Out
 - 14:05 Chicago Bulls: Leonard Miller Day-To-Day → Out
 - 14:05 Indiana Pacers: Johnny Furphy not listed → Out
+- 14:45 Oklahoma City Thunder: Isaiah Hartenstein not listed → Out
+- 14:45 Toronto Raptors: Collin Murray-Boyles Day-To-Day → Out
 
 ## BOS @ BKN, 15:00 ET
-Line: BOS -7.5, total 213.5 (Draft Kings).
+Line: BOS -7.5, total 214.5 (Draft Kings).
 **BOS** (1 rest day). Out: Paul George, Payton Pritchard, Neemias Queta. Freed minutes: 82.6.
 - Without Paul George: Hugo Gonzalez min +6.2, pts +0.5, reb +0.8, ast +0.3 (n=4 vs 20)
 - Without Paul George: Chris Cenac Jr. min -5.6, pts -2, reb -2, ast -0.5 (n=2 vs 8)
@@ -54,12 +56,12 @@ Line: BOS -7.5, total 213.5 (Draft Kings).
 | Moritz Wagner | Out | 14 (5.1) | 6.2/9.5 | 2.4/3.1 | 1.4/1.5 | 1/1.2 | – |
 
 ## TOR @ OKC, 15:30 ET
-Line: OKC -4.5, total 221.5 (Draft Kings).
-**TOR** (2 rest days). Out: Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 34.7.
+Line: OKC -3.5, total 222.5 (Draft Kings).
+**TOR** (2 rest days). Out: Kawhi Leonard, Collin Murray-Boyles, Trayce Jackson-Davis. Freed minutes: 58.2.
+- Without Collin Murray-Boyles: Alijah Martin min +12.2, pts -0.4, reb +1.1, ast +1.8 (n=3 vs 18)
 - Without Kawhi Leonard: Alijah Martin min +10.6, pts +3.9, reb +1.9, ast +0.8 (n=19 vs 2)
+- Without Collin Murray-Boyles: Allen Graves min +9.6, pts +10.8, reb +3.3, ast +1 (n=3 vs 20)
 - Without Kawhi Leonard: Jamison Battle min +9.3, pts +3.5, reb +0.1, ast +0.4 (n=21 vs 2)
-- Without Kawhi Leonard: Ja'Kobe Walter min +8.4, pts +2.8, reb +0.3, ast -1 (n=21 vs 2)
-- Without Kawhi Leonard: Allen Graves min +7.5, pts +3.4, reb +0.3, ast +0.9 (n=21 vs 2)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -72,10 +74,10 @@ Line: OKC -4.5, total 221.5 (Draft Kings).
 | Allen Graves | – | 25 (7.7) → 24.1 (14.3) | 9.2/6.6 → 8 (2–15) | 5/3.8 → 4 (2–8) | 1/0.8 → 1 (0–3) | 1.2/1 → 1 (0–3) | 14 (5–25) |
 | Jamal Shead | – | 24.6 (5.8) → 23.8 (15.9) | 10/8.2 → 8 (2–15) | 1.8/1.8 → 2 (0–4) | 6/6.3 → 6 (2–10) | 1/1 → 1 (0–3) | 16 (7–26) |
 | Jamison Battle | – | 24.6 (7.3) → 21.7 (12.3) | 11/9.7 → 9 (3–18) | 4.4/2.6 → 3 (1–7) | 0.6/0.4 → 0 (0–2) | 2.6/2.2 → 2 (0–4) | 14 (5–24) |
-| Collin Murray-Boyles | Day-To-Day | 23.2 (9.3) → 23.1 (11.5) | 12.8/10 → 9 (2–18) | 5.2/5 → 5 (1–9) | 1/1.6 → 1 (0–4) | 0.6/0.5 → 0 (0–1) | 16 (5–29) |
+| Collin Murray-Boyles | Out | 23.2 (9.3) | 12.8/10 | 5.2/5 | 1/1.6 | 0.6/0.5 | – |
 | Alijah Martin | – | 13.6 (8) → 12.9 (2.8) | 6.2/5 → 4 (0–11) | 1/1.7 → 1 (0–4) | 0.8/0.8 → 1 (0–2) | 0.4/0.7 → 0 (0–1) | 7 (0–16) |
 
-**OKC** (2 rest days). Out: Jalen Williams, Chet Holmgren, Cason Wallace. Freed minutes: 78. Out all season so far (already in the lines): Thomas Sorber.
+**OKC** (2 rest days). Out: Jalen Williams, Chet Holmgren, Isaiah Hartenstein, Cason Wallace. Freed minutes: 104.5. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +17.5, pts +6.3, reb +3.2, ast +1.3 (n=21 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +17.5, pts +6.3, reb +3.2, ast +1.3 (n=21 vs 3)
 - Without Cason Wallace: Kenrich Williams min +17.5, pts +6.3, reb +3.2, ast +1.3 (n=21 vs 3)
@@ -87,7 +89,7 @@ Line: OKC -4.5, total 221.5 (Draft Kings).
 | Ajay Mitchell | – | 33.4 (3.8) → 31.6 (23.9) | 19/17.6 → 17 (9–27) | 3.4/3.5 → 3 (1–6) | 5.4/4 → 4 (2–8) | 1.2/1 → 1 (0–3) | 25 (14–38) |
 | Jalen Williams | Out | 31.7 (1.2) | 13.7/13.7 | 4.7/4.7 | 3.3/3.3 | 1/1 | – |
 | Chet Holmgren | Out | 30 (1.4) | 12/12 | 9.3/9.3 | 1.3/1.3 | 0.7/0.7 | – |
-| Isaiah Hartenstein | – | 30 (2.8) → 28.5 (20.8) | 5.6/7.8 → 8 (3–15) | 12.2/11.1 → 11 (6–18) | 2/3.5 → 3 (1–6) | 0/0 → 0 (0–0) | 23 (12–35) |
+| Isaiah Hartenstein | Out | 30 (2.8) | 5.6/7.8 | 12.2/11.1 | 2/3.5 | 0/0 | – |
 | Jared McCain | – | 30 (3.3) → 29.3 (21.6) | 16.4/14.5 → 15 (7–24) | 2.2/3 → 2 (1–5) | 1.4/1.6 → 1 (0–4) | 2.2/2.2 → 2 (0–5) | 19 (9–30) |
 | Alex Caruso | – | 26.8 (6) → 24.4 (16.4) | 12.4/9 → 9 (3–16) | 3.2/3.4 → 3 (1–6) | 3/2.8 → 2 (1–5) | 2/1.7 → 1 (0–3) | 15 (6–25) |
 | Aday Mara | – | 25.6 (3.1) → 25 (17.3) | 13.6/10.3 → 11 (4–19) | 11.2/7.7 → 7 (4–13) | 3/1.8 → 2 (0–4) | 0/0.1 → 0 (0–2) | 21 (10–33) |
@@ -217,7 +219,7 @@ Line: SA -7.5, total 220.5 (Draft Kings).
 | Jayden Quaintance | Out | no games | | | | |
 
 ## NO @ SAC, 21:00 ET
-Line: NO -4.5, total 229.5 (Draft Kings).
+Line: NO -4.5, total 230.5 (Draft Kings).
 **NO** (2 rest days). Out: Bennedict Mathurin, Karlo Matkovic. Freed minutes: 30.5.
 - Without Karlo Matkovic: Bryce McGowens min +10.5, pts +11.1, reb +2.4, ast +0.7 (n=2 vs 10)
 - Without Bennedict Mathurin: DeAndre Jordan min -8.5, pts -1.2, reb -5.5, ast -0.5 (n=2 vs 4)
