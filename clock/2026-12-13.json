@@ -54,7 +54,8 @@
   "mscreen_1615": "2026-12-13T21:15:00Z",
   "recheck_1155": "2026-12-13T16:55:00Z",
   "record_0640": "2026-12-13T11:40:00Z",
-  "sgo_1045": "2026-12-13T15:45:00Z"
+  "sgo_1045": "2026-12-13T15:45:00Z",
+  "sgo_1620": "2026-12-13T21:20:03Z"
  },
  "log": [
   "2026-12-13T06:21:00Z hand-over to a fresh clock run",
@@ -95,6 +96,7 @@
   "2026-12-13T21:05:00Z cbbscreen_1605: dispatched jdarby00/dk-odds market-screen.yml (HTTP 204)",
   "2026-12-13T21:13:00Z fclose@2026-12-13T21:13:00Z: dispatched jdarby00/dk-odds closes.yml (HTTP 204)",
   "2026-12-13T21:15:00Z mscreen_1615: dispatched jdarby00/dk-odds market-screen.yml (HTTP 204)",
-  "2026-12-13T21:20:00Z escreen_1620: dispatched jdarby00/dk-odds espn-screen.yml (HTTP 204)"
+  "2026-12-13T21:20:00Z escreen_1620: dispatched jdarby00/dk-odds espn-screen.yml (HTTP 204)",
+  "2026-12-13T21:20:03Z sgo_1620: dispatched jdarby00/dk-odds sgo-links.yml (HTTP 204)"
  ]
 }
