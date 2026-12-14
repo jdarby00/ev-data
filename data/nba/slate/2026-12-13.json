@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_et": "2026-12-13 14:45",
+ "updated_et": "2026-12-13 20:56",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "BKN",
    "away_name": "Boston Celtics",
    "home_name": "Brooklyn Nets",
-   "state": "pre",
+   "state": "post",
    "spread_text": "BOS -7.5",
    "spread": 7.5,
    "total": 214.5,
@@ -25,7 +25,7 @@
    "home": "OKC",
    "away_name": "Toronto Raptors",
    "home_name": "Oklahoma City Thunder",
-   "state": "pre",
+   "state": "post",
    "spread_text": "OKC -3.5",
    "spread": -3.5,
    "total": 222.5,
@@ -39,7 +39,7 @@
    "home": "IND",
    "away_name": "Detroit Pistons",
    "home_name": "Indiana Pacers",
-   "state": "pre",
+   "state": "post",
    "spread_text": "IND -2.5",
    "spread": -2.5,
    "total": 218.5,
@@ -53,7 +53,7 @@
    "home": "CHI",
    "away_name": "Houston Rockets",
    "home_name": "Chicago Bulls",
-   "state": "pre",
+   "state": "post",
    "spread_text": "HOU -10.5",
    "spread": 10.5,
    "total": 227.5,
@@ -67,7 +67,7 @@
    "home": "SA",
    "away_name": "LA Clippers",
    "home_name": "San Antonio Spurs",
-   "state": "pre",
+   "state": "in",
    "spread_text": "SA -7.5",
    "spread": -7.5,
    "total": 220.5,
@@ -82,9 +82,9 @@
    "away_name": "New Orleans Pelicans",
    "home_name": "Sacramento Kings",
    "state": "pre",
-   "spread_text": "NO -4.5",
-   "spread": 4.5,
-   "total": 230.5,
+   "spread_text": "NO -5.5",
+   "spread": 5.5,
+   "total": 231.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -198,18 +198,18 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "detail": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
+    "type": "out",
+    "updated": "2026-12-13T20:27Z"
+   },
+   {
     "player": "Johnny Furphy",
     "status": "Out",
     "detail": "Furphy (knee) is out for Sunday's game against the Pistons.",
     "type": "out",
     "updated": "2026-12-13T16:16Z"
-   },
-   {
-    "player": "Tyrese Haliburton",
-    "status": "Day-To-Day",
-    "detail": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T22:11Z"
    },
    {
     "player": "Quenton Jackson",
@@ -251,18 +251,18 @@
   ],
   "New Orleans Pelicans": [
    {
-    "player": "Karlo Matkovic",
-    "status": "Out",
-    "detail": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings.",
-    "type": "out",
-    "updated": "2026-12-13T00:37Z"
-   },
-   {
     "player": "Bennedict Mathurin",
     "status": "Out",
-    "detail": "Mathurin (foot) is questionable for Sunday's game in Sacramento.",
+    "detail": "Mathurin (foot) is out for Sunday's game against the Kings.",
     "type": "out",
-    "updated": "2026-12-13T00:35Z"
+    "updated": "2026-12-14T01:08Z"
+   },
+   {
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "detail": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+    "type": "out",
+    "updated": "2026-12-14T01:07Z"
    }
   ],
   "Oklahoma City Thunder": [
@@ -305,10 +305,10 @@
   "Sacramento Kings": [
    {
     "player": "Keegan Murray",
-    "status": "Day-To-Day",
-    "detail": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans.",
-    "type": "day-to-day",
-    "updated": "2026-12-13T01:11Z"
+    "status": "Out",
+    "detail": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
+    "type": "out",
+    "updated": "2026-12-13T21:29Z"
    },
    {
     "player": "Ben Simmons",
@@ -320,32 +320,18 @@
   ],
   "San Antonio Spurs": [
    {
+    "player": "Dylan Harper",
+    "status": "Out",
+    "detail": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
+    "type": "out",
+    "updated": "2026-12-13T23:17Z"
+   },
+   {
     "player": "De'Aaron Fox",
     "status": "Out",
     "detail": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
     "type": "out",
     "updated": "2026-12-12T23:31Z"
-   },
-   {
-    "player": "Dylan Harper",
-    "status": "Day-To-Day",
-    "detail": "Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T23:30Z"
-   },
-   {
-    "player": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "detail": "Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-12T23:27Z"
-   },
-   {
-    "player": "Tobias Harris",
-    "status": "Out",
-    "detail": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts.",
-    "type": "out",
-    "updated": "2026-12-12T23:24Z"
    },
    {
     "player": "Keldon Johnson",
@@ -369,13 +355,6 @@
     "detail": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
     "type": "out",
     "updated": "2026-12-13T19:13Z"
-   },
-   {
-    "player": "Kawhi Leonard",
-    "status": "Out",
-    "detail": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-    "type": "out",
-    "updated": "2026-12-12T17:10Z"
    },
    {
     "player": "Trayce Jackson-Davis",
@@ -435,6 +414,48 @@
    "player": "Collin Murray-Boyles",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 20:56",
+   "team": "Indiana Pacers",
+   "player": "Tyrese Haliburton",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 20:56",
+   "team": "Sacramento Kings",
+   "player": "Keegan Murray",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 20:56",
+   "team": "San Antonio Spurs",
+   "player": "Dylan Harper",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-13 20:56",
+   "team": "San Antonio Spurs",
+   "player": "Victor Wembanyama",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-13 20:56",
+   "team": "San Antonio Spurs",
+   "player": "Tobias Harris",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-13 20:56",
+   "team": "Toronto Raptors",
+   "player": "Kawhi Leonard",
+   "from": "Out",
+   "to": "removed from report"
   }
  ]
 }
