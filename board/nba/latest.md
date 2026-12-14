@@ -1,15 +1,11 @@
 # NBA board, 2026-12-14
 
-Slate updated 2026-12-14 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-14 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:05 Boston Celtics: Mitchell Robinson not listed → Out
-- 14:05 Boston Celtics: Jayson Tatum not listed → Out
-- 14:05 Boston Celtics: Neemias Queta Out → removed from report
-- 14:05 Boston Celtics: Paul George Out → removed from report
 - 14:05 Brooklyn Nets: Trey Murphy III not listed → Out
 - 14:05 Brooklyn Nets: Grant Nelson Out → removed from report
 - 14:05 Chicago Bulls: Leonard Miller Out → Day-To-Day
@@ -20,9 +16,14 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Philadelphia 76ers: Joel Embiid not listed → Day-To-Day
 - 14:05 Toronto Raptors: Collin Murray-Boyles Out → Day-To-Day
 - 14:05 Toronto Raptors: RJ Barrett not listed → Out
+- 14:45 Houston Rockets: Fred VanVleet not listed → Out
+- 14:45 Houston Rockets: Alperen Sengun not listed → Day-To-Day
+- 14:45 Milwaukee Bucks: Kyle Kuzma Day-To-Day → Out
+- 14:45 Milwaukee Bucks: Jaime Jaquez Jr. not listed → Out
+- 14:45 Milwaukee Bucks: Gary Trent Jr. Day-To-Day → removed from report
 
 ## TOR @ CHA, 19:00 ET
-Line: CHA -1.5, total 210.5 (DraftKings).
+Line: TOR -1.5, total 211.5 (DraftKings).
 **TOR** (back-to-back). Out: RJ Barrett, Trayce Jackson-Davis. Freed minutes: 41.8.
 - Without RJ Barrett: Allen Graves min +15.8, pts +7.2, reb +3.2, ast +0 (n=8 vs 16)
 - Without RJ Barrett: Malachi Smith min +8.2, pts +4, reb +1.3, ast +1.3 (n=3 vs 2)
@@ -60,7 +61,7 @@ Line: CHA -1.5, total 210.5 (DraftKings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## BKN @ DET, 19:00 ET
-Line: DET -8.5, total 212.5 (DraftKings).
+Line: DET -9.5, total 213.5 (DraftKings).
 **BKN** (back-to-back). Out: Trey Murphy III, Nolan Traore, Moritz Wagner. Freed minutes: 72.4.
 - Without Trey Murphy III: Danny Wolf min -9.1, pts -5, reb -3.6, ast -2.4 (n=17 vs 2)
 - Without Trey Murphy III: Mikel Brown Jr. min -7.3, pts -10.7, reb -0.9, ast -0.8 (n=18 vs 2)
@@ -185,7 +186,7 @@ Line: BOS -7.5, total 212.5 (DraftKings).
 | Jordan Walsh | – | 14.4 (5.1) → 13.5 (5.8) | 5.8/5 → 4 (0–10) | 2.6/2.8 → 2 (0–6) | 0.4/0.5 → 0 (0–2) | 1/0.8 → 0 (0–2) | 7 (1–16) |
 
 ## MIA @ CHI, 20:00 ET
-Line: MIA -8.5, total 233.5 (DraftKings).
+Line: MIA -8.5, total 234.5 (DraftKings).
 **MIA** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -223,20 +224,20 @@ Line: MIA -8.5, total 233.5 (DraftKings).
 | Noa Essengue | – | 17.8 (5.3) → 14.1 (6.4) | 7.8/5.8 → 2 (0–6) | 3.4/3 → 1 (0–3) | 0.6/0.6 → 0 (0–1) | 1.2/0.7 → 0 (0–1) | 4 (0–9) |
 
 ## MIL @ DAL, 20:00 ET
-Line: DAL -7.5, total 232.5 (DraftKings).
-**MIL** (1 rest day). Out: Myles Turner. Freed minutes: 26.2.
-- Without Myles Turner: Kel'el Ware min +8.6, pts +2.5, reb +1.6, ast +0.3 (n=7 vs 19)
-- Without Myles Turner: Kasparas Jakucionis min -8.1, pts +2.4, reb -0.5, ast -2.9 (n=3 vs 16)
-- Without Myles Turner: Ousmane Dieng min +7.7, pts +3.7, reb +1.4, ast +3 (n=6 vs 10)
-- Without Myles Turner: Gary Trent Jr. min -7.7, pts -1.4, reb +0.2, ast -0.4 (n=2 vs 8)
+Line: DAL -7.5, total 231.5 (DraftKings).
+**MIL** (1 rest day). Out: Jaime Jaquez Jr., Kyle Kuzma, Myles Turner. Freed minutes: 81.3.
+- Without Jaime Jaquez Jr.: Ousmane Dieng min +15.2, pts +10.6, reb +6.4, ast +6.1 (n=2 vs 14)
+- Without Kyle Kuzma: Pete Nance min +14.1, pts +3.8, reb +0.6, ast +1.8 (n=3 vs 6)
+- Without Jaime Jaquez Jr.: Ryan Rollins min +12, pts +14.8, reb +1.4, ast +3.1 (n=2 vs 22)
+- Without Jaime Jaquez Jr.: Kel'el Ware min +9.1, pts +15.6, reb +4.7, ast +2 (n=2 vs 24)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Tyler Herro | – | 33.4 (3.2) → 33.3 (25.6) | 20/21.7 → 21 (11–32) | 3.6/4.2 → 4 (1–7) | 5.4/4.7 → 5 (2–8) | 3.4/3 → 3 (1–6) | 30 (17–44) |
 | Kel'el Ware | – | 29.2 (4.1) → 26.5 (18.8) | 13.6/10.6 → 13 (5–21) | 10.4/7.7 → 10 (5–15) | 1.8/1.2 → 1 (0–3) | 1.2/0.9 → 1 (0–3) | 24 (12–36) |
-| Jaime Jaquez Jr. | – | 28.8 (5.1) → 28.5 (20.8) | 16.2/14.8 → 15 (7–25) | 5.8/5 → 4 (2–8) | 3.4/3 → 4 (1–7) | 1.4/1.7 → 1 (0–3) | 24 (13–37) |
+| Jaime Jaquez Jr. | Out | 28.8 (5.1) | 16.2/14.8 | 5.8/5 | 3.4/3 | 1.4/1.7 | – |
 | Ryan Rollins | – | 26.6 (6.8) → 26 (17.2) | 11/11 → 12 (5–20) | 3/4.2 → 3 (1–6) | 4.6/4.1 → 4 (1–8) | 2.2/1.8 → 2 (0–4) | 19 (9–31) |
-| Kyle Kuzma | Day-To-Day | 25.6 (5) → 26.4 (18.7) | 13.2/12.7 → 13 (5–21) | 4.4/5 → 4 (1–7) | 2.2/2.3 → 2 (0–5) | 1.8/1.8 → 1 (0–3) | 19 (9–31) |
+| Kyle Kuzma | Out | 25.6 (5) | 13.2/12.7 | 4.4/5 | 2.2/2.3 | 1.8/1.8 | – |
 | Myles Turner | Out | 24.8 (4.3) | 10/7.9 | 7.6/6.4 | 2/2.5 | 1.8/1.4 | – |
 | Ousmane Dieng | – | 21.6 (7.7) → 18.7 (8.9) | 7.8/5.7 → 6 (1–13) | 3.6/2.4 → 3 (0–6) | 4.6/2.6 → 3 (1–6) | 1.2/1 → 1 (0–3) | 12 (3–23) |
 | Brayden Burries | – | 21.4 (5.7) → 24.4 (16.7) | 10.2/11.7 → 11 (4–18) | 5.2/5.6 → 5 (2–8) | 3/2.7 → 2 (1–5) | 1/1.1 → 1 (0–3) | 18 (8–29) |
@@ -265,7 +266,7 @@ Line: DAL -7.5, total 232.5 (DraftKings).
 | Sergio de Larrea | Out | 11.8 (12.5) | 5.2/5.2 | 2/2 | 1.2/1.2 | 0.8/0.8 | – |
 
 ## GS @ MEM, 20:00 ET
-Line: GS -1.5, total 224.5 (DraftKings).
+Line: MEM -1.5, total 224.5 (DraftKings).
 **GS** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -303,7 +304,7 @@ Line: GS -1.5, total 224.5 (DraftKings).
 | Scotty Pippen Jr. | – | 15.4 (2.5) → 16.4 (8.8) | 6.4/7 → 8 (2–15) | 1.4/2.1 → 2 (0–4) | 1.4/2.1 → 3 (1–6) | 0.8/0.6 → 0 (0–2) | 12 (4–23) |
 
 ## NY @ HOU, 20:30 ET
-Line: HOU -4.5, total 213.5 (DraftKings).
+Line: HOU -3.5, total 212.5 (DraftKings).
 **NY** (1 rest day). Out: Miles McBride, Jordan Clarkson. Freed minutes: 27.6.
 - Without Miles McBride: Pacome Dadiet min +10.3, pts +2.2, reb +1.4, ast +0.4 (n=3 vs 8)
 - Without Miles McBride: Mikal Bridges min +7.2, pts +5.3, reb +2.7, ast -0.7 (n=4 vs 21)
@@ -324,15 +325,19 @@ Line: HOU -4.5, total 213.5 (DraftKings).
 | Pacome Dadiet | – | 12.6 (6.5) → 9.9 (1.3) | 3.8/3.7 → 3 (0–8) | 1.2/1 → 1 (0–4) | 1.2/0.7 → 1 (0–2) | 0.6/0.5 → 0 (0–2) | 5 (0–13) |
 | Jordan Clarkson | Out | 8.4 (3.4) | 2.4/4.9 | 1.6/1.5 | 0.4/0.4 | 0/0.5 | – |
 
-**HOU** (back-to-back). Out: none listed. Freed minutes: 0.
+**HOU** (back-to-back). Out: Fred VanVleet. Freed minutes: 29.9.
+- Without Fred VanVleet: Marcus Smart min +11.2, pts +12.3, reb +1, ast +0.8 (n=2 vs 17)
+- Without Fred VanVleet: Bogdan Bogdanovic min +7.6, pts +4.8, reb +0.6, ast +0.4 (n=4 vs 18)
+- Without Fred VanVleet: Reed Sheppard min +7.3, pts +5.4, reb +1.2, ast +2.5 (n=3 vs 19)
+- Without Fred VanVleet: Isaiah Crawford min +5.7, pts +2.3, reb -0.1, ast -0.3 (n=3 vs 11)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Alperen Sengun | – | 35.6 (6.6) → 33.6 (25) | 24/22.4 → 21 (11–33) | 8.6/9.1 → 9 (4–14) | 9.2/7.5 → 7 (4–12) | 0.4/0.9 → 0 (0–2) | 38 (23–55) |
+| Alperen Sengun | Day-To-Day | 35.6 (6.6) → 33.6 (25) | 24/22.4 → 21 (11–33) | 8.6/9.1 → 9 (4–14) | 9.2/7.5 → 7 (4–12) | 0.4/0.9 → 0 (0–2) | 38 (23–55) |
 | Kevin Durant | – | 34.6 (3.8) → 33.9 (26.2) | 22.4/21.5 → 23 (13–34) | 3.4/5 → 4 (2–7) | 5.2/4 → 5 (2–8) | 2.2/1.7 → 2 (0–4) | 32 (19–47) |
 | Amen Thompson | – | 34.2 (4.8) → 33.2 (25.5) | 18.8/17.1 → 18 (9–28) | 6/6.7 → 6 (3–11) | 1.8/3 → 3 (1–6) | 1/0.5 → 0 (0–2) | 28 (16–41) |
 | Jabari Smith Jr. | – | 32 (4) → 31.8 (24.1) | 15.6/15.5 → 15 (7–23) | 7/6.3 → 6 (3–10) | 1.4/1.9 → 1 (0–3) | 2/2.3 → 2 (0–4) | 22 (12–34) |
-| Fred VanVleet | – | 28.4 (3.9) → 29.8 (22.1) | 8.4/12.5 → 10 (4–17) | 2/2.7 → 3 (1–6) | 6.8/5.9 → 5 (2–8) | 1.8/2.6 → 2 (0–4) | 18 (9–29) |
+| Fred VanVleet | Out | 28.4 (3.9) | 8.4/12.5 | 2/2.7 | 6.8/5.9 | 1.8/2.6 | – |
 | Marcus Smart | – | 24 (3.2) → 23.1 (15.4) | 5.6/6.5 → 6 (1–12) | 2.6/2.6 → 2 (0–5) | 3.4/2.8 → 3 (1–5) | 0.2/1.1 → 1 (0–2) | 12 (4–20) |
 | Tari Eason | – | 21 (3.8) → 22.4 (14.7) | 8.8/10.1 → 9 (3–16) | 6.2/5.8 → 5 (2–9) | 1.2/1.6 → 1 (0–3) | 0.8/1.1 → 1 (0–3) | 16 (7–27) |
 | Reed Sheppard | – | 18.4 (3.9) → 18.8 (11.1) | 11.4/9.3 → 9 (3–17) | 1.2/1.7 → 2 (0–4) | 1.4/2.5 → 2 (0–5) | 2.6/2.2 → 2 (0–4) | 13 (5–24) |

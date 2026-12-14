@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_et": "2026-12-14 14:05",
+ "updated_et": "2026-12-14 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "Toronto Raptors",
    "home_name": "Charlotte Hornets",
    "state": "pre",
-   "spread_text": "CHA -1.5",
-   "spread": -1.5,
-   "total": 210.5,
+   "spread_text": "TOR -1.5",
+   "spread": 1.5,
+   "total": 211.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,9 +26,9 @@
    "away_name": "Brooklyn Nets",
    "home_name": "Detroit Pistons",
    "state": "pre",
-   "spread_text": "DET -8.5",
-   "spread": -8.5,
-   "total": 212.5,
+   "spread_text": "DET -9.5",
+   "spread": -9.5,
+   "total": 213.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "MIA -8.5",
    "spread": 8.5,
-   "total": 233.5,
+   "total": 234.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "DAL -7.5",
    "spread": -7.5,
-   "total": 232.5,
+   "total": 231.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -96,8 +96,8 @@
    "away_name": "Golden State Warriors",
    "home_name": "Memphis Grizzlies",
    "state": "pre",
-   "spread_text": "GS -1.5",
-   "spread": 1.5,
+   "spread_text": "MEM -1.5",
+   "spread": -1.5,
    "total": 224.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -110,9 +110,9 @@
    "away_name": "New York Knicks",
    "home_name": "Houston Rockets",
    "state": "pre",
-   "spread_text": "HOU -4.5",
-   "spread": -4.5,
-   "total": 213.5,
+   "spread_text": "HOU -3.5",
+   "spread": -3.5,
+   "total": 212.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -393,6 +393,22 @@
     "updated": "2026-11-06T21:26Z"
    }
   ],
+  "Houston Rockets": [
+   {
+    "player": "Fred VanVleet",
+    "status": "Out",
+    "detail": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
+    "type": "out",
+    "updated": "2026-12-14T19:12Z"
+   },
+   {
+    "player": "Alperen Sengun",
+    "status": "Day-To-Day",
+    "detail": "Sengun (illness) is listed as questionable for Monday's game against New York.",
+    "type": "day-to-day",
+    "updated": "2026-12-14T19:09Z"
+   }
+  ],
   "Los Angeles Lakers": [
    {
     "player": "Luka Doncic",
@@ -441,18 +457,18 @@
   ],
   "Milwaukee Bucks": [
    {
-    "player": "Gary Trent Jr.",
-    "status": "Day-To-Day",
-    "detail": "Trent (groin) is listed as probable for Monday's game against the Mavericks.",
-    "type": "day-to-day",
-    "updated": "2026-12-13T23:33Z"
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "detail": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
+    "type": "out",
+    "updated": "2026-12-14T19:15Z"
    },
    {
-    "player": "Kyle Kuzma",
-    "status": "Day-To-Day",
-    "detail": "Kuzma (groin) is listed as questionable for Monday's game against the Mavericks.",
-    "type": "day-to-day",
-    "updated": "2026-12-13T23:30Z"
+    "player": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "detail": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
+    "type": "out",
+    "updated": "2026-12-14T19:12Z"
    },
    {
     "player": "Myles Turner",
@@ -632,7 +648,7 @@
     "status": "Out",
     "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-14T18:48Z"
+    "updated": "2026-12-14T19:20Z"
    },
    {
     "player": "Khaman Maluach",
@@ -817,6 +833,41 @@
    "player": "RJ Barrett",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-14 14:45",
+   "team": "Houston Rockets",
+   "player": "Fred VanVleet",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-14 14:45",
+   "team": "Houston Rockets",
+   "player": "Alperen Sengun",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-14 14:45",
+   "team": "Milwaukee Bucks",
+   "player": "Kyle Kuzma",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-14 14:45",
+   "team": "Milwaukee Bucks",
+   "player": "Jaime Jaquez Jr.",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-14 14:45",
+   "team": "Milwaukee Bucks",
+   "player": "Gary Trent Jr.",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }
