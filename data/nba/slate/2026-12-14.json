@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_et": "2026-12-14 14:45",
+ "updated_et": "2026-12-14 16:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -54,8 +54,8 @@
    "away_name": "Washington Wizards",
    "home_name": "Boston Celtics",
    "state": "pre",
-   "spread_text": "BOS -7.5",
-   "spread": -7.5,
+   "spread_text": "BOS -8.5",
+   "spread": -8.5,
    "total": 212.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -82,9 +82,9 @@
    "away_name": "Milwaukee Bucks",
    "home_name": "Dallas Mavericks",
    "state": "pre",
-   "spread_text": "DAL -7.5",
-   "spread": -7.5,
-   "total": 231.5,
+   "spread_text": "DAL -6.5",
+   "spread": -6.5,
+   "total": 232.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -98,7 +98,7 @@
    "state": "pre",
    "spread_text": "MEM -1.5",
    "spread": -1.5,
-   "total": 224.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "HOU -3.5",
    "spread": -3.5,
-   "total": 212.5,
+   "total": 213.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "MIN -4.5",
    "spread": 4.5,
-   "total": 225.5,
+   "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -152,8 +152,8 @@
    "away_name": "New Orleans Pelicans",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "LAL -6.5",
-   "spread": -6.5,
+   "spread_text": "LAL -7.5",
+   "spread": -7.5,
    "total": 226.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -411,6 +411,13 @@
   ],
   "Los Angeles Lakers": [
    {
+    "player": "Bronny James",
+    "status": "Out",
+    "detail": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+    "type": "out",
+    "updated": "2026-12-14T21:04Z"
+   },
+   {
     "player": "Luka Doncic",
     "status": "Out",
     "detail": "Doncic (calf) is out for Monday's game against the Pelicans.",
@@ -526,16 +533,16 @@
    {
     "player": "Bennedict Mathurin",
     "status": "Out",
-    "detail": "Mathurin (foot) is out for Sunday's game against the Kings.",
+    "detail": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
     "type": "out",
-    "updated": "2026-12-14T01:08Z"
+    "updated": "2026-12-14T20:51Z"
    },
    {
     "player": "Karlo Matkovic",
     "status": "Out",
-    "detail": "Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+    "detail": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
     "type": "out",
-    "updated": "2026-12-14T01:07Z"
+    "updated": "2026-12-14T20:48Z"
    }
   ],
   "New York Knicks": [
@@ -607,6 +614,13 @@
   ],
   "Philadelphia 76ers": [
    {
+    "player": "Jaylen Brown",
+    "status": "Out",
+    "detail": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
+    "type": "out",
+    "updated": "2026-12-14T20:35Z"
+   },
+   {
     "player": "Joel Embiid",
     "status": "Day-To-Day",
     "detail": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports.",
@@ -619,13 +633,6 @@
     "detail": "Barlow (knee) is listed as probable for Monday's game against the Magic.",
     "type": "day-to-day",
     "updated": "2026-12-13T22:16Z"
-   },
-   {
-    "player": "Jaylen Brown",
-    "status": "Out",
-    "detail": "Brown (hamstring) is listed as out for Monday's game versus Orlando.",
-    "type": "out",
-    "updated": "2026-12-13T22:14Z"
    },
    {
     "player": "Dean Wade",
@@ -648,7 +655,7 @@
     "status": "Out",
     "detail": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-14T19:20Z"
+    "updated": "2026-12-14T21:04Z"
    },
    {
     "player": "Khaman Maluach",
@@ -868,6 +875,13 @@
    "player": "Gary Trent Jr.",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-14 16:15",
+   "team": "Los Angeles Lakers",
+   "player": "Bronny James",
+   "from": "not listed",
+   "to": "Out"
   }
  ]
 }
