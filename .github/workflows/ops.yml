@@ -1,0 +1,101 @@
+name: ops
+# dk-odds' free jobs, run here instead of in dk-odds (MINUTES_PLAN, 14 Dec 2026; Jake: "i shouldn't have to pay for
+# anything"). dk-odds is private, so its Actions minutes count against the account's free 2,000 a month; this repo is
+# public and its Actions minutes are free. Each run clones dk-odds with the DK_ODDS_DISPATCH token (fine-grained, on
+# dk-odds only: Actions read/write and Contents read/write) and runs dk-odds' own ops/<job>.sh, the same commands its
+# dk-odds workflow ran (one source of truth; the dk-odds workflows stay as a manual fallback).
+# The clock (pipeline/clock.py) starts these runs: the timed ones, and the push-started ones when a dk-odds push
+# touches the paths that used to start them. clock/ops.json lists the jobs that run here.
+#
+# This repo is PUBLIC, and so are these logs. The scripts run with OPS_PUBLIC=1: each step prints its count lines
+# only (dk-odds ops/lib.sh); everything else stays in the runner, and a failed run's full log is saved to dk-odds
+# (private) under logs/ops/. Never add `set -x` here, and never print rows, bets, links or keys.
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "dk-odds job to run (dk-odds ops/<job>.sh); check = test the token only"
+        type: choice
+        options: [check, espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab]
+        default: check
+      mode:
+        description: "market-screen only: empty = soccer + NFL, cbb = college/NHL/NBA lines and UFC, request = data-requests/market_screen.txt"
+        required: false
+        default: ""
+permissions:
+  contents: write   # publish.sh and ledger-import push here with GITHUB_TOKEN (which also starts the Pages build)
+concurrency:
+  group: ops-${{ inputs.job }}
+  cancel-in-progress: false
+jobs:
+  run:
+    name: ${{ inputs.job }}${{ inputs.mode && format(' ({0})', inputs.mode) || '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      # dk-odds ran research in the collector's concurrency group ("odds"), so the page was built after a running
+      # collector had saved its prices (publish.sh copies today's prices here). Wait for it the same way.
+      - name: Wait for dk-odds' collector
+        if: inputs.job == 'research'
+        env:
+          GH_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}
+        run: |
+          for i in $(seq 1 32); do
+            n=$(gh api "repos/jdarby00/dk-odds/actions/workflows/odds.yml/runs?per_page=5" \
+                  --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null) || n=0
+            if [ "${n:-0}" = 0 ]; then echo "ops: no collector run in progress"; exit 0; fi
+            [ "$i" = 1 ] && echo "ops: waiting for dk-odds' collector to finish"
+            sleep 15
+          done
+          echo "ops: the collector is still running after 8 minutes; building anyway"
+
+      - name: Clone dk-odds
+        env:
+          JOB: ${{ inputs.job }}
+          DK_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}
+        run: |
+          [ -n "$DK_TOKEN" ] || { echo "ops: the DK_ODDS_DISPATCH secret is not set"; exit 1; }
+          url="https://x-access-token:${DK_TOKEN}@github.com/jdarby00/dk-odds"
+          case "$JOB" in
+            record) git clone -q "$url" dk >/dev/null 2>&1 ;;                     # full history: record.py and nfl_settle.py read saved versions
+            lab) git clone -q --filter=blob:none "$url" dk >/dev/null 2>&1 ;;     # full history, files on demand: bench.py reads every saved screen
+            *) git clone -q --depth 1 --filter=blob:none --sparse "$url" dk >/dev/null 2>&1 \
+                 && git -C dk sparse-checkout add ops >/dev/null 2>&1 ;;
+          esac || { echo "ops: could not clone dk-odds with DK_ODDS_DISPATCH (it needs Contents: Read and write on dk-odds)"; exit 1; }
+          case "$JOB" in
+            record|lab|check) ;;
+            *) pat=$(bash dk/ops/sparse.sh "$JOB") || { echo "ops: dk-odds ops/sparse.sh has no checkout for $JOB"; exit 1; }
+               printf '%s\n' "$pat" | git -C dk sparse-checkout set --no-cone --stdin >/dev/null 2>&1 \
+                 || { echo "ops: sparse checkout for $JOB failed"; exit 1; } ;;
+          esac
+          echo "ops: dk-odds $(git -C dk rev-parse --short HEAD) cloned for $JOB"
+
+      - name: Check the token
+        if: always() && inputs.job == 'check'
+        env:
+          DK_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}
+        run: |
+          bad=0
+          ok() { echo "ops check: $1: ok"; }
+          no() { echo "ops check: $1: FAILED ($2)"; bad=1; }
+          # Contents: Read and write. A dry-run push asks GitHub for push rights and changes nothing.
+          if git -C dk push --dry-run origin HEAD:refs/heads/ops-check-dry-run >/dev/null 2>&1; then ok "push to dk-odds"
+          else no "push to dk-odds" "the token needs Contents: Read and write on dk-odds"; fi
+          api() { curl -sS -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $DK_TOKEN" \
+                    -H "Accept: application/vnd.github+json" "https://api.github.com/repos/jdarby00/dk-odds/$1"; }
+          c=$(api commits/main); [ "$c" = 200 ] && ok "read dk-odds commits (the clock's push watch)" || no "read dk-odds commits" "HTTP $c"
+          c=$(api "actions/workflows/odds.yml/runs?per_page=1"); [ "$c" = 200 ] && ok "read dk-odds runs" || no "read dk-odds runs" "HTTP $c"
+          exp=$(curl -sS -o /dev/null -D - -H "Authorization: Bearer $DK_TOKEN" https://api.github.com/repos/jdarby00/dk-odds \
+                | tr -d '\r' | sed -n 's/^github-authentication-token-expiration: //Ip')
+          echo "ops check: token expires: ${exp:-never (or not shown)}"
+          exit $bad
+
+      - name: Run dk-odds ops/${{ inputs.job }}.sh
+        if: inputs.job != 'check'
+        env:
+          JOB: ${{ inputs.job }}
+          MODE: ${{ inputs.mode }}
+          OPS_PUBLIC: "1"
+          EV_DATA_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # publish.sh and ledger-import push to this repo with it
+          GH_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}     # a failed run's log goes to dk-odds; market-screen starts dk-odds' recheck
+        run: bash "dk/ops/$JOB.sh" --dk dk --mode "$MODE"
