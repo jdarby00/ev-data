@@ -137,7 +137,8 @@ ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
 # MINUTES_PLAN: the dk-odds jobs that run in this repo's ops.yml now. A missing file means none; a broken one keeps
 # the last good list (write {"jobs": []} to send every job back to dk-odds, then switch its dk-odds workflow on).
 OPS_CONFIG = os.path.join("clock", "ops.json")
-OPS_JOB_NAMES = ("espn-screen", "market-screen", "boosts", "record", "ledger-import", "research", "closes", "lab")
+OPS_JOB_NAMES = ("espn-screen", "market-screen", "boosts", "record", "ledger-import", "research", "closes", "lab",
+                 "tests")
 MOVE_ACTIONS = {  # clock action -> (ops.yml job, mode), once clock/ops.json lists the job
     "escreen": ("espn-screen", ""),
     "mscreen": ("market-screen", ""),
@@ -157,6 +158,7 @@ PUSH_RULES = [
     (("data-requests/lab.txt",), (), "lab", ""),
     (("inbox/**",), ("inbox/imported.json",), "ledger-import", ""),
     (("research/20*.json", "research/sent/**"), (), "research", ""),
+    (("**.py",), (), "tests", ""),  # main's code tests (dk-odds tests.yml still tests other branches)
 ]
 WATCH_SEC = 60            # look for dk-odds pushes about this often while any job in PUSH_RULES runs here
 WATCH_REPO = "jdarby00/dk-odds"

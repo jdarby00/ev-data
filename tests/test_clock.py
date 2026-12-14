@@ -471,6 +471,8 @@ class OpsRouting(unittest.TestCase):
         self.assertEqual(C.push_jobs(["research/sent/2026-12-14.json"], rules), [("research", "")])
         self.assertEqual(C.push_jobs(["research/takes/2026-12-14.json", "research/README.md"], rules), [])
         self.assertEqual(C.push_jobs(["requests/boosts.txt", "requests/2026-12-14.json"], rules), [("boosts", "")])
+        self.assertEqual(C.push_jobs(["daily_card.py", "lab/report.py", "ops/lib.sh"], rules), [("tests", "")])
+        self.assertEqual(C.push_jobs(["ops/lib.sh", "README.md", "test_data.pyc"], rules), [])
         self.assertEqual(C.push_jobs(["data-requests/market_screen.txt", "data-requests/espn_screen.txt",
                                       "data-requests/lab.txt", "data-requests/sgo_links.txt"], rules),
                          [("espn-screen", ""), ("market-screen", "request"), ("lab", "")])

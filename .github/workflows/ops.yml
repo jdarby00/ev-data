@@ -16,7 +16,7 @@ on:
       job:
         description: "dk-odds job to run (dk-odds ops/<job>.sh); check = test the token only"
         type: choice
-        options: [check, espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab]
+        options: [check, espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab, tests]
         default: check
       mode:
         description: "market-screen only: empty = soccer + NFL, cbb = college/NHL/NBA lines and UFC, request = data-requests/market_screen.txt"
