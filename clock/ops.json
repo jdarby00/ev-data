@@ -1,4 +1,14 @@
 {
- "jobs": [],
- "note": "MINUTES_PLAN (14 Dec 2026): the dk-odds jobs that run in this repo's ops.yml (free Actions minutes) instead of in dk-odds. The clock re-reads this every loop: it dispatches ops.yml for these jobs' timed runs and starts them when a dk-odds push touches their old push paths (pipeline/clock.py PUSH_RULES). Names: espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab. To send a job back to dk-odds, remove it here and switch its dk-odds workflow back on."
+ "jobs": [
+  "espn-screen",
+  "ledger-import",
+  "research",
+  "boosts",
+  "market-screen",
+  "record",
+  "closes",
+  "lab"
+ ],
+ "note": "MINUTES_PLAN (14 Dec 2026): the dk-odds jobs that run in this repo's ops.yml (free Actions minutes) instead of in dk-odds. The clock re-reads this every loop: it dispatches ops.yml for these jobs' timed runs and starts them when a dk-odds push touches their old push paths (pipeline/clock.py PUSH_RULES). Names: espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab. To send a job back to dk-odds, remove it here and switch its dk-odds workflow back on.",
+ "since": "14 Dec 2026 ~6 pm ET: all 8 checked in ops.yml first (same output as their last dk-odds runs)"
 }
