@@ -8077,7 +8077,8 @@
     "2026-12-13T22:58:28Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (6/8)",
     "2026-12-13T23:10:56Z lock skipped: daily cap reached (8/8)",
     "2026-12-13T23:58:31Z lock skipped: daily cap reached (8/8)",
-    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)"
+    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)",
+    "2026-12-14T01:58:27Z close skipped: daily cap reached (8/8)"
    ],
    "market": "player_assists_alternate",
    "players": [],
@@ -16160,7 +16161,8 @@
     "2026-12-13T22:58:28Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (6/8)",
     "2026-12-13T23:10:56Z lock skipped: daily cap reached (8/8)",
     "2026-12-13T23:58:31Z lock skipped: daily cap reached (8/8)",
-    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)"
+    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)",
+    "2026-12-14T01:58:27Z close skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_assists_alternate",
    "players": [],
@@ -21073,7 +21075,8 @@
     "2026-12-13T22:58:28Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (6/8)",
     "2026-12-13T23:10:56Z lock skipped: daily cap reached (8/8)",
     "2026-12-13T23:58:31Z lock skipped: daily cap reached (8/8)",
-    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)"
+    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)",
+    "2026-12-14T01:58:27Z close skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_rebounds_assists_alternate",
    "players": [],
@@ -28264,7 +28267,8 @@
     "2026-12-13T22:58:28Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (6/8)",
     "2026-12-13T23:10:56Z lock skipped: daily cap reached (8/8)",
     "2026-12-13T23:58:31Z lock skipped: daily cap reached (8/8)",
-    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)"
+    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)",
+    "2026-12-14T01:58:27Z close skipped: daily cap reached (8/8)"
    ],
    "market": "player_rebounds_assists_alternate",
    "players": [],
@@ -28287,7 +28291,8 @@
     "2026-12-13T22:58:28Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (6/8)",
     "2026-12-13T23:10:56Z lock skipped: daily cap reached (8/8)",
     "2026-12-13T23:58:31Z lock skipped: daily cap reached (8/8)",
-    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)"
+    "2026-12-14T00:48:28Z lock skipped: daily cap reached (8/8)",
+    "2026-12-14T01:58:27Z close skipped: daily cap reached (8/8)"
    ],
    "market": "player_threes_alternate",
    "players": [],
@@ -28304,7 +28309,9 @@
    "commence_time": "2026-12-14T02:10:00Z",
    "event_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
    "home": "Kings",
-   "issues": [],
+   "issues": [
+    "2026-12-14T01:58:27Z close skipped: daily cap reached (8/8)"
+   ],
    "market": "spreads",
    "players": [],
    "requested_rev": 1,
@@ -31824,7 +31831,7 @@
    "close": false,
    "commence_time": "2026-12-14T01:00:00Z",
    "event_id": "slate",
-   "games": 4,
+   "games": 2,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -36947,7 +36954,7 @@
    "close": false,
    "commence_time": "2026-12-14T01:00:00Z",
    "event_id": "slate",
-   "games": 4,
+   "games": 2,
    "home": "*",
    "issues": [],
    "market": "spreads",
@@ -41780,5 +41787,5 @@
  "spent_month": 314,
  "spent_today": 8,
  "stop": null,
- "updated": "2026-12-14T00:48:28Z"
+ "updated": "2026-12-14T01:58:27Z"
 }
