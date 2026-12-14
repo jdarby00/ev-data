@@ -24,8 +24,16 @@ job is due and dispatches it:
             dk-odds autorequest.py counts what each mode already requested today, so a second run of
             either never spends past one run's budget.
 
+  ops.yml   MINUTES_PLAN (14 Dec 2026, Jake: "i shouldn't have to pay for anything"): dk-odds is private, so its
+            Actions minutes count against the account's free 2,000 a month; this repo's are free. dk-odds' free
+            jobs move here one at a time: clock/ops.json lists the ones that run in this repo's ops.yml now (it
+            clones dk-odds and runs dk-odds' ops/<job>.sh). The clock dispatches ops.yml for their timed runs, and
+            starts the ones dk-odds started on a push: about once a minute it fetches dk-odds' newest commit (shallow
+            and blobless: trees only, never file contents) and dispatches each job whose push paths changed.
+
 It never calls the Odds API itself and needs no API key. Dispatching dk-odds needs the
-DK_ODDS_DISPATCH secret: a fine-grained token with Actions read/write on dk-odds only.
+DK_ODDS_DISPATCH secret: a fine-grained token on dk-odds only, with Actions read/write (dispatches) and Contents
+read/write (ops.yml clones and pushes dk-odds; the push watch reads it).
 Without it, the ev-data refreshes still run and the dk-odds jobs are logged as skipped.
 
 What it did is recorded in clock/<ET date>.json, so a restarted clock never repeats a job.
@@ -40,8 +48,10 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -123,6 +133,35 @@ ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
     # Token check: a dk-odds job that does nothing when its data is already there (no credits).
     "check": ("jdarby00/dk-odds", "fetch-espn.yml", {}, "DK_ODDS_DISPATCH"),
 }
+
+# MINUTES_PLAN: the dk-odds jobs that run in this repo's ops.yml now. A missing file means none; a broken one keeps
+# the last good list (write {"jobs": []} to send every job back to dk-odds, then switch its dk-odds workflow on).
+OPS_CONFIG = os.path.join("clock", "ops.json")
+OPS_JOB_NAMES = ("espn-screen", "market-screen", "boosts", "record", "ledger-import", "research", "closes", "lab")
+MOVE_ACTIONS = {  # clock action -> (ops.yml job, mode), once clock/ops.json lists the job
+    "escreen": ("espn-screen", ""),
+    "mscreen": ("market-screen", ""),
+    "cbbscreen": ("market-screen", "cbb"),
+    "boosts": ("boosts", ""),
+    "record": ("record", ""),
+    "lab": ("lab", ""),
+    "freeclose": ("closes", ""),
+}
+# The dk-odds push paths each job's workflow started on, for the jobs that run here: (paths, paths that don't count,
+# ops.yml job, mode). Commits made by the jobs themselves count too (record's settled tickets in inbox/ start
+# ledger-import, as its workflow_run did), except ledger-import's own state file.
+PUSH_RULES = [
+    (("data-requests/espn_screen.txt",), (), "espn-screen", ""),
+    (("data-requests/market_screen.txt",), (), "market-screen", "request"),
+    (("data-requests/boosts.txt", "requests/boosts.txt"), (), "boosts", ""),
+    (("data-requests/lab.txt",), (), "lab", ""),
+    (("inbox/**",), ("inbox/imported.json",), "ledger-import", ""),
+    (("research/20*.json", "research/sent/**"), (), "research", ""),
+]
+WATCH_SEC = 60            # look for dk-odds pushes about this often while any job in PUSH_RULES runs here
+WATCH_REPO = "jdarby00/dk-odds"
+WATCH_DIR = os.path.join(tempfile.gettempdir(), "dk-odds-watch")
+SAY_EVERY = dt.timedelta(minutes=10)  # while watching, repeat an unchanged "next:" line only this often
 
 
 def parse_utc(s):
@@ -266,16 +305,127 @@ def plan(now, day, slate, prices, done, starts=()):
     return sorted(jobs, key=lambda j: (j[0], j[1]))
 
 
+def moved_jobs(root):
+    """The dk-odds jobs clock/ops.json says run in this repo's ops.yml: a frozenset, empty if the file is missing,
+    None if it can't be read (the caller keeps its last good list)."""
+    p = os.path.join(root, OPS_CONFIG)
+    if not os.path.exists(p):
+        return frozenset()
+    d = read_json(p)
+    jobs = d.get("jobs") if isinstance(d, dict) else None
+    if not isinstance(jobs, list):
+        return None
+    return frozenset(j for j in jobs if j in OPS_JOB_NAMES)
+
+
+def route(action, moved):
+    """What to dispatch for a clock action: "ops:<job>:<mode>" (this repo's ops.yml) once its dk-odds job runs here."""
+    job = MOVE_ACTIONS.get(action)
+    return f"ops:{job[0]}:{job[1]}" if job and job[0] in moved else action
+
+
+def target(action):
+    """(repo, workflow file, inputs, token env var) for an ACTIONS key or an "ops:<job>:<mode>" dispatch."""
+    if action.startswith("ops:"):
+        _, job, mode = (action.split(":", 2) + ["", ""])[:3]
+        return ("jdarby00/ev-data", "ops.yml", {"job": job, "mode": mode}, "GITHUB_TOKEN")
+    return ACTIONS[action]
+
+
+def glob_re(pattern):
+    """A GitHub Actions paths pattern as a regex: ** is anything, * and ? anything but a slash."""
+    out, i = "", 0
+    while i < len(pattern):
+        if pattern.startswith("**", i):
+            out, i = out + ".*", i + 2
+        elif pattern[i] in "*?":
+            out, i = out + ("[^/]*" if pattern[i] == "*" else "[^/]"), i + 1
+        else:
+            out, i = out + re.escape(pattern[i]), i + 1
+    return re.compile(out + r"\Z")
+
+
+def push_jobs(files, rules):
+    """(job, mode) of every rule whose push paths the changed files touch: each once, in rule order."""
+    out = []
+    for paths, skip, job, mode in rules:
+        pats = [glob_re(p) for p in paths]
+        if (job, mode) not in out and any(f not in skip and any(p.match(f) for p in pats) for f in files):
+            out.append((job, mode))
+    return out
+
+
+def watch_git(*args):
+    """git in the dk-odds watch copy: (exit code, stdout). Output is captured, never printed (the remote URL holds the
+    token)."""
+    try:
+        r = subprocess.run(["git", "-C", WATCH_DIR, *args], capture_output=True, text=True, timeout=90)
+        return r.returncode, r.stdout
+    except (subprocess.TimeoutExpired, OSError):
+        return 1, ""
+
+
+def dk_changes(last, git=watch_git):
+    """(dk-odds' newest commit, the files changed since commit `last`). files is None when the change can't be listed
+    (no `last`, or it can't be fetched); head is None when dk-odds can't be read (no token, no Contents read, network).
+    Uses a shallow, blobless copy of dk-odds in WATCH_DIR: commit trees only, never file contents."""
+    token = os.environ.get("DK_ODDS_DISPATCH", "")
+    if not token:
+        return None, None
+    if git("rev-parse", "--git-dir")[0] != 0:  # this run's first look: make the copy
+        os.makedirs(WATCH_DIR, exist_ok=True)
+        for args in (("init", "-q"), ("config", "gc.auto", "0"),
+                     ("remote", "add", "origin", f"https://x-access-token:{token}@github.com/{WATCH_REPO}")):
+            if git(*args)[0] != 0:
+                return None, None
+    if git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", "+main:refs/remotes/origin/main")[0] != 0:
+        return None, None
+    rc, out = git("rev-parse", "refs/remotes/origin/main")
+    head = out.strip() if rc == 0 else ""
+    if not re.fullmatch(r"[0-9a-f]{40}", head):
+        return None, None
+    if not last or last == head:
+        return head, ([] if last == head else None)
+    if git("cat-file", "-e", f"{last}^{{commit}}")[0] != 0 and \
+            git("fetch", "-q", "--depth=1", "--filter=blob:none", "origin", last)[0] != 0:
+        return head, None
+    rc, out = git("diff", "--name-only", "--no-renames", last, head)
+    return head, ([f for f in out.splitlines() if f] if rc == 0 else None)
+
+
+def watch_pushes(ctx, state, rules, now, changes):
+    """New dk-odds pushes for the jobs in `rules`: the (job, mode) list to start, plus a note for the log (or None).
+    Keeps the newest commit seen in ctx and state["watch"]."""
+    last = ctx.get("watch") or state.get("watch")
+    head, files = changes(last)
+    if not head:
+        if not ctx.get("watch_failed"):
+            ctx["watch_failed"] = True
+            return [], "could not read dk-odds (the push watch needs DK_ODDS_DISPATCH with Contents read); retrying"
+        return [], None
+    ctx["watch_failed"] = False
+    ctx["watch"] = state["watch"] = head
+    if files is not None:
+        return push_jobs(files, rules), None
+    if not last:
+        return [], f"watching dk-odds pushes from {head[:7]}"
+    # the change since `last` can't be listed: start each watched job once (never re-run an old request file)
+    due = list(dict.fromkeys((j, m) for _, _, j, m in rules if m != "request"))
+    return due, f"could not list dk-odds' changes since {last[:7]}; starting each watched job once"
+
+
 def dispatch(action, dry_run=False):
     """POST a workflow_dispatch. Returns (ok, note). Never prints a token."""
-    repo, wf, inputs, env = ACTIONS[action]
+    repo, wf, inputs, env = target(action)
+    if wf == "ops.yml":
+        wf = f"ops.yml {inputs['job']}" + (f" ({inputs['mode']})" if inputs.get("mode") else "")
     token = os.environ.get(env, "")
     if not token:
         return False, f"skipped: {env} not set"
     if dry_run:
         return True, f"dry run: would dispatch {repo} {wf}"
     req = urllib.request.Request(
-        f"https://api.github.com/repos/{repo}/actions/workflows/{wf}/dispatches",
+        f"https://api.github.com/repos/{repo}/actions/workflows/{wf.split()[0]}/dispatches",
         data=json.dumps({"ref": "main", "inputs": inputs}).encode(), method="POST",
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
                  "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "ev-data-clock"})
@@ -336,17 +486,19 @@ def hand_over(state, state_path, day, now, dry_run, sleep):
     return ok
 
 
-def run(once=False, dry_run=False, now_fn=lambda: dt.datetime.now(UTC), sleep=time.sleep, get=None, chain=False):
+def run(once=False, dry_run=False, now_fn=lambda: dt.datetime.now(UTC), sleep=time.sleep, get=None, chain=False,
+        changes=None):
     """Fire today's jobs. chain=True: also roll into the next ET day and keep handing over, never stopping;
     an unexpected error is logged and the loop carries on; after 5 in one run it stops without a hand-over,
-    so a persistent bug can never turn into a loop of fresh runs (the backup crons restart it)."""
+    so a persistent bug can never turn into a loop of fresh runs (the backup crons restart it).
+    changes: dk_changes, or a fake in tests."""
     if not chain:
-        return _run(once, dry_run, now_fn, sleep, get, chain)
+        return _run(once, dry_run, now_fn, sleep, get, chain, changes=changes)
     errors = 0
     ctx = {}
     while True:
         try:
-            return _run(once, dry_run, now_fn, sleep, get, chain, ctx)
+            return _run(once, dry_run, now_fn, sleep, get, chain, ctx, changes)
         except Exception as e:  # keep the chain alive: never die without a hand-over
             errors += 1
             print(f"{iso(now_fn())} clock error ({errors}): {type(e).__name__}: {e}")
@@ -362,8 +514,40 @@ def run(once=False, dry_run=False, now_fn=lambda: dt.datetime.now(UTC), sleep=ti
             sleep(60)
 
 
-def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None):
+def log(state, line):
+    print(line)
+    state["log"].append(line)
+
+
+def watch_and_start(ctx, state, rules, now, dry_run, changes):
+    """The push watch (MINUTES_PLAN): start, in ops.yml, every watched job a new dk-odds push touched; a failed
+    dispatch is retried at the next look, 3 tries in all. Returns True if anything was dispatched."""
+    due = ctx.setdefault("push_due", {})  # (job, mode) -> dispatch tries so far
+    try:
+        found, note = watch_pushes(ctx, state, rules, now, changes)
+        ctx.pop("watch_error", None)
+    except Exception as e:  # the watch must never stop the clock; say each new error once
+        err = f"error: {type(e).__name__}"
+        found, note = [], (None if ctx.get("watch_error") == err else err)
+        ctx["watch_error"] = err
+    if note:
+        log(state, f"{iso(now)} push watch: {note}")
+    for jm in found:
+        due.setdefault(jm, 0)
+    sent = False
+    for job, mode in list(due):
+        ok, note = dispatch(f"ops:{job}:{mode}", dry_run)
+        due[(job, mode)] += 1
+        log(state, f"{iso(now)} push {job}{f' ({mode})' if mode else ''}: {note}")
+        sent = True
+        if ok or note.startswith("skipped") or due[(job, mode)] >= 3:
+            del due[(job, mode)]
+    return sent
+
+
+def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None, changes=None):
     ctx = {} if ctx is None else ctx
+    changes = changes or dk_changes
     started = ctx.setdefault("started", now_fn())
     tries = ctx.setdefault("tries", {})
     board = ctx.get("board") or {"at": None, "ok": True, "starts": [], "day": None}  # scoreboard cache
@@ -379,12 +563,30 @@ def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None):
             state_path = os.path.join(ROOT, "clock", f"{day.isoformat()}.json")
             os.makedirs(os.path.dirname(state_path), exist_ok=True)
             state = read_json(state_path) or {"date": day.isoformat(), "done": {}, "log": []}
+            if not state.get("watch"):  # carry the push watch over midnight: this run's, else yesterday's last save
+                y = read_json(os.path.join(ROOT, "clock", f"{(day - dt.timedelta(days=1)).isoformat()}.json")) or {}
+                if ctx.get("watch") or y.get("watch"):
+                    state["watch"] = ctx.get("watch") or y.get("watch")
             board = {"at": None, "ok": True, "starts": [], "day": day}
             ctx.update(day=day, state_path=state_path, state=state, board=board)
         if not dry_run:
             git("pull", "-q", "--rebase", "origin", "main")
         on_disk = read_json(state_path) or {}
         state["done"].update(on_disk.get("done", {}))  # jobs another clock run recorded
+        found = moved_jobs(ROOT)  # re-read every loop: moving a job back or forth needs no restart
+        moved = ctx.get("moved", frozenset()) if found is None else found
+        if moved != ctx.get("moved", frozenset()):
+            log(state, f"{iso(now)} ops.yml runs: {', '.join(sorted(moved)) or 'nothing'} (clock/ops.json)")
+        ctx["moved"] = moved
+        rules = [r for r in PUSH_RULES if r[2] in moved]
+        if not rules:  # nothing watched: forget the watch point, so a later start never replays old pushes
+            ctx.pop("watch", None)
+            state.pop("watch", None)
+            ctx.pop("push_due", None)
+        elif ctx.get("watch_at") is None or now - ctx["watch_at"] >= dt.timedelta(seconds=WATCH_SEC - 5):
+            ctx["watch_at"] = now
+            if watch_and_start(ctx, state, rules, now, dry_run, changes) and not dry_run:
+                save_state(state_path, state, f"clock: push watch {day.isoformat()}")
         slate = read_json(os.path.join(ROOT, "data", "nba", "slate", f"{day.isoformat()}.json"))
         prices = read_json(os.path.join(ROOT, "prices", f"{day.isoformat()}.json"))
         if board["at"] is None or now - board["at"] >= (SCOREBOARD_TTL if board["ok"] else SCOREBOARD_RETRY):
@@ -401,7 +603,7 @@ def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None):
         else:  # chain: nothing left today; wake for tomorrow's plan
             fire, key, action, cover = next_day_start(day), "next day", None, []
         if action and fire <= now:
-            ok, note = dispatch(action, dry_run)
+            ok, note = dispatch(route(action, moved), dry_run)
             tries[key] = tries.get(key, 0) + 1
             line = f"{iso(now)} {key}: {note}"
             print(line)
@@ -422,8 +624,11 @@ def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None):
         if now >= started + RUN_BUDGET:
             hand_over(state, state_path, day, now, dry_run, sleep)
             return state
-        nap = min((fire - now).total_seconds(), MAX_NAP, (started + RUN_BUDGET - now).total_seconds())
-        print(f"{iso(now)} next: {key} at {iso(fire)}; sleeping {int(nap)} s")
+        nap = min((fire - now).total_seconds(), WATCH_SEC if rules else MAX_NAP,
+                  (started + RUN_BUDGET - now).total_seconds())
+        if not rules or ctx.get("said") != (key, fire) or now - ctx.get("said_at", now) >= SAY_EVERY:
+            print(f"{iso(now)} next: {key} at {iso(fire)}; sleeping {int(nap)} s")
+            ctx["said"], ctx["said_at"] = (key, fire), now
         sleep(max(nap, 1))
 
 

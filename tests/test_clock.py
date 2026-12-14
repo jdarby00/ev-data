@@ -416,5 +416,233 @@ class Chain(unittest.TestCase):
             self.assertFalse(C.hand_over(state, "unused", MONDAY, et(MONDAY, 12), True, naps.append))
 
 
+class OpsRouting(unittest.TestCase):
+    """MINUTES_PLAN (14 Dec): dk-odds' free jobs run in this repo's ops.yml once clock/ops.json lists them."""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.root, "clock"))
+
+    def tearDown(self):
+        shutil.rmtree(self.root)
+
+    def write(self, text):
+        with open(os.path.join(self.root, C.OPS_CONFIG), "w") as fh:
+            fh.write(text)
+
+    def test_ops_json(self):
+        self.assertEqual(C.moved_jobs(self.root), frozenset())  # no file: everything stays in dk-odds
+        self.write('{"jobs": ["espn-screen", "ledger-import", "nonsense"]}')
+        self.assertEqual(C.moved_jobs(self.root), {"espn-screen", "ledger-import"})
+        self.write('{"jobs": ["espn-screen"')  # broken mid-edit: the caller keeps its last good list
+        self.assertIsNone(C.moved_jobs(self.root))
+        self.write('{"jobs": "espn-screen"}')
+        self.assertIsNone(C.moved_jobs(self.root))
+
+    def test_route_and_target(self):
+        moved = frozenset({"espn-screen", "market-screen", "closes"})
+        self.assertEqual(C.route("escreen", moved), "ops:espn-screen:")
+        self.assertEqual(C.route("cbbscreen", moved), "ops:market-screen:cbb")
+        self.assertEqual(C.route("mscreen", moved), "ops:market-screen:")
+        self.assertEqual(C.route("freeclose", moved), "ops:closes:")
+        for action in ("boosts", "record", "lab", "recheck", "sgo", "auto", "close", "board", "self"):
+            self.assertEqual(C.route(action, moved), action)  # not moved, or never moving (keyed jobs)
+        self.assertEqual(C.target("ops:market-screen:cbb"),
+                         ("jdarby00/ev-data", "ops.yml", {"job": "market-screen", "mode": "cbb"}, "GITHUB_TOKEN"))
+        self.assertEqual(C.target("escreen"), C.ACTIONS["escreen"])
+        for action, (job, _) in C.MOVE_ACTIONS.items():
+            self.assertIn(action, C.ACTIONS)
+            self.assertIn(job, C.OPS_JOB_NAMES)
+        for _, _, job, _ in C.PUSH_RULES:
+            self.assertIn(job, C.OPS_JOB_NAMES)
+
+    def test_dispatch_note_names_the_job(self):
+        with mock.patch.dict(os.environ, {"GITHUB_TOKEN": "x"}):
+            ok, note = C.dispatch("ops:market-screen:cbb", dry_run=True)
+        self.assertTrue(ok)
+        self.assertEqual(note, "dry run: would dispatch jdarby00/ev-data ops.yml market-screen (cbb)")
+
+    def test_push_paths(self):
+        rules = C.PUSH_RULES
+        self.assertEqual(C.push_jobs(["inbox/imported.json", "screen/2026-12-14.json"], rules), [])
+        self.assertEqual(C.push_jobs(["inbox/2026-12-14-card-2152.jsonl", "inbox/imported.json"], rules),
+                         [("ledger-import", "")])
+        self.assertEqual(C.push_jobs(["research/2026-12-14.json"], rules), [("research", "")])
+        self.assertEqual(C.push_jobs(["research/sent/2026-12-14.json"], rules), [("research", "")])
+        self.assertEqual(C.push_jobs(["research/takes/2026-12-14.json", "research/README.md"], rules), [])
+        self.assertEqual(C.push_jobs(["requests/boosts.txt", "requests/2026-12-14.json"], rules), [("boosts", "")])
+        self.assertEqual(C.push_jobs(["data-requests/market_screen.txt", "data-requests/espn_screen.txt",
+                                      "data-requests/lab.txt", "data-requests/sgo_links.txt"], rules),
+                         [("espn-screen", ""), ("market-screen", "request"), ("lab", "")])
+
+
+class FakeGit:
+    """A fake dk-odds watch copy: commits listed in `remote` can be fetched; diffs come from `diffs`."""
+
+    def __init__(self, head, diffs=None, known=()):
+        self.head, self.diffs, self.local, self.calls, self.made = head, diffs or {}, set(known), [], False
+
+    def __call__(self, *args):
+        self.calls.append(args)
+        cmd = args[0]
+        if cmd == "rev-parse" and args[1] == "--git-dir":
+            return (0, ".git") if self.made else (128, "")
+        if cmd in ("init", "config", "remote"):
+            self.made = True
+            return 0, ""
+        if cmd == "fetch":
+            want = args[-1]
+            if want.startswith("+main"):
+                self.local.add(self.head)
+                return 0, ""
+            if want in self.diffs or want in self.local:
+                self.local.add(want)
+                return 0, ""
+            return 128, ""
+        if cmd == "rev-parse":
+            return 0, self.head + "\n"
+        if cmd == "cat-file":
+            return (0, "") if args[2].split("^")[0] in self.local else (1, "")
+        if cmd == "diff":
+            return 0, "\n".join(self.diffs.get(args[3], [])) + "\n"
+        return 1, ""
+
+
+A, B = "a" * 40, "b" * 40
+
+
+class PushWatch(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.p = mock.patch.object(C, "WATCH_DIR", os.path.join(self.tmp, "watch"))
+        self.p.start()
+
+    def tearDown(self):
+        self.p.stop()
+        shutil.rmtree(self.tmp)
+
+    def test_dk_changes(self):
+        with mock.patch.dict(os.environ, {"DK_ODDS_DISPATCH": ""}):
+            self.assertEqual(C.dk_changes(A, FakeGit(B)), (None, None))  # no token: can't look
+        with mock.patch.dict(os.environ, {"DK_ODDS_DISPATCH": "t"}):
+            g = FakeGit(B, diffs={A: ["inbox/x.jsonl"]})
+            self.assertEqual(C.dk_changes(None, g), (B, None))          # first look: a watch point, no range
+            self.assertTrue(any(c[0] == "remote" and "x-access-token:t@github.com/jdarby00/dk-odds" in c[-1]
+                                for c in g.calls))
+            self.assertEqual(C.dk_changes(B, g), (B, []))                # nothing new
+            self.assertEqual(C.dk_changes(A, g), (B, ["inbox/x.jsonl"]))  # A fetched by its SHA, then diffed
+            self.assertEqual(C.dk_changes("c" * 40, g), (B, None))       # a commit dk-odds no longer has
+
+    def test_watch_pushes(self):
+        rules = [r for r in C.PUSH_RULES if r[2] in ("ledger-import", "market-screen", "research")]
+        ctx, state = {}, {"log": [], "done": {}}
+        due, note = C.watch_pushes(ctx, state, rules, None, lambda last: (A, None))
+        self.assertEqual((due, note, state["watch"]), ([], f"watching dk-odds pushes from {A[:7]}", A))
+        due, note = C.watch_pushes(ctx, state, rules, None, lambda last: (B, ["inbox/1.jsonl", "research/2026-12-14.json"]))
+        self.assertEqual((due, note, ctx["watch"]), ([("ledger-import", ""), ("research", "")], None, B))
+        # a range that can't be listed: each watched job once, but never an old market-screen request file
+        due, note = C.watch_pushes(ctx, state, rules, None, lambda last: (A, None))
+        self.assertEqual(due, [("ledger-import", ""), ("research", "")])
+        self.assertIn("starting each watched job once", note)
+        # dk-odds unreadable: said once, then quiet until it works again; the watch point is kept
+        self.assertIn("could not read dk-odds", C.watch_pushes(ctx, state, rules, None, lambda last: (None, None))[1])
+        self.assertEqual(C.watch_pushes(ctx, state, rules, None, lambda last: (None, None)), ([], None))
+        self.assertEqual(ctx["watch"], A)
+
+
+class OpsLoop(unittest.TestCase):
+    """The loop with clock/ops.json: timed jobs routed to ops.yml, pushes watched once a minute."""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.root, "clock"))
+        with open(os.path.join(self.root, C.OPS_CONFIG), "w") as fh:
+            json.dump({"jobs": ["espn-screen", "ledger-import", "research"]}, fh)
+        self.patches = [mock.patch.object(C, "ROOT", self.root), mock.patch.object(C, "RUN_BUDGET", dt.timedelta(hours=1))]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+        shutil.rmtree(self.root)
+
+    def test_routes_timed_jobs_and_starts_pushed_jobs(self):
+        t = [et(MONDAY, 10, 20)]  # 20 minutes before the 10:40 am NBA screen and boosts
+        sent, naps, heads = [], [], iter([(A, None), (A, []), (B, ["inbox/2026-11-09-card.jsonl", "inbox/imported.json"])])
+
+        def changes(last):
+            return next(heads, (B, []))
+
+        def fake_dispatch(action, dry_run=False):
+            sent.append((C.iso(t[0]), action))
+            return True, f"dry {action}"
+
+        def sleep(s):
+            naps.append(s)
+            t[0] += dt.timedelta(seconds=s)
+
+        slate = {"games": [{"tip_et": "2026-11-09 19:30", "state": "pre"}]}
+        os.makedirs(os.path.join(self.root, "data", "nba", "slate"))
+        with open(os.path.join(self.root, "data", "nba", "slate", "2026-11-09.json"), "w") as fh:
+            json.dump(slate, fh)
+        with mock.patch.object(C, "dispatch", fake_dispatch):
+            state = C.run(dry_run=True, now_fn=lambda: t[0], sleep=sleep, get=NO_GAMES, chain=True, changes=changes)
+        self.assertEqual(sent[0], (C.iso(et(MONDAY, 10, 20)), "record"))               # not moved: dk-odds, as before
+        self.assertIn((C.iso(et(MONDAY, 10, 22)), "ops:ledger-import:"), sent)          # third look, 2 min in
+        self.assertEqual(len([a for _, a in sent if a == "ops:ledger-import:"]), 1)     # imported.json alone: nothing
+        self.assertIn((C.iso(et(MONDAY, 10, 40)), "boosts"), sent)                      # not moved: dk-odds
+        self.assertIn((C.iso(et(MONDAY, 10, 40)), "ops:espn-screen:"), sent)            # moved: ops.yml
+        self.assertLessEqual(max(naps), C.WATCH_SEC)  # watching: never naps past a minute
+        self.assertEqual(state["watch"], B)
+        self.assertIn("ops.yml runs: espn-screen, ledger-import, research (clock/ops.json)", "\n".join(state["log"]))
+
+    def test_nothing_moved_naps_as_before(self):
+        with open(os.path.join(self.root, C.OPS_CONFIG), "w") as fh:
+            json.dump({"jobs": []}, fh)
+        t, naps = [et(MONDAY, 20, 0)], []
+
+        def sleep(s):
+            naps.append(s)
+            t[0] += dt.timedelta(seconds=s)
+
+        def no_watch(last):
+            raise AssertionError("must not watch dk-odds when no push-started job runs here")
+
+        with mock.patch.object(C, "dispatch", lambda a, dry_run=False: (True, "ok")):
+            C.run(dry_run=True, now_fn=lambda: t[0], sleep=sleep, get=NO_GAMES, chain=True, changes=no_watch)
+        self.assertEqual(max(naps), C.MAX_NAP)
+
+    def test_a_broken_watch_never_stops_the_clock(self):
+        t, sent = [et(MONDAY, 20, 0)], []
+
+        def sleep(s):
+            t[0] += dt.timedelta(seconds=s)
+
+        def boom(last):
+            raise OSError("disk full")
+
+        with mock.patch.object(C, "dispatch", lambda a, dry_run=False: (sent.append(a) or True, "ok")):
+            state = C.run(dry_run=True, now_fn=lambda: t[0], sleep=sleep, get=NO_GAMES, chain=True, changes=boom)
+        self.assertEqual(sent, ["self"])  # reached its normal hand-over
+        self.assertEqual(sum("push watch: error: OSError" in x for x in state["log"]), 1)  # said once, not every minute
+
+    def test_watch_point_carries_over_midnight(self):
+        with open(os.path.join(self.root, "clock", "2026-11-09.json"), "w") as fh:
+            json.dump({"date": "2026-11-09", "done": {}, "log": [], "watch": A}, fh)
+        t, seen = [et(dt.date(2026, 11, 10), 0, 30)], []
+
+        def changes(last):
+            seen.append(last)
+            return B, []
+
+        def sleep(s):
+            t[0] += dt.timedelta(seconds=s)
+
+        with mock.patch.object(C, "dispatch", lambda a, dry_run=False: (True, "ok")):
+            C.run(dry_run=True, now_fn=lambda: t[0], sleep=sleep, get=NO_GAMES, chain=True, changes=changes)
+        self.assertEqual(seen[0], A)  # a fresh run after midnight picks up yesterday's watch point
+
+
 if __name__ == "__main__":
     unittest.main()
