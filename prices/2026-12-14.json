@@ -1,0 +1,4919 @@
+{
+ "credits_remaining": 184,
+ "date": "2026-12-14",
+ "groups": {
+  "basketball_nba|bucks@mavericks|player_assists": {
+   "api_away": "Milwaukee Bucks",
+   "api_home": "Dallas Mavericks",
+   "away": "Bucks",
+   "close": true,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+   "home": "Mavericks",
+   "issues": [
+    "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|bucks@mavericks|player_points": {
+   "api_away": "Milwaukee Bucks",
+   "api_home": "Dallas Mavericks",
+   "away": "Bucks",
+   "close": true,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+   "home": "Mavericks",
+   "issues": [],
+   "market": "player_points",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754488",
+       "event_sid": "1028754488",
+       "last_update": "2026-12-14T19:21:59Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -129,
+         "sid": "4456383647",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -121,
+         "sid": "4456383657",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -112,
+         "sid": "4456383667",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -129,
+         "sid": "4456398151",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -129,
+         "sid": "4456398165",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -121,
+         "sid": "4456398173",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -109,
+         "sid": "4456398175",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 102,
+         "sid": "4456501436",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -108,
+         "sid": "4456512874",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -121,
+         "sid": "4457122727",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": "4457139804",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/milwaukee-bucks-@-dallas-mavericks-6%3A52650",
+       "event_sid": "6:52650",
+       "last_update": "2026-12-14T19:25:18Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 21.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032038-8504165&type=Single",
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "8504165",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032038-8504166&type=Single",
+         "player": "Tyler Herro",
+         "price": -111,
+         "sid": "8504166",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032163-8504415&type=Single",
+         "player": "Daniel Gafford",
+         "price": -111,
+         "sid": "8504415",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032163-8504416&type=Single",
+         "player": "Daniel Gafford",
+         "price": -118,
+         "sid": "8504416",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039606-8520778&type=Single",
+         "player": "Cooper Flagg",
+         "price": -110,
+         "sid": "8520778",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039606-8520779&type=Single",
+         "player": "Cooper Flagg",
+         "price": -120,
+         "sid": "8520779",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039627-8520820&type=Single",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "8520820",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039627-8520821&type=Single",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "8520821",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039675-8520900&type=Single",
+         "player": "Caleb Martin",
+         "price": 105,
+         "sid": "8520900",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039675-8520901&type=Single",
+         "player": "Caleb Martin",
+         "price": -140,
+         "sid": "8520901",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039688-8520932&type=Single",
+         "player": "Zaccharie Risacher",
+         "price": -120,
+         "sid": "8520932",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039688-8520933&type=Single",
+         "player": "Zaccharie Risacher",
+         "price": -111,
+         "sid": "8520933",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039741-8521032&type=Single",
+         "player": "Naji Marshall",
+         "price": -120,
+         "sid": "8521032",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039741-8521033&type=Single",
+         "player": "Naji Marshall",
+         "price": -110,
+         "sid": "8521033",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5040543-8522520&type=Single",
+         "player": "Ryan Rollins",
+         "price": -120,
+         "sid": "8522520",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5040543-8522521&type=Single",
+         "player": "Ryan Rollins",
+         "price": -111,
+         "sid": "8522521",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491206478",
+       "event_sid": "491206478",
+       "last_update": "2026-12-14T19:26:00Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -110,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -118,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -116,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -111,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": 106,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -137,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -105,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -123,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 100,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -130,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -101,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -128,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -122,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -106,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754488",
+       "event_sid": "1028754488",
+       "last_update": "2026-12-14T19:26:11Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -129,
+         "sid": "4456383647",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -105,
+         "sid": "4456383648",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -121,
+         "sid": "4456383657",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -112,
+         "sid": "4456383658",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -112,
+         "sid": "4456383667",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -121,
+         "sid": "4456383668",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -129,
+         "sid": "4456398151",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "4456398152",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -129,
+         "sid": "4456398165",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -106,
+         "sid": "4456398166",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -121,
+         "sid": "4456398173",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -112,
+         "sid": "4456398174",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -109,
+         "sid": "4456398175",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -124,
+         "sid": "4456398176",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 102,
+         "sid": "4456501436",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -139,
+         "sid": "4456501437",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -107,
+         "sid": "4456512874",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -125,
+         "sid": "4456512875",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -121,
+         "sid": "4457122727",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -112,
+         "sid": "4457122728",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": "4457139804",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -125,
+         "sid": "4457139805",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488",
+       "event_sid": "1028754488",
+       "last_update": "2026-12-14T19:25:02Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 7.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456512874|{wagerAmount}",
+         "player": "Morez Johnson Jr.",
+         "price": -108,
+         "sid": "4456512874",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456512875|{wagerAmount}",
+         "player": "Morez Johnson Jr.",
+         "price": -127,
+         "sid": "4456512875",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457139804|{wagerAmount}",
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": "4457139804",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457139805|{wagerAmount}",
+         "player": "Brayden Burries",
+         "price": -125,
+         "sid": "4457139805",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457122727|{wagerAmount}",
+         "player": "Ryan Rollins",
+         "price": -121,
+         "sid": "4457122727",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457122728|{wagerAmount}",
+         "player": "Ryan Rollins",
+         "price": -112,
+         "sid": "4457122728",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456383657|{wagerAmount}",
+         "player": "Kel'el Ware",
+         "price": -121,
+         "sid": "4456383657",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456383658|{wagerAmount}",
+         "player": "Kel'el Ware",
+         "price": -112,
+         "sid": "4456383658",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456383647|{wagerAmount}",
+         "player": "Zaccharie Risacher",
+         "price": -129,
+         "sid": "4456383647",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456383648|{wagerAmount}",
+         "player": "Zaccharie Risacher",
+         "price": -105,
+         "sid": "4456383648",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456383667|{wagerAmount}",
+         "player": "Naji Marshall",
+         "price": -112,
+         "sid": "4456383667",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456383668|{wagerAmount}",
+         "player": "Naji Marshall",
+         "price": -121,
+         "sid": "4456383668",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398173|{wagerAmount}",
+         "player": "Cooper Flagg",
+         "price": -121,
+         "sid": "4456398173",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398174|{wagerAmount}",
+         "player": "Cooper Flagg",
+         "price": -112,
+         "sid": "4456398174",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398175|{wagerAmount}",
+         "player": "Tyler Herro",
+         "price": -109,
+         "sid": "4456398175",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398176|{wagerAmount}",
+         "player": "Tyler Herro",
+         "price": -124,
+         "sid": "4456398176",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456501436|{wagerAmount}",
+         "player": "Caleb Martin",
+         "price": 102,
+         "sid": "4456501436",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456501437|{wagerAmount}",
+         "player": "Caleb Martin",
+         "price": -139,
+         "sid": "4456501437",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398151|{wagerAmount}",
+         "player": "P.J. Washington",
+         "price": -129,
+         "sid": "4456398151",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398152|{wagerAmount}",
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "4456398152",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398165|{wagerAmount}",
+         "player": "Daniel Gafford",
+         "price": -129,
+         "sid": "4456398165",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398166|{wagerAmount}",
+         "player": "Daniel Gafford",
+         "price": -106,
+         "sid": "4456398166",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/milwaukee-bucks-dallas-mavericks-202612142000",
+       "event_sid": "34373605",
+       "last_update": "2026-12-14T19:26:01Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -220,
+         "sid": "2509766176",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 165,
+         "sid": "2509766177",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -160,
+         "sid": "2509766180",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 120,
+         "sid": "2509766181",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 110,
+         "sid": "2509766182",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -145,
+         "sid": "2509766183",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 140,
+         "sid": "2509765639",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -185,
+         "sid": "2509765640",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 180,
+         "sid": "2509765641",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -245,
+         "sid": "2509765642",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -280,
+         "sid": "2509499377",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 205,
+         "sid": "2509499378",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -180,
+         "sid": "2509499371",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 135,
+         "sid": "2509499372",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -120,
+         "sid": "2509458282",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -110,
+         "sid": "2509458283",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 120,
+         "sid": "2509499373",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -160,
+         "sid": "2509499374",
+         "side": "Under"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 165,
+         "sid": "2509499375",
+         "side": "Over"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -220,
+         "sid": "2509499376",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -295,
+         "sid": "2509490034",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 215,
+         "sid": "2509490035",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -240,
+         "sid": "2509494430",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 175,
+         "sid": "2509494431",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -190,
+         "sid": "2509494432",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 145,
+         "sid": "2509494433",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -150,
+         "sid": "2509494434",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 115,
+         "sid": "2509494435",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -125,
+         "sid": "2509494436",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -105,
+         "sid": "2509494437",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -105,
+         "sid": "2509455526",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -125,
+         "sid": "2509455527",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 115,
+         "sid": "2509494438",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -150,
+         "sid": "2509494439",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 135,
+         "sid": "2509494440",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -180,
+         "sid": "2509494441",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 165,
+         "sid": "2509494442",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -220,
+         "sid": "2509494443",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 190,
+         "sid": "2509494444",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -260,
+         "sid": "2509494445",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -280,
+         "sid": "2509526423",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 205,
+         "sid": "2509526424",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -200,
+         "sid": "2509526425",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 150,
+         "sid": "2509526426",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -145,
+         "sid": "2509526427",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 110,
+         "sid": "2509526428",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -110,
+         "sid": "2509455542",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "2509455543",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 120,
+         "sid": "2509526647",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -160,
+         "sid": "2509526648",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 155,
+         "sid": "2509526429",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -210,
+         "sid": "2509526430",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 200,
+         "sid": "2509526431",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -275,
+         "sid": "2509526432",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -220,
+         "sid": "2509891907",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 165,
+         "sid": "2509891908",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -165,
+         "sid": "2509891909",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 125,
+         "sid": "2509891910",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -125,
+         "sid": "2509455548",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -105,
+         "sid": "2509456749",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 105,
+         "sid": "2509891911",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -135,
+         "sid": "2509891912",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 135,
+         "sid": "2509891913",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -180,
+         "sid": "2509891914",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 170,
+         "sid": "2509893058",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -230,
+         "sid": "2509893059",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": 215,
+         "sid": "2509891905",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Jaime Jaquez Jr",
+         "price": -295,
+         "sid": "2509891906",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -220,
+         "sid": "2509766188",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 165,
+         "sid": "2509766189",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -165,
+         "sid": "2509766190",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 125,
+         "sid": "2509766191",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -125,
+         "sid": "2509452130",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -105,
+         "sid": "2509452131",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 105,
+         "sid": "2509766192",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -135,
+         "sid": "2509766193",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 135,
+         "sid": "2509766194",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -180,
+         "sid": "2509766195",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 170,
+         "sid": "2509765643",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -230,
+         "sid": "2509765644",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 215,
+         "sid": "2509766186",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -295,
+         "sid": "2509766187",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -200,
+         "sid": "2509490129",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": 150,
+         "sid": "2509490130",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -130,
+         "sid": "2509458325",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": 100,
+         "sid": "2509458326",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": 110,
+         "sid": "2509494333",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -145,
+         "sid": "2509494334",
+         "side": "Under"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": 150,
+         "sid": "2509494335",
+         "side": "Over"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -200,
+         "sid": "2509494336",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": 210,
+         "sid": "2509494337",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Morez Johnson Jr.",
+         "price": -290,
+         "sid": "2509494338",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -220,
+         "sid": "2509490115",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 165,
+         "sid": "2509490116",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -160,
+         "sid": "2509490117",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 120,
+         "sid": "2509490118",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -120,
+         "sid": "2509458280",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -110,
+         "sid": "2509458281",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 110,
+         "sid": "2509490119",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -145,
+         "sid": "2509490120",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 140,
+         "sid": "2509490121",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -185,
+         "sid": "2509490122",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 180,
+         "sid": "2509494488",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -245,
+         "sid": "2509494489",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -240,
+         "sid": "2509554869",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 175,
+         "sid": "2509554870",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -180,
+         "sid": "2509554871",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 135,
+         "sid": "2509554872",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -135,
+         "sid": "2509554873",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 105,
+         "sid": "2509554874",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 120,
+         "sid": "2509556523",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -160,
+         "sid": "2509556524",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 150,
+         "sid": "2509556525",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -200,
+         "sid": "2509556526",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 190,
+         "sid": "2509554875",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -260,
+         "sid": "2509554876",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -260,
+         "sid": "2509494826",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 190,
+         "sid": "2509494827",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -190,
+         "sid": "2509494828",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 145,
+         "sid": "2509494829",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -145,
+         "sid": "2509494830",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 110,
+         "sid": "2509494831",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -110,
+         "sid": "2509452138",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -120,
+         "sid": "2509452139",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 115,
+         "sid": "2509494832",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -150,
+         "sid": "2509494833",
+         "side": "Under"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 150,
+         "sid": "2509494834",
+         "side": "Over"
+        },
+        {
+         "line": 16.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -200,
+         "sid": "2509494835",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 185,
+         "sid": "2509657293",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -250,
+         "sid": "2509657294",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -295,
+         "sid": "2509557199",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 215,
+         "sid": "2509557200",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -230,
+         "sid": "2509554887",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 170,
+         "sid": "2509554888",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -180,
+         "sid": "2509554889",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 135,
+         "sid": "2509554890",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -145,
+         "sid": "2509556527",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 110,
+         "sid": "2509556528",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -115,
+         "sid": "2509452134",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -115,
+         "sid": "2509452135",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 110,
+         "sid": "2509554891",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -145,
+         "sid": "2509554892",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 130,
+         "sid": "2509554893",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -170,
+         "sid": "2509554894",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 160,
+         "sid": "2509554895",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -215,
+         "sid": "2509554896",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 200,
+         "sid": "2509554897",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -275,
+         "sid": "2509554898",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -295,
+         "sid": "2509499352",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": 215,
+         "sid": "2509499353",
+         "side": "Under"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -200,
+         "sid": "2509499354",
+         "side": "Over"
+        },
+        {
+         "line": 8.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": 150,
+         "sid": "2509499355",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -145,
+         "sid": "2509499356",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": 110,
+         "sid": "2509499357",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": 125,
+         "sid": "2509499358",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -165,
+         "sid": "2509499359",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": 165,
+         "sid": "2509499360",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Zaccharie Risacher",
+         "price": -220,
+         "sid": "2509499361",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35183911",
+       "event_sid": "35183911",
+       "last_update": "2026-12-14T19:26:12Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639684%232404789754_13L42648Q1909149287Q20",
+         "player": "Cooper Flagg",
+         "price": -104,
+         "sid": "0QA397639684#2404789754_13L42648Q1909149287Q20",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639684%232404789755_13L42648Q1247962133Q20",
+         "player": "Cooper Flagg",
+         "price": -122,
+         "sid": "0QA397639684#2404789755_13L42648Q1247962133Q20",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639766%232404598667_13L42648Q1-397227034Q20",
+         "player": "Tyler Herro",
+         "price": -113,
+         "sid": "0QA397639766#2404598667_13L42648Q1-397227034Q20",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639766%232404598668_13L42648Q1324820851Q20",
+         "player": "Tyler Herro",
+         "price": -113,
+         "sid": "0QA397639766#2404598668_13L42648Q1324820851Q20",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397640168%232404596101_13L42648Q1-1402818428Q20",
+         "player": "P.J. Washington",
+         "price": -104,
+         "sid": "0QA397640168#2404596101_13L42648Q1-1402818428Q20",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397640168%232404596110_13L42648Q11172504274Q20",
+         "player": "P.J. Washington",
+         "price": -123,
+         "sid": "0QA397640168#2404596110_13L42648Q11172504274Q20",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639858%232405475891_13L42648Q1-1855597963Q20",
+         "player": "Ryan Rollins",
+         "price": -111,
+         "sid": "0QA397639858#2405475891_13L42648Q1-1855597963Q20",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639858%232405475893_13L42648Q1-23932598Q20",
+         "player": "Ryan Rollins",
+         "price": -115,
+         "sid": "0QA397639858#2405475893_13L42648Q1-23932598Q20",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639368%232404593933_13L42648Q1-1533754046Q20",
+         "player": "Kel'el Ware",
+         "price": -125,
+         "sid": "0QA397639368#2404593933_13L42648Q1-1533754046Q20",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639368%232404593947_13L42648Q1-148850323Q20",
+         "player": "Kel'el Ware",
+         "price": -102,
+         "sid": "0QA397639368#2404593947_13L42648Q1-148850323Q20",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639967%232404595341_13L42648Q1-1662826468Q20",
+         "player": "Naji Marshall",
+         "price": -120,
+         "sid": "0QA397639967#2404595341_13L42648Q1-1662826468Q20",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639967%232404595353_13L42648Q1-1693375913Q20",
+         "player": "Naji Marshall",
+         "price": -106,
+         "sid": "0QA397639967#2404595353_13L42648Q1-1693375913Q20",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639864%232404595634_13L42648Q1-1662826468Q20",
+         "player": "Brayden Burries",
+         "price": -117,
+         "sid": "0QA397639864#2404595634_13L42648Q1-1662826468Q20",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639864%232404595662_13L42648Q1-1693375913Q20",
+         "player": "Brayden Burries",
+         "price": -109,
+         "sid": "0QA397639864#2404595662_13L42648Q1-1693375913Q20",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639554%232404789750_13L42648Q1-1662826468Q20",
+         "player": "Daniel Gafford",
+         "price": -107,
+         "sid": "0QA397639554#2404789750_13L42648Q1-1662826468Q20",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639554%232404789751_13L42648Q1-1693375913Q20",
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "0QA397639554#2404789751_13L42648Q1-1693375913Q20",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639317%232404594172_13L42648Q11964356459Q20",
+         "player": "Zaccharie Risacher",
+         "price": -104,
+         "sid": "0QA397639317#2404594172_13L42648Q11964356459Q20",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639317%232404594187_13L42648Q1670756388Q20",
+         "player": "Zaccharie Risacher",
+         "price": -122,
+         "sid": "0QA397639317#2404594187_13L42648Q1670756388Q20",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397640071%232404783849_13L42648Q1-1554373190Q20",
+         "player": "Morez Johnson Jr.",
+         "price": -128,
+         "sid": "0QA397640071#2404783849_13L42648Q1-1554373190Q20",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397640071%232404783850_13L42648Q12036065197Q20",
+         "player": "Morez Johnson Jr.",
+         "price": 100,
+         "sid": "0QA397640071#2404783850_13L42648Q12036065197Q20",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639781%232404793731_13L42648Q1-1554373190Q20",
+         "player": "Caleb Martin",
+         "price": -117,
+         "sid": "0QA397639781#2404793731_13L42648Q1-1554373190Q20",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639781%232404793732_13L42648Q12036065197Q20",
+         "player": "Caleb Martin",
+         "price": -109,
+         "sid": "0QA397639781#2404793732_13L42648Q12036065197Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/a966b9ed-4d45-42d9-a048-1b4eb133d9ea",
+       "event_sid": "a966b9ed-4d45-42d9-a048-1b4eb133d9ea",
+       "last_update": "2026-12-14T19:25:32Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a72afe2d-7c2b-481c-9f08-9eefe2d2a6e7&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "a72afe2d-7c2b-481c-9f08-9eefe2d2a6e7",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=678aae39-ef0f-4230-92bf-ed73631a4b0f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Herro",
+         "price": -110,
+         "sid": "678aae39-ef0f-4230-92bf-ed73631a4b0f",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=626e3f36-b5c9-4e00-a107-afc71fd2f8ff&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cooper Flagg",
+         "price": -125,
+         "sid": "626e3f36-b5c9-4e00-a107-afc71fd2f8ff",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1419b3f9-85bb-4f0d-af98-20360fc51182&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cooper Flagg",
+         "price": -105,
+         "sid": "1419b3f9-85bb-4f0d-af98-20360fc51182",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a1174fbd-b801-409c-b96c-653beacd38c5&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "a1174fbd-b801-409c-b96c-653beacd38c5",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=41412ea7-d4c2-46a8-b51f-119d277cacfa&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "41412ea7-d4c2-46a8-b51f-119d277cacfa",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ebc70c85-19a6-4bc9-a0e8-104ccaa65123&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Naji Marshall",
+         "price": -110,
+         "sid": "ebc70c85-19a6-4bc9-a0e8-104ccaa65123",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=29a6d822-e9dc-484e-92ff-ee118ff807c5&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Naji Marshall",
+         "price": -120,
+         "sid": "29a6d822-e9dc-484e-92ff-ee118ff807c5",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e5564d2f-3c5e-4ddf-a89e-aebd2a513f4d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brayden Burries",
+         "price": -130,
+         "sid": "e5564d2f-3c5e-4ddf-a89e-aebd2a513f4d",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c3c007e-f656-4eab-aef8-34f9ac0a7d37&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brayden Burries",
+         "price": 100,
+         "sid": "5c3c007e-f656-4eab-aef8-34f9ac0a7d37",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f5ffea2a-a4cf-4a28-808e-dee3f633f6ba&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ryan Rollins",
+         "price": -125,
+         "sid": "f5ffea2a-a4cf-4a28-808e-dee3f633f6ba",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bb3dc4ab-999d-4258-9729-9b356cb43435&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ryan Rollins",
+         "price": -105,
+         "sid": "bb3dc4ab-999d-4258-9729-9b356cb43435",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=30b3ceb8-ec72-4662-96e8-751674cad4e1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Daniel Gafford",
+         "price": -110,
+         "sid": "30b3ceb8-ec72-4662-96e8-751674cad4e1",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7cb78102-5921-455b-8c0b-590c30d5c3bc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "7cb78102-5921-455b-8c0b-590c30d5c3bc",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7c319bca-a284-49c6-843f-9590b7003c2a&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "7c319bca-a284-49c6-843f-9590b7003c2a",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=575571e8-b83d-4eeb-a1a2-ab5e9c6e7e72&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "575571e8-b83d-4eeb-a1a2-ab5e9c6e7e72",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b09570d3-6922-46cd-a3c3-a2130a527a89&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Zaccharie Risacher",
+         "price": -110,
+         "sid": "b09570d3-6922-46cd-a3c3-a2130a527a89",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2c111538-0103-42fb-bb69-feb8ee75ff72&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Zaccharie Risacher",
+         "price": -120,
+         "sid": "2c111538-0103-42fb-bb69-feb8ee75ff72",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3a4bceb4-6638-43ff-a1ce-a32e768d5e44&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Morez Johnson Jr.",
+         "price": -105,
+         "sid": "3a4bceb4-6638-43ff-a1ce-a32e768d5e44",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=dcadeb02-3daf-44cb-ae0a-b0e59a5080d3&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Morez Johnson Jr.",
+         "price": -125,
+         "sid": "dcadeb02-3daf-44cb-ae0a-b0e59a5080d3",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6b5e57aa-0775-413c-8741-e1a7a6a505dc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Caleb Martin",
+         "price": 100,
+         "sid": "6b5e57aa-0775-413c-8741-e1a7a6a505dc",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=684bbfd9-c79b-4357-8599-6ee7f6f25b8c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Caleb Martin",
+         "price": -130,
+         "sid": "684bbfd9-c79b-4357-8599-6ee7f6f25b8c",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/milwaukee-bucks-%40-dallas-mavericks-36432468",
+       "event_sid": "36432468",
+       "last_update": "2026-12-14T19:25:59Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829664&selectionId=39395009",
+         "player": "Caleb Martin",
+         "price": 104,
+         "sid": "39395009",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829664&selectionId=39395012",
+         "player": "Caleb Martin",
+         "price": -138,
+         "sid": "39395012",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829159&selectionId=27543227",
+         "player": "Daniel Gafford",
+         "price": -104,
+         "sid": "27543227",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829159&selectionId=27543228",
+         "player": "Daniel Gafford",
+         "price": -128,
+         "sid": "27543228",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829273&selectionId=62687064",
+         "player": "P.J. Washington",
+         "price": -112,
+         "sid": "62687064",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829273&selectionId=62687065",
+         "player": "P.J. Washington",
+         "price": -118,
+         "sid": "62687065",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829598&selectionId=71463821",
+         "player": "Zaccharie Risacher",
+         "price": -106,
+         "sid": "71463821",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829598&selectionId=71463823",
+         "player": "Zaccharie Risacher",
+         "price": -125,
+         "sid": "71463823",
+         "side": "Under"
+        },
+        {
+         "line": 27.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633828788&selectionId=75811240",
+         "player": "Cooper Flagg",
+         "price": -136,
+         "sid": "75811240",
+         "side": "Over"
+        },
+        {
+         "line": 27.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633828788&selectionId=75811222",
+         "player": "Cooper Flagg",
+         "price": 102,
+         "sid": "75811222",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829309&selectionId=50596621",
+         "player": "Kel'el Ware",
+         "price": -112,
+         "sid": "50596621",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829309&selectionId=50596622",
+         "player": "Kel'el Ware",
+         "price": -118,
+         "sid": "50596622",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829022&selectionId=26611574",
+         "player": "Tyler Herro",
+         "price": 102,
+         "sid": "26611574",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829022&selectionId=26611575",
+         "player": "Tyler Herro",
+         "price": -136,
+         "sid": "26611575",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829896&selectionId=92719057",
+         "player": "Brayden Burries",
+         "price": 102,
+         "sid": "92719057",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829896&selectionId=92719056",
+         "player": "Brayden Burries",
+         "price": -136,
+         "sid": "92719056",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829994&selectionId=91467820",
+         "player": "Morez Johnson Jr.",
+         "price": -102,
+         "sid": "91467820",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829994&selectionId=91467823",
+         "player": "Morez Johnson Jr.",
+         "price": -130,
+         "sid": "91467823",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829360&selectionId=43183325",
+         "player": "Ryan Rollins",
+         "price": -122,
+         "sid": "43183325",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829360&selectionId=43183330",
+         "player": "Ryan Rollins",
+         "price": -108,
+         "sid": "43183330",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829829&selectionId=39295949",
+         "player": "Naji Marshall",
+         "price": -106,
+         "sid": "39295949",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829829&selectionId=39295948",
+         "player": "Naji Marshall",
+         "price": -125,
+         "sid": "39295948",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/2255400102604702103",
+       "event_sid": "2255400102604702103",
+       "last_update": "2026-12-14T19:25:05Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/812201329603772826",
+         "player": "P.J. Washington",
+         "price": -110,
+         "sid": "812201329603772826",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5175978262293250458",
+         "player": "P.J. Washington",
+         "price": -120,
+         "sid": "5175978262293250458",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3578537400716099997",
+         "player": "Tyler Herro",
+         "price": -105,
+         "sid": "3578537400716099997",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2726970043050099101",
+         "player": "Tyler Herro",
+         "price": -125,
+         "sid": "2726970043050099101",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5073978767607726485",
+         "player": "Cooper Flagg",
+         "price": -110,
+         "sid": "5073978767607726485",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4516570352790405525",
+         "player": "Cooper Flagg",
+         "price": -120,
+         "sid": "4516570352790405525",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3467302008357257621",
+         "player": "Daniel Gafford",
+         "price": -110,
+         "sid": "3467302008357257621",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8854803431343391125",
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "8854803431343391125",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3774144917343961492",
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "3774144917343961492",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3500436890771915156",
+         "player": "Kel'el Ware",
+         "price": -115,
+         "sid": "3500436890771915156",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/495093380060152221",
+         "player": "Ryan Rollins",
+         "price": -125,
+         "sid": "495093380060152221",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4302517429094973853",
+         "player": "Ryan Rollins",
+         "price": -105,
+         "sid": "4302517429094973853",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6830813630840308119",
+         "player": "Zaccharie Risacher",
+         "price": 100,
+         "sid": "6830813630840308119",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5705107238044172695",
+         "player": "Zaccharie Risacher",
+         "price": -130,
+         "sid": "5705107238044172695",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/351259666961007000",
+         "player": "Caleb Martin",
+         "price": -105,
+         "sid": "351259666961007000",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7753259906079261080",
+         "player": "Caleb Martin",
+         "price": -125,
+         "sid": "7753259906079261080",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8870581354482499997",
+         "player": "Morez Johnson Jr.",
+         "price": -105,
+         "sid": "8870581354482499997",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6221092583077183901",
+         "player": "Morez Johnson Jr.",
+         "price": -125,
+         "sid": "6221092583077183901",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8124498668484166041",
+         "player": "Brayden Burries",
+         "price": -110,
+         "sid": "8124498668484166041",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1918679119455977881",
+         "player": "Brayden Burries",
+         "price": -120,
+         "sid": "1918679119455977881",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5173517499435712919",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "5173517499435712919",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6030173396915061143",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "6030173396915061143",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-14T19:26:13Z",
+     "kind": "lock",
+     "minutes_to_tip": 343.8,
+     "raw": "raw/2026-12-14/c1a10c3775ac149135effcb2e95d48e8-player_points-lock-20261214T192613418185Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|bucks@mavericks|player_points_rebounds_assists": {
+   "api_away": "Milwaukee Bucks",
+   "api_home": "Dallas Mavericks",
+   "away": "Bucks",
+   "close": true,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "c1a10c3775ac149135effcb2e95d48e8",
+   "home": "Mavericks",
+   "issues": [],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754488",
+       "event_sid": "1028754488",
+       "last_update": "2026-12-14T19:21:59Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "4456398252",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -121,
+         "sid": "4456369709",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -107,
+         "sid": "4456369713",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -103,
+         "sid": "4456369715",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "4456369775",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -110,
+         "sid": "4456484845",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -107,
+         "sid": "4457148249",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": "4457148251",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/milwaukee-bucks-@-dallas-mavericks-6%3A52650",
+       "event_sid": "6:52650",
+       "last_update": "2026-12-14T19:25:18Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 22.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032028-8504143&type=Single",
+         "player": "Daniel Gafford",
+         "price": -105,
+         "sid": "8504143",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032028-8504144&type=Single",
+         "player": "Daniel Gafford",
+         "price": -125,
+         "sid": "8504144",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032300-8504689&type=Single",
+         "player": "Caleb Martin",
+         "price": -145,
+         "sid": "8504689",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5032300-8504690&type=Single",
+         "player": "Caleb Martin",
+         "price": 105,
+         "sid": "8504690",
+         "side": "Under"
+        },
+        {
+         "line": 44.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039608-8520782&type=Single",
+         "player": "Cooper Flagg",
+         "price": -118,
+         "sid": "8520782",
+         "side": "Over"
+        },
+        {
+         "line": 44.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039608-8520783&type=Single",
+         "player": "Cooper Flagg",
+         "price": -111,
+         "sid": "8520783",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039628-8520822&type=Single",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "8520822",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039628-8520823&type=Single",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "8520823",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039748-8521046&type=Single",
+         "player": "Naji Marshall",
+         "price": -135,
+         "sid": "8521046",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5039748-8521047&type=Single",
+         "player": "Naji Marshall",
+         "price": 100,
+         "sid": "8521047",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5040540-8522514&type=Single",
+         "player": "Ryan Rollins",
+         "price": -120,
+         "sid": "8522514",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5040540-8522515&type=Single",
+         "player": "Ryan Rollins",
+         "price": -110,
+         "sid": "8522515",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5040542-8522518&type=Single",
+         "player": "Tyler Herro",
+         "price": -120,
+         "sid": "8522518",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:52650-5040542-8522519&type=Single",
+         "player": "Tyler Herro",
+         "price": -110,
+         "sid": "8522519",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491206478",
+       "event_sid": "491206478",
+       "last_update": "2026-12-14T19:26:00Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -103,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -125,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -103,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -125,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 43.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -112,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -112,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -105,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -123,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -108,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -120,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -114,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -114,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -122,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -106,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754488",
+       "event_sid": "1028754488",
+       "last_update": "2026-12-14T19:26:11Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "4456398252",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -118,
+         "sid": "4456398251",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -121,
+         "sid": "4456369709",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -112,
+         "sid": "4456369708",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -107,
+         "sid": "4456369713",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -127,
+         "sid": "4456369712",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -103,
+         "sid": "4456369715",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -132,
+         "sid": "4456369714",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "4456369775",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -118,
+         "sid": "4456369774",
+         "side": "Under"
+        },
+        {
+         "line": 43.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -110,
+         "sid": "4456484845",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -122,
+         "sid": "4456484844",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -107,
+         "sid": "4457148249",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -127,
+         "sid": "4457148248",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -107,
+         "sid": "4457148251",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -125,
+         "sid": "4457148250",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488",
+       "event_sid": "1028754488",
+       "last_update": "2026-12-14T19:25:02Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 43.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456484845|{wagerAmount}",
+         "player": "Cooper Flagg",
+         "price": -110,
+         "sid": "4456484845",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456484844|{wagerAmount}",
+         "player": "Cooper Flagg",
+         "price": -122,
+         "sid": "4456484844",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369775|{wagerAmount}",
+         "player": "P.J. Washington",
+         "price": -115,
+         "sid": "4456369775",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369774|{wagerAmount}",
+         "player": "P.J. Washington",
+         "price": -118,
+         "sid": "4456369774",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369713|{wagerAmount}",
+         "player": "Tyler Herro",
+         "price": -107,
+         "sid": "4456369713",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369712|{wagerAmount}",
+         "player": "Tyler Herro",
+         "price": -127,
+         "sid": "4456369712",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369715|{wagerAmount}",
+         "player": "Daniel Gafford",
+         "price": -103,
+         "sid": "4456369715",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369714|{wagerAmount}",
+         "player": "Daniel Gafford",
+         "price": -132,
+         "sid": "4456369714",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369709|{wagerAmount}",
+         "player": "Caleb Martin",
+         "price": -121,
+         "sid": "4456369709",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456369708|{wagerAmount}",
+         "player": "Caleb Martin",
+         "price": -112,
+         "sid": "4456369708",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457148249|{wagerAmount}",
+         "player": "Ryan Rollins",
+         "price": -107,
+         "sid": "4457148249",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457148248|{wagerAmount}",
+         "player": "Ryan Rollins",
+         "price": -127,
+         "sid": "4457148248",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457148251|{wagerAmount}",
+         "player": "Brayden Burries",
+         "price": -108,
+         "sid": "4457148251",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4457148250|{wagerAmount}",
+         "player": "Brayden Burries",
+         "price": -127,
+         "sid": "4457148250",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398252|{wagerAmount}",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "4456398252",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754488?coupon={pickType}|4456398251|{wagerAmount}",
+         "player": "Naji Marshall",
+         "price": -118,
+         "sid": "4456398251",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/milwaukee-bucks-dallas-mavericks-202612142000",
+       "event_sid": "34373605",
+       "last_update": "2026-12-14T19:26:01Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -210,
+         "sid": "2509526649",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 155,
+         "sid": "2509526650",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -165,
+         "sid": "2509526651",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 125,
+         "sid": "2509526652",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -130,
+         "sid": "2509526653",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 100,
+         "sid": "2509526654",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -105,
+         "sid": "2509454279",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -125,
+         "sid": "2509454280",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": 115,
+         "sid": "2509526655",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Brayden Burries",
+         "price": -150,
+         "sid": "2509526656",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -210,
+         "sid": "2509490087",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 155,
+         "sid": "2509490088",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -150,
+         "sid": "2509490089",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 115,
+         "sid": "2509490090",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -115,
+         "sid": "2509461465",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -115,
+         "sid": "2509461466",
+         "side": "Under"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 110,
+         "sid": "2509494486",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -145,
+         "sid": "2509494487",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": 145,
+         "sid": "2509490091",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": null,
+         "player": "Caleb Martin",
+         "price": -190,
+         "sid": "2509490092",
+         "side": "Under"
+        },
+        {
+         "line": 41.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -160,
+         "sid": "2509548690",
+         "side": "Over"
+        },
+        {
+         "line": 41.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 120,
+         "sid": "2509548691",
+         "side": "Under"
+        },
+        {
+         "line": 42.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -135,
+         "sid": "2509548692",
+         "side": "Over"
+        },
+        {
+         "line": 42.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 105,
+         "sid": "2509548693",
+         "side": "Under"
+        },
+        {
+         "line": 44.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -105,
+         "sid": "2509548696",
+         "side": "Over"
+        },
+        {
+         "line": 44.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -125,
+         "sid": "2509548697",
+         "side": "Under"
+        },
+        {
+         "line": 45.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": 110,
+         "sid": "2509548700",
+         "side": "Over"
+        },
+        {
+         "line": 45.5,
+         "link": null,
+         "player": "Cooper Flagg",
+         "price": -145,
+         "sid": "2509548701",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -215,
+         "sid": "2509590694",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 160,
+         "sid": "2509590695",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -170,
+         "sid": "2509590696",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 130,
+         "sid": "2509590697",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -135,
+         "sid": "2509590698",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 105,
+         "sid": "2509590699",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -110,
+         "sid": "2509461463",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "2509461464",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": 110,
+         "sid": "2509590700",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Daniel Gafford",
+         "price": -145,
+         "sid": "2509590701",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -190,
+         "sid": "2509548845",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 145,
+         "sid": "2509548846",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -160,
+         "sid": "2509548676",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 120,
+         "sid": "2509548677",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -125,
+         "sid": "2509548680",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -105,
+         "sid": "2509548681",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -105,
+         "sid": "2509454277",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -125,
+         "sid": "2509454278",
+         "side": "Under"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": 115,
+         "sid": "2509548682",
+         "side": "Over"
+        },
+        {
+         "line": 26.5,
+         "link": null,
+         "player": "Kel'el Ware",
+         "price": -150,
+         "sid": "2509548683",
+         "side": "Under"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -190,
+         "sid": "2509494339",
+         "side": "Over"
+        },
+        {
+         "line": 17.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 145,
+         "sid": "2509494340",
+         "side": "Under"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -150,
+         "sid": "2509494341",
+         "side": "Over"
+        },
+        {
+         "line": 18.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 115,
+         "sid": "2509494342",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -120,
+         "sid": "2509461457",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -110,
+         "sid": "2509461458",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 105,
+         "sid": "2509494343",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -135,
+         "sid": "2509494344",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": 130,
+         "sid": "2509494345",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Naji Marshall",
+         "price": -170,
+         "sid": "2509494346",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -190,
+         "sid": "2509597165",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 145,
+         "sid": "2509597166",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -150,
+         "sid": "2509597167",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 115,
+         "sid": "2509597168",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -125,
+         "sid": "2509461461",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "2509461462",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "2509597169",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -125,
+         "sid": "2509597170",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": 120,
+         "sid": "2509595874",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "P.J. Washington",
+         "price": -160,
+         "sid": "2509595875",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -190,
+         "sid": "2509494498",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 145,
+         "sid": "2509494499",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -150,
+         "sid": "2509494500",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 115,
+         "sid": "2509494501",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -125,
+         "sid": "2509454285",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -105,
+         "sid": "2509454286",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -105,
+         "sid": "2509494502",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -125,
+         "sid": "2509494503",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": 120,
+         "sid": "2509490127",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": null,
+         "player": "Ryan Rollins",
+         "price": -160,
+         "sid": "2509490128",
+         "side": "Under"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -190,
+         "sid": "2509495203",
+         "side": "Over"
+        },
+        {
+         "line": 28.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 145,
+         "sid": "2509495204",
+         "side": "Under"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -160,
+         "sid": "2509495392",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 120,
+         "sid": "2509495393",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -130,
+         "sid": "2509494797",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 100,
+         "sid": "2509494798",
+         "side": "Under"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": 110,
+         "sid": "2509494799",
+         "side": "Over"
+        },
+        {
+         "line": 32.5,
+         "link": null,
+         "player": "Tyler Herro",
+         "price": -145,
+         "sid": "2509494800",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35183911",
+       "event_sid": "35183911",
+       "last_update": "2026-12-14T19:22:31Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 43.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639715%232404789758_13L42648Q11352749261Q20",
+         "player": "Cooper Flagg",
+         "price": -117,
+         "sid": "0QA397639715#2404789758_13L42648Q11352749261Q20",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639715%232404789759_15L42648Q1-1059895956Q20",
+         "player": "Cooper Flagg",
+         "price": -112,
+         "sid": "0QA397639715#2404789759_15L42648Q1-1059895956Q20",
+         "side": "Under"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639780%232404595223_13L42648Q1-455224747Q20",
+         "player": "Tyler Herro",
+         "price": -111,
+         "sid": "0QA397639780#2404595223_13L42648Q1-455224747Q20",
+         "side": "Over"
+        },
+        {
+         "line": 31.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639780%232404595315_15L42648Q1-1028645666Q20",
+         "player": "Tyler Herro",
+         "price": -118,
+         "sid": "0QA397639780#2404595315_15L42648Q1-1028645666Q20",
+         "side": "Under"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639553%232404783311_13L42648Q11150749965Q20",
+         "player": "Kel'el Ware",
+         "price": -106,
+         "sid": "0QA397639553#2404783311_13L42648Q11150749965Q20",
+         "side": "Over"
+        },
+        {
+         "line": 25.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639553%232404783312_15L42648Q1-1103599648Q20",
+         "player": "Kel'el Ware",
+         "price": -124,
+         "sid": "0QA397639553#2404783312_15L42648Q1-1103599648Q20",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639555%232404595664_13L42648Q1-299694739Q20",
+         "player": "P.J. Washington",
+         "price": -125,
+         "sid": "0QA397639555#2404595664_13L42648Q1-299694739Q20",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639555%232404595726_15L42648Q1-2019802337Q20",
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "0QA397639555#2404595726_15L42648Q1-2019802337Q20",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639749%232405477340_13L42648Q1-299694739Q20",
+         "player": "Ryan Rollins",
+         "price": -123,
+         "sid": "0QA397639749#2405477340_13L42648Q1-299694739Q20",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639749%232405477341_15L42648Q1-2019802337Q20",
+         "player": "Ryan Rollins",
+         "price": -107,
+         "sid": "0QA397639749#2405477341_15L42648Q1-2019802337Q20",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639962%232404799067_13L42648Q11293211352Q20",
+         "player": "Daniel Gafford",
+         "price": -112,
+         "sid": "0QA397639962#2404799067_13L42648Q11293211352Q20",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639962%232404799068_15L42648Q1-746029333Q20",
+         "player": "Daniel Gafford",
+         "price": -117,
+         "sid": "0QA397639962#2404799068_15L42648Q1-746029333Q20",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639375%232404594279_13L42648Q1155166553Q20",
+         "player": "Brayden Burries",
+         "price": -106,
+         "sid": "0QA397639375#2404594279_13L42648Q1155166553Q20",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639375%232404594313_15L42648Q1-97865098Q20",
+         "player": "Brayden Burries",
+         "price": -124,
+         "sid": "0QA397639375#2404594313_15L42648Q1-97865098Q20",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639880%232404783181_13L42648Q1-1292882637Q20",
+         "player": "Naji Marshall",
+         "price": -118,
+         "sid": "0QA397639880#2404783181_13L42648Q1-1292882637Q20",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639880%232404783182_15L42648Q1-2119913821Q20",
+         "player": "Naji Marshall",
+         "price": -111,
+         "sid": "0QA397639880#2404783182_15L42648Q1-2119913821Q20",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639751%232404824540_13L42648Q1-722616179Q20",
+         "player": "Caleb Martin",
+         "price": -113,
+         "sid": "0QA397639751#2404824540_13L42648Q1-722616179Q20",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA397639751%232404824541_15L42648Q1-2111201193Q20",
+         "player": "Caleb Martin",
+         "price": -116,
+         "sid": "0QA397639751#2404824541_15L42648Q1-2111201193Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/a966b9ed-4d45-42d9-a048-1b4eb133d9ea",
+       "event_sid": "a966b9ed-4d45-42d9-a048-1b4eb133d9ea",
+       "last_update": "2026-12-14T19:25:32Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 43.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9d968cb9-5485-4551-b9b4-b35f1410186b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cooper Flagg",
+         "price": -125,
+         "sid": "9d968cb9-5485-4551-b9b4-b35f1410186b",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7525b6af-9673-4ff0-839a-67ecbd5942cd&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cooper Flagg",
+         "price": -105,
+         "sid": "7525b6af-9673-4ff0-839a-67ecbd5942cd",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=31d5acd5-84bf-4471-98e0-5b2b406ef1c1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Herro",
+         "price": -125,
+         "sid": "31d5acd5-84bf-4471-98e0-5b2b406ef1c1",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d2e0c055-9e10-44fc-8bd4-f2144adce389&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Herro",
+         "price": -105,
+         "sid": "d2e0c055-9e10-44fc-8bd4-f2144adce389",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=81c4d5dd-ffa0-4eab-963b-3a9516dc4477&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kel'el Ware",
+         "price": -125,
+         "sid": "81c4d5dd-ffa0-4eab-963b-3a9516dc4477",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f62d3963-63c7-40d4-834f-3f906fcedea9&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kel'el Ware",
+         "price": -105,
+         "sid": "f62d3963-63c7-40d4-834f-3f906fcedea9",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a61c3aa7-2977-4a47-baf0-ab1e30da5c0f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "P.J. Washington",
+         "price": -125,
+         "sid": "a61c3aa7-2977-4a47-baf0-ab1e30da5c0f",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a96f5052-5e61-478f-9b47-b0592830006d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "a96f5052-5e61-478f-9b47-b0592830006d",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fa629c34-b40c-43f2-ae27-ebb86647f43a&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "fa629c34-b40c-43f2-ae27-ebb86647f43a",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=00da8796-af9f-4258-b960-aba35d30c5f2&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Daniel Gafford",
+         "price": -110,
+         "sid": "00da8796-af9f-4258-b960-aba35d30c5f2",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=390d4ae0-c934-40c8-9760-ad6f14afdeff&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ryan Rollins",
+         "price": -120,
+         "sid": "390d4ae0-c934-40c8-9760-ad6f14afdeff",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b5a66291-eeea-4571-b20c-0aa76a3c653f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ryan Rollins",
+         "price": -110,
+         "sid": "b5a66291-eeea-4571-b20c-0aa76a3c653f",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0e676a17-7f82-4116-a13a-a928ad94d090&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "0e676a17-7f82-4116-a13a-a928ad94d090",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=285726fd-986e-4887-af01-5ef0cec09a00&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "285726fd-986e-4887-af01-5ef0cec09a00",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=148c43d2-e658-4b38-83f4-5bab8e1c32a7&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brayden Burries",
+         "price": -105,
+         "sid": "148c43d2-e658-4b38-83f4-5bab8e1c32a7",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c47cf038-a944-48dd-af82-ad04954b5c7e&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Brayden Burries",
+         "price": -125,
+         "sid": "c47cf038-a944-48dd-af82-ad04954b5c7e",
+         "side": "Under"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8dfba1cf-c1d0-476f-87cc-c10a4885996c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Zaccharie Risacher",
+         "price": -125,
+         "sid": "8dfba1cf-c1d0-476f-87cc-c10a4885996c",
+         "side": "Over"
+        },
+        {
+         "line": 15.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=66eb469c-b348-4ab5-9f56-e44493e1d5dd&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Zaccharie Risacher",
+         "price": -105,
+         "sid": "66eb469c-b348-4ab5-9f56-e44493e1d5dd",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bf034b3d-9c80-4f81-b6cf-a35e281b5d42&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Caleb Martin",
+         "price": -105,
+         "sid": "bf034b3d-9c80-4f81-b6cf-a35e281b5d42",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ab7b9944-4a1a-4bf7-b05f-5d561103a857&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Caleb Martin",
+         "price": -125,
+         "sid": "ab7b9944-4a1a-4bf7-b05f-5d561103a857",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/milwaukee-bucks-%40-dallas-mavericks-36432468",
+       "event_sid": "36432468",
+       "last_update": "2026-12-14T19:25:59Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829279&selectionId=62687064",
+         "player": "P.J. Washington",
+         "price": -104,
+         "sid": "62687064",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829279&selectionId=62687065",
+         "player": "P.J. Washington",
+         "price": -128,
+         "sid": "62687065",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829315&selectionId=50596621",
+         "player": "Kel'el Ware",
+         "price": -122,
+         "sid": "50596621",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829315&selectionId=50596622",
+         "player": "Kel'el Ware",
+         "price": -108,
+         "sid": "50596622",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829164&selectionId=27543227",
+         "player": "Daniel Gafford",
+         "price": -106,
+         "sid": "27543227",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829164&selectionId=27543228",
+         "player": "Daniel Gafford",
+         "price": -125,
+         "sid": "27543228",
+         "side": "Under"
+        },
+        {
+         "line": 43.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633828796&selectionId=75811240",
+         "player": "Cooper Flagg",
+         "price": -125,
+         "sid": "75811240",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633828796&selectionId=75811222",
+         "player": "Cooper Flagg",
+         "price": -106,
+         "sid": "75811222",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829029&selectionId=26611574",
+         "player": "Tyler Herro",
+         "price": -114,
+         "sid": "26611574",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829029&selectionId=26611575",
+         "player": "Tyler Herro",
+         "price": -114,
+         "sid": "26611575",
+         "side": "Under"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829902&selectionId=92719057",
+         "player": "Brayden Burries",
+         "price": -128,
+         "sid": "92719057",
+         "side": "Over"
+        },
+        {
+         "line": 20.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829902&selectionId=92719056",
+         "player": "Brayden Burries",
+         "price": -104,
+         "sid": "92719056",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829366&selectionId=43183325",
+         "player": "Ryan Rollins",
+         "price": -114,
+         "sid": "43183325",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829366&selectionId=43183330",
+         "player": "Ryan Rollins",
+         "price": -114,
+         "sid": "43183330",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829835&selectionId=39295949",
+         "player": "Naji Marshall",
+         "price": -108,
+         "sid": "39295949",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829835&selectionId=39295948",
+         "player": "Naji Marshall",
+         "price": -122,
+         "sid": "39295948",
+         "side": "Under"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829670&selectionId=39395009",
+         "player": "Caleb Martin",
+         "price": -122,
+         "sid": "39395009",
+         "side": "Over"
+        },
+        {
+         "line": 12.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633829670&selectionId=39395012",
+         "player": "Caleb Martin",
+         "price": -108,
+         "sid": "39395012",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/2255400102604702103",
+       "event_sid": "2255400102604702103",
+       "last_update": "2026-12-14T19:25:05Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 23.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1172181436537635230",
+         "player": "P.J. Washington",
+         "price": -125,
+         "sid": "1172181436537635230",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6586845194776347038",
+         "player": "P.J. Washington",
+         "price": -105,
+         "sid": "6586845194776347038",
+         "side": "Under"
+        },
+        {
+         "line": 43.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6092194704649224608",
+         "player": "Cooper Flagg",
+         "price": -120,
+         "sid": "6092194704649224608",
+         "side": "Over"
+        },
+        {
+         "line": 43.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8411935540838007200",
+         "player": "Cooper Flagg",
+         "price": -110,
+         "sid": "8411935540838007200",
+         "side": "Under"
+        },
+        {
+         "line": 30.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3525002179559686550",
+         "player": "Tyler Herro",
+         "price": -125,
+         "sid": "3525002179559686550",
+         "side": "Over"
+        },
+        {
+         "line": 30.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1185346988768625046",
+         "player": "Tyler Herro",
+         "price": -105,
+         "sid": "1185346988768625046",
+         "side": "Under"
+        },
+        {
+         "line": 13.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2751098825721643416",
+         "player": "Caleb Martin",
+         "price": -105,
+         "sid": "2751098825721643416",
+         "side": "Over"
+        },
+        {
+         "line": 13.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5215060403102548376",
+         "player": "Caleb Martin",
+         "price": -125,
+         "sid": "5215060403102548376",
+         "side": "Under"
+        },
+        {
+         "line": 24.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6085661475276456352",
+         "player": "Kel'el Ware",
+         "price": -125,
+         "sid": "6085661475276456352",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/114310581848244640",
+         "player": "Kel'el Ware",
+         "price": -105,
+         "sid": "114310581848244640",
+         "side": "Under"
+        },
+        {
+         "line": 22.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3090978829307609497",
+         "player": "Daniel Gafford",
+         "price": -110,
+         "sid": "3090978829307609497",
+         "side": "Over"
+        },
+        {
+         "line": 22.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/174475858120147353",
+         "player": "Daniel Gafford",
+         "price": -120,
+         "sid": "174475858120147353",
+         "side": "Under"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4467263522641936796",
+         "player": "Brayden Burries",
+         "price": -105,
+         "sid": "4467263522641936796",
+         "side": "Over"
+        },
+        {
+         "line": 21.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2956217886728913308",
+         "player": "Brayden Burries",
+         "price": -125,
+         "sid": "2956217886728913308",
+         "side": "Under"
+        },
+        {
+         "line": 23.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3722786742095446419",
+         "player": "Ryan Rollins",
+         "price": -120,
+         "sid": "3722786742095446419",
+         "side": "Over"
+        },
+        {
+         "line": 23.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5392358864989585811",
+         "player": "Ryan Rollins",
+         "price": -110,
+         "sid": "5392358864989585811",
+         "side": "Under"
+        },
+        {
+         "line": 19.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6312756578267300253",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "6312756578267300253",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/54793789803463069",
+         "player": "Naji Marshall",
+         "price": -115,
+         "sid": "54793789803463069",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-14T19:26:13Z",
+     "kind": "lock",
+     "minutes_to_tip": 343.8,
+     "raw": "raw/2026-12-14/c1a10c3775ac149135effcb2e95d48e8-player_points_rebounds_assists-lock-20261214T192613418185Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|knicks@rockets|player_points": {
+   "api_away": "New York Knicks",
+   "api_home": "Houston Rockets",
+   "away": "Knicks",
+   "close": true,
+   "commence_time": "2026-12-15T01:40:00Z",
+   "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+   "home": "Rockets",
+   "issues": [
+    "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|knicks@rockets|player_points_rebounds_assists": {
+   "api_away": "New York Knicks",
+   "api_home": "Houston Rockets",
+   "away": "Knicks",
+   "close": true,
+   "commence_time": "2026-12-15T01:40:00Z",
+   "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+   "home": "Rockets",
+   "issues": [
+    "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|raptors@hornets|player_points_rebounds_assists": {
+   "api_away": "Toronto Raptors",
+   "api_home": "Charlotte Hornets",
+   "away": "Raptors",
+   "close": true,
+   "commence_time": "2026-12-15T00:10:00Z",
+   "event_id": "a3ab4b705b9367f188a0e2d2d6f99258",
+   "home": "Hornets",
+   "issues": [
+    "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|raptors@hornets|player_rebounds": {
+   "api_away": "Toronto Raptors",
+   "api_home": "Charlotte Hornets",
+   "away": "Raptors",
+   "close": true,
+   "commence_time": "2026-12-15T00:10:00Z",
+   "event_id": "a3ab4b705b9367f188a0e2d2d6f99258",
+   "home": "Hornets",
+   "issues": [
+    "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_rebounds",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|warriors@grizzlies|player_points_rebounds_assists": {
+   "api_away": "Golden State Warriors",
+   "api_home": "Memphis Grizzlies",
+   "away": "Warriors",
+   "close": true,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "288428111619a0d62ffbfe45224bf9f9",
+   "home": "Grizzlies",
+   "issues": [
+    "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)"
+   ],
+   "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  }
+ },
+ "issues": [],
+ "spent_month": 316,
+ "spent_today": 2,
+ "stop": null,
+ "updated": "2026-12-14T19:26:13Z"
+}
