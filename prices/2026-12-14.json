@@ -6036,7 +6036,8 @@
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
     "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)",
+    "no close snapshot before start"
    ],
    "market": "player_assists",
    "players": [],
@@ -6053,7 +6054,9 @@
    "commence_time": "2026-12-15T01:10:00Z",
    "event_id": "c1a10c3775ac149135effcb2e95d48e8",
    "home": "Mavericks",
-   "issues": [],
+   "issues": [
+    "no close snapshot before start"
+   ],
    "market": "player_points",
    "players": [],
    "requested_rev": 1,
@@ -8881,7 +8884,9 @@
    "commence_time": "2026-12-15T01:10:00Z",
    "event_id": "c1a10c3775ac149135effcb2e95d48e8",
    "home": "Mavericks",
-   "issues": [],
+   "issues": [
+    "no close snapshot before start"
+   ],
    "market": "player_points_rebounds_assists",
    "players": [],
    "requested_rev": 1,
@@ -15053,7 +15058,8 @@
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
     "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)",
+    "no close snapshot before start"
    ],
    "market": "player_points",
    "players": [],
@@ -15074,7 +15080,8 @@
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
     "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)",
+    "no close snapshot before start"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -16993,7 +17000,8 @@
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
     "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)",
+    "no close snapshot before start"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -17009,7 +17017,9 @@
    "event_id": "slate",
    "games": 10,
    "home": "*",
-   "issues": [],
+   "issues": [
+    "no games today"
+   ],
    "market": "h2h",
    "players": [],
    "requested_rev": 1,
@@ -21437,7 +21447,9 @@
    "event_id": "slate",
    "games": 10,
    "home": "*",
-   "issues": [],
+   "issues": [
+    "no games today"
+   ],
    "market": "spreads",
    "players": [],
    "requested_rev": 1,
@@ -29828,7 +29840,7 @@
  },
  "issues": [],
  "spent_month": 322,
- "spent_today": 8,
+ "spent_today": 0,
  "stop": null,
- "updated": "2026-12-15T00:15:13Z"
+ "updated": "2026-12-15T21:59:22Z"
 }
