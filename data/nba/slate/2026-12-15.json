@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated_et": "2026-12-15 14:45",
+ "updated_et": "2026-12-15 16:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "SA -5.5",
    "spread": 5.5,
    "total": 223.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -26,10 +26,10 @@
    "away_name": "Denver Nuggets",
    "home_name": "Portland Trail Blazers",
    "state": "pre",
-   "spread_text": "DEN -2.5",
-   "spread": 2.5,
-   "total": 235.5,
-   "odds_source": "DraftKings",
+   "spread_text": "DEN -1.5",
+   "spread": 1.5,
+   "total": 234.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -61,6 +61,13 @@
   ],
   "Portland Trail Blazers": [
    {
+    "player": "Damian Lillard",
+    "status": "Out",
+    "detail": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+    "type": "out",
+    "updated": "2026-12-15T20:08Z"
+   },
+   {
     "player": "Yang Hansen",
     "status": "Out",
     "detail": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
@@ -73,13 +80,6 @@
     "detail": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
     "type": "out",
     "updated": "2026-12-15T01:11Z"
-   },
-   {
-    "player": "Damian Lillard",
-    "status": "Out",
-    "detail": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
-    "type": "out",
-    "updated": "2026-12-15T01:06Z"
    },
    {
     "player": "Toumani Camara",
