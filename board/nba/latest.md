@@ -1,15 +1,16 @@
 # NBA board, 2026-12-15
 
-Slate updated 2026-12-15 11:13 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-15 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
 - 10:27 Portland Trail Blazers: Yang Hansen not listed → Out
+- 14:05 Cleveland Cavaliers: Evan Mobley not listed → Day-To-Day
 
 ## SA @ CLE, 20:00 ET
-Line: SA -4.5, total 224.5 (DraftKings).
+Line: SA -5.5, total 224.5 (Draft Kings).
 **SA** (1 rest day). Out: De'Aaron Fox, Keldon Johnson, Luke Kornet. Freed minutes: 67.5. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +13.1, pts +2.7, reb +2.4, ast +0.2 (n=2 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +13, pts +5, reb +1.3, ast +2 (n=3 vs 3)
@@ -36,7 +37,7 @@ Line: SA -4.5, total 224.5 (DraftKings).
 |---|---|---|---|---|---|---|---|
 | Donovan Mitchell | – | 35 (2.9) → 34.3 (26.6) | 27.6/25.6 → 28 (16–40) | 4.2/4.5 → 4 (2–7) | 4.4/5.1 → 5 (2–9) | 3/2.6 → 3 (1–6) | 37 (23–53) |
 | James Harden | – | 32.8 (3.6) → 33.8 (26.1) | 17.4/18.7 → 20 (11–31) | 4.4/4.6 → 4 (2–8) | 7.2/6.3 → 7 (3–11) | 3/2.8 → 3 (1–6) | 32 (19–46) |
-| Evan Mobley | – | 30.2 (4.1) → 31.2 (23.5) | 11.6/16.4 → 16 (7–25) | 6.4/7.4 → 7 (4–12) | 3.2/3.4 → 3 (1–6) | 0.8/1.7 → 1 (0–2) | 27 (15–40) |
+| Evan Mobley | Day-To-Day | 30.2 (4.1) → 31.2 (23.5) | 11.6/16.4 → 16 (7–25) | 6.4/7.4 → 7 (4–12) | 3.2/3.4 → 3 (1–6) | 0.8/1.7 → 1 (0–2) | 27 (15–40) |
 | Jarrett Allen | – | 28.8 (3.1) → 28.3 (20.6) | 11.2/12.7 → 13 (6–21) | 8/8.3 → 8 (4–13) | 1.8/1.7 → 2 (0–4) | 0/0.1 → 0 (0–0) | 22 (12–35) |
 | Peyton Watson | – | 28 (3) → 27.9 (20.3) | 12.4/11 → 12 (5–20) | 3.6/4.4 → 4 (2–7) | 2/2.3 → 2 (0–4) | 1.2/1.2 → 1 (0–3) | 18 (8–29) |
 | Jaylon Tyson | – | 27.4 (5.8) → 26.5 (18.7) | 6.2/7.5 → 9 (3–16) | 3.8/3.5 → 4 (1–7) | 2/2.3 → 2 (0–4) | 1/1.3 → 1 (0–3) | 15 (7–25) |
@@ -47,7 +48,7 @@ Line: SA -4.5, total 224.5 (DraftKings).
 | Riley Minix | – | 13.8 (6.2) → 14 (5.5) | 3/3 → 6 (1–13) | 2/2 → 1 (0–3) | 0/0 → 1 (0–2) | 0.5/0.5 → 1 (0–2) | 8 (1–17) |
 
 ## DEN @ POR, 23:00 ET
-Line: DEN -2.5, total 234.5 (DraftKings).
+Line: DEN -2.5, total 234.5 (Draft Kings).
 **DEN** (2 rest days). Out: Spencer Jones. Freed minutes: 17.7.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without Spencer Jones: Trevon Brazile min +8.7, pts +4.2, reb +2.2, ast +0.2 (n=12 vs 11)

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated_et": "2026-12-15 11:13",
+ "updated_et": "2026-12-15 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,10 +12,10 @@
    "away_name": "San Antonio Spurs",
    "home_name": "Cleveland Cavaliers",
    "state": "pre",
-   "spread_text": "SA -4.5",
-   "spread": 4.5,
+   "spread_text": "SA -5.5",
+   "spread": 5.5,
    "total": 224.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -29,12 +29,19 @@
    "spread_text": "DEN -2.5",
    "spread": 2.5,
    "total": 234.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Cleveland Cavaliers": [
+   {
+    "player": "Evan Mobley",
+    "status": "Day-To-Day",
+    "detail": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.",
+    "type": "day-to-day",
+    "updated": "2026-12-15T17:49Z"
+   },
    {
     "player": "Nae'Qwan Tomlin",
     "status": "Out",
@@ -141,6 +148,13 @@
    "player": "Yang Hansen",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-15 14:05",
+   "team": "Cleveland Cavaliers",
+   "player": "Evan Mobley",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }
