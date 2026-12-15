@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "updated_et": "2026-12-15 09:40",
+ "updated_et": "2026-12-15 10:27",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -53,6 +53,13 @@
    }
   ],
   "Portland Trail Blazers": [
+   {
+    "player": "Yang Hansen",
+    "status": "Out",
+    "detail": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+    "type": "out",
+    "updated": "2026-12-15T15:02Z"
+   },
    {
     "player": "Jrue Holiday",
     "status": "Out",
@@ -127,5 +134,13 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-15 10:27",
+   "team": "Portland Trail Blazers",
+   "player": "Yang Hansen",
+   "from": "not listed",
+   "to": "Out"
+  }
+ ]
 }

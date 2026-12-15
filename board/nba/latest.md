@@ -1,8 +1,12 @@
 # NBA board, 2026-12-15
 
-Slate updated 2026-12-15 09:40 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-15 10:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
+
+## Status changes today
+
+- 10:27 Portland Trail Blazers: Yang Hansen not listed → Out
 
 ## SA @ CLE, 20:00 ET
 Line: SA -4.5, total 224.5 (DraftKings).
@@ -64,11 +68,11 @@ Line: DEN -1.5, total 233.5 (DraftKings).
 | Spencer Jones | Out | 17.6 (3.8) | 2.4/3.5 | 2.2/2.3 | 0.4/0.6 | 0.4/0.6 | – |
 | Marvin Bagley III | – | 15 (5.1) → 13.8 (6.1) | 5.8/5.9 → 7 (1–14) | 3.6/3.6 → 4 (1–8) | 0.4/0.4 → 0 (0–2) | 0.4/0.3 → 0 (0–1) | 11 (3–21) |
 
-**POR** (2 rest days). Out: Damian Lillard, Jrue Holiday, Vit Krejci. Freed minutes: 68.4. Out all season so far (already in the lines): Shaedon Sharpe.
+**POR** (2 rest days). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Jrue Holiday: Ja Morant min +8, pts +3.2, reb -0.3, ast -2.9 (n=3 vs 7)
+- Without Yang Hansen: Ja Morant min +7.6, pts +3.9, reb -1.3, ast -1 (n=8 vs 2)
 - Without Damian Lillard: Micah Potter min +6.4, pts +1.4, reb +1.8, ast +0.9 (n=7 vs 9)
 - Without Damian Lillard: Scoot Henderson min +6.2, pts +7, reb +1.4, ast +1.8 (n=7 vs 18)
-- Without Vit Krejci: Sidy Cissoko min +5.5, pts +2.2, reb -0.4, ast -0.2 (n=18 vs 7)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
