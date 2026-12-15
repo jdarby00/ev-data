@@ -6,7 +6,8 @@
   "escreen_1040": "2026-12-15T15:40:04Z",
   "lab_0610": "2026-12-15T11:10:00Z",
   "mscreen_1040": "2026-12-15T15:40:08Z",
-  "record_0640": "2026-12-15T11:40:14Z"
+  "record_0640": "2026-12-15T11:40:14Z",
+  "sgo_1045": "2026-12-15T15:45:00Z"
  },
  "log": [
   "2026-12-15T05:10:55Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
@@ -22,7 +23,8 @@
   "2026-12-15T14:17:14Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, record, research, tests (clock/ops.json)",
   "2026-12-15T15:40:00Z boosts_1040: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
   "2026-12-15T15:40:04Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
-  "2026-12-15T15:40:08Z mscreen_1040: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)"
+  "2026-12-15T15:40:08Z mscreen_1040: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)",
+  "2026-12-15T15:45:00Z sgo_1045: dispatched jdarby00/dk-odds sgo-links.yml (HTTP 204)"
  ],
- "watch": "47493d5922b2acb46b199d0614b44ce31d72040c"
+ "watch": "12affb483540d50062635202ea65490d20077bcb"
 }
