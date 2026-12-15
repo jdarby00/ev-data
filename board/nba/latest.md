@@ -1,6 +1,6 @@
 # NBA board, 2026-12-15
 
-Slate updated 2026-12-15 10:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-15 11:13 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -47,7 +47,7 @@ Line: SA -4.5, total 224.5 (DraftKings).
 | Riley Minix | – | 13.8 (6.2) → 14 (5.5) | 3/3 → 6 (1–13) | 2/2 → 1 (0–3) | 0/0 → 1 (0–2) | 0.5/0.5 → 1 (0–2) | 8 (1–17) |
 
 ## DEN @ POR, 23:00 ET
-Line: DEN -1.5, total 233.5 (DraftKings).
+Line: DEN -2.5, total 234.5 (DraftKings).
 **DEN** (2 rest days). Out: Spencer Jones. Freed minutes: 17.7.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without Spencer Jones: Trevon Brazile min +8.7, pts +4.2, reb +2.2, ast +0.2 (n=12 vs 11)
