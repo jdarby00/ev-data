@@ -6035,7 +6035,8 @@
    "issues": [
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_assists",
    "players": [],
@@ -15051,7 +15052,8 @@
    "issues": [
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_points",
    "players": [],
@@ -15071,9 +15073,64 @@
    "issues": [
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_rebounds_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|miami heat@chicago bulls|player_points_rebounds_alternate": {
+   "api_away": "Miami Heat",
+   "api_home": "Chicago Bulls",
+   "away": "Miami Heat",
+   "close": false,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "c4840ea749393e514e5c22fa27b3ee75",
+   "home": "Chicago Bulls",
+   "issues": [
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+   ],
+   "market": "player_points_rebounds_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|miami heat@chicago bulls|player_points_rebounds_assists_alternate": {
+   "api_away": "Miami Heat",
+   "api_home": "Chicago Bulls",
+   "away": "Miami Heat",
+   "close": false,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "c4840ea749393e514e5c22fa27b3ee75",
+   "home": "Chicago Bulls",
+   "issues": [
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+   ],
+   "market": "player_points_rebounds_assists_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|miami heat@chicago bulls|player_rebounds_alternate": {
+   "api_away": "Miami Heat",
+   "api_home": "Chicago Bulls",
+   "away": "Miami Heat",
+   "close": false,
+   "commence_time": "2026-12-15T01:10:00Z",
+   "event_id": "c4840ea749393e514e5c22fa27b3ee75",
+   "home": "Chicago Bulls",
+   "issues": [
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
+   ],
+   "market": "player_rebounds_alternate",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -16889,7 +16946,7 @@
    "api_home": "Charlotte Hornets",
    "away": "Raptors",
    "close": true,
-   "commence_time": "2026-12-15T00:10:00Z",
+   "commence_time": "2026-12-15T00:11:00Z",
    "event_id": "a3ab4b705b9367f188a0e2d2d6f99258",
    "home": "Hornets",
    "issues": [
@@ -16909,7 +16966,7 @@
    "api_home": "Charlotte Hornets",
    "away": "Raptors",
    "close": true,
-   "commence_time": "2026-12-15T00:10:00Z",
+   "commence_time": "2026-12-15T00:11:00Z",
    "event_id": "a3ab4b705b9367f188a0e2d2d6f99258",
    "home": "Hornets",
    "issues": [
@@ -16935,7 +16992,8 @@
    "issues": [
     "2026-12-14T19:26:13Z lock skipped: the day's last 6 credits are kept for the slip legs until 6 pm ET (2/8)",
     "2026-12-14T21:53:30Z lock skipped: daily cap reached (8/8)",
-    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)"
+    "2026-12-15T00:11:58Z lock skipped: daily cap reached (8/8)",
+    "2026-12-15T00:15:13Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_rebounds_assists",
    "players": [],
@@ -29772,5 +29830,5 @@
  "spent_month": 322,
  "spent_today": 8,
  "stop": null,
- "updated": "2026-12-15T00:11:58Z"
+ "updated": "2026-12-15T00:15:13Z"
 }
