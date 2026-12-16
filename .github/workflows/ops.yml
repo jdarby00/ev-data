@@ -1,4 +1,5 @@
 name: ops
+run-name: ops ${{ inputs.job }}${{ inputs.mode && format(' ({0})', inputs.mode) || '' }}   # research finds a running "ops odds" by this name
 # dk-odds' free jobs, run here instead of in dk-odds (MINUTES_PLAN, 14 Dec 2026; Jake: "i shouldn't have to pay for
 # anything"). dk-odds is private, so its Actions minutes count against the account's free 2,000 a month; this repo is
 # public and its Actions minutes are free. Each run clones dk-odds with the DK_ODDS_DISPATCH token (fine-grained, on
@@ -9,21 +10,26 @@ name: ops
 #
 # This repo is PUBLIC, and so are these logs. The scripts run with OPS_PUBLIC=1: each step prints its count lines
 # only (dk-odds ops/lib.sh); everything else stays in the runner, and a failed run's full log is saved to dk-odds
-# (private) under logs/ops/. Never add `set -x` here, and never print rows, bets, links or keys.
+# (private) under logs/ops/, with every secret cut out. Never add `set -x` here, and never print rows, bets, links or keys.
+#
+# The keyed jobs (15 Dec 2026): sharp-links, sgo-links, odds (the collector) and recheck use this repo's SHARPAPI_KEY,
+# SGO_API_KEY and ODDS_API_KEY secrets. Each job gets only the keys it uses. Their rows (links/, raw/) go to dk-odds
+# only, never here: SharpAPI's and SportsGameOdds' terms.
 on:
   workflow_dispatch:
     inputs:
       job:
         description: "dk-odds job to run (dk-odds ops/<job>.sh); check = test the token only"
         type: choice
-        options: [check, espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab, tests]
+        options: [check, espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab, tests, sharp-links, sgo-links, odds, recheck]
         default: check
       mode:
-        description: "market-screen only: empty = soccer + NFL, cbb = college/NHL/NBA lines and UFC, request = data-requests/market_screen.txt"
+        description: "market-screen: empty = soccer + NFL, cbb = college/NHL/NBA lines and UFC; market-screen, sgo-links, sharp-links: request = their request files in dk-odds"
         required: false
         default: ""
 permissions:
   contents: write   # publish.sh and ledger-import push here with GITHUB_TOKEN (which also starts the Pages build)
+  actions: write    # research reads whether the collector (ops odds) is running; market-screen starts recheck here
 concurrency:
   group: ops-${{ inputs.job }}
   cancel-in-progress: false
@@ -34,17 +40,21 @@ jobs:
     timeout-minutes: 25
     steps:
       # dk-odds ran research in the collector's concurrency group ("odds"), so the page was built after a running
-      # collector had saved its prices (publish.sh copies today's prices here). Wait for it the same way.
-      - name: Wait for dk-odds' collector
+      # collector had saved its prices (publish.sh copies today's prices here). Wait for it the same way: the collector
+      # runs here as "ops odds" (15 Dec); dk-odds' odds.yml is its fallback.
+      - name: Wait for the collector
         if: inputs.job == 'research'
         env:
-          GH_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DK_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}
         run: |
           for i in $(seq 1 32); do
-            n=$(gh api "repos/jdarby00/dk-odds/actions/workflows/odds.yml/runs?per_page=5" \
-                  --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null) || n=0
-            if [ "${n:-0}" = 0 ]; then echo "ops: no collector run in progress"; exit 0; fi
-            [ "$i" = 1 ] && echo "ops: waiting for dk-odds' collector to finish"
+            n=$(gh api "repos/jdarby00/ev-data/actions/workflows/ops.yml/runs?per_page=30" \
+                  --jq '[.workflow_runs[] | select(.display_title == "ops odds" and .status != "completed")] | length' 2>/dev/null) || n=0
+            m=$(GH_TOKEN=$DK_TOKEN gh api "repos/jdarby00/dk-odds/actions/workflows/odds.yml/runs?per_page=5" \
+                  --jq '[.workflow_runs[] | select(.status != "completed")] | length' 2>/dev/null) || m=0
+            if [ "${n:-0}" = 0 ] && [ "${m:-0}" = 0 ]; then echo "ops: no collector run in progress"; exit 0; fi
+            [ "$i" = 1 ] && echo "ops: waiting for the collector to finish"
             sleep 15
           done
           echo "ops: the collector is still running after 8 minutes; building anyway"
@@ -97,5 +107,8 @@ jobs:
           MODE: ${{ inputs.mode }}
           OPS_PUBLIC: "1"
           EV_DATA_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # publish.sh and ledger-import push to this repo with it
-          GH_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}     # a failed run's log goes to dk-odds; market-screen starts dk-odds' recheck
+          GH_TOKEN: ${{ secrets.DK_ODDS_DISPATCH }}     # a failed run's log goes to dk-odds; recheck starts dk-odds' alert.yml
+          SHARPAPI_KEY: ${{ inputs.job == 'sharp-links' && secrets.SHARPAPI_KEY || '' }}
+          SGO_API_KEY: ${{ (inputs.job == 'sgo-links' || inputs.job == 'recheck') && secrets.SGO_API_KEY || '' }}
+          ODDS_API_KEY: ${{ inputs.job == 'odds' && secrets.ODDS_API_KEY || '' }}
         run: bash "dk/ops/$JOB.sh" --dk dk --mode "$MODE"

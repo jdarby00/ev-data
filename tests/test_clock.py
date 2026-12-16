@@ -445,8 +445,13 @@ class OpsRouting(unittest.TestCase):
         self.assertEqual(C.route("cbbscreen", moved), "ops:market-screen:cbb")
         self.assertEqual(C.route("mscreen", moved), "ops:market-screen:")
         self.assertEqual(C.route("freeclose", moved), "ops:closes:")
-        for action in ("boosts", "record", "lab", "recheck", "sgo", "auto", "close", "board", "self"):
-            self.assertEqual(C.route(action, moved), action)  # not moved, or never moving (keyed jobs)
+        self.assertEqual(C.route("close", moved), "ops:closes:")  # paid close snapshots are off: the free ones, no credits
+        for action in ("boosts", "record", "lab", "recheck", "sgo", "auto", "latenews", "board", "self"):
+            self.assertEqual(C.route(action, moved), action)  # not moved, or never moving
+        keyed = frozenset({"sharp-links", "sgo-links", "odds", "recheck"})  # 15 Dec
+        self.assertEqual(C.route("sgo", keyed), "ops:sgo-links:")
+        self.assertEqual(C.route("recheck", keyed), "ops:recheck:")
+        self.assertEqual(C.route("close", keyed), "close")
         self.assertEqual(C.target("ops:market-screen:cbb"),
                          ("jdarby00/ev-data", "ops.yml", {"job": "market-screen", "mode": "cbb"}, "GITHUB_TOKEN"))
         self.assertEqual(C.target("escreen"), C.ACTIONS["escreen"])
@@ -470,12 +475,19 @@ class OpsRouting(unittest.TestCase):
         self.assertEqual(C.push_jobs(["research/2026-12-14.json"], rules), [("research", "")])
         self.assertEqual(C.push_jobs(["research/sent/2026-12-14.json"], rules), [("research", "")])
         self.assertEqual(C.push_jobs(["research/takes/2026-12-14.json", "research/README.md"], rules), [])
-        self.assertEqual(C.push_jobs(["requests/boosts.txt", "requests/2026-12-14.json"], rules), [("boosts", "")])
+        self.assertEqual(C.push_jobs(["requests/boosts.txt", "requests/2026-12-14.json"], rules), [("boosts", ""), ("odds", "")])
+        # a card push: the collector is started before the page build that waits for it
+        self.assertEqual(C.push_jobs(["inbox/a.jsonl", "requests/2026-12-15.json", "requests/sharp_links.txt",
+                                      "research/2026-12-15.json"], rules),
+                         [("ledger-import", ""), ("sharp-links", "request"), ("odds", ""), ("research", "")])
+        self.assertEqual(C.push_jobs(["data-requests/sharp_links.txt"], rules), [("sharp-links", "request")])
+        self.assertEqual(C.push_jobs(["links/2026-12-15/sharp_nba.json", "prices/2026-12-15.json", "raw/2026-12-15/x.json",
+                                      "ledger.jsonl"], rules), [])  # what the keyed jobs save starts nothing
         self.assertEqual(C.push_jobs(["daily_card.py", "lab/report.py", "ops/lib.sh"], rules), [("tests", "")])
         self.assertEqual(C.push_jobs(["ops/lib.sh", "README.md", "test_data.pyc"], rules), [])
         self.assertEqual(C.push_jobs(["data-requests/market_screen.txt", "data-requests/espn_screen.txt",
                                       "data-requests/lab.txt", "data-requests/sgo_links.txt"], rules),
-                         [("espn-screen", ""), ("market-screen", "request"), ("lab", "")])
+                         [("espn-screen", ""), ("market-screen", "request"), ("lab", ""), ("sgo-links", "request")])
 
 
 class FakeGit:

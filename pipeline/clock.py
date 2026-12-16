@@ -27,7 +27,8 @@ job is due and dispatches it:
   ops.yml   MINUTES_PLAN (14 Dec 2026, Jake: "i shouldn't have to pay for anything"): dk-odds is private, so its
             Actions minutes count against the account's free 2,000 a month; this repo's are free. dk-odds' free
             jobs move here one at a time: clock/ops.json lists the ones that run in this repo's ops.yml now (it
-            clones dk-odds and runs dk-odds' ops/<job>.sh). The clock dispatches ops.yml for their timed runs, and
+            clones dk-odds and runs dk-odds' ops/<job>.sh); since 15 Dec the keyed ones too (odds = the collector,
+            sharp-links, sgo-links, recheck), with the keys in this repo's secrets. The clock dispatches ops.yml for their timed runs, and
             starts the ones dk-odds started on a push: about once a minute it fetches dk-odds' newest commit (shallow
             and blobless: trees only, never file contents) and dispatches each job whose push paths changed.
 
@@ -138,7 +139,7 @@ ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
 # the last good list (write {"jobs": []} to send every job back to dk-odds, then switch its dk-odds workflow on).
 OPS_CONFIG = os.path.join("clock", "ops.json")
 OPS_JOB_NAMES = ("espn-screen", "market-screen", "boosts", "record", "ledger-import", "research", "closes", "lab",
-                 "tests")
+                 "tests", "sharp-links", "sgo-links", "odds", "recheck")
 MOVE_ACTIONS = {  # clock action -> (ops.yml job, mode), once clock/ops.json lists the job
     "escreen": ("espn-screen", ""),
     "mscreen": ("market-screen", ""),
@@ -147,6 +148,11 @@ MOVE_ACTIONS = {  # clock action -> (ops.yml job, mode), once clock/ops.json lis
     "record": ("record", ""),
     "lab": ("lab", ""),
     "freeclose": ("closes", ""),
+    "sgo": ("sgo-links", ""),
+    "recheck": ("recheck", ""),
+    # The collector's close snapshots cost Odds API credits and have been off since 14 Dec (dk-odds skipped them), which
+    # left the tips they cover with no close at all: take the free closes there. ("odds", "") brings the paid ones back.
+    "close": ("closes", ""),
 }
 # The dk-odds push paths each job's workflow started on, for the jobs that run here: (paths, paths that don't count,
 # ops.yml job, mode). Commits made by the jobs themselves count too (record's settled tickets in inbox/ start
@@ -157,6 +163,9 @@ PUSH_RULES = [
     (("data-requests/boosts.txt", "requests/boosts.txt"), (), "boosts", ""),
     (("data-requests/lab.txt",), (), "lab", ""),
     (("inbox/**",), ("inbox/imported.json",), "ledger-import", ""),
+    (("data-requests/sharp_links.txt", "requests/sharp_links.txt"), (), "sharp-links", "request"),
+    (("data-requests/sgo_links.txt",), (), "sgo-links", "request"),
+    (("requests/**",), (), "odds", ""),  # before research: its run waits for a collector already started
     (("research/20*.json", "research/sent/**"), (), "research", ""),
     (("**.py",), (), "tests", ""),  # main's code tests (dk-odds tests.yml still tests other branches)
 ]
