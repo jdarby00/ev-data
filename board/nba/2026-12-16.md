@@ -1,11 +1,11 @@
 # NBA board, 2026-12-16
 
-Slate updated 2026-12-16 02:28 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-16 03:55 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## WSH @ BOS, 19:00 ET
-Line: BOS -11.5, total 218.5 (DraftKings).
+Line: BOS -12.5, total 218.5 (DraftKings).
 **WSH** (1 rest day). Out: Justin Champagnie. Freed minutes: 18.5. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
 - Without Justin Champagnie: Will Riley min +8.3, pts +2.7, reb +1.2, ast +0.6 (n=20 vs 3)
 - Without Justin Champagnie: Bub Carrington min -5.4, pts -3.6, reb +0.3, ast -0.5 (n=16 vs 4)
@@ -282,7 +282,7 @@ Line: SA -1.5, total 218.5 (DraftKings).
 | Alijah Martin | – | 17.8 (7.9) → 13.9 (3.8) | 6.8/5 → 4 (0–10) | 2.4/1.9 → 2 (0–5) | 1.2/0.8 → 1 (0–3) | 0.6/0.7 → 0 (0–1) | 7 (0–16) |
 
 ## UTAH @ CHI, 20:00 ET
-Line: CHI -2.5, total 235.5 (DraftKings).
+Line: CHI -1.5, total 235.5 (DraftKings).
 **UTAH** (1 rest day). Out: Darryn Peterson, Josh Green. Freed minutes: 50.5.
 - Without Josh Green: Mo Bamba min -16.4, pts -7.1, reb -6.1, ast -0.5 (n=2 vs 16)
 - Without Josh Green: Josh Okogie min -7.7, pts -3.1, reb -1.6, ast +0.5 (n=6 vs 20)
