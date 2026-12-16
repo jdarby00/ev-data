@@ -611,6 +611,23 @@ class OpsLoop(unittest.TestCase):
         self.assertEqual(state["watch"], B)
         self.assertIn("ops.yml runs: espn-screen, ledger-import, research (clock/ops.json)", "\n".join(state["log"]))
 
+    def test_a_failed_dispatch_is_retried_after_a_pause(self):
+        t, sent = [et(MONDAY, 10, 44)], []
+
+        def sleep(s):
+            t[0] += dt.timedelta(seconds=s)
+
+        def flaky(action, dry_run=False):
+            if action == "sgo":
+                sent.append(t[0])
+                return len(sent) == 3, "HTTP 500" if len(sent) < 3 else "ok"
+            return True, "ok"
+
+        with mock.patch.object(C, "dispatch", flaky):
+            state = C.run(dry_run=True, now_fn=lambda: t[0], sleep=sleep, get=NO_GAMES, chain=True, changes=lambda last: (A, []))
+        self.assertEqual([(b - a).total_seconds() for a, b in zip(sent, sent[1:])], [20, 60])
+        self.assertIn("sgo_1045", state["done"])
+
     def test_nothing_moved_naps_as_before(self):
         with open(os.path.join(self.root, C.OPS_CONFIG), "w") as fh:
             json.dump({"jobs": []}, fh)

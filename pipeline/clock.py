@@ -78,6 +78,8 @@ SCOREBOARDS = {  # sport -> ESPN (sport, league) pairs; the same leagues closing
                ("soccer", "ita.1")],
 }
 SITE = "https://site.api.espn.com/apis/site/v2/sports/{sport}/{league}/scoreboard?dates={d}"
+RETRY_SEC = (20, 60)       # a timed job's failed dispatch is tried again after this long (15 Dec: 3 tries inside 14 s all
+                           # hit one GitHub HTTP 500, and the 6:40 am record never ran)
 HANDOVER_TRIES = 3        # a failed hand-over dispatch is retried, 30 s apart, before giving up to the crons
 DAY_JOBS = [  # (key, ET time, action)
     ("board_1405", (14, 5), "board"),
@@ -629,6 +631,8 @@ def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None, changes=None):
                 save_state(state_path, state, f"clock: {key} {day.isoformat()}")
             if once:
                 return state
+            if key not in state["done"]:
+                sleep(RETRY_SEC[min(tries[key], len(RETRY_SEC)) - 1])
             continue
         if once:
             return state
