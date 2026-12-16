@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated_et": "2026-12-16 14:05",
+ "updated_et": "2026-12-16 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "DAL -4.5",
    "spread": 4.5,
-   "total": 225.5,
+   "total": 224.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -168,7 +168,7 @@
    "state": "pre",
    "spread_text": "HOU -15.5",
    "spread": -15.5,
-   "total": 228.5,
+   "total": 229.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -182,7 +182,7 @@
    "state": "pre",
    "spread_text": "MIN -3.5",
    "spread": -3.5,
-   "total": 224.5,
+   "total": 223.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -226,9 +226,9 @@
    {
     "player": "Caleb Wilson",
     "status": "Out",
-    "detail": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+    "detail": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
     "type": "out",
-    "updated": "2026-12-10T16:41Z"
+    "updated": "2026-12-16T18:57Z"
    }
   ],
   "Cleveland Cavaliers": [
@@ -519,18 +519,25 @@
   ],
   "Minnesota Timberwolves": [
    {
+    "player": "Terrence Shannon Jr.",
+    "status": "Out",
+    "detail": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
+    "type": "out",
+    "updated": "2026-12-16T19:21Z"
+   },
+   {
+    "player": "Bones Hyland",
+    "status": "Day-To-Day",
+    "detail": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
+    "type": "day-to-day",
+    "updated": "2026-12-16T19:20Z"
+   },
+   {
     "player": "Joan Beringer",
     "status": "Out",
     "detail": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
     "type": "out",
     "updated": "2026-12-16T17:45Z"
-   },
-   {
-    "player": "Terrence Shannon Jr.",
-    "status": "Day-To-Day",
-    "detail": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-15T23:12Z"
    },
    {
     "player": "Jaylen Clark",
@@ -680,7 +687,7 @@
     "status": "Out",
     "detail": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
     "type": "out",
-    "updated": "2026-12-16T19:01Z"
+    "updated": "2026-12-16T19:18Z"
    },
    {
     "player": "Koa Peat",
@@ -967,6 +974,20 @@
    "player": "Alex Sarr",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-16 14:45",
+   "team": "Minnesota Timberwolves",
+   "player": "Terrence Shannon Jr.",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-16 14:45",
+   "team": "Minnesota Timberwolves",
+   "player": "Bones Hyland",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }

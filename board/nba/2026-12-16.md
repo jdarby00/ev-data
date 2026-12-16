@@ -1,13 +1,11 @@
 # NBA board, 2026-12-16
 
-Slate updated 2026-12-16 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-16 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:05 Dallas Mavericks: Jett Howard Day-To-Day → Out
-- 14:05 Dallas Mavericks: P.J. Washington Day-To-Day → Out
 - 14:05 Dallas Mavericks: Kyrie Irving Day-To-Day → removed from report
 - 14:05 Detroit Pistons: Isaiah Joe not listed → Day-To-Day
 - 14:05 Golden State Warriors: Stephen Curry not listed → Day-To-Day
@@ -21,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 San Antonio Spurs: Victor Wembanyama not listed → Day-To-Day
 - 14:05 Toronto Raptors: Jamison Battle not listed → Day-To-Day
 - 14:05 Washington Wizards: Alex Sarr Day-To-Day → removed from report
+- 14:45 Minnesota Timberwolves: Terrence Shannon Jr. Day-To-Day → Out
+- 14:45 Minnesota Timberwolves: Bones Hyland not listed → Day-To-Day
 
 ## WSH @ BOS, 19:00 ET
 Line: BOS -11.5, total 217.5 (Draft Kings).
@@ -216,7 +216,7 @@ Line: ORL -2.5, total 219.5 (Draft Kings).
 | Jonathan Isaac | Out | none this season; last season 10 min, 2.6 pts | | | | |
 
 ## DAL @ BKN, 19:30 ET
-Line: DAL -4.5, total 225.5 (Draft Kings).
+Line: DAL -4.5, total 224.5 (Draft Kings).
 **DAL** (1 rest day). Out: P.J. Washington, Sergio de Larrea, Jett Howard. Freed minutes: 46.2. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
 - Without Sergio de Larrea: Max Christie min -15.7, pts -3.6, reb -2.2, ast -2 (n=17 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12, pts -6.2, reb -1.1, ast -1.1 (n=10 vs 4)
@@ -459,7 +459,7 @@ Line: OKC -13.5, total 225.5 (Draft Kings).
 | Josh Dix | – | 18.2 (7.4) → 16.2 (6.7) | 3.6/3.2 → 5 (0–10) | 2.4/1.8 → 2 (0–5) | 2/1.1 → 1 (0–3) | 0.8/0.6 → 1 (0–2) | 8 (1–17) |
 
 ## MIL @ HOU, 20:30 ET
-Line: HOU -15.5, total 228.5 (Draft Kings).
+Line: HOU -15.5, total 229.5 (Draft Kings).
 **MIL** (1 rest day). Out: Jaime Jaquez Jr., Myles Turner, Nate Ament, Kasparas Jakucionis. Freed minutes: 89.8.
 - Without Jaime Jaquez Jr.: Caris LeVert min +13.1, pts +2.6, reb +0.9, ast +0.7 (n=2 vs 8)
 - Without Nate Ament: Brayden Burries min -12.4, pts -4.9, reb -2.8, ast -1.3 (n=2 vs 25)
@@ -495,7 +495,7 @@ Line: HOU -15.5, total 228.5 (Draft Kings).
 | Steven Adams | – | 14.8 (3.2) → 15.5 (7.8) | 4.4/4.2 → 4 (0–9) | 6.2/5.3 → 6 (2–11) | 0.8/1 → 1 (0–2) | 0/0 → 0 (0–0) | 11 (3–21) |
 
 ## LAL @ MIN, 21:30 ET
-Line: MIN -3.5, total 224.5 (Draft Kings).
+Line: MIN -3.5, total 223.5 (Draft Kings).
 **LAL** (1 rest day). Out: Bronny James. Freed minutes: 2.6.
 - Without Bronny James: Cameron Carr min +6.1, pts +4.3, reb +0.9, ast -0.2 (n=3 vs 5)
 - Without Bronny James: Ziaire Williams min +3, pts +0.1, reb +0.3, ast -1.1 (n=17 vs 5)
@@ -515,11 +515,11 @@ Line: MIN -3.5, total 224.5 (Draft Kings).
 | Collin Sexton | – | 14.2 (4.1) → 17 (9.3) | 8.6/10.2 → 10 (3–19) | 2/1.9 → 2 (0–4) | 1.6/2.3 → 2 (0–5) | 1/1 → 1 (0–3) | 14 (5–25) |
 | Bronny James | Out | 2 (2.1) | 1.2/1.1 | 0/0 | 0/0 | 0/0 | – |
 
-**MIN** (1 rest day). Out: Anthony Edwards, Joan Beringer, Jaylen Clark. Freed minutes: 65. Out all season so far (already in the lines): Donte DiVincenzo.
+**MIN** (1 rest day). Out: Anthony Edwards, Terrence Shannon Jr., Joan Beringer, Jaylen Clark. Freed minutes: 89.7. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without Joan Beringer: Bones Hyland min +12.5, pts +12.5, reb +1.9, ast +0.1 (n=2 vs 25)
 - Without Joan Beringer: Zyon Pullin min +12, pts +15, reb +0.7, ast +1.3 (n=2 vs 10)
 - Without Anthony Edwards: Bones Hyland min +11.7, pts +12.6, reb +0.9, ast +2.8 (n=23 vs 4)
-- Without Joan Beringer: Johni Broome min +9.5, pts +3.5, reb +3.5, ast +0 (n=2 vs 2)
+- Without Terrence Shannon Jr.: Zyon Pullin min +10.8, pts +10.2, reb -0.5, ast +2.5 (n=2 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -529,8 +529,8 @@ Line: MIN -3.5, total 224.5 (Draft Kings).
 | Rudy Gobert | – | 33.6 (3.5) → 32.7 (25) | 10.8/8.8 → 11 (4–18) | 10.6/10.2 → 10 (6–16) | 2.8/2 → 2 (0–5) | 0/0 → 0 (0–0) | 24 (13–35) |
 | Jonathan Kuminga | – | 32.8 (4.2) → 31.7 (24) | 15.6/14 → 15 (7–24) | 5.4/5.4 → 6 (3–10) | 2.4/2.7 → 2 (1–5) | 2/1.6 → 1 (0–3) | 24 (13–36) |
 | LaMelo Ball | – | 31.2 (3) → 29.8 (22.1) | 18.4/17.9 → 20 (10–30) | 5.2/4.3 → 5 (2–9) | 6.6/5.8 → 6 (3–11) | 3.6/3.5 → 4 (1–7) | 31 (18–46) |
-| Terrence Shannon Jr. | Day-To-Day | 29.8 (4.6) → 26.5 (18.8) | 16.2/13.6 → 13 (6–22) | 1.8/3 → 2 (0–4) | 2.8/3 → 2 (0–5) | 2.4/1.5 → 2 (0–4) | 18 (8–28) |
-| Bones Hyland | – | 27.4 (5) → 24.4 (16.7) | 23.6/12.9 → 16 (7–26) | 4.6/2.3 → 3 (1–6) | 3.8/3.4 → 4 (1–7) | 5.6/2.7 → 3 (1–6) | 23 (12–36) |
+| Terrence Shannon Jr. | Out | 29.8 (4.6) | 16.2/13.6 | 1.8/3 | 2.8/3 | 2.4/1.5 | – |
+| Bones Hyland | Day-To-Day | 27.4 (5) → 24.4 (16.7) | 23.6/12.9 → 16 (7–26) | 4.6/2.3 → 3 (1–6) | 3.8/3.4 → 4 (1–7) | 5.6/2.7 → 3 (1–6) | 23 (12–36) |
 | Trey Lyles | – | 25.2 (4.8) → 23.6 (15.9) | 9/7.1 → 8 (3–15) | 6/4.7 → 5 (2–9) | 0.2/1.1 → 1 (0–3) | 1.6/1.3 → 1 (0–3) | 15 (6–25) |
 | Joan Beringer | Out | 20.8 (8.1) | 8.2/5.3 | 7.2/6.2 | 1.4/0.6 | 0/0 | – |
 | Jaylen Clark | Out | 17.4 (7.3) | 5.6/4.5 | 3/2.1 | 0.6/0.8 | 0.8/0.8 | – |
