@@ -177,6 +177,29 @@ def settle_selection(sel, date, box, checked):
     return None, None, "market needs a manual settle"
 
 
+def nba_leg(b, leg):
+    """True: an NBA selection. False: another sport's (its own settle in dk-odds grades it; a game here with the same team
+    letters isn't its game). None: the row doesn't say (a mixed ticket's leg without a league)."""
+    lg = (leg.get("league") or "").lower()
+    if lg:
+        return lg in ("nba", "nbal")
+    if b.get("sport") != "other":
+        return b.get("sport") == "nba"
+    return False if re.search(r";\s*(CBB|CFB|UFC|NHL|NFL)\b", b.get("source") or "") else None
+
+
+def settle_leg(b, leg, box, checked):
+    """settle_selection for one leg (or single) of b. 15 Dec 2026: another sport's leg waits for its own settle. It used to
+    come back "void" (not in the NBA box scores): Jake's 14 Dec ticket showed Oilers +1.5 void and won, when it had lost."""
+    nba = nba_leg(b, leg)
+    if nba is False:
+        return None, None, "not an NBA game: waits for its own settle"
+    res, actual, why = settle_selection(leg, b["date"], box, checked)
+    if res == "void" and nba is None:
+        return None, None, "not in the NBA box scores: waits for its own settle"
+    return res, actual, why
+
+
 def payout(b, result, price):
     """Cash profit and stake counted toward ROI, given a result and plain American price."""
     stake = float(b.get("stake", 5))
@@ -274,9 +297,9 @@ def grade_bet(b, amends, box, checked, prices, names, tips):
     elif b.get("legs"):
         results = []
         for leg in b["legs"]:
-            res, _, why = settle_selection(leg, b["date"], box, checked)
+            res, _, why = settle_leg(b, leg, box, checked)
             results.append((res, leg, why))
-        if any(res is None for res, _, _ in results):
+        if any(res is None for res, _, _ in results) and not any(res == "loss" for res, _, _ in results):
             r["reason"] = "; ".join(w for res, _, w in results if res is None)
             return r
         if any(res == "loss" for res, _, _ in results):
@@ -297,7 +320,7 @@ def grade_bet(b, amends, box, checked, prices, names, tips):
         actual, reason = None, ""
         r["legs"] = [res for res, _, _ in results]
     else:
-        result, actual, reason = settle_selection(b, b["date"], box, checked)
+        result, actual, reason = settle_leg(b, b, box, checked)
         if result is None:
             r["reason"] = reason
             return r
