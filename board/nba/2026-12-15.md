@@ -1,6 +1,6 @@
 # NBA board, 2026-12-15
 
-Slate updated 2026-12-15 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-15 23:46 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -8,13 +8,16 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 
 - 10:27 Portland Trail Blazers: Yang Hansen not listed → Out
 - 14:05 Cleveland Cavaliers: Evan Mobley not listed → Day-To-Day
+- 23:46 Cleveland Cavaliers: Evan Mobley Day-To-Day → removed from report
+- 23:46 Portland Trail Blazers: Toumani Camara Day-To-Day → removed from report
+- 23:46 San Antonio Spurs: Dylan Harper Day-To-Day → Out
 
 ## SA @ CLE, 20:00 ET
 Line: SA -5.5, total 223.5 (Draft Kings).
-**SA** (1 rest day). Out: De'Aaron Fox, Keldon Johnson, Luke Kornet. Freed minutes: 67.5. Out all season so far (already in the lines): Jayden Quaintance.
+**SA** (1 rest day). Out: De'Aaron Fox, Dylan Harper, Keldon Johnson, Luke Kornet. Freed minutes: 97.6. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +13.1, pts +2.7, reb +2.4, ast +0.2 (n=2 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +13, pts +5, reb +1.3, ast +2 (n=3 vs 3)
-- Without Luke Kornet: Dylan Harper min -11.2, pts -11.6, reb -2.6, ast -0.9 (n=2 vs 19)
+- Without Dylan Harper: Ja'Kobi Gillespie min +10.2, pts +2.5, reb +1, ast +1.5 (n=4 vs 2)
 - Without Keldon Johnson: Victor Wembanyama min +7.6, pts +6.4, reb +2.2, ast +1.5 (n=2 vs 23)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -24,7 +27,7 @@ Line: SA -5.5, total 223.5 (Draft Kings).
 | Devin Vassell | – | 33.8 (4.1) → 33.2 (25.5) | 13/11.9 → 13 (6–21) | 3.8/3.9 → 4 (1–7) | 2.8/3 → 3 (1–5) | 2.2/1.9 → 2 (0–5) | 20 (10–31) |
 | De'Aaron Fox | Out | 30.6 (4.4) | 14.2/12.3 | 5.2/4.1 | 7/5.7 | 1.4/0.9 | – |
 | Julian Champagnie | – | 28.2 (4) → 29.2 (21.6) | 3.8/10.3 → 9 (3–16) | 4.6/4.6 → 5 (2–9) | 1.8/1.7 → 1 (0–4) | 1/2.6 → 2 (0–4) | 16 (7–26) |
-| Dylan Harper | Day-To-Day | 26.6 (8.1) → 27 (16.7) | 19.8/18.5 → 16 (7–26) | 3.4/4.9 → 4 (1–7) | 4.2/4.3 → 4 (1–8) | 1/1 → 1 (0–2) | 24 (11–38) |
+| Dylan Harper | Out | 26.6 (8.1) | 19.8/18.5 | 3.4/4.9 | 4.2/4.3 | 1/1 | – |
 | Carter Bryant | – | 22 (6.1) → 20.1 (12) | 3.6/4 → 6 (1–11) | 3.6/2.3 → 4 (1–7) | 1/0.8 → 1 (0–3) | 0.6/1 → 1 (0–3) | 11 (3–19) |
 | Keldon Johnson | Out | 19.4 (4.7) | 8.2/8.3 | 3.2/5.2 | 1.4/2.2 | 0.6/0.4 | – |
 | Tobias Harris | – | 15 (–) → 19.3 (11.6) | 6/6 → 9 (2–16) | 4/4 → 3 (1–7) | 1/1 → 1 (0–4) | 1/1 → 1 (0–2) | 14 (5–24) |
@@ -37,7 +40,7 @@ Line: SA -5.5, total 223.5 (Draft Kings).
 |---|---|---|---|---|---|---|---|
 | Donovan Mitchell | – | 35 (2.9) → 34.3 (26.6) | 27.6/25.6 → 28 (16–40) | 4.2/4.5 → 4 (2–7) | 4.4/5.1 → 5 (2–9) | 3/2.6 → 3 (1–6) | 37 (23–53) |
 | James Harden | – | 32.8 (3.6) → 33.8 (26.1) | 17.4/18.7 → 20 (11–31) | 4.4/4.6 → 4 (2–8) | 7.2/6.3 → 7 (3–11) | 3/2.8 → 3 (1–6) | 32 (19–46) |
-| Evan Mobley | Day-To-Day | 30.2 (4.1) → 31.2 (23.5) | 11.6/16.4 → 16 (7–25) | 6.4/7.4 → 7 (4–12) | 3.2/3.4 → 3 (1–6) | 0.8/1.7 → 1 (0–2) | 27 (15–40) |
+| Evan Mobley | – | 30.2 (4.1) → 31.2 (23.5) | 11.6/16.4 → 16 (7–25) | 6.4/7.4 → 7 (4–12) | 3.2/3.4 → 3 (1–6) | 0.8/1.7 → 1 (0–2) | 27 (15–40) |
 | Jarrett Allen | – | 28.8 (3.1) → 28.3 (20.6) | 11.2/12.7 → 13 (6–21) | 8/8.3 → 8 (4–13) | 1.8/1.7 → 2 (0–4) | 0/0.1 → 0 (0–0) | 22 (12–35) |
 | Peyton Watson | – | 28 (3) → 27.9 (20.3) | 12.4/11 → 12 (5–20) | 3.6/4.4 → 4 (2–7) | 2/2.3 → 2 (0–4) | 1.2/1.2 → 1 (0–3) | 18 (8–29) |
 | Jaylon Tyson | – | 27.4 (5.8) → 26.5 (18.7) | 6.2/7.5 → 9 (3–16) | 3.8/3.5 → 4 (1–7) | 2/2.3 → 2 (0–4) | 1/1.3 → 1 (0–3) | 15 (7–25) |
@@ -77,7 +80,7 @@ Line: DEN -1.5, total 234.5 (Draft Kings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Toumani Camara | Day-To-Day | 35.6 (2.9) → 34.2 (26.5) | 17.2/12.8 → 14 (7–22) | 5.2/4.3 → 5 (2–9) | 1.8/1.6 → 2 (0–4) | 3.8/2.6 → 3 (1–5) | 21 (11–32) |
+| Toumani Camara | – | 35.6 (2.9) → 34.2 (26.5) | 17.2/12.8 → 14 (7–22) | 5.2/4.3 → 5 (2–9) | 1.8/1.6 → 2 (0–4) | 3.8/2.6 → 3 (1–5) | 21 (11–32) |
 | Deni Avdija | – | 35 (6.4) → 33.4 (24.9) | 24.4/24 → 24 (13–36) | 9.8/7.3 → 8 (4–12) | 7.4/6.2 → 6 (3–11) | 2.6/2.3 → 2 (0–5) | 38 (23–55) |
 | Damian Lillard | Out | 32.4 (4.8) | 24/20.9 | 3.6/3.2 | 4/4.2 | 3.4/3.1 | – |
 | Ja Morant | – | 31.8 (4.6) → 31.1 (23.4) | 16.8/17.1 → 19 (10–29) | 2.4/2.5 → 3 (1–5) | 3/4.7 → 6 (3–10) | 1.8/1.7 → 1 (0–3) | 27 (15–41) |
