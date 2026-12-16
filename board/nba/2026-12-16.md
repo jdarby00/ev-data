@@ -1,6 +1,6 @@
 # NBA board, 2026-12-16
 
-Slate updated 2026-12-16 14:56 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-16 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -98,7 +98,7 @@ Line: CHA -3.5, total 210.5 (DraftKings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## PHX @ DET, 19:00 ET
-Line: DET -5.5, total 215.5 (DraftKings).
+Line: DET -5.5, total 214.5 (DraftKings).
 **PHX** (1 rest day). Out: Collin Gillespie, Luke Kennard, Koa Peat. Freed minutes: 47.3. Out all season so far (already in the lines): Mark Williams.
 - Without Luke Kennard: Oso Ighodaro min -6.9, pts -2, reb -1.1, ast -1.3 (n=4 vs 19)
 - Without Koa Peat: Oso Ighodaro min +4.9, pts +1.5, reb +0.3, ast +0.8 (n=10 vs 13)
@@ -178,7 +178,7 @@ Line: IND -4.5, total 228.5 (DraftKings).
 | Jay Huff | – | 12.6 (8) → 11.5 (1.3) | 8.6/7 → 5 (0–13) | 2.4/2.7 → 2 (0–5) | 0.4/0.7 → 0 (0–2) | 1.2/0.9 → 1 (0–2) | 8 (0–19) |
 
 ## CLE @ ORL, 19:00 ET
-Line: ORL -2.5, total 219.5 (DraftKings).
+Line: ORL -2.5, total 220.5 (DraftKings).
 **CLE** (back-to-back). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Nae'Qwan Tomlin.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -300,7 +300,7 @@ Line: TOR -3.5, total 217.5 (DraftKings).
 | Alijah Martin | – | 17.8 (7.9) → 13.9 (3.8) | 6.8/5 → 4 (0–10) | 2.4/1.9 → 2 (0–5) | 1.2/0.8 → 1 (0–3) | 0.6/0.7 → 0 (0–1) | 7 (0–16) |
 
 ## UTAH @ CHI, 20:00 ET
-Line: UTAH -1.5, total 236.5 (DraftKings).
+Line: CHI -1.5, total 236.5 (DraftKings).
 **UTAH** (1 rest day). Out: Darryn Peterson, Josh Green. Freed minutes: 50.5.
 - Without Josh Green: Mo Bamba min -16.4, pts -7.1, reb -6.1, ast -0.5 (n=2 vs 16)
 - Without Josh Green: Josh Okogie min -7.7, pts -3.1, reb -1.6, ast +0.5 (n=6 vs 20)
@@ -421,7 +421,7 @@ Line: NY -6.5, total 224.5 (DraftKings).
 | DeAndre Jordan | – | 15.4 (5.6) → 16.9 (9.1) | 4/4.8 → 4 (0–9) | 5.6/6.2 → 6 (2–11) | 0.6/0.8 → 1 (0–2) | 0/0 → 0 (0–0) | 11 (3–21) |
 
 ## SAC @ OKC, 20:00 ET
-Line: OKC -13.5, total 225.5 (DraftKings).
+Line: OKC -14.5, total 224.5 (DraftKings).
 **SAC** (2 rest days). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Ben Simmons.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
