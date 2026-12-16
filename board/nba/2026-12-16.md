@@ -1,14 +1,11 @@
 # NBA board, 2026-12-16
 
-Slate updated 2026-12-16 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-16 17:46 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:05 Dallas Mavericks: Kyrie Irving Day-To-Day → removed from report
-- 14:05 Detroit Pistons: Isaiah Joe not listed → Day-To-Day
-- 14:05 Golden State Warriors: Stephen Curry not listed → Day-To-Day
 - 14:05 Milwaukee Bucks: Nate Ament Day-To-Day → Out
 - 14:05 Milwaukee Bucks: Kasparas Jakucionis not listed → Out
 - 14:05 Minnesota Timberwolves: Joan Beringer Day-To-Day → Out
@@ -21,6 +18,9 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Washington Wizards: Alex Sarr Day-To-Day → removed from report
 - 14:45 Minnesota Timberwolves: Terrence Shannon Jr. Day-To-Day → Out
 - 14:45 Minnesota Timberwolves: Bones Hyland not listed → Day-To-Day
+- 17:46 Dallas Mavericks: Tobi Lawal not listed → Out
+- 17:46 Golden State Warriors: Stephen Curry Day-To-Day → Out
+- 17:46 Memphis Grizzlies: Quinten Post not listed → Day-To-Day
 
 ## WSH @ BOS, 19:00 ET
 Line: BOS -11.5, total 217.5 (DraftKings).
@@ -140,15 +140,19 @@ Line: DET -5.5, total 214.5 (DraftKings).
 | Elijah Harkless | – | 16.4 (7.1) → 14.5 (5.4) | 4.6/3.8 → 4 (0–10) | 2.2/1.5 → 1 (0–4) | 4.6/3 → 2 (0–5) | 0.8/0.6 → 0 (0–2) | 8 (1–17) |
 
 ## GS @ IND, 19:00 ET
-Line: IND -4.5, total 228.5 (DraftKings).
-**GS** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
+Line: IND -6.5, total 227.5 (DraftKings).
+**GS** (1 rest day). Out: Stephen Curry. Freed minutes: 27.6. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
+- Without Stephen Curry: Charles Bassey min +6.9, pts +1.7, reb +1.7, ast +0.6 (n=11 vs 12)
+- Without Stephen Curry: Will Richard min +6.6, pts +2.7, reb -0.2, ast +0.7 (n=11 vs 11)
+- Without Stephen Curry: Graham Ike min +5.9, pts +1.6, reb +2.3, ast +0.6 (n=6 vs 9)
+- Without Stephen Curry: LJ Cryer min +5.6, pts +0.3, reb +0.2, ast +0.6 (n=8 vs 7)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Brandin Podziemski | – | 34.6 (2.5) → 33.2 (25.5) | 16.8/16.3 → 16 (8–25) | 6.2/4.9 → 5 (2–9) | 4.8/3.9 → 4 (2–7) | 2.8/2.7 → 2 (1–5) | 26 (14–38) |
 | Yaxel Lendeborg | – | 32.4 (3.1) → 32.7 (25) | 18.8/19.2 → 16 (8–25) | 8.2/7.6 → 7 (3–12) | 5.4/4 → 4 (1–7) | 1.8/1.8 → 1 (0–3) | 27 (15–40) |
 | Draymond Green | Day-To-Day | 27 (3.8) → 26.8 (19.1) | 6.2/4.3 → 7 (2–13) | 4.8/4.8 → 5 (2–9) | 4.2/6 → 5 (2–9) | 0.8/0.7 → 1 (0–3) | 17 (8–28) |
-| Stephen Curry | Day-To-Day | 25.4 (8.2) → 28.2 (17.8) | 27.4/29.4 → 27 (14–42) | 2.2/3.4 → 3 (1–6) | 2.8/3.8 → 3 (1–7) | 5.4/4.9 → 5 (2–9) | 34 (18–53) |
+| Stephen Curry | Out | 25.4 (8.2) | 27.4/29.4 | 2.2/3.4 | 2.8/3.8 | 5.4/4.9 | – |
 | De'Anthony Melton | – | 25 (2.9) → 24.4 (16.7) | 10.2/10 → 12 (5–20) | 3.4/3.8 → 3 (1–6) | 4/3.2 → 3 (1–6) | 1.8/2.2 → 2 (0–4) | 18 (8–30) |
 | Gui Santos | – | 23.6 (4.9) → 21.5 (13.8) | 10/8 → 9 (3–16) | 3.4/3.7 → 3 (1–6) | 3.4/2 → 2 (1–5) | 1.4/0.9 → 1 (0–3) | 15 (6–25) |
 | Charles Bassey | – | 20 (3.1) → 19.4 (11.7) | 10.4/9.6 → 10 (3–17) | 7/6.6 → 7 (3–12) | 1.6/1 → 1 (0–3) | 0/0 → 0 (0–0) | 17 (7–29) |
@@ -217,11 +221,11 @@ Line: ORL -2.5, total 220.5 (DraftKings).
 
 ## DAL @ BKN, 19:30 ET
 Line: DAL -4.5, total 224.5 (DraftKings).
-**DAL** (1 rest day). Out: P.J. Washington, Sergio de Larrea, Jett Howard. Freed minutes: 46.2. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
+**DAL** (1 rest day). Out: P.J. Washington, Sergio de Larrea, Tobi Lawal, Jett Howard. Freed minutes: 50.8. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
 - Without Sergio de Larrea: Max Christie min -15.7, pts -3.6, reb -2.2, ast -2 (n=17 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12, pts -6.2, reb -1.1, ast -1.1 (n=10 vs 4)
+- Without Tobi Lawal: Marcus Sasser min -11.6, pts -3.9, reb -0.6, ast -1.4 (n=7 vs 7)
 - Without Sergio de Larrea: Zaccharie Risacher min -7.6, pts +0.9, reb -1.8, ast -0.4 (n=20 vs 4)
-- Without Sergio de Larrea: Walter Clayton Jr. min +6.8, pts +1.5, reb +0.1, ast -0.1 (n=20 vs 3)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -258,7 +262,7 @@ Line: DAL -4.5, total 224.5 (DraftKings).
 | Grant Nelson | – | 16.4 (4.9) → 16 (8.3) | 3.2/2.8 → 6 (1–11) | 3/3.2 → 2 (0–5) | 2.2/2 → 2 (0–4) | 0/0 → 0 (0–0) | 10 (3–20) |
 
 ## SA @ TOR, 19:30 ET
-Line: TOR -3.5, total 217.5 (DraftKings).
+Line: TOR -4.5, total 217.5 (DraftKings).
 **SA** (back-to-back). Out: De'Aaron Fox, Keldon Johnson, Tobias Harris, Luke Kornet. Freed minutes: 86. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Tobias Harris: Carter Bryant min -14.7, pts -1.6, reb -2.4, ast -1.7 (n=25 vs 2)
 - Without Keldon Johnson: Carter Bryant min +12.9, pts +2.2, reb +1.9, ast +0.9 (n=3 vs 24)
@@ -342,7 +346,7 @@ Line: CHI -1.5, total 236.5 (DraftKings).
 | Noa Essengue | – | 18.4 (5.5) → 15 (7.3) | 7.4/6 → 3 (0–7) | 2.8/3 → 1 (0–3) | 0.8/0.7 → 0 (0–1) | 1/0.7 → 0 (0–1) | 4 (0–10) |
 
 ## MIA @ MEM, 20:00 ET
-Line: MIA -1.5, total 227.5 (DraftKings).
+Line: MIA -1.5, total 228.5 (DraftKings).
 **MIA** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -459,7 +463,7 @@ Line: OKC -14.5, total 224.5 (DraftKings).
 | Josh Dix | – | 18.2 (7.4) → 16.2 (6.7) | 3.6/3.2 → 5 (0–10) | 2.4/1.8 → 2 (0–5) | 2/1.1 → 1 (0–3) | 0.8/0.6 → 1 (0–2) | 8 (1–17) |
 
 ## MIL @ HOU, 20:30 ET
-Line: HOU -15.5, total 229.5 (DraftKings).
+Line: HOU -15.5, total 230.5 (DraftKings).
 **MIL** (1 rest day). Out: Jaime Jaquez Jr., Myles Turner, Nate Ament, Kasparas Jakucionis. Freed minutes: 89.8.
 - Without Jaime Jaquez Jr.: Caris LeVert min +13.1, pts +2.6, reb +0.9, ast +0.7 (n=2 vs 8)
 - Without Nate Ament: Brayden Burries min -12.4, pts -4.9, reb -2.8, ast -1.3 (n=2 vs 25)
