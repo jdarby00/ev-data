@@ -114,6 +114,10 @@ OPS_JOBS = [  # (key, ET time, action, weekdays, minutes it is still worth firin
     ("recheck_1740", (17, 40), "recheck", ALL, 25),        # pre-tip price check + phone alert (GitHub app)
     ("recheck_1820", (18, 20), "recheck", ALL, 20),
     ("recheck_1852", (18, 52), "recheck", ALL, 6),         # last look before 7:00 tips
+    # 15 Dec: after the NFL inactives (90 minutes before kickoff): 4:05 and 4:25 pm games, and the 8:15-8:20 pm one
+    ("recheck_1457", (14, 57), "recheck", SAT_SUN, 15),
+    ("recheck_1525", (15, 25), "recheck", SAT_SUN, 20),
+    ("recheck_1905", (19, 5), "recheck", SUN_MON_THU, 30),
 ]
 ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
     "board": ("jdarby00/ev-data", "nba.yml", {"boxscores": "true"}, "GITHUB_TOKEN"),

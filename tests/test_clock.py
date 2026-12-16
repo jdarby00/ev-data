@@ -277,7 +277,7 @@ class OpsJobs(unittest.TestCase):
         self.assertEqual(keys, ["box_0520", "lab_0610", "record_0640", "boosts_1040", "escreen_1040", "sgo_1045", "board_1405",
                                 "auto_1425", "lab_1435", "board_1445", "boosts_1550", "cbbscreen_1605", "board_1615",
                                 "mscreen_1615", "escreen_1620", "sgo_1620", "recheck_1740", "news_1810", "recheck_1820",
-                                "recheck_1852"])
+                                "recheck_1852", "recheck_1905"])
         self.assertEqual(got[1], ("2026-11-09T11:10:00Z", "lab_0610", "lab"))  # 6:10 am EST
         for _, _, a in got:
             self.assertIn(a, C.ACTIONS)
@@ -295,8 +295,9 @@ class OpsJobs(unittest.TestCase):
         self.assertNotIn("board_1405", tue_keys)  # board refreshes still need an NBA slate
         self.assertNotIn("escreen_1040", tue_keys)  # and so do the NBA full-board screens
         self.assertTrue({"boosts_1550", "cbbscreen_1605", "recheck_1740", "recheck_1852"} <= set(tue_keys))  # every day
-        self.assertIn("recheck_1155", sun_keys)
-        self.assertNotIn("recheck_1155", tue_keys)
+        # 15 Dec: after the NFL inactives, for the 1 pm, the 4:05 and 4:25 pm and the 8:20 pm games
+        self.assertTrue({"recheck_1155", "recheck_1457", "recheck_1525", "recheck_1905"} <= set(sun_keys))
+        self.assertFalse({"recheck_1155", "recheck_1457", "recheck_1525", "recheck_1905"} & set(tue_keys))
         self.assertEqual(C.ACTIONS["cbbscreen"][2], {"sport": "cbb"})
 
     def test_late_windows_and_done(self):
