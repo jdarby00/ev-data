@@ -5199,7 +5199,8 @@
    "event_id": "2b68e7dbac365b07cf0f50bb3b6ae033",
    "home": "Brooklyn Nets",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_rebounds_assists_alternate",
    "players": [],
@@ -5217,7 +5218,8 @@
    "event_id": "acd153129308ebf0636ee9f5f501fb72",
    "home": "Indiana Pacers",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_rebounds_alternate",
    "players": [],
@@ -5235,7 +5237,8 @@
    "event_id": "acd153129308ebf0636ee9f5f501fb72",
    "home": "Indiana Pacers",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_rebounds_alternate",
    "players": [],
@@ -5253,7 +5256,8 @@
    "event_id": "acd153129308ebf0636ee9f5f501fb72",
    "home": "Indiana Pacers",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_threes_alternate",
    "players": [],
@@ -5285,7 +5289,8 @@
    "event_id": "22473e82c56f0132a1d7b7f6a17369b2",
    "home": "Memphis Grizzlies",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_alternate",
    "players": [],
@@ -9194,7 +9199,8 @@
    "event_id": "22473e82c56f0132a1d7b7f6a17369b2",
    "home": "Memphis Grizzlies",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_threes_alternate",
    "players": [],
@@ -9212,7 +9218,8 @@
    "event_id": "7e166451c3b8a399a026860b1dd00ab6",
    "home": "Houston Rockets",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_rebounds_alternate",
    "players": [],
@@ -9230,9 +9237,28 @@
    "event_id": "70168519507adc9713c8efb4db3d0947",
    "home": "New Orleans Pelicans",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_assists_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|new york knicks@new orleans pelicans|player_rebounds_alternate": {
+   "api_away": "New York Knicks",
+   "api_home": "New Orleans Pelicans",
+   "away": "New York Knicks",
+   "close": false,
+   "commence_time": "2026-12-17T01:10:00Z",
+   "event_id": "70168519507adc9713c8efb4db3d0947",
+   "home": "New Orleans Pelicans",
+   "issues": [
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
+   ],
+   "market": "player_rebounds_alternate",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -38547,9 +38573,28 @@
    "event_id": "049474ab261099ef149b8dd94d7668fa",
    "home": "Boston Celtics",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "player_rebounds_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|washington wizards@boston celtics|player_rebounds_assists_alternate": {
+   "api_away": "Washington Wizards",
+   "api_home": "Boston Celtics",
+   "away": "Washington Wizards",
+   "close": false,
+   "commence_time": "2026-12-17T00:10:00Z",
+   "event_id": "049474ab261099ef149b8dd94d7668fa",
+   "home": "Boston Celtics",
+   "issues": [
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
+   ],
+   "market": "player_rebounds_assists_alternate",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -47523,7 +47568,8 @@
    "games": 44,
    "home": "*",
    "issues": [
-    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
+    "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "spreads",
    "players": [],
@@ -47537,5 +47583,5 @@
  "spent_month": 338,
  "spent_today": 8,
  "stop": null,
- "updated": "2026-12-16T22:03:39Z"
+ "updated": "2026-12-16T23:13:38Z"
 }
