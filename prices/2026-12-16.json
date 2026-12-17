@@ -38619,7 +38619,9 @@
    "event_id": "slate",
    "games": 44,
    "home": "*",
-   "issues": [],
+   "issues": [
+    "no games today"
+   ],
    "market": "h2h",
    "players": [],
    "requested_rev": 1,
@@ -47581,7 +47583,8 @@
    "issues": [
     "2026-12-16T22:03:39Z lock skipped: daily cap reached (8/8)",
     "2026-12-16T23:13:38Z lock skipped: daily cap reached (8/8)",
-    "2026-12-16T23:21:35Z lock skipped: daily cap reached (8/8)"
+    "2026-12-16T23:21:35Z lock skipped: daily cap reached (8/8)",
+    "no games today"
    ],
    "market": "spreads",
    "players": [],
@@ -47593,7 +47596,7 @@
  },
  "issues": [],
  "spent_month": 338,
- "spent_today": 8,
+ "spent_today": 0,
  "stop": null,
- "updated": "2026-12-16T23:21:35Z"
+ "updated": "2026-12-17T22:07:23Z"
 }
