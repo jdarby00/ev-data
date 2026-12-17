@@ -15,7 +15,8 @@
   "lab_1435": "2026-12-17T19:35:00Z",
   "mscreen_1615": "2026-12-17T21:15:03Z",
   "record_0640": "2026-12-17T11:40:00Z",
-  "sgo_1045": "2026-12-17T15:45:00Z"
+  "sgo_1045": "2026-12-17T15:45:00Z",
+  "sgo_1620": "2026-12-17T21:20:03Z"
  },
  "log": [
   "2026-12-17T05:26:05Z hand-over to a fresh clock run",
@@ -39,7 +40,8 @@
   "2026-12-17T21:05:00Z cbbscreen_1605: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)",
   "2026-12-17T21:15:00Z board_1615: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
   "2026-12-17T21:15:03Z mscreen_1615: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)",
-  "2026-12-17T21:20:00Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)"
+  "2026-12-17T21:20:00Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
+  "2026-12-17T21:20:03Z sgo_1620: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)"
  ],
  "watch": "9239291799a9956234fbe2e53c998e10f2102a8f"
 }
