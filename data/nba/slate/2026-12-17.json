@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated_et": "2026-12-17 14:05",
+ "updated_et": "2026-12-17 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -87,6 +87,13 @@
   ],
   "Dallas Mavericks": [
    {
+    "player": "Sergio de Larrea",
+    "status": "Out",
+    "detail": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
+    "type": "out",
+    "updated": "2026-12-17T19:03Z"
+   },
+   {
     "player": "Tobi Lawal",
     "status": "Day-To-Day",
     "detail": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
@@ -115,13 +122,6 @@
     "updated": "2026-12-16T23:07Z"
    },
    {
-    "player": "Sergio de Larrea",
-    "status": "Out",
-    "detail": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
-    "type": "out",
-    "updated": "2026-12-16T17:41Z"
-   },
-   {
     "player": "Dereck Lively II",
     "status": "Out",
     "detail": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
@@ -139,24 +139,24 @@
   "Denver Nuggets": [
    {
     "player": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "detail": "The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T15:17Z"
+    "status": "Out",
+    "detail": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+    "type": "out",
+    "updated": "2026-12-17T19:18Z"
    },
    {
     "player": "Derrick Jones Jr.",
-    "status": "Day-To-Day",
-    "detail": "Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T15:16Z"
+    "status": "Out",
+    "detail": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+    "type": "out",
+    "updated": "2026-12-17T19:16Z"
    },
    {
     "player": "Kris Dunn",
-    "status": "Day-To-Day",
-    "detail": "Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T15:16Z"
+    "status": "Out",
+    "detail": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+    "type": "out",
+    "updated": "2026-12-17T19:13Z"
    },
    {
     "player": "Spencer Jones",
@@ -355,6 +355,27 @@
    "player": "Jabari Walker",
    "from": "not listed",
    "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-17 14:45",
+   "team": "Denver Nuggets",
+   "player": "Rui Hachimura",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 14:45",
+   "team": "Denver Nuggets",
+   "player": "Derrick Jones Jr.",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 14:45",
+   "team": "Denver Nuggets",
+   "player": "Kris Dunn",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }

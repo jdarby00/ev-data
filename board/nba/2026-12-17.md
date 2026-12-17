@@ -1,6 +1,6 @@
 # NBA board, 2026-12-17
 
-Slate updated 2026-12-17 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-17 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -17,6 +17,9 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Indiana Pacers: Tyrese Haliburton Day-To-Day → Out
 - 14:05 Indiana Pacers: T.J. McConnell not listed → Day-To-Day
 - 14:05 Philadelphia 76ers: Jabari Walker not listed → Day-To-Day
+- 14:45 Denver Nuggets: Rui Hachimura Day-To-Day → Out
+- 14:45 Denver Nuggets: Derrick Jones Jr. Day-To-Day → Out
+- 14:45 Denver Nuggets: Kris Dunn Day-To-Day → Out
 
 ## POR @ IND, 19:00 ET
 Line: POR -2.5, total 227.5 (DraftKings).
@@ -124,7 +127,7 @@ Line: DEN -4.5, total 234.5 (DraftKings).
 | Zuby Ejiofor | – | 18.8 (4.3) → 18 (10.3) | 6/5.2 → 6 (1–12) | 4.4/3.5 → 3 (1–7) | 1.4/1.2 → 1 (0–3) | 0.4/0.5 → 0 (0–2) | 11 (3–20) |
 | Jock Landale | – | 14 (6.5) → 14.5 (6) | 9/7.4 → 7 (1–15) | 4.2/4.6 → 4 (1–8) | 0.6/1.4 → 1 (0–3) | 1.6/0.9 → 1 (0–3) | 12 (3–24) |
 
-**DEN** (1 rest day). Out: Spencer Jones. Freed minutes: 17.7.
+**DEN** (1 rest day). Out: Spencer Jones. Freed minutes: 17.7. Out all season so far (already in the lines): Rui Hachimura, Derrick Jones Jr., Kris Dunn.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without Spencer Jones: Trevon Brazile min +8.7, pts +3.7, reb +2.2, ast +0.2 (n=13 vs 11)
 - Without Spencer Jones: Alpha Diallo min +6.1, pts +0.4, reb +0.5, ast -0.1 (n=7 vs 2)
