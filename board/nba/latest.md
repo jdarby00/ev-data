@@ -1,6 +1,6 @@
 # NBA board, 2026-12-17
 
-Slate updated 2026-12-17 14:59 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-17 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -22,7 +22,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Denver Nuggets: Kris Dunn Day-To-Day → Out
 
 ## POR @ IND, 19:00 ET
-Line: POR -2.5, total 227.5 (Draft Kings).
+Line: POR -1.5, total 227.5 (DraftKings).
 **POR** (1 rest day). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Yang Hansen: Ja Morant min +8, pts +4.2, reb -0.7, ast -1.1 (n=9 vs 2)
 - Without Jrue Holiday: Ja Morant min +7.8, pts +3.7, reb +0.9, ast -2.6 (n=4 vs 7)
@@ -64,7 +64,7 @@ Line: POR -2.5, total 227.5 (Draft Kings).
 | Larry Nance Jr. | – | 12.4 (3.9) → 11.4 (3.7) | 5.2/4.3 → 3 (0–8) | 2.8/2.5 → 2 (0–5) | 0.8/0.6 → 1 (0–2) | 0.6/0.8 → 0 (0–2) | 6 (0–14) |
 
 ## DAL @ PHI, 19:00 ET
-Line: PHI -8.5, total 224.5 (Draft Kings).
+Line: PHI -8.5, total 224.5 (DraftKings).
 **DAL** (back-to-back). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
 - Without Sergio de Larrea: Max Christie min -16.3, pts -3.9, reb -2.3, ast -2 (n=18 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12, pts -6.2, reb -1.1, ast -1.1 (n=10 vs 4)
@@ -106,7 +106,7 @@ Line: PHI -8.5, total 224.5 (Draft Kings).
 | Justin Edwards | – | 13.6 (7.7) → 11 (1.1) | 5/2.9 → 4 (0–10) | 1.4/1 → 1 (0–3) | 0.4/0.1 → 0 (0–2) | 1/0.6 → 0 (0–2) | 5 (0–14) |
 
 ## ATL @ DEN, 21:00 ET
-Line: DEN -4.5, total 234.5 (Draft Kings).
+Line: DEN -4.5, total 234.5 (DraftKings).
 **ATL** (2 rest days). Out: Jalen Johnson, CJ McCollum, Asa Newell. Freed minutes: 70.4. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Asa Newell: Corey Kispert min +9, pts +1.7, reb +3.4, ast +0.6 (n=13 vs 5)
 - Without Jalen Johnson: Luguentz Dort min +7.4, pts +3.5, reb +0.9, ast +0.9 (n=4 vs 19)
