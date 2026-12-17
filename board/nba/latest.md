@@ -1,13 +1,11 @@
 # NBA board, 2026-12-16
 
-Slate updated 2026-12-16 19:55 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-16 20:48 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 19:55 Detroit Pistons: Isaiah Joe Day-To-Day → Out
-- 19:55 Detroit Pistons: Jalen Duren Out → removed from report
 - 19:55 Golden State Warriors: De'Anthony Melton not listed → Out
 - 19:55 Golden State Warriors: Draymond Green Day-To-Day → removed from report
 - 19:55 Indiana Pacers: Tyrese Haliburton Day-To-Day → removed from report
@@ -21,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:55 San Antonio Spurs: Victor Wembanyama Day-To-Day → removed from report
 - 19:55 Toronto Raptors: Jamison Battle Day-To-Day → Out
 - 19:55 Toronto Raptors: Collin Murray-Boyles Day-To-Day → Out
+- 20:48 Indiana Pacers: Tyrese Haliburton not listed → Day-To-Day
+- 20:48 Los Angeles Lakers: Cameron Carr Day-To-Day → Out
 
 ## WSH @ BOS, 19:00 ET
 Line: BOS -11.5, total 217.5 (DraftKings).
@@ -178,7 +178,7 @@ Line: IND -6.5, total 227.5 (DraftKings).
 | Kelly Oubre Jr. | – | 30.2 (5.5) → 29.6 (21.9) | 13.8/12.7 → 13 (6–22) | 4.6/3.7 → 4 (2–8) | 1.4/1.1 → 1 (0–3) | 2.4/1.5 → 2 (0–4) | 19 (9–30) |
 | Pascal Siakam | – | 29.8 (3.2) → 30.2 (22.5) | 24.6/22.4 → 22 (12–33) | 4.4/5.6 → 5 (2–9) | 3.2/3.5 → 3 (1–6) | 3/1.9 → 2 (0–4) | 30 (17–44) |
 | Ivica Zubac | – | 28.2 (5) → 28.9 (21.2) | 15/11.8 → 14 (6–23) | 11.2/10.3 → 11 (6–17) | 2.2/2 → 2 (0–4) | 0/0 → 0 (0–0) | 28 (15–42) |
-| Tyrese Haliburton | – | 25.8 (6.6) → 26.1 (17.3) | 21/20.9 → 15 (6–24) | 3.4/3.6 → 4 (1–7) | 7.4/8 → 5 (2–9) | 3.6/2.9 → 2 (0–4) | 24 (12–37) |
+| Tyrese Haliburton | Day-To-Day | 25.8 (6.6) → 26.1 (17.3) | 21/20.9 → 15 (6–24) | 3.4/3.6 → 4 (1–7) | 7.4/8 → 5 (2–9) | 3.6/2.9 → 2 (0–4) | 24 (12–37) |
 | Obi Toppin | – | 19.2 (3.5) → 19.4 (11.7) | 9.4/11 → 11 (4–19) | 4/4 → 4 (1–8) | 1.4/1.5 → 2 (0–4) | 1.2/1.4 → 1 (0–3) | 17 (7–29) |
 | Quenton Jackson | Out | 18.2 (4.1) | 8.2/9.1 | 2/3.2 | 1.4/2.6 | 0.6/1 | – |
 | Braden Smith | – | 16.8 (6.8) → 15 (6.1) | 3.6/4.5 → 4 (0–10) | 2/1.6 → 2 (0–5) | 3.8/3.3 → 2 (0–5) | 0.6/0.5 → 0 (0–2) | 9 (2–18) |
@@ -503,9 +503,9 @@ Line: HOU -16.5, total 231.5 (Draft Kings).
 | Steven Adams | – | 14.8 (3.2) → 15.5 (7.8) | 4.4/4.2 → 4 (0–9) | 6.2/5.3 → 6 (2–11) | 0.8/1 → 1 (0–2) | 0/0 → 0 (0–0) | 11 (3–21) |
 
 ## LAL @ MIN, 21:30 ET
-Line: LAL -1.5, total 224.5 (Draft Kings).
-**LAL** (1 rest day). Out: Bronny James. Freed minutes: 2.6.
-- Without Bronny James: Cameron Carr min +6.1, pts +4.3, reb +0.9, ast -0.2 (n=3 vs 5)
+Line: LAL -1.5, total 224.5 (DraftKings).
+**LAL** (1 rest day). Out: Cameron Carr, Bronny James. Freed minutes: 8.5.
+- Without Cameron Carr: Jaden Hardy min +3.9, pts +0.5, reb +0.8, ast +0.3 (n=3 vs 5)
 - Without Bronny James: Ziaire Williams min +3, pts +0.1, reb +0.3, ast -1.1 (n=17 vs 5)
 - Without Bronny James: Austin Reaves min +2.9, pts +4.9, reb +0.8, ast +0.2 (n=13 vs 6)
 - Without Bronny James: Quentin Grimes min +2.9, pts +5.3, reb +0.1, ast +0.1 (n=17 vs 6)
@@ -521,7 +521,7 @@ Line: LAL -1.5, total 224.5 (Draft Kings).
 | Ziaire Williams | – | 21.2 (4) → 21 (13.3) | 10.6/8.9 → 9 (3–16) | 3.4/2.6 → 2 (0–5) | 1.2/1.5 → 1 (0–3) | 2.4/1.7 → 1 (0–3) | 12 (4–21) |
 | Sandro Mamukelashvili | – | 19.6 (4.5) → 19.2 (11.5) | 9.8/8.7 → 9 (2–16) | 3.6/4.1 → 4 (1–7) | 0.8/1.4 → 1 (0–3) | 1.8/1.2 → 1 (0–3) | 14 (5–24) |
 | Collin Sexton | – | 14.2 (4.1) → 17 (9.3) | 8.6/10.2 → 10 (3–19) | 2/1.9 → 2 (0–4) | 1.6/2.3 → 2 (0–5) | 1/1 → 1 (0–3) | 14 (5–25) |
-| Cameron Carr | Day-To-Day | 8.8 (4.9) → 7.5 (0) | 4.2/2.6 → 3 (0–8) | 1.2/0.8 → 1 (0–3) | 0.2/0.1 → 0 (0–2) | 0.6/0.4 → 0 (0–1) | 4 (0–12) |
+| Cameron Carr | Out | 8.8 (4.9) | 4.2/2.6 | 1.2/0.8 | 0.2/0.1 | 0.6/0.4 | – |
 | Bronny James | Out | 2 (2.1) | 1.2/1.1 | 0/0 | 0/0 | 0/0 | – |
 
 **MIN** (1 rest day). Out: Anthony Edwards, Terrence Shannon Jr., Joan Beringer. Freed minutes: 76.1. Out all season so far (already in the lines): Donte DiVincenzo.

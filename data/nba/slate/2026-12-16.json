@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated_et": "2026-12-16 19:55",
+ "updated_et": "2026-12-16 20:48",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -109,7 +109,7 @@
    "home": "CHI",
    "away_name": "Utah Jazz",
    "home_name": "Chicago Bulls",
-   "state": "pre",
+   "state": "in",
    "spread_text": "UTAH -1.5",
    "spread": 1.5,
    "total": 236.5,
@@ -123,7 +123,7 @@
    "home": "MEM",
    "away_name": "Miami Heat",
    "home_name": "Memphis Grizzlies",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIA -1.5",
    "spread": 1.5,
    "total": 228.5,
@@ -137,7 +137,7 @@
    "home": "NO",
    "away_name": "New York Knicks",
    "home_name": "New Orleans Pelicans",
-   "state": "pre",
+   "state": "in",
    "spread_text": "NY -6.5",
    "spread": 6.5,
    "total": 226.5,
@@ -151,7 +151,7 @@
    "home": "OKC",
    "away_name": "Sacramento Kings",
    "home_name": "Oklahoma City Thunder",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -15.5",
    "spread": -15.5,
    "total": 224.5,
@@ -165,7 +165,7 @@
    "home": "HOU",
    "away_name": "Milwaukee Bucks",
    "home_name": "Houston Rockets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "HOU -16.5",
    "spread": -16.5,
    "total": 231.5,
@@ -183,7 +183,7 @@
    "spread_text": "LAL -1.5",
    "spread": 1.5,
    "total": 224.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -374,6 +374,13 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "Tyrese Haliburton",
+    "status": "Day-To-Day",
+    "detail": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
+    "type": "day-to-day",
+    "updated": "2026-12-17T01:37Z"
+   },
+   {
     "player": "Johnny Furphy",
     "status": "Out",
     "detail": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
@@ -421,10 +428,10 @@
   "Los Angeles Lakers": [
    {
     "player": "Cameron Carr",
-    "status": "Day-To-Day",
-    "detail": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T00:24Z"
+    "status": "Out",
+    "detail": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+    "type": "out",
+    "updated": "2026-12-17T00:48Z"
    },
    {
     "player": "Bronny James",
@@ -685,7 +692,7 @@
     "status": "Out",
     "detail": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-17T00:47Z"
+    "updated": "2026-12-17T01:40Z"
    },
    {
     "player": "Koa Peat",
@@ -1110,6 +1117,20 @@
    "at_et": "2026-12-16 19:55",
    "team": "Toronto Raptors",
    "player": "Collin Murray-Boyles",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-16 20:48",
+   "team": "Indiana Pacers",
+   "player": "Tyrese Haliburton",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-16 20:48",
+   "team": "Los Angeles Lakers",
+   "player": "Cameron Carr",
    "from": "Day-To-Day",
    "to": "Out"
   }
