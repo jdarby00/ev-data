@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated_et": "2026-12-16 20:48",
+ "updated_et": "2026-12-16 21:46",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -25,7 +25,7 @@
    "home": "CHA",
    "away_name": "LA Clippers",
    "home_name": "Charlotte Hornets",
-   "state": "in",
+   "state": "post",
    "spread_text": "CHA -3.5",
    "spread": -3.5,
    "total": 210.5,
@@ -39,7 +39,7 @@
    "home": "DET",
    "away_name": "Phoenix Suns",
    "home_name": "Detroit Pistons",
-   "state": "in",
+   "state": "post",
    "spread_text": "DET -5.5",
    "spread": -5.5,
    "total": 214.5,
@@ -53,7 +53,7 @@
    "home": "IND",
    "away_name": "Golden State Warriors",
    "home_name": "Indiana Pacers",
-   "state": "in",
+   "state": "post",
    "spread_text": "IND -6.5",
    "spread": -6.5,
    "total": 227.5,
@@ -67,7 +67,7 @@
    "home": "ORL",
    "away_name": "Cleveland Cavaliers",
    "home_name": "Orlando Magic",
-   "state": "in",
+   "state": "post",
    "spread_text": "ORL -2.5",
    "spread": -2.5,
    "total": 220.5,
@@ -174,7 +174,7 @@
   },
   {
    "event": "401910129",
-   "tip_et": "2026-12-16 21:30",
+   "tip_et": "2026-12-16 21:47",
    "away": "LAL",
    "home": "MIN",
    "away_name": "Los Angeles Lakers",
@@ -182,8 +182,8 @@
    "state": "pre",
    "spread_text": "LAL -1.5",
    "spread": 1.5,
-   "total": 224.5,
-   "odds_source": "DraftKings",
+   "total": 222.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -376,9 +376,9 @@
    {
     "player": "Tyrese Haliburton",
     "status": "Day-To-Day",
-    "detail": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
+    "detail": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
     "type": "day-to-day",
-    "updated": "2026-12-17T01:37Z"
+    "updated": "2026-12-17T01:43Z"
    },
    {
     "player": "Johnny Furphy",
@@ -531,18 +531,18 @@
   ],
   "Minnesota Timberwolves": [
    {
+    "player": "Bones Hyland",
+    "status": "Out",
+    "detail": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+    "type": "out",
+    "updated": "2026-12-17T01:49Z"
+   },
+   {
     "player": "Terrence Shannon Jr.",
     "status": "Out",
     "detail": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
     "type": "out",
     "updated": "2026-12-16T19:21Z"
-   },
-   {
-    "player": "Bones Hyland",
-    "status": "Day-To-Day",
-    "detail": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-16T19:20Z"
    },
    {
     "player": "Joan Beringer",
@@ -613,6 +613,13 @@
    }
   ],
   "Oklahoma City Thunder": [
+   {
+    "player": "Alex Caruso",
+    "status": "Day-To-Day",
+    "detail": "Caruso exited to the locker room in the third quarter of Wednesday's game against the Kings due to an apparent left ankle injury, Justin Martinez of The Oklahoman reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-17T01:57Z"
+   },
    {
     "player": "Isaiah Hartenstein",
     "status": "Out",
@@ -692,7 +699,7 @@
     "status": "Out",
     "detail": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-17T01:40Z"
+    "updated": "2026-12-17T02:01Z"
    },
    {
     "player": "Koa Peat",
@@ -1133,6 +1140,20 @@
    "player": "Cameron Carr",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-16 21:46",
+   "team": "Minnesota Timberwolves",
+   "player": "Bones Hyland",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-16 21:46",
+   "team": "Oklahoma City Thunder",
+   "player": "Alex Caruso",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }

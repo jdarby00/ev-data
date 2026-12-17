@@ -1,13 +1,11 @@
 # NBA board, 2026-12-16
 
-Slate updated 2026-12-16 20:48 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-16 21:46 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 19:55 Golden State Warriors: De'Anthony Melton not listed → Out
-- 19:55 Golden State Warriors: Draymond Green Day-To-Day → removed from report
 - 19:55 Indiana Pacers: Tyrese Haliburton Day-To-Day → removed from report
 - 19:55 Los Angeles Lakers: Cameron Carr not listed → Day-To-Day
 - 19:55 Los Angeles Lakers: Luka Doncic Day-To-Day → removed from report
@@ -21,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:55 Toronto Raptors: Collin Murray-Boyles Day-To-Day → Out
 - 20:48 Indiana Pacers: Tyrese Haliburton not listed → Day-To-Day
 - 20:48 Los Angeles Lakers: Cameron Carr Day-To-Day → Out
+- 21:46 Minnesota Timberwolves: Bones Hyland Day-To-Day → Out
+- 21:46 Oklahoma City Thunder: Alex Caruso not listed → Day-To-Day
 
 ## WSH @ BOS, 19:00 ET
 Line: BOS -11.5, total 217.5 (DraftKings).
@@ -460,7 +460,7 @@ Line: OKC -15.5, total 224.5 (Draft Kings).
 | Chet Holmgren | Out | 30 (1.4) | 12/12 | 9.3/9.3 | 1.3/1.3 | 0.7/0.7 | – |
 | Isaiah Hartenstein | Out | 30 (2.8) | 5.6/7.8 | 12.2/11.1 | 2/3.5 | 0/0 | – |
 | Jared McCain | – | 29.8 (3.2) → 27.7 (20) | 18/14.6 → 14 (6–23) | 1.8/3 → 2 (1–5) | 1.8/1.6 → 2 (0–4) | 2.8/2.3 → 2 (0–5) | 18 (9–29) |
-| Alex Caruso | – | 28 (6.1) → 25.3 (17.2) | 12/9.1 → 9 (3–16) | 4/3.6 → 3 (1–7) | 3/2.9 → 3 (1–5) | 1.6/1.6 → 1 (0–3) | 16 (7–26) |
+| Alex Caruso | Day-To-Day | 28 (6.1) → 25.3 (17.2) | 12/9.1 → 9 (3–16) | 4/3.6 → 3 (1–7) | 3/2.9 → 3 (1–5) | 1.6/1.6 → 1 (0–3) | 16 (7–26) |
 | Aday Mara | – | 26.8 (3.8) → 26.7 (19) | 15/10.7 → 12 (5–20) | 12.4/8 → 8 (4–13) | 2.2/1.9 → 2 (0–5) | 0/0.1 → 0 (0–2) | 22 (11–35) |
 | Kenrich Williams | – | 24 (2.1) → 23.5 (15.8) | 8.4/8.4 → 9 (3–16) | 4.8/4.2 → 5 (2–8) | 1/1.4 → 1 (0–4) | 2/1.6 → 1 (0–4) | 15 (7–26) |
 | Bennett Stirtz | – | 20.8 (5.7) → 21 (13.3) | 11.6/8.8 → 9 (3–17) | 2.2/1.7 → 3 (1–6) | 1.2/1.5 → 1 (0–3) | 2.6/2 → 2 (0–4) | 14 (5–24) |
@@ -502,8 +502,8 @@ Line: HOU -16.5, total 231.5 (Draft Kings).
 | Reed Sheppard | – | 19 (3.2) → 19 (11.3) | 8.8/8.9 → 9 (2–16) | 1.2/1.7 → 2 (0–4) | 1.4/2.4 → 2 (0–4) | 2/2.1 → 2 (0–4) | 12 (4–22) |
 | Steven Adams | – | 14.8 (3.2) → 15.5 (7.8) | 4.4/4.2 → 4 (0–9) | 6.2/5.3 → 6 (2–11) | 0.8/1 → 1 (0–2) | 0/0 → 0 (0–0) | 11 (3–21) |
 
-## LAL @ MIN, 21:30 ET
-Line: LAL -1.5, total 224.5 (DraftKings).
+## LAL @ MIN, 21:47 ET
+Line: LAL -1.5, total 222.5 (Draft Kings).
 **LAL** (1 rest day). Out: Cameron Carr, Bronny James. Freed minutes: 8.5.
 - Without Cameron Carr: Jaden Hardy min +3.9, pts +0.5, reb +0.8, ast +0.3 (n=3 vs 5)
 - Without Bronny James: Ziaire Williams min +3, pts +0.1, reb +0.3, ast -1.1 (n=17 vs 5)
@@ -524,11 +524,11 @@ Line: LAL -1.5, total 224.5 (DraftKings).
 | Cameron Carr | Out | 8.8 (4.9) | 4.2/2.6 | 1.2/0.8 | 0.2/0.1 | 0.6/0.4 | – |
 | Bronny James | Out | 2 (2.1) | 1.2/1.1 | 0/0 | 0/0 | 0/0 | – |
 
-**MIN** (1 rest day). Out: Anthony Edwards, Terrence Shannon Jr., Joan Beringer. Freed minutes: 76.1. Out all season so far (already in the lines): Donte DiVincenzo.
+**MIN** (1 rest day). Out: Anthony Edwards, Terrence Shannon Jr., Bones Hyland, Joan Beringer. Freed minutes: 94. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without Anthony Edwards: Jaylen Clark min +13.2, pts +4.3, reb +1, ast +0.1 (n=9 vs 3)
-- Without Joan Beringer: Bones Hyland min +12.5, pts +12.5, reb +1.9, ast +0.1 (n=2 vs 25)
 - Without Joan Beringer: Zyon Pullin min +12, pts +15, reb +0.7, ast +1.3 (n=2 vs 10)
-- Without Anthony Edwards: Bones Hyland min +11.7, pts +12.6, reb +0.9, ast +2.8 (n=23 vs 4)
+- Without Terrence Shannon Jr.: Jaylen Clark min +11.6, pts +3.7, reb +1.2, ast -0.6 (n=3 vs 9)
+- Without Terrence Shannon Jr.: Zyon Pullin min +10.8, pts +10.2, reb -0.5, ast +2.5 (n=2 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -539,7 +539,7 @@ Line: LAL -1.5, total 224.5 (DraftKings).
 | Jonathan Kuminga | – | 32.8 (4.2) → 31.7 (24) | 15.6/14 → 15 (7–24) | 5.4/5.4 → 6 (3–10) | 2.4/2.7 → 2 (1–5) | 2/1.6 → 1 (0–3) | 24 (13–36) |
 | LaMelo Ball | – | 31.2 (3) → 29.8 (22.1) | 18.4/17.9 → 20 (10–30) | 5.2/4.3 → 5 (2–9) | 6.6/5.8 → 6 (3–11) | 3.6/3.5 → 4 (1–7) | 31 (18–46) |
 | Terrence Shannon Jr. | Out | 29.8 (4.6) | 16.2/13.6 | 1.8/3 | 2.8/3 | 2.4/1.5 | – |
-| Bones Hyland | Day-To-Day | 27.4 (5) → 24.4 (16.7) | 23.6/12.9 → 16 (7–26) | 4.6/2.3 → 3 (1–6) | 3.8/3.4 → 4 (1–7) | 5.6/2.7 → 3 (1–6) | 23 (12–36) |
+| Bones Hyland | Out | 27.4 (5) | 23.6/12.9 | 4.6/2.3 | 3.8/3.4 | 5.6/2.7 | – |
 | Trey Lyles | – | 25.2 (4.8) → 23.6 (15.9) | 9/7.1 → 8 (3–15) | 6/4.7 → 5 (2–9) | 0.2/1.1 → 1 (0–3) | 1.6/1.3 → 1 (0–3) | 15 (6–25) |
 | Joan Beringer | Out | 20.8 (8.1) | 8.2/5.3 | 7.2/6.2 | 1.4/0.6 | 0/0 | – |
 | Jaylen Clark | – | 17.4 (7.3) → 14.7 (5.3) | 5.6/4.5 → 4 (0–10) | 3/2.1 → 2 (0–5) | 0.6/0.8 → 0 (0–2) | 0.8/0.8 → 0 (0–2) | 7 (1–15) |
