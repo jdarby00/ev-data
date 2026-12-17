@@ -1,8 +1,12 @@
 {
  "date": "2026-12-17",
- "done": {},
+ "done": {
+  "box_0520": "2026-12-17T10:20:00Z"
+ },
  "log": [
-  "2026-12-17T05:26:05Z hand-over to a fresh clock run"
+  "2026-12-17T05:26:05Z hand-over to a fresh clock run",
+  "2026-12-17T05:26:37Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-17T10:20:00Z box_0520: dispatched jdarby00/ev-data nba.yml (HTTP 204)"
  ],
- "watch": "8b006310887fbc2bde144a48e794b68072b06e42"
+ "watch": "c434ad7701f929be57f68258ed7bedbd93fff671"
 }
