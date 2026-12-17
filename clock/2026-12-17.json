@@ -1,13 +1,16 @@
 {
  "date": "2026-12-17",
  "done": {
-  "box_0520": "2026-12-17T10:20:00Z"
+  "box_0520": "2026-12-17T10:20:00Z",
+  "lab_0610": "2026-12-17T11:10:00Z"
  },
  "log": [
   "2026-12-17T05:26:05Z hand-over to a fresh clock run",
   "2026-12-17T05:26:37Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-17T10:20:00Z box_0520: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
-  "2026-12-17T11:01:37Z hand-over to a fresh clock run"
+  "2026-12-17T11:01:37Z hand-over to a fresh clock run",
+  "2026-12-17T11:02:14Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-17T11:10:00Z lab_0610: dispatched jdarby00/ev-data ops.yml lab (HTTP 204)"
  ],
  "watch": "c434ad7701f929be57f68258ed7bedbd93fff671"
 }
