@@ -1,13 +1,11 @@
 # NBA board, 2026-12-17
 
-Slate updated 2026-12-17 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-17 17:47 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 11:37 Dallas Mavericks: Jett Howard Out → Day-To-Day
-- 11:37 Dallas Mavericks: Tobi Lawal Out → Day-To-Day
 - 11:37 Dallas Mavericks: Kyrie Irving not listed → Day-To-Day
 - 11:37 Denver Nuggets: Rui Hachimura not listed → Day-To-Day
 - 11:37 Denver Nuggets: Derrick Jones Jr. not listed → Day-To-Day
@@ -20,6 +18,9 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Denver Nuggets: Rui Hachimura Day-To-Day → Out
 - 14:45 Denver Nuggets: Derrick Jones Jr. Day-To-Day → Out
 - 14:45 Denver Nuggets: Kris Dunn Day-To-Day → Out
+- 17:47 Dallas Mavericks: Tobi Lawal Day-To-Day → Out
+- 17:47 Philadelphia 76ers: Jabari Walker Day-To-Day → Out
+- 17:47 Philadelphia 76ers: Labaron Philon Jr. Day-To-Day → removed from report
 
 ## POR @ IND, 19:00 ET
 Line: POR -1.5, total 227.5 (DraftKings).
@@ -64,12 +65,12 @@ Line: POR -1.5, total 227.5 (DraftKings).
 | Larry Nance Jr. | – | 12.4 (3.9) → 11.4 (3.7) | 5.2/4.3 → 3 (0–8) | 2.8/2.5 → 2 (0–5) | 0.8/0.6 → 1 (0–2) | 0.6/0.8 → 0 (0–2) | 6 (0–14) |
 
 ## DAL @ PHI, 19:00 ET
-Line: PHI -8.5, total 224.5 (DraftKings).
-**DAL** (back-to-back). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
+Line: PHI -7.5, total 223.5 (DraftKings).
+**DAL** (back-to-back). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Tobi Lawal, Jett Howard. Freed minutes: 81.6. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
 - Without Sergio de Larrea: Max Christie min -16.3, pts -3.9, reb -2.3, ast -2 (n=18 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12, pts -6.2, reb -1.1, ast -1.1 (n=10 vs 4)
-- Without Sergio de Larrea: Zaccharie Risacher min -7.4, pts +1.1, reb -1.9, ast -0.5 (n=21 vs 4)
-- Without P.J. Washington: Caleb Martin min +6.6, pts +1.6, reb +1.5, ast +0.4 (n=3 vs 15)
+- Without Tobi Lawal: Marcus Sasser min -11.6, pts -3.9, reb -0.6, ast -1.4 (n=7 vs 7)
+- Without Tobi Lawal: Cooper Flagg min +7.8, pts +10.1, reb +1.4, ast +1.2 (n=17 vs 7)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -85,7 +86,7 @@ Line: PHI -8.5, total 224.5 (DraftKings).
 | Max Christie | – | 12.6 (6.4) → 14.2 (5.7) | 3.8/6 → 5 (0–12) | 1/2.4 → 1 (0–4) | 0.2/0.9 → 0 (0–2) | 1/1.3 → 1 (0–3) | 8 (1–16) |
 | Sergio de Larrea | Out | 11.8 (12.5) | 5.2/5.2 | 2/2 | 1.2/1.2 | 0.8/0.8 | – |
 
-**PHI** (2 rest days). Out: Dean Wade, Jaylen Brown. Freed minutes: 59.9. Out all season so far (already in the lines): Ariel Hukporti.
+**PHI** (2 rest days). Out: Dean Wade, Jaylen Brown, Jabari Walker. Freed minutes: 74.5. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Dean Wade: Rayan Rupert min +11.5, pts +4, reb +3.5, ast +0.5 (n=2 vs 2)
 - Without Jaylen Brown: Rayan Rupert min +11.5, pts +4, reb +3.5, ast +0.5 (n=2 vs 2)
 - Without Dean Wade: Justin Edwards min +9.9, pts +2.9, reb +0.6, ast +0.3 (n=7 vs 7)

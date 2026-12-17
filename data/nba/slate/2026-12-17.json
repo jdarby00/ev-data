@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated_et": "2026-12-17 16:15",
+ "updated_et": "2026-12-17 17:47",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -26,9 +26,9 @@
    "away_name": "Dallas Mavericks",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "PHI -8.5",
-   "spread": -8.5,
-   "total": 224.5,
+   "spread_text": "PHI -7.5",
+   "spread": -7.5,
+   "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -87,18 +87,18 @@
   ],
   "Dallas Mavericks": [
    {
-    "player": "Sergio de Larrea",
+    "player": "Tobi Lawal",
     "status": "Out",
-    "detail": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
+    "detail": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
     "type": "out",
-    "updated": "2026-12-17T19:03Z"
+    "updated": "2026-12-17T22:35Z"
    },
    {
-    "player": "Tobi Lawal",
-    "status": "Day-To-Day",
-    "detail": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T18:23Z"
+    "player": "Sergio de Larrea",
+    "status": "Out",
+    "detail": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
+    "type": "out",
+    "updated": "2026-12-17T22:33Z"
    },
    {
     "player": "Jett Howard",
@@ -205,18 +205,11 @@
   ],
   "Philadelphia 76ers": [
    {
-    "player": "Labaron Philon Jr.",
-    "status": "Day-To-Day",
-    "detail": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T17:56Z"
-   },
-   {
     "player": "Jabari Walker",
-    "status": "Day-To-Day",
-    "detail": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T17:50Z"
+    "status": "Out",
+    "detail": "Walker (illness) is out Thursday against Dallas.",
+    "type": "out",
+    "updated": "2026-12-17T22:20Z"
    },
    {
     "player": "Jaylen Brown",
@@ -242,18 +235,18 @@
   ],
   "Portland Trail Blazers": [
    {
+    "player": "Jrue Holiday",
+    "status": "Out",
+    "detail": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
+    "type": "out",
+    "updated": "2026-12-17T22:30Z"
+   },
+   {
     "player": "Yang Hansen",
     "status": "Out",
     "detail": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
     "type": "out",
     "updated": "2026-12-16T22:03Z"
-   },
-   {
-    "player": "Jrue Holiday",
-    "status": "Out",
-    "detail": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
-    "type": "out",
-    "updated": "2026-12-16T21:54Z"
    },
    {
     "player": "Damian Lillard",
@@ -376,6 +369,27 @@
    "player": "Kris Dunn",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 17:47",
+   "team": "Dallas Mavericks",
+   "player": "Tobi Lawal",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 17:47",
+   "team": "Philadelphia 76ers",
+   "player": "Jabari Walker",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 17:47",
+   "team": "Philadelphia 76ers",
+   "player": "Labaron Philon Jr.",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }
