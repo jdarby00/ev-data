@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated_et": "2026-12-17 11:37",
+ "updated_et": "2026-12-17 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "POR -2.5",
    "spread": 2.5,
-   "total": 228.5,
+   "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,9 +26,9 @@
    "away_name": "Dallas Mavericks",
    "home_name": "Philadelphia 76ers",
    "state": "pre",
-   "spread_text": "PHI -8.5",
-   "spread": -8.5,
-   "total": 225.5,
+   "spread_text": "PHI -9.5",
+   "spread": -9.5,
+   "total": 224.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -42,7 +42,7 @@
    "state": "pre",
    "spread_text": "DEN -4.5",
    "spread": -4.5,
-   "total": 233.5,
+   "total": 234.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -87,25 +87,25 @@
   ],
   "Dallas Mavericks": [
    {
-    "player": "Jett Howard",
-    "status": "Day-To-Day",
-    "detail": "Howard (calf) is available for Saturday's game against the Spurs.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T14:52Z"
-   },
-   {
     "player": "Tobi Lawal",
     "status": "Day-To-Day",
-    "detail": "Lawal (ankle) has been ruled out for Wednesday's game against the Nets.",
+    "detail": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
     "type": "day-to-day",
-    "updated": "2026-12-17T14:51Z"
+    "updated": "2026-12-17T18:23Z"
+   },
+   {
+    "player": "Jett Howard",
+    "status": "Out",
+    "detail": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+    "type": "out",
+    "updated": "2026-12-17T18:22Z"
    },
    {
     "player": "Kyrie Irving",
-    "status": "Day-To-Day",
-    "detail": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T11:54Z"
+    "status": "Out",
+    "detail": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
+    "type": "out",
+    "updated": "2026-12-17T18:14Z"
    },
    {
     "player": "P.J. Washington",
@@ -168,18 +168,25 @@
   ],
   "Indiana Pacers": [
    {
-    "player": "Tyrese Haliburton",
-    "status": "Day-To-Day",
-    "detail": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T01:43Z"
-   },
-   {
     "player": "Johnny Furphy",
     "status": "Out",
-    "detail": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+    "detail": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
     "type": "out",
-    "updated": "2026-12-16T16:24Z"
+    "updated": "2026-12-17T18:23Z"
+   },
+   {
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "detail": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+    "type": "out",
+    "updated": "2026-12-17T18:20Z"
+   },
+   {
+    "player": "T.J. McConnell",
+    "status": "Day-To-Day",
+    "detail": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
+    "type": "day-to-day",
+    "updated": "2026-12-17T18:13Z"
    },
    {
     "player": "Quenton Jackson",
@@ -198,18 +205,25 @@
   ],
   "Philadelphia 76ers": [
    {
+    "player": "Labaron Philon Jr.",
+    "status": "Day-To-Day",
+    "detail": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
+    "type": "day-to-day",
+    "updated": "2026-12-17T17:56Z"
+   },
+   {
+    "player": "Jabari Walker",
+    "status": "Day-To-Day",
+    "detail": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
+    "type": "day-to-day",
+    "updated": "2026-12-17T17:50Z"
+   },
+   {
     "player": "Jaylen Brown",
     "status": "Out",
     "detail": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
     "type": "out",
     "updated": "2026-12-16T22:16Z"
-   },
-   {
-    "player": "Labaron Philon Jr.",
-    "status": "Day-To-Day",
-    "detail": "Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-16T22:14Z"
    },
    {
     "player": "Dean Wade",
@@ -304,6 +318,41 @@
    "at_et": "2026-12-17 11:37",
    "team": "Denver Nuggets",
    "player": "Kris Dunn",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-17 14:05",
+   "team": "Dallas Mavericks",
+   "player": "Jett Howard",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 14:05",
+   "team": "Dallas Mavericks",
+   "player": "Kyrie Irving",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 14:05",
+   "team": "Indiana Pacers",
+   "player": "Tyrese Haliburton",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-17 14:05",
+   "team": "Indiana Pacers",
+   "player": "T.J. McConnell",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-17 14:05",
+   "team": "Philadelphia 76ers",
+   "player": "Jabari Walker",
    "from": "not listed",
    "to": "Day-To-Day"
   }

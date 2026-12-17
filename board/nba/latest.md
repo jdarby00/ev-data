@@ -1,6 +1,6 @@
 # NBA board, 2026-12-17
 
-Slate updated 2026-12-17 11:37 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-17 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -12,9 +12,14 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 11:37 Denver Nuggets: Rui Hachimura not listed → Day-To-Day
 - 11:37 Denver Nuggets: Derrick Jones Jr. not listed → Day-To-Day
 - 11:37 Denver Nuggets: Kris Dunn not listed → Day-To-Day
+- 14:05 Dallas Mavericks: Jett Howard Day-To-Day → Out
+- 14:05 Dallas Mavericks: Kyrie Irving Day-To-Day → Out
+- 14:05 Indiana Pacers: Tyrese Haliburton Day-To-Day → Out
+- 14:05 Indiana Pacers: T.J. McConnell not listed → Day-To-Day
+- 14:05 Philadelphia 76ers: Jabari Walker not listed → Day-To-Day
 
 ## POR @ IND, 19:00 ET
-Line: POR -2.5, total 228.5 (DraftKings).
+Line: POR -2.5, total 227.5 (DraftKings).
 **POR** (1 rest day). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Yang Hansen: Ja Morant min +8, pts +4.2, reb -0.7, ast -1.1 (n=9 vs 2)
 - Without Jrue Holiday: Ja Morant min +7.8, pts +3.7, reb +0.9, ast -2.6 (n=4 vs 7)
@@ -35,11 +40,11 @@ Line: POR -2.5, total 228.5 (DraftKings).
 | Jayson Kent | – | 14.6 (7.9) → 14.7 (4.6) | 6/4.5 → 6 (0–13) | 2.4/1.8 → 2 (0–6) | 0.2/0.3 → 0 (0–1) | 1.6/1.1 → 1 (0–3) | 8 (1–18) |
 | Vit Krejci | Out | 10.6 (7.2) | 3.6/2.7 | 1.4/1.6 | 1/1.1 | 0.6/0.4 | – |
 
-**IND** (back-to-back). Out: Quenton Jackson, Ben Sheppard. Freed minutes: 33. Out all season so far (already in the lines): Johnny Furphy.
+**IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard. Freed minutes: 59.8. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Braden Smith min -10.7, pts -4, reb -0.1, ast -3.3 (n=2 vs 13)
 - Without Quenton Jackson: Jarace Walker min -8.8, pts -2.4, reb -3.1, ast -0.8 (n=3 vs 18)
 - Without Quenton Jackson: Kelly Oubre Jr. min +8, pts +5.6, reb +1, ast -0.4 (n=5 vs 19)
-- Without Quenton Jackson: Tyrese Haliburton min -7.6, pts +0.2, reb -1.7, ast -2.5 (n=3 vs 5)
+- Without Quenton Jackson: Jay Huff min -7.6, pts -2.9, reb -0.3, ast -0.1 (n=4 vs 17)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -48,16 +53,16 @@ Line: POR -2.5, total 228.5 (DraftKings).
 | Kelly Oubre Jr. | – | 30 (5.2) → 29.7 (22) | 17/13.6 → 16 (7–25) | 4.2/3.6 → 4 (2–7) | 1.2/1.1 → 1 (0–3) | 3.4/1.8 → 2 (1–5) | 21 (11–33) |
 | Pascal Siakam | – | 27.8 (3.9) → 28.9 (21.2) | 19.8/22.1 → 20 (11–31) | 4.4/5.4 → 5 (2–8) | 2.8/3.5 → 3 (1–6) | 2.6/1.9 → 2 (0–4) | 28 (16–42) |
 | Ivica Zubac | – | 27 (5.1) → 28 (20.3) | 15.4/11.6 → 13 (6–22) | 10.6/10.2 → 10 (6–17) | 2.4/2 → 2 (0–4) | 0/0 → 0 (0–0) | 26 (14–39) |
-| Tyrese Haliburton | Day-To-Day | 23.4 (6.9) → 24.4 (15.4) | 18.8/19.9 → 14 (5–23) | 3/3.4 → 4 (1–7) | 6.8/7.9 → 4 (2–8) | 3.2/2.8 → 2 (0–4) | 22 (10–36) |
+| Tyrese Haliburton | Out | 23.4 (6.9) | 18.8/19.9 | 3/3.4 | 6.8/7.9 | 3.2/2.8 | – |
 | Obi Toppin | – | 20.4 (3.2) → 20.2 (12.5) | 10.8/11.2 → 12 (4–20) | 4.2/4 → 4 (1–8) | 1.8/1.5 → 2 (0–4) | 1.8/1.4 → 1 (0–4) | 18 (8–30) |
 | Quenton Jackson | Out | 18.2 (4.1) | 8.2/9.1 | 2/3.2 | 1.4/2.6 | 0.6/1 | – |
 | Braden Smith | – | 16.8 (6.8) → 15 (6.1) | 3.6/4.5 → 4 (0–10) | 2/1.6 → 2 (0–5) | 3.8/3.3 → 2 (0–5) | 0.6/0.5 → 0 (0–2) | 9 (2–18) |
-| T.J. McConnell | – | 16.8 (2.5) → 16 (8.3) | 7.8/7.4 → 8 (2–15) | 2.2/2.2 → 2 (0–4) | 5/4.4 → 4 (1–9) | 0.2/0.1 → 0 (0–1) | 14 (5–26) |
+| T.J. McConnell | Day-To-Day | 16.8 (2.5) → 16 (8.3) | 7.8/7.4 → 8 (2–15) | 2.2/2.2 → 2 (0–4) | 5/4.4 → 4 (1–9) | 0.2/0.1 → 0 (0–1) | 14 (5–26) |
 | Larry Nance Jr. | – | 12.4 (3.9) → 11.4 (3.7) | 5.2/4.3 → 3 (0–8) | 2.8/2.5 → 2 (0–5) | 0.8/0.6 → 1 (0–2) | 0.6/0.8 → 0 (0–2) | 6 (0–14) |
 
 ## DAL @ PHI, 19:00 ET
-Line: PHI -8.5, total 225.5 (DraftKings).
-**DAL** (back-to-back). Out: P.J. Washington, Sergio de Larrea. Freed minutes: 42.4. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
+Line: PHI -9.5, total 224.5 (DraftKings).
+**DAL** (back-to-back). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Dereck Lively II, Tarik Biberovic.
 - Without Sergio de Larrea: Max Christie min -16.3, pts -3.9, reb -2.3, ast -2 (n=18 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12, pts -6.2, reb -1.1, ast -1.1 (n=10 vs 4)
 - Without Sergio de Larrea: Zaccharie Risacher min -7.4, pts +1.1, reb -1.9, ast -0.5 (n=21 vs 4)
@@ -68,7 +73,7 @@ Line: PHI -8.5, total 225.5 (DraftKings).
 | Cooper Flagg | – | 39.4 (4.2) → 37.2 (29.5) | 32.2/26 → 27 (16–39) | 7.4/6.6 → 7 (3–11) | 10.4/7.5 → 8 (4–12) | 1.2/1.5 → 1 (0–3) | 42 (27–59) |
 | P.J. Washington | Out | 31.8 (6.8) | 15.4/14 | 7/6.7 | 1/1.2 | 2.8/2.3 | – |
 | Daniel Gafford | – | 31.2 (4.7) → 27.5 (19.8) | 16.8/10.2 → 12 (5–21) | 9.2/6.1 → 8 (4–13) | 2/2.1 → 2 (0–4) | 1.2/0.3 → 0 (0–1) | 22 (11–34) |
-| Kyrie Irving | Day-To-Day | 30.2 (5.1) → 30 (22.3) | 13.8/19.4 → 13 (6–21) | 3.4/3.6 → 4 (2–8) | 5.6/5 → 4 (2–8) | 0.8/2.6 → 1 (0–3) | 22 (11–34) |
+| Kyrie Irving | Out | 30.2 (5.1) | 13.8/19.4 | 3.4/3.6 | 5.6/5 | 0.8/2.6 | – |
 | Caleb Martin | – | 24.8 (7.5) → 24.6 (15) | 8/6.7 → 7 (1–13) | 3.2/3.4 → 3 (1–7) | 3.2/2.7 → 2 (1–5) | 1.4/1.3 → 1 (0–2) | 13 (5–23) |
 | Zaccharie Risacher | – | 22.8 (4.5) → 23.7 (16) | 9.2/8.9 → 10 (3–17) | 2.4/4.4 → 3 (1–6) | 0.8/1.1 → 1 (0–2) | 0.8/1 → 1 (0–3) | 14 (6–24) |
 | Morez Johnson Jr. | – | 19.8 (4.7) → 21.2 (13.5) | 7.4/6.6 → 7 (2–14) | 4.8/4.9 → 4 (2–8) | 1.2/1.5 → 1 (0–4) | 0/0.2 → 0 (0–2) | 14 (5–23) |
@@ -98,7 +103,7 @@ Line: PHI -8.5, total 225.5 (DraftKings).
 | Justin Edwards | – | 13.6 (7.7) → 11 (1.1) | 5/2.9 → 4 (0–10) | 1.4/1 → 1 (0–3) | 0.4/0.1 → 0 (0–2) | 1/0.6 → 0 (0–2) | 5 (0–14) |
 
 ## ATL @ DEN, 21:00 ET
-Line: DEN -4.5, total 233.5 (DraftKings).
+Line: DEN -4.5, total 234.5 (DraftKings).
 **ATL** (2 rest days). Out: Jalen Johnson, CJ McCollum, Asa Newell. Freed minutes: 70.4. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Asa Newell: Corey Kispert min +9, pts +1.7, reb +3.4, ast +0.6 (n=13 vs 5)
 - Without Jalen Johnson: Luguentz Dort min +7.4, pts +3.5, reb +0.9, ast +0.9 (n=4 vs 19)
