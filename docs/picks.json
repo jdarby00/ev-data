@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "built_at": "2026-12-17T21:06:08Z",
+ "built_at": "2026-12-17T21:16:24Z",
  "code_card": [
   {
    "lane": "likely",
@@ -66,7 +66,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 15 of 20 this season, 7 of 10 in the last 10; minutes 16 a game, fewest in the last 5: 13",
    "parlay_ok": true,
-   "team_spread": -2.5,
+   "team_spread": -1.5,
    "role": "Likely to win"
   },
   {
@@ -156,6 +156,81 @@
   }
  ],
  "value": [
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "SF @ LAC",
+   "start_utc": "2026-12-18T01:15Z",
+   "bet": "Brock Purdy anytime TD",
+   "event_id": "401873124",
+   "kind": "td",
+   "player": "Brock Purdy",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 450,
+   "p": 0.2003,
+   "p_mkt": 0.2003,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 5.5,
+   "edge": 0.1017,
+   "gate_evidence": "cleared 2 of 12 this season, 1 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "SF @ LAC",
+   "start_utc": "2026-12-18T01:15Z",
+   "bet": "Kyle Juszczyk anytime TD",
+   "event_id": "401873124",
+   "kind": "td",
+   "player": "Kyle Juszczyk",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 750,
+   "p": 0.125,
+   "p_mkt": 0.125,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 8.5,
+   "edge": 0.0625,
+   "gate_evidence": "cleared 3 of 9 this season, 2 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "SF @ LAC",
+   "start_utc": "2026-12-18T01:15Z",
+   "bet": "Justin Herbert anytime TD",
+   "event_id": "401873124",
+   "kind": "td",
+   "player": "Justin Herbert",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 410,
+   "p": 0.2062,
+   "p_mkt": 0.2062,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 5.1,
+   "edge": 0.0516,
+   "gate_evidence": "cleared 3 of 12 this season, 3 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
   {
    "lane": "value",
    "sport": "nba",
@@ -290,7 +365,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 18 of 23 this season, 8 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 16; minutes tonight -1.9",
    "parlay_ok": true,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -391,7 +466,7 @@
    "min_floor": 1.0,
    "gate_evidence": "cleared 21 of 24 this season, 9 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 33",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -614,7 +689,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 15 of 20 this season, 7 of 10 in the last 10; minutes 16 a game, fewest in the last 5: 13",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -678,7 +753,7 @@
    "min_floor": 0.98,
    "gate_evidence": "cleared 17 of 26 this season, 8 of 10 in the last 10; minutes 27 a game, fewest in the last 5: 27",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -965,7 +1040,7 @@
    "min_floor": 1.0,
    "gate_evidence": "cleared 17 of 24 this season, 7 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 33",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -997,7 +1072,7 @@
    "min_floor": 1.0,
    "gate_evidence": "cleared 16 of 24 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 33",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -1028,7 +1103,7 @@
    "min_floor": 0.84,
    "gate_evidence": "cleared 20 of 26 this season, 6 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -1128,7 +1203,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 15 of 23 this season, 6 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 16; minutes tonight -1.9",
    "parlay_ok": true,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -1161,7 +1236,7 @@
    "min_floor": 0.91,
    "gate_evidence": "cleared 15 of 24 this season, 6 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 24; minutes tonight -2.8 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -1227,7 +1302,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 17 of 23 this season, 7 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 23; minutes tonight -2.8 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -1260,7 +1335,7 @@
    "min_floor": 0.74,
    "gate_evidence": "cleared 16 of 21 this season, 7 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 19; minutes tonight -2.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": 2.5
+   "team_spread": 1.5
   }
  ],
  "boost_plays": [
@@ -1758,6 +1833,81 @@
  "candidates": [
   {
    "lane": "value",
+   "sport": "nfl",
+   "game": "SF @ LAC",
+   "start_utc": "2026-12-18T01:15Z",
+   "bet": "Brock Purdy anytime TD",
+   "event_id": "401873124",
+   "kind": "td",
+   "player": "Brock Purdy",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 450,
+   "p": 0.2003,
+   "p_mkt": 0.2003,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 5.5,
+   "edge": 0.1017,
+   "gate_evidence": "cleared 2 of 12 this season, 1 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "SF @ LAC",
+   "start_utc": "2026-12-18T01:15Z",
+   "bet": "Kyle Juszczyk anytime TD",
+   "event_id": "401873124",
+   "kind": "td",
+   "player": "Kyle Juszczyk",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 750,
+   "p": 0.125,
+   "p_mkt": 0.125,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 8.5,
+   "edge": 0.0625,
+   "gate_evidence": "cleared 3 of 9 this season, 2 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "SF @ LAC",
+   "start_utc": "2026-12-18T01:15Z",
+   "bet": "Justin Herbert anytime TD",
+   "event_id": "401873124",
+   "kind": "td",
+   "player": "Justin Herbert",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 410,
+   "p": 0.2062,
+   "p_mkt": 0.2062,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 5.1,
+   "edge": 0.0516,
+   "gate_evidence": "cleared 3 of 12 this season, 3 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
    "sport": "nba",
    "game": "ATL @ DEN",
    "start_utc": "2026-12-18T02:00Z",
@@ -1888,7 +2038,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 18 of 23 this season, 8 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 16; minutes tonight -1.9",
    "parlay_ok": true,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -1989,7 +2139,7 @@
    "min_floor": 1.0,
    "gate_evidence": "cleared 21 of 24 this season, 9 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 33",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2212,7 +2362,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 15 of 20 this season, 7 of 10 in the last 10; minutes 16 a game, fewest in the last 5: 13",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2276,7 +2426,7 @@
    "min_floor": 0.98,
    "gate_evidence": "cleared 17 of 26 this season, 8 of 10 in the last 10; minutes 27 a game, fewest in the last 5: 27",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2563,7 +2713,7 @@
    "min_floor": 1.0,
    "gate_evidence": "cleared 17 of 24 this season, 7 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 33",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2595,7 +2745,7 @@
    "min_floor": 1.0,
    "gate_evidence": "cleared 16 of 24 this season, 8 of 10 in the last 10; minutes 33 a game, fewest in the last 5: 33",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2626,7 +2776,7 @@
    "min_floor": 0.84,
    "gate_evidence": "cleared 20 of 26 this season, 6 of 10 in the last 10; minutes 25 a game, fewest in the last 5: 21",
    "parlay_ok": true,
-   "team_spread": -2.5
+   "team_spread": -1.5
   },
   {
    "lane": "likely",
@@ -2726,7 +2876,7 @@
    "min_floor": 0.79,
    "gate_evidence": "cleared 15 of 23 this season, 6 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 16; minutes tonight -1.9",
    "parlay_ok": true,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -2759,7 +2909,7 @@
    "min_floor": 0.91,
    "gate_evidence": "cleared 15 of 24 this season, 6 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 24; minutes tonight -2.8 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -2825,7 +2975,7 @@
    "min_floor": 0.81,
    "gate_evidence": "cleared 17 of 23 this season, 7 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 23; minutes tonight -2.8 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": 2.5
+   "team_spread": 1.5
   },
   {
    "lane": "likely",
@@ -2858,7 +3008,7 @@
    "min_floor": 0.74,
    "gate_evidence": "cleared 16 of 21 this season, 7 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 19; minutes tonight -2.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": 2.5
+   "team_spread": 1.5
   }
  ],
  "parlays": [
