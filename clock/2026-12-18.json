@@ -5,7 +5,8 @@
   "box_0520": "2026-12-18T10:20:00Z",
   "escreen_1040": "2026-12-18T15:40:03Z",
   "lab_0610": "2026-12-18T11:10:00Z",
-  "record_0640": "2026-12-18T11:40:00Z"
+  "record_0640": "2026-12-18T11:40:00Z",
+  "sgo_1045": "2026-12-18T15:45:00Z"
  },
  "log": [
   "2026-12-18T09:24:14Z hand-over to a fresh clock run",
@@ -21,7 +22,8 @@
   "2026-12-18T15:17:09Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-18T15:17:09Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-18T15:40:00Z boosts_1040: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
-  "2026-12-18T15:40:03Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)"
+  "2026-12-18T15:40:03Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
+  "2026-12-18T15:45:00Z sgo_1045: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)"
  ],
- "watch": "cf4adb4153ae80761cec3fa305c8ade10f816ae6"
+ "watch": "ce7fc3e28711e1be6fa5b2f6684b0442c6734bba"
 }
