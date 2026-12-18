@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated_et": "2026-12-18 11:16",
+ "updated_et": "2026-12-18 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,10 +12,10 @@
    "away_name": "Oklahoma City Thunder",
    "home_name": "Charlotte Hornets",
    "state": "pre",
-   "spread_text": "OKC -4.5",
-   "spread": 4.5,
-   "total": 211.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "OKC -3.5",
+   "spread": 3.5,
+   "total": 212.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -26,10 +26,10 @@
    "away_name": "Golden State Warriors",
    "home_name": "Toronto Raptors",
    "state": "pre",
-   "spread_text": "TOR -1.5",
-   "spread": -1.5,
-   "total": 223.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "GS -2.5",
+   "spread": 2.5,
+   "total": 224.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -40,10 +40,10 @@
    "away_name": "New York Knicks",
    "home_name": "Washington Wizards",
    "state": "pre",
-   "spread_text": "NY -6.5",
-   "spread": 6.5,
+   "spread_text": "NY -7.5",
+   "spread": 7.5,
    "total": 219.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -54,10 +54,10 @@
    "away_name": "Orlando Magic",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "ORL -4.5",
-   "spread": 4.5,
-   "total": 214.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "ORL -3.5",
+   "spread": 3.5,
+   "total": 213.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "BOS -12.5",
    "spread": -12.5,
    "total": 222.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -85,7 +85,7 @@
    "spread_text": "DET -1.5",
    "spread": -1.5,
    "total": 222.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -96,10 +96,10 @@
    "away_name": "Houston Rockets",
    "home_name": "Memphis Grizzlies",
    "state": "pre",
-   "spread_text": "HOU -4.5",
-   "spread": 4.5,
+   "spread_text": "HOU -5.5",
+   "spread": 5.5,
    "total": 221.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -110,10 +110,10 @@
    "away_name": "LA Clippers",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -11.5",
-   "spread": -11.5,
-   "total": 230.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "MIA -10.5",
+   "spread": -10.5,
+   "total": 229.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -124,10 +124,10 @@
    "away_name": "Phoenix Suns",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "PHX -6.5",
-   "spread": 6.5,
-   "total": 227.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "PHX -7.5",
+   "spread": 7.5,
+   "total": 226.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -138,10 +138,10 @@
    "away_name": "Los Angeles Lakers",
    "home_name": "Minnesota Timberwolves",
    "state": "pre",
-   "spread_text": "MIN -2.5",
-   "spread": -2.5,
+   "spread_text": "MIN -3.5",
+   "spread": -3.5,
    "total": 224.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -154,8 +154,8 @@
    "state": "pre",
    "spread_text": "NO -8.5",
    "spread": -8.5,
-   "total": 232.5,
-   "odds_source": "Draft Kings",
+   "total": 230.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -166,10 +166,10 @@
    "away_name": "Chicago Bulls",
    "home_name": "San Antonio Spurs",
    "state": "pre",
-   "spread_text": "SA -12.5",
-   "spread": -12.5,
+   "spread_text": "SA -13.5",
+   "spread": -13.5,
    "total": 223.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -249,11 +249,18 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "Javonte Green",
+    "status": "Out",
+    "detail": "Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+    "type": "out",
+    "updated": "2026-12-18T18:12Z"
+   },
+   {
     "player": "Paul Reed",
     "status": "Out",
-    "detail": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
+    "detail": "Reed (ankle) has been ruled out for Friday's game against the Cavaliers.",
     "type": "out",
-    "updated": "2026-12-17T22:13Z"
+    "updated": "2026-12-18T18:00Z"
    },
    {
     "player": "Isaiah Joe",
@@ -261,13 +268,6 @@
     "detail": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
     "type": "day-to-day",
     "updated": "2026-12-17T22:10Z"
-   },
-   {
-    "player": "Javonte Green",
-    "status": "Out",
-    "detail": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
-    "type": "out",
-    "updated": "2026-12-17T22:07Z"
    },
    {
     "player": "Cade Cunningham",
@@ -287,10 +287,10 @@
   "Golden State Warriors": [
    {
     "player": "Draymond Green",
-    "status": "Day-To-Day",
-    "detail": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T21:51Z"
+    "status": "Out",
+    "detail": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+    "type": "out",
+    "updated": "2026-12-18T17:50Z"
    },
    {
     "player": "De'Anthony Melton",
@@ -434,6 +434,22 @@
     "updated": "2026-11-07T17:24Z"
    }
   ],
+  "Miami Heat": [
+   {
+    "player": "Andrew Wiggins",
+    "status": "Out",
+    "detail": "Wiggins (personal) is out for Friday's game against the Clippers.",
+    "type": "out",
+    "updated": "2026-12-18T18:06Z"
+   },
+   {
+    "player": "Davion Mitchell",
+    "status": "Day-To-Day",
+    "detail": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+    "type": "day-to-day",
+    "updated": "2026-12-18T18:04Z"
+   }
+  ],
   "Milwaukee Bucks": [
    {
     "player": "Tyler Herro",
@@ -441,13 +457,6 @@
     "detail": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
     "type": "day-to-day",
     "updated": "2026-12-18T00:05Z"
-   },
-   {
-    "player": "Kyle Kuzma",
-    "status": "Out",
-    "detail": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
-    "type": "out",
-    "updated": "2026-12-17T22:58Z"
    },
    {
     "player": "Jaime Jaquez Jr.",
@@ -475,23 +484,9 @@
    {
     "player": "Terrence Shannon Jr.",
     "status": "Out",
-    "detail": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
+    "detail": "Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
     "type": "out",
-    "updated": "2026-12-17T23:14Z"
-   },
-   {
-    "player": "Jonathan Kuminga",
-    "status": "Day-To-Day",
-    "detail": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T23:11Z"
-   },
-   {
-    "player": "Bones Hyland",
-    "status": "Day-To-Day",
-    "detail": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T23:10Z"
+    "updated": "2026-12-18T17:57Z"
    },
    {
     "player": "Joan Beringer",
@@ -517,6 +512,13 @@
   ],
   "New Orleans Pelicans": [
    {
+    "player": "Bryce McGowens",
+    "status": "Out",
+    "detail": "McGowens (illness) is out for Friday's game against the Kings.",
+    "type": "out",
+    "updated": "2026-12-18T18:33Z"
+   },
+   {
     "player": "Bennedict Mathurin",
     "status": "Out",
     "detail": "Mathurin (foot) has been ruled out for Friday's game against the Kings.",
@@ -529,13 +531,6 @@
     "detail": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
     "type": "out",
     "updated": "2026-12-17T20:34Z"
-   },
-   {
-    "player": "Bryce McGowens",
-    "status": "Day-To-Day",
-    "detail": "McGowens (illness) is questionable for Friday's game against the Kings.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T20:32Z"
    },
    {
     "player": "AJ Johnson",
@@ -607,6 +602,13 @@
   ],
   "Orlando Magic": [
    {
+    "player": "Wendell Carter Jr.",
+    "status": "Day-To-Day",
+    "detail": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+    "type": "day-to-day",
+    "updated": "2026-12-18T17:33Z"
+   },
+   {
     "player": "Noah Penda",
     "status": "Out",
     "detail": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
@@ -648,7 +650,7 @@
     "status": "Out",
     "detail": "Kennard (back) won't play in Friday's game against the Bucks.",
     "type": "out",
-    "updated": "2026-12-18T16:01Z"
+    "updated": "2026-12-18T19:03Z"
    },
    {
     "player": "Koa Peat",
@@ -773,6 +775,13 @@
   ],
   "Washington Wizards": [
    {
+    "player": "Alex Sarr",
+    "status": "Day-To-Day",
+    "detail": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+    "type": "day-to-day",
+    "updated": "2026-12-18T17:55Z"
+   },
+   {
     "player": "Tristan Vukcevic",
     "status": "Out",
     "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
@@ -816,6 +825,69 @@
    "player": "Mohamed Diawara",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Golden State Warriors",
+   "player": "Draymond Green",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Miami Heat",
+   "player": "Andrew Wiggins",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Miami Heat",
+   "player": "Davion Mitchell",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Milwaukee Bucks",
+   "player": "Kyle Kuzma",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Jonathan Kuminga",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Bones Hyland",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "Bryce McGowens",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Orlando Magic",
+   "player": "Wendell Carter Jr.",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 14:05",
+   "team": "Washington Wizards",
+   "player": "Alex Sarr",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }
