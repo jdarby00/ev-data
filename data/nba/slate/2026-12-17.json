@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated_et": "2026-12-17 17:47",
+ "updated_et": "2026-12-17 19:41",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "IND",
    "away_name": "Portland Trail Blazers",
    "home_name": "Indiana Pacers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "POR -1.5",
    "spread": 1.5,
    "total": 227.5,
@@ -25,7 +25,7 @@
    "home": "PHI",
    "away_name": "Dallas Mavericks",
    "home_name": "Philadelphia 76ers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "PHI -7.5",
    "spread": -7.5,
    "total": 223.5,
@@ -89,9 +89,9 @@
    {
     "player": "Tobi Lawal",
     "status": "Out",
-    "detail": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+    "detail": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
     "type": "out",
-    "updated": "2026-12-17T22:35Z"
+    "updated": "2026-12-17T22:37Z"
    },
    {
     "player": "Sergio de Larrea",
@@ -182,13 +182,6 @@
     "updated": "2026-12-17T18:20Z"
    },
    {
-    "player": "T.J. McConnell",
-    "status": "Day-To-Day",
-    "detail": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T18:13Z"
-   },
-   {
     "player": "Quenton Jackson",
     "status": "Out",
     "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
@@ -210,20 +203,6 @@
     "detail": "Walker (illness) is out Thursday against Dallas.",
     "type": "out",
     "updated": "2026-12-17T22:20Z"
-   },
-   {
-    "player": "Jaylen Brown",
-    "status": "Out",
-    "detail": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-    "type": "out",
-    "updated": "2026-12-16T22:16Z"
-   },
-   {
-    "player": "Dean Wade",
-    "status": "Out",
-    "detail": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-    "type": "out",
-    "updated": "2026-12-16T22:14Z"
    },
    {
     "player": "Ariel Hukporti",
@@ -389,6 +368,27 @@
    "team": "Philadelphia 76ers",
    "player": "Labaron Philon Jr.",
    "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-17 19:41",
+   "team": "Indiana Pacers",
+   "player": "T.J. McConnell",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-17 19:41",
+   "team": "Philadelphia 76ers",
+   "player": "Jaylen Brown",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-17 19:41",
+   "team": "Philadelphia 76ers",
+   "player": "Dean Wade",
+   "from": "Out",
    "to": "removed from report"
   }
  ]
