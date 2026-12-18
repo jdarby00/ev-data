@@ -1,6 +1,6 @@
 # NBA board, 2026-12-18
 
-Slate updated 2026-12-18 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-18 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -64,7 +64,7 @@ Line: OKC -4.5, total 212.5 (DraftKings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## GS @ TOR, 19:00 ET
-Line: GS -2.5, total 224.5 (DraftKings).
+Line: GS -2.5, total 225.5 (DraftKings).
 **GS** (1 rest day). Out: Draymond Green. Freed minutes: 26. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without Draymond Green: Will Richard min +7.4, pts +2.5, reb -0.1, ast -0.2 (n=4 vs 19)
 - Without Draymond Green: Brandon Williams min +5.5, pts +2.3, reb +0.1, ast +0.6 (n=4 vs 15)
@@ -269,7 +269,7 @@ Line: DET -1.5, total 222.5 (DraftKings).
 | Ronald Holland II | – | 17.8 (2.8) → 18.1 (10.4) | 7.8/6.3 → 7 (2–14) | 3/3.6 → 3 (1–7) | 1.4/1.7 → 1 (0–3) | 0.2/0.6 → 0 (0–2) | 12 (4–22) |
 
 ## HOU @ MEM, 20:00 ET
-Line: HOU -5.5, total 221.5 (DraftKings).
+Line: HOU -5.5, total 222.5 (DraftKings).
 **HOU** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -339,7 +339,7 @@ Line: MIA -10.5, total 230.5 (DraftKings).
 | Simone Fontecchio | – | 12.8 (5.2) → 12 (4.3) | 6.6/4.3 → 6 (0–13) | 1.8/1.7 → 2 (0–4) | 0.8/0.6 → 1 (0–2) | 1.4/0.8 → 1 (0–3) | 9 (1–18) |
 
 ## PHX @ MIL, 20:00 ET
-Line: PHX -7.5, total 226.5 (DraftKings).
+Line: PHX -6.5, total 226.5 (DraftKings).
 **PHX** (1 rest day). Out: Collin Gillespie, Luke Kennard, Koa Peat. Freed minutes: 47.3. Out all season so far (already in the lines): Mark Williams.
 - Without Koa Peat: Jamaree Bouyea min +8, pts +0.6, reb +2.6, ast +1.9 (n=2 vs 11)
 - Without Luke Kennard: Oso Ighodaro min -5.3, pts -2, reb -1.1, ast -0.7 (n=5 vs 19)
@@ -381,7 +381,7 @@ Line: PHX -7.5, total 226.5 (DraftKings).
 | AJ Green | – | 17 (6.4) → 17.9 (9.5) | 8.4/6.7 → 7 (1–14) | 2.2/1.6 → 2 (0–4) | 1.2/1.2 → 1 (0–3) | 2.2/1.9 → 2 (0–4) | 10 (3–19) |
 
 ## LAL @ MIN, 20:00 ET
-Line: MIN -3.5, total 224.5 (DraftKings).
+Line: MIN -1.5, total 225.5 (DraftKings).
 **LAL** (1 rest day). Out: Bronny James. Freed minutes: 2.6.
 - Without Bronny James: Cameron Carr min +6.1, pts +4.3, reb +0.9, ast -0.2 (n=3 vs 5)
 - Without Bronny James: Austin Reaves min +3.1, pts +5.5, reb +1.2, ast +0.1 (n=14 vs 6)
