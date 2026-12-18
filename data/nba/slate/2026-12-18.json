@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated_et": "2026-12-18 05:21",
+ "updated_et": "2026-12-18 11:16",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "OKC -4.5",
    "spread": 4.5,
-   "total": 212.5,
+   "total": 211.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -40,8 +40,8 @@
    "away_name": "New York Knicks",
    "home_name": "Washington Wizards",
    "state": "pre",
-   "spread_text": "NY -7.5",
-   "spread": 7.5,
+   "spread_text": "NY -6.5",
+   "spread": 6.5,
    "total": 219.5,
    "odds_source": "Draft Kings",
    "season_type": 2
@@ -54,9 +54,9 @@
    "away_name": "Orlando Magic",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "ORL -3.5",
-   "spread": 3.5,
-   "total": 216.5,
+   "spread_text": "ORL -4.5",
+   "spread": 4.5,
+   "total": 214.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -98,7 +98,7 @@
    "state": "pre",
    "spread_text": "HOU -4.5",
    "spread": 4.5,
-   "total": 223.5,
+   "total": 221.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -110,9 +110,9 @@
    "away_name": "LA Clippers",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -10.5",
-   "spread": -10.5,
-   "total": 229.5,
+   "spread_text": "MIA -11.5",
+   "spread": -11.5,
+   "total": 230.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "MIN -2.5",
    "spread": -2.5,
-   "total": 225.5,
+   "total": 224.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -154,7 +154,7 @@
    "state": "pre",
    "spread_text": "NO -8.5",
    "spread": -8.5,
-   "total": 233.5,
+   "total": 232.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -168,7 +168,7 @@
    "state": "pre",
    "spread_text": "SA -12.5",
    "spread": -12.5,
-   "total": 225.5,
+   "total": 223.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -192,11 +192,11 @@
   ],
   "Brooklyn Nets": [
    {
-    "player": "Moritz Wagner",
-    "status": "Out",
-    "detail": "Wagner (left knee injury management) is probable for Friday's game against the Magic.",
-    "type": "out",
-    "updated": "2026-12-17T21:04Z"
+    "player": "Egor Demin",
+    "status": "Day-To-Day",
+    "detail": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-18T15:33Z"
    },
    {
     "player": "Nolan Traore",
@@ -548,10 +548,17 @@
   "New York Knicks": [
    {
     "player": "Mohamed Diawara",
-    "status": "Day-To-Day",
-    "detail": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T14:55Z"
+    "status": "Out",
+    "detail": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+    "type": "out",
+    "updated": "2026-12-18T15:23Z"
+   },
+   {
+    "player": "Miles McBride",
+    "status": "Out",
+    "detail": "McBride (groin) has been ruled out for Friday's game against the Wizards.",
+    "type": "out",
+    "updated": "2026-12-18T15:22Z"
    },
    {
     "player": "Jordan Clarkson",
@@ -559,13 +566,6 @@
     "detail": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
     "type": "out",
     "updated": "2026-12-16T23:48Z"
-   },
-   {
-    "player": "Miles McBride",
-    "status": "Out",
-    "detail": "McBride (groin) won't play Wednesday in New Orleans.",
-    "type": "out",
-    "updated": "2026-12-15T22:48Z"
    }
   ],
   "Oklahoma City Thunder": [
@@ -648,7 +648,7 @@
     "status": "Out",
     "detail": "Kennard (back) won't play in Friday's game against the Bucks.",
     "type": "out",
-    "updated": "2026-12-18T10:01Z"
+    "updated": "2026-12-18T16:01Z"
    },
    {
     "player": "Koa Peat",
@@ -795,5 +795,27 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-18 11:16",
+   "team": "Brooklyn Nets",
+   "player": "Egor Demin",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 11:16",
+   "team": "Brooklyn Nets",
+   "player": "Moritz Wagner",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 11:16",
+   "team": "New York Knicks",
+   "player": "Mohamed Diawara",
+   "from": "Day-To-Day",
+   "to": "Out"
+  }
+ ]
 }
