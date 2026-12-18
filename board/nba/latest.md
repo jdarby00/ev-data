@@ -1,6 +1,6 @@
 # NBA board, 2026-12-17
 
-Slate updated 2026-12-17 19:41 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-17 20:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -107,7 +107,7 @@ Line: PHI -7.5, total 223.5 (DraftKings).
 | Justin Edwards | – | 13.6 (7.7) → 11 (1.1) | 5/2.9 → 4 (0–10) | 1.4/1 → 1 (0–3) | 0.4/0.1 → 0 (0–2) | 1/0.6 → 0 (0–2) | 5 (0–14) |
 
 ## ATL @ DEN, 21:00 ET
-Line: DEN -4.5, total 234.5 (DraftKings).
+Line: DEN -4.5, total 233.5 (DraftKings).
 **ATL** (2 rest days). Out: Jalen Johnson, CJ McCollum, Asa Newell. Freed minutes: 70.4. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without Asa Newell: Corey Kispert min +9, pts +1.7, reb +3.4, ast +0.6 (n=13 vs 5)
 - Without Jalen Johnson: Luguentz Dort min +7.4, pts +3.5, reb +0.9, ast +0.9 (n=4 vs 19)
