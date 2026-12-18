@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated_et": "2026-12-18 14:05",
+ "updated_et": "2026-12-18 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,8 +12,8 @@
    "away_name": "Oklahoma City Thunder",
    "home_name": "Charlotte Hornets",
    "state": "pre",
-   "spread_text": "OKC -3.5",
-   "spread": 3.5,
+   "spread_text": "OKC -4.5",
+   "spread": 4.5,
    "total": 212.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -54,8 +54,8 @@
    "away_name": "Orlando Magic",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "ORL -3.5",
-   "spread": 3.5,
+   "spread_text": "ORL -4.5",
+   "spread": 4.5,
    "total": 213.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "MIA -10.5",
    "spread": -10.5,
-   "total": 229.5,
+   "total": 230.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -154,7 +154,7 @@
    "state": "pre",
    "spread_text": "NO -8.5",
    "spread": -8.5,
-   "total": 230.5,
+   "total": 231.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -166,8 +166,8 @@
    "away_name": "Chicago Bulls",
    "home_name": "San Antonio Spurs",
    "state": "pre",
-   "spread_text": "SA -13.5",
-   "spread": -13.5,
+   "spread_text": "SA -12.5",
+   "spread": -12.5,
    "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -452,6 +452,20 @@
   ],
   "Milwaukee Bucks": [
    {
+    "player": "Nate Ament",
+    "status": "Out",
+    "detail": "Ament (back) is listed as out for Friday's game against the Suns.",
+    "type": "out",
+    "updated": "2026-12-18T19:03Z"
+   },
+   {
+    "player": "Caris LeVert",
+    "status": "Day-To-Day",
+    "detail": "LeVert (left knee soreness) is questionable for Friday's game against Phoenix.",
+    "type": "day-to-day",
+    "updated": "2026-12-18T19:00Z"
+   },
+   {
     "player": "Tyler Herro",
     "status": "Day-To-Day",
     "detail": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
@@ -464,13 +478,6 @@
     "detail": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
     "type": "out",
     "updated": "2026-12-17T22:54Z"
-   },
-   {
-    "player": "Nate Ament",
-    "status": "Day-To-Day",
-    "detail": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T22:53Z"
    },
    {
     "player": "Myles Turner",
@@ -886,6 +893,20 @@
    "at_et": "2026-12-18 14:05",
    "team": "Washington Wizards",
    "player": "Alex Sarr",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 14:45",
+   "team": "Milwaukee Bucks",
+   "player": "Nate Ament",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 14:45",
+   "team": "Milwaukee Bucks",
+   "player": "Caris LeVert",
    "from": "not listed",
    "to": "Day-To-Day"
   }
