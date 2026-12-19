@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_et": "2026-12-19 14:18",
+ "updated_et": "2026-12-19 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -124,6 +124,13 @@
   ],
   "Chicago Bulls": [
    {
+    "player": "Josh Giddey",
+    "status": "Day-To-Day",
+    "detail": "Giddey accounted for 13 points (6-11 FG, 1-2 3Pt, 0-1 FT), 10 rebounds, 10 assists and two steals across 33 minutes in Friday's 111-107 win over the Spurs.",
+    "type": "day-to-day",
+    "updated": "2026-12-19T19:33Z"
+   },
+   {
     "player": "Noa Essengue",
     "status": "Day-To-Day",
     "detail": "Essengue (neck) is out for Friday's game against the Spurs.",
@@ -140,25 +147,25 @@
   ],
   "Dallas Mavericks": [
    {
+    "player": "Sergio de Larrea",
+    "status": "Out",
+    "detail": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
+    "type": "out",
+    "updated": "2026-12-19T19:30Z"
+   },
+   {
+    "player": "Tarik Biberovic",
+    "status": "Out",
+    "detail": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
+    "type": "out",
+    "updated": "2026-12-19T19:25Z"
+   },
+   {
     "player": "Jett Howard",
     "status": "Out",
     "detail": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
     "type": "out",
     "updated": "2026-12-18T23:18Z"
-   },
-   {
-    "player": "Sergio de Larrea",
-    "status": "Out",
-    "detail": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
-    "type": "out",
-    "updated": "2026-12-18T23:00Z"
-   },
-   {
-    "player": "Tarik Biberovic",
-    "status": "Out",
-    "detail": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
-    "type": "out",
-    "updated": "2026-12-18T22:58Z"
    },
    {
     "player": "Kyrie Irving",
@@ -184,32 +191,11 @@
   ],
   "Denver Nuggets": [
    {
-    "player": "Derrick Jones Jr.",
-    "status": "Day-To-Day",
-    "detail": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T00:29Z"
-   },
-   {
-    "player": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "detail": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T00:25Z"
-   },
-   {
     "player": "Trevon Brazile",
     "status": "Out",
     "detail": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
     "type": "out",
     "updated": "2026-12-19T00:20Z"
-   },
-   {
-    "player": "Kris Dunn",
-    "status": "Day-To-Day",
-    "detail": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T00:12Z"
    }
   ],
   "Los Angeles Lakers": [
@@ -310,5 +296,34 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-19 14:45",
+   "team": "Chicago Bulls",
+   "player": "Josh Giddey",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-19 14:45",
+   "team": "Denver Nuggets",
+   "player": "Derrick Jones Jr.",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 14:45",
+   "team": "Denver Nuggets",
+   "player": "Rui Hachimura",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 14:45",
+   "team": "Denver Nuggets",
+   "player": "Kris Dunn",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  }
+ ]
 }

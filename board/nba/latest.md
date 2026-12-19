@@ -1,8 +1,15 @@
 # NBA board, 2026-12-19
 
-Slate updated 2026-12-19 14:18 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-19 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
+
+## Status changes today
+
+- 14:45 Chicago Bulls: Josh Giddey not listed → Day-To-Day
+- 14:45 Denver Nuggets: Derrick Jones Jr. Day-To-Day → removed from report
+- 14:45 Denver Nuggets: Rui Hachimura Day-To-Day → removed from report
+- 14:45 Denver Nuggets: Kris Dunn Day-To-Day → removed from report
 
 ## POR @ CHA, 18:00 ET
 Line: POR -3.5, total 213.5 (DraftKings).
@@ -96,7 +103,7 @@ Line: DAL -6.5, total 226.5 (DraftKings).
 |---|---|---|---|---|---|---|---|
 | Isaac Okoro | – | 30 (5.3) → 28.2 (20.5) | 13.6/8.3 → 10 (4–18) | 3.4/2.8 → 3 (1–5) | 2.4/1.9 → 2 (0–4) | 1.8/1.1 → 1 (0–3) | 15 (7–25) |
 | Norman Powell | – | 29.8 (3.9) → 29.4 (21.7) | 20.4/21 → 21 (11–32) | 2/2.6 → 2 (1–5) | 1.8/2.2 → 2 (0–4) | 2.6/2.5 → 2 (1–5) | 26 (14–39) |
-| Josh Giddey | – | 29.4 (5.1) → 29.7 (22) | 12.6/10.8 → 13 (6–21) | 7.8/6.6 → 8 (4–12) | 7.6/8.8 → 8 (4–13) | 1.6/1.2 → 1 (0–3) | 29 (16–43) |
+| Josh Giddey | Day-To-Day | 29.4 (5.1) → 29.7 (22) | 12.6/10.8 → 13 (6–21) | 7.8/6.6 → 8 (4–12) | 7.6/8.8 → 8 (4–13) | 1.6/1.2 → 1 (0–3) | 29 (16–43) |
 | Matas Buzelis | – | 27.6 (5.2) → 27.9 (20.2) | 14.2/15.7 → 15 (7–24) | 4/4.7 → 4 (2–8) | 2.4/2 → 2 (0–4) | 2.2/2.1 → 2 (0–4) | 22 (11–34) |
 | Caleb Wilson | Out | 26.8 (6.7) | 17/18.9 | 5.4/6.2 | 1.6/1.9 | 3/2.3 | – |
 | Jalen Smith | – | 25.8 (3.6) → 25.5 (17.8) | 9.4/12.8 → 11 (4–19) | 7.8/7.5 → 7 (3–12) | 2.4/2.4 → 2 (0–4) | 1.4/2 → 2 (0–4) | 21 (10–33) |
