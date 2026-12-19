@@ -1,11 +1,11 @@
 # NBA board, 2026-12-19
 
-Slate updated 2026-12-19 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-19 10:29 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## POR @ CHA, 18:00 ET
-Line: POR -4.5, total 212.5 (Draft Kings).
+Line: POR -4.5, total 211.5 (DraftKings).
 **POR** (1 rest day). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Jrue Holiday: Jayson Kent min +8.5, pts +4.6, reb +1.3, ast +0 (n=5 vs 11)
 - Without Yang Hansen: Ja Morant min +8.5, pts +4.5, reb -0.5, ast -0.2 (n=10 vs 2)
@@ -43,7 +43,7 @@ Line: POR -4.5, total 212.5 (Draft Kings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## ORL @ ATL, 19:00 ET
-Line: ATL -4.5, total 218.5 (Draft Kings).
+Line: ATL -4.5, total 216.5 (DraftKings).
 **ORL** (back-to-back). Out: Paolo Banchero, Franz Wagner. Freed minutes: 69.1. Out all season so far (already in the lines): Noah Penda, Jonathan Isaac, Izaiyah Nelson.
 - Without Franz Wagner: Goga Bitadze min +14.3, pts +7.1, reb +4, ast +0.9 (n=3 vs 21)
 - Without Franz Wagner: Jase Richardson min -9.8, pts -0.4, reb -0.4, ast -0.8 (n=2 vs 16)
@@ -85,7 +85,7 @@ Line: ATL -4.5, total 218.5 (Draft Kings).
 | Jock Landale | – | 15 (6.5) → 15.5 (7) | 8.8/7.2 → 7 (1–15) | 4.2/4.6 → 4 (1–8) | 0.6/1.4 → 1 (0–3) | 1.4/0.8 → 1 (0–2) | 12 (3–23) |
 
 ## CHI @ DAL, 20:00 ET
-Line: DAL -6.5, total 228.5 (Draft Kings).
+Line: DAL -6.5, total 227.5 (DraftKings).
 **CHI** (back-to-back). Out: Caleb Wilson. Freed minutes: 30.7.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Caleb Wilson: Isaac Okoro min +10.1, pts +4.9, reb +2.2, ast +0.8 (n=17 vs 10)
@@ -127,7 +127,7 @@ Line: DAL -6.5, total 228.5 (Draft Kings).
 | Jett Howard | Out | 4.2 (1.8) | 1.6/1.9 | 0.2/0.1 | 0.2/0.1 | 0.4/0.4 | – |
 
 ## LAL @ DEN, 21:00 ET
-Line: DEN -5.5, total 232.5 (Draft Kings).
+Line: DEN -5.5, total 233.5 (DraftKings).
 **LAL** (back-to-back). Out: Bronny James. Freed minutes: 2.6.
 - Without Bronny James: Cameron Carr min +6.1, pts +4.3, reb +0.9, ast -0.2 (n=3 vs 5)
 - Without Bronny James: Austin Reaves min +3.1, pts +6, reb +1.4, ast +0.3 (n=15 vs 6)
