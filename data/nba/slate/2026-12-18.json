@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated_et": "2026-12-18 19:36",
+ "updated_et": "2026-12-18 20:39",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -53,7 +53,7 @@
    "home": "BKN",
    "away_name": "Orlando Magic",
    "home_name": "Brooklyn Nets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "ORL -2.5",
    "spread": 2.5,
    "total": 215.5,
@@ -67,7 +67,7 @@
    "home": "BOS",
    "away_name": "Utah Jazz",
    "home_name": "Boston Celtics",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BOS -12.5",
    "spread": -12.5,
    "total": 225.5,
@@ -81,7 +81,7 @@
    "home": "DET",
    "away_name": "Cleveland Cavaliers",
    "home_name": "Detroit Pistons",
-   "state": "pre",
+   "state": "in",
    "spread_text": "CLE -1.5",
    "spread": 1.5,
    "total": 223.5,
@@ -95,7 +95,7 @@
    "home": "MEM",
    "away_name": "Houston Rockets",
    "home_name": "Memphis Grizzlies",
-   "state": "pre",
+   "state": "in",
    "spread_text": "HOU -5.5",
    "spread": 5.5,
    "total": 223.5,
@@ -109,7 +109,7 @@
    "home": "MIA",
    "away_name": "LA Clippers",
    "home_name": "Miami Heat",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIA -9.5",
    "spread": -9.5,
    "total": 231.5,
@@ -123,7 +123,7 @@
    "home": "MIL",
    "away_name": "Phoenix Suns",
    "home_name": "Milwaukee Bucks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "PHX -7.5",
    "spread": 7.5,
    "total": 223.5,
@@ -137,7 +137,7 @@
    "home": "MIN",
    "away_name": "Los Angeles Lakers",
    "home_name": "Minnesota Timberwolves",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIN -1.5",
    "spread": -1.5,
    "total": 225.5,
@@ -151,7 +151,7 @@
    "home": "NO",
    "away_name": "Sacramento Kings",
    "home_name": "New Orleans Pelicans",
-   "state": "pre",
+   "state": "in",
    "spread_text": "NO -8.5",
    "spread": -8.5,
    "total": 232.5,
@@ -165,7 +165,7 @@
    "home": "SA",
    "away_name": "Chicago Bulls",
    "home_name": "San Antonio Spurs",
-   "state": "pre",
+   "state": "in",
    "spread_text": "SA -12.5",
    "spread": -12.5,
    "total": 225.5,
@@ -217,6 +217,13 @@
   ],
   "Chicago Bulls": [
    {
+    "player": "Tre Jones",
+    "status": "Day-To-Day",
+    "detail": "Jones amassed 13 points (5-9 FG, 3-3 FT), three rebounds, four assists and one block in 18 minutes during Monday's 125-120 loss to the Heat.",
+    "type": "day-to-day",
+    "updated": "2026-12-19T01:31Z"
+   },
+   {
     "player": "Noa Essengue",
     "status": "Out",
     "detail": "Essengue (neck) is out for Friday's game against the Spurs.",
@@ -241,6 +248,13 @@
    }
   ],
   "Detroit Pistons": [
+   {
+    "player": "Jalen Duren",
+    "status": "Day-To-Day",
+    "detail": "Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-19T00:53Z"
+   },
    {
     "player": "Javonte Green",
     "status": "Out",
@@ -318,6 +332,13 @@
   ],
   "LA Clippers": [
    {
+    "player": "Isaiah Jackson",
+    "status": "Day-To-Day",
+    "detail": "Jackson exited to the locker room in the first quarter of Friday's game against the Heat due to an apparent head injury, NBA writer Justin Russo reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-19T01:22Z"
+   },
+   {
     "player": "Aaron Gordon",
     "status": "Out",
     "detail": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
@@ -359,9 +380,9 @@
    {
     "player": "Quinten Post",
     "status": "Out",
-    "detail": "Post (ankle) is doubtful for Friday's game against Houston.",
+    "detail": "Post (ankle) has been ruled out for Friday's game against Houston.",
     "type": "out",
-    "updated": "2026-12-19T00:31Z"
+    "updated": "2026-12-19T00:32Z"
    },
    {
     "player": "Karim Lopez",
@@ -551,6 +572,13 @@
   ],
   "Oklahoma City Thunder": [
    {
+    "player": "Ajay Mitchell",
+    "status": "Day-To-Day",
+    "detail": "Mitchell was helped to the locker room during the second quarter of Friday's game against Charlotte due to an apparent left knee injury, Clemente Almanza of USA Today reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-19T01:08Z"
+   },
+   {
     "player": "Alex Caruso",
     "status": "Out",
     "detail": "Caruso (ankle) won't play in Friday's game against the Hornets.",
@@ -636,7 +664,14 @@
     "status": "Out",
     "detail": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-19T00:31Z"
+    "updated": "2026-12-19T01:35Z"
+   },
+   {
+    "player": "Dillon Brooks",
+    "status": "Day-To-Day",
+    "detail": "Brooks went back to the locker room with an apparent left leg injury during Friday's game versus the Bucks, Kellan Olson of ArizonaSports.com reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-19T01:31Z"
    },
    {
     "player": "Koa Peat",
@@ -1014,6 +1049,41 @@
    "player": "Alex Sarr",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 20:39",
+   "team": "Chicago Bulls",
+   "player": "Tre Jones",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 20:39",
+   "team": "Detroit Pistons",
+   "player": "Jalen Duren",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 20:39",
+   "team": "LA Clippers",
+   "player": "Isaiah Jackson",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 20:39",
+   "team": "Oklahoma City Thunder",
+   "player": "Ajay Mitchell",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-18 20:39",
+   "team": "Phoenix Suns",
+   "player": "Dillon Brooks",
+   "from": "not listed",
+   "to": "Day-To-Day"
   }
  ]
 }

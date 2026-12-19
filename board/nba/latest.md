@@ -1,16 +1,11 @@
 # NBA board, 2026-12-18
 
-Slate updated 2026-12-18 19:36 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-18 20:39 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 19:36 Boston Celtics: Payton Pritchard Out → removed from report
-- 19:36 Brooklyn Nets: Egor Demin Day-To-Day → Out
-- 19:36 Chicago Bulls: Noa Essengue Day-To-Day → Out
-- 19:36 Detroit Pistons: Isaiah Joe Day-To-Day → removed from report
-- 19:36 Golden State Warriors: Stephen Curry Day-To-Day → removed from report
 - 19:36 Houston Rockets: Steven Adams Day-To-Day → Out
 - 19:36 Los Angeles Lakers: Luka Doncic Day-To-Day → removed from report
 - 19:36 Memphis Grizzlies: Quinten Post Day-To-Day → Out
@@ -21,6 +16,11 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:36 Orlando Magic: Wendell Carter Jr. Day-To-Day → Out
 - 19:36 Washington Wizards: Anthony Davis not listed → Out
 - 19:36 Washington Wizards: Alex Sarr Day-To-Day → removed from report
+- 20:39 Chicago Bulls: Tre Jones not listed → Day-To-Day
+- 20:39 Detroit Pistons: Jalen Duren not listed → Day-To-Day
+- 20:39 LA Clippers: Isaiah Jackson not listed → Day-To-Day
+- 20:39 Oklahoma City Thunder: Ajay Mitchell not listed → Day-To-Day
+- 20:39 Phoenix Suns: Dillon Brooks not listed → Day-To-Day
 
 ## OKC @ CHA, 19:00 ET
 Line: OKC -3.5, total 211.5 (Draft Kings).
@@ -33,7 +33,7 @@ Line: OKC -3.5, total 211.5 (Draft Kings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Shai Gilgeous-Alexander | – | 34.6 (2.3) → 34.3 (26.7) | 28/31.2 → 30 (18–43) | 5.4/4.3 → 4 (2–8) | 6.4/5.2 → 6 (3–10) | 1.6/2.3 → 2 (0–4) | 41 (26–58) |
-| Ajay Mitchell | – | 32 (4.2) → 30.9 (23.2) | 17/17.4 → 16 (8–26) | 3/3.6 → 3 (1–6) | 4.4/4 → 4 (2–8) | 1/1 → 1 (0–3) | 24 (13–37) |
+| Ajay Mitchell | Day-To-Day | 32 (4.2) → 30.9 (23.2) | 17/17.4 → 16 (8–26) | 3/3.6 → 3 (1–6) | 4.4/4 → 4 (2–8) | 1/1 → 1 (0–3) | 24 (13–37) |
 | Jalen Williams | Out | 31.7 (1.2) | 13.7/13.7 | 4.7/4.7 | 3.3/3.3 | 1/1 | – |
 | Jared McCain | – | 30.6 (3.2) → 29 (21.3) | 17.2/14.6 → 15 (7–24) | 1.4/2.9 → 2 (1–5) | 1.8/1.6 → 2 (0–4) | 2.8/2.3 → 2 (0–5) | 19 (9–30) |
 | Chet Holmgren | Out | 30 (1.4) | 12/12 | 9.3/9.3 | 1.3/1.3 | 0.7/0.7 | – |
@@ -261,7 +261,7 @@ Line: CLE -1.5, total 223.5 (Draft Kings).
 | John Collins | – | 26.6 (4.1) → 26.2 (18.5) | 14.8/12.3 → 13 (6–22) | 4.4/5.2 → 4 (2–8) | 1.4/0.8 → 1 (0–3) | 2.2/1.7 → 1 (0–4) | 19 (9–31) |
 | Kevin Huerter | – | 25.6 (4.1) → 25.5 (17.8) | 9.2/9.8 → 10 (4–17) | 3.2/3.2 → 3 (1–6) | 2.8/3 → 3 (1–6) | 1/1.3 → 1 (0–3) | 16 (7–27) |
 | Paul Reed | Out | 22 (4.4) | 10/11.3 | 5/6.9 | 1.6/2.1 | 0.6/0.4 | – |
-| Jalen Duren | – | 18.3 (7.4) → 19.3 (9.4) | 12.3/12.3 → 13 (4–23) | 7/7 → 7 (2–13) | 2.3/2.3 → 1 (0–4) | 0.7/0.7 → 0 (0–1) | 21 (8–37) |
+| Jalen Duren | Day-To-Day | 18.3 (7.4) → 19.3 (9.4) | 12.3/12.3 → 13 (4–23) | 7/7 → 7 (2–13) | 2.3/2.3 → 1 (0–4) | 0.7/0.7 → 0 (0–1) | 21 (8–37) |
 | Tolu Smith | – | 18 (8.9) → 14.7 (3.6) | 4.4/2.8 → 4 (0–11) | 6.8/3.6 → 5 (1–11) | 1.6/0.6 → 1 (0–3) | 0/0 → 0 (0–0) | 11 (1–23) |
 | Ronald Holland II | – | 17.8 (2.8) → 18.1 (10.4) | 7.8/6.3 → 7 (2–14) | 3/3.6 → 3 (1–7) | 1.4/1.7 → 1 (0–3) | 0.2/0.6 → 0 (0–2) | 12 (4–22) |
 
@@ -319,7 +319,7 @@ Line: MIA -9.5, total 231.5 (Draft Kings).
 | Max Strus | – | 23.4 (3) → 23.7 (16) | 4.8/7.3 → 8 (2–14) | 5/4.2 → 5 (2–9) | 2/2.8 → 2 (0–4) | 1/1.8 → 2 (0–4) | 15 (6–24) |
 | Keaton Wagler | – | 21 (4.6) → 20 (12.3) | 13.8/11.1 → 9 (3–16) | 3.4/3.3 → 3 (1–6) | 2.2/2.5 → 2 (0–4) | 1.4/1.3 → 1 (0–2) | 14 (5–25) |
 | Kris Dunn | – | 18.8 (4.2) → 19.9 (12.2) | 2.8/6.1 → 4 (0–9) | 2.6/3.9 → 3 (1–5) | 2.8/3.7 → 3 (1–5) | 0.2/0.6 → 0 (0–1) | 10 (3–18) |
-| Isaiah Jackson | – | 17.8 (5.2) → 16.8 (9.1) | 7.6/7.6 → 7 (1–13) | 5/4.8 → 5 (2–9) | 1.6/1.6 → 1 (0–3) | 0/0.1 → 0 (0–0) | 13 (4–23) |
+| Isaiah Jackson | Day-To-Day | 17.8 (5.2) → 16.8 (9.1) | 7.6/7.6 → 7 (1–13) | 5/4.8 → 5 (2–9) | 1.6/1.6 → 1 (0–3) | 0/0.1 → 0 (0–0) | 13 (4–23) |
 | Kobe Sanders | – | 17.8 (8.3) → 16.2 (5.6) | 6/6.5 → 5 (0–12) | 2.6/2.3 → 2 (0–4) | 1/1.8 → 1 (0–3) | 1.6/1.3 → 1 (0–3) | 8 (1–18) |
 | Baba Miller | – | 13 (6.1) → 11.2 (3.1) | 6.6/4.2 → 4 (0–10) | 2.6/1.9 → 2 (0–5) | 1/0.8 → 1 (0–2) | 0.2/0.2 → 0 (0–1) | 7 (0–16) |
 
@@ -350,7 +350,7 @@ Line: PHX -7.5, total 223.5 (Draft Kings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Devin Booker | – | 35.8 (1.6) → 35.4 (27.7) | 29/25.4 → 28 (16–40) | 1.6/2.7 → 3 (1–5) | 4.2/5 → 5 (2–8) | 1.8/2 → 2 (0–4) | 36 (22–51) |
-| Dillon Brooks | – | 33.4 (3) → 31.5 (23.8) | 27.4/17.8 → 22 (12–33) | 2.8/3.5 → 3 (1–6) | 1.6/2.3 → 2 (0–4) | 2.8/2.1 → 2 (0–5) | 27 (15–40) |
+| Dillon Brooks | Day-To-Day | 33.4 (3) → 31.5 (23.8) | 27.4/17.8 → 22 (12–33) | 2.8/3.5 → 3 (1–6) | 1.6/2.3 → 2 (0–4) | 2.8/2.1 → 2 (0–5) | 27 (15–40) |
 | Collin Gillespie | Out | 29.4 (4.2) | 12.6/10.4 | 4.2/3.3 | 5.4/3.9 | 3.2/2.3 | – |
 | Miles Bridges | – | 27.8 (2.8) → 28.6 (20.9) | 16.2/14.5 → 15 (7–24) | 6/6.8 → 6 (2–10) | 2.2/3 → 2 (1–5) | 2.2/1.7 → 2 (0–4) | 24 (13–36) |
 | Khaman Maluach | – | 23.4 (4.6) → 20.5 (12.8) | 8.2/7.9 → 7 (2–14) | 7.6/6.3 → 6 (3–11) | 1.2/0.8 → 0 (0–2) | 0/0.1 → 0 (0–1) | 15 (6–25) |
@@ -482,7 +482,7 @@ Line: SA -12.5, total 225.5 (Draft Kings).
 | Jalen Smith | – | 23.8 (4.3) → 25.1 (17.4) | 7.2/12.8 → 11 (4–19) | 7.8/7.6 → 7 (4–13) | 2.6/2.5 → 2 (0–5) | 1.2/2 → 2 (0–4) | 21 (10–33) |
 | Nic Claxton | – | 21.8 (4) → 21.9 (14.2) | 8.6/8.1 → 8 (2–15) | 5/4.5 → 5 (2–9) | 1.2/1.2 → 2 (0–4) | 0/0 → 0 (0–0) | 15 (6–26) |
 | Jordan Hawkins | – | 21.6 (7.5) → 19.1 (9.5) | 10/7.3 → 8 (2–15) | 2/1.4 → 2 (0–4) | 1.6/1.1 → 1 (0–3) | 1.8/1.3 → 1 (0–3) | 11 (3–21) |
-| Tre Jones | – | 20.8 (5.4) → 21.3 (13.6) | 12.8/12 → 12 (5–21) | 2.2/2.3 → 2 (0–5) | 5.4/4.6 → 5 (2–9) | 0.2/0.3 → 0 (0–1) | 19 (9–32) |
+| Tre Jones | Day-To-Day | 20.8 (5.4) → 21.3 (13.6) | 12.8/12 → 12 (5–21) | 2.2/2.3 → 2 (0–5) | 5.4/4.6 → 5 (2–9) | 0.2/0.3 → 0 (0–1) | 19 (9–32) |
 | Patrick Williams | – | 19 (3) → 19.1 (11.4) | 5.8/6.5 → 6 (1–12) | 2/2.7 → 2 (1–5) | 1.4/1.3 → 1 (0–3) | 1.2/1.2 → 1 (0–3) | 10 (3–19) |
 | Buddy Hield | – | 17 (6.4) → 19.1 (10.7) | 11.4/11 → 10 (3–19) | 3.2/3.2 → 3 (1–6) | 1.2/2 → 1 (0–4) | 2.8/2.6 → 2 (0–5) | 15 (5–26) |
 
