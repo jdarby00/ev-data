@@ -112,7 +112,10 @@
   "2026-12-19T02:12:37Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-19T03:46:41Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-19T03:48:00Z close@2026-12-19T03:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-19T04:55:47Z push market-screen (request): dispatched jdarby00/ev-data ops.yml market-screen (request) (HTTP 204)"
+  "2026-12-19T04:55:47Z push market-screen (request): dispatched jdarby00/ev-data ops.yml market-screen (request) (HTTP 204)",
+  "2026-12-19T04:59:53Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-19T04:59:53Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-19T04:59:53Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)"
  ],
- "watch": "de06b3eff2d272d1296ea70afcc2e6c267f1e48c"
+ "watch": "c0c17dc58e647488814c7b6e3feb4ce92ebe6aac"
 }
