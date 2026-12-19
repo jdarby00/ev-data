@@ -1,6 +1,6 @@
 # NBA board, 2026-12-19
 
-Slate updated 2026-12-19 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-19 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -10,9 +10,15 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Denver Nuggets: Derrick Jones Jr. Day-To-Day → removed from report
 - 14:45 Denver Nuggets: Rui Hachimura Day-To-Day → removed from report
 - 14:45 Denver Nuggets: Kris Dunn Day-To-Day → removed from report
+- 16:15 Chicago Bulls: Norman Powell not listed → Day-To-Day
+- 16:15 Chicago Bulls: Patrick Williams not listed → Day-To-Day
+- 16:15 Chicago Bulls: Jalen Smith not listed → Day-To-Day
+- 16:15 Chicago Bulls: Tre Jones not listed → Day-To-Day
+- 16:15 Los Angeles Lakers: Adou Thiero not listed → Day-To-Day
+- 16:15 Los Angeles Lakers: Luka Doncic not listed → Out
 
 ## POR @ CHA, 18:00 ET
-Line: POR -3.5, total 213.5 (DraftKings).
+Line: POR -3.5, total 213.5 (Draft Kings).
 **POR** (1 rest day). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Jrue Holiday: Jayson Kent min +8.5, pts +4.6, reb +1.3, ast +0 (n=5 vs 11)
 - Without Yang Hansen: Ja Morant min +8.5, pts +4.5, reb -0.5, ast -0.2 (n=10 vs 2)
@@ -50,7 +56,7 @@ Line: POR -3.5, total 213.5 (DraftKings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## ORL @ ATL, 19:00 ET
-Line: ATL -4.5, total 216.5 (DraftKings).
+Line: ATL -4.5, total 217.5 (Draft Kings).
 **ORL** (back-to-back). Out: Paolo Banchero, Franz Wagner. Freed minutes: 69.1. Out all season so far (already in the lines): Noah Penda, Jonathan Isaac, Izaiyah Nelson.
 - Without Franz Wagner: Goga Bitadze min +14.3, pts +7.1, reb +4, ast +0.9 (n=3 vs 21)
 - Without Franz Wagner: Jase Richardson min -9.8, pts -0.4, reb -0.4, ast -0.8 (n=2 vs 16)
@@ -92,7 +98,7 @@ Line: ATL -4.5, total 216.5 (DraftKings).
 | Jock Landale | – | 15 (6.5) → 15.5 (7) | 8.8/7.2 → 7 (1–15) | 4.2/4.6 → 4 (1–8) | 0.6/1.4 → 1 (0–3) | 1.4/0.8 → 1 (0–2) | 12 (3–23) |
 
 ## CHI @ DAL, 20:00 ET
-Line: DAL -6.5, total 226.5 (DraftKings).
+Line: DAL -6.5, total 226.5 (Draft Kings).
 **CHI** (back-to-back). Out: Caleb Wilson. Freed minutes: 30.7.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Caleb Wilson: Isaac Okoro min +10.1, pts +4.9, reb +2.2, ast +0.8 (n=17 vs 10)
@@ -102,14 +108,14 @@ Line: DAL -6.5, total 226.5 (DraftKings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Isaac Okoro | – | 30 (5.3) → 28.2 (20.5) | 13.6/8.3 → 10 (4–18) | 3.4/2.8 → 3 (1–5) | 2.4/1.9 → 2 (0–4) | 1.8/1.1 → 1 (0–3) | 15 (7–25) |
-| Norman Powell | – | 29.8 (3.9) → 29.4 (21.7) | 20.4/21 → 21 (11–32) | 2/2.6 → 2 (1–5) | 1.8/2.2 → 2 (0–4) | 2.6/2.5 → 2 (1–5) | 26 (14–39) |
+| Norman Powell | Day-To-Day | 29.8 (3.9) → 29.4 (21.7) | 20.4/21 → 21 (11–32) | 2/2.6 → 2 (1–5) | 1.8/2.2 → 2 (0–4) | 2.6/2.5 → 2 (1–5) | 26 (14–39) |
 | Josh Giddey | Day-To-Day | 29.4 (5.1) → 29.7 (22) | 12.6/10.8 → 13 (6–21) | 7.8/6.6 → 8 (4–12) | 7.6/8.8 → 8 (4–13) | 1.6/1.2 → 1 (0–3) | 29 (16–43) |
 | Matas Buzelis | – | 27.6 (5.2) → 27.9 (20.2) | 14.2/15.7 → 15 (7–24) | 4/4.7 → 4 (2–8) | 2.4/2 → 2 (0–4) | 2.2/2.1 → 2 (0–4) | 22 (11–34) |
 | Caleb Wilson | Out | 26.8 (6.7) | 17/18.9 | 5.4/6.2 | 1.6/1.9 | 3/2.3 | – |
-| Jalen Smith | – | 25.8 (3.6) → 25.5 (17.8) | 9.4/12.8 → 11 (4–19) | 7.8/7.5 → 7 (3–12) | 2.4/2.4 → 2 (0–4) | 1.4/2 → 2 (0–4) | 21 (10–33) |
+| Jalen Smith | Day-To-Day | 25.8 (3.6) → 25.5 (17.8) | 9.4/12.8 → 11 (4–19) | 7.8/7.5 → 7 (3–12) | 2.4/2.4 → 2 (0–4) | 1.4/2 → 2 (0–4) | 21 (10–33) |
 | Nic Claxton | – | 22.2 (4) → 21.7 (14) | 8/8.1 → 8 (2–15) | 5.2/4.5 → 5 (2–9) | 1.4/1.2 → 2 (0–4) | 0/0 → 0 (0–0) | 15 (6–26) |
-| Patrick Williams | – | 20.4 (3.6) → 20.2 (12.5) | 5.8/6.4 → 6 (1–12) | 2.4/2.8 → 3 (1–5) | 1.6/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–3) | 11 (3–19) |
-| Tre Jones | – | 19.8 (5.3) → 20.9 (13.3) | 13.8/12.1 → 12 (5–21) | 1.8/2.4 → 2 (0–5) | 5/4.6 → 5 (2–9) | 0.2/0.3 → 0 (0–1) | 19 (9–32) |
+| Patrick Williams | Day-To-Day | 20.4 (3.6) → 20.2 (12.5) | 5.8/6.4 → 6 (1–12) | 2.4/2.8 → 3 (1–5) | 1.6/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–3) | 11 (3–19) |
+| Tre Jones | Day-To-Day | 19.8 (5.3) → 20.9 (13.3) | 13.8/12.1 → 12 (5–21) | 1.8/2.4 → 2 (0–5) | 5/4.6 → 5 (2–9) | 0.2/0.3 → 0 (0–1) | 19 (9–32) |
 | Jordan Hawkins | – | 19.2 (8.5) → 16.2 (5.5) | 8/6.8 → 6 (0–14) | 1.6/1.4 → 1 (0–4) | 1.6/1.1 → 1 (0–3) | 1.6/1.2 → 1 (0–3) | 9 (1–19) |
 | Buddy Hield | – | 17.8 (6.2) → 19.2 (11.1) | 10.6/10.8 → 10 (3–18) | 3.8/3.2 → 3 (1–6) | 2/2 → 2 (0–4) | 2.4/2.6 → 2 (0–5) | 15 (5–26) |
 
@@ -134,17 +140,17 @@ Line: DAL -6.5, total 226.5 (DraftKings).
 | Jett Howard | Out | 4.2 (1.8) | 1.6/1.9 | 0.2/0.1 | 0.2/0.1 | 0.4/0.4 | – |
 
 ## LAL @ DEN, 21:00 ET
-Line: DEN -5.5, total 232.5 (DraftKings).
-**LAL** (back-to-back). Out: Bronny James. Freed minutes: 2.6.
+Line: DEN -7.5, total 231.5 (Draft Kings).
+**LAL** (back-to-back). Out: Luka Doncic, Bronny James. Freed minutes: 39.
+- Without Luka Doncic: Quentin Grimes min +9.4, pts +8.2, reb +0.5, ast +1.5 (n=4 vs 21)
 - Without Bronny James: Cameron Carr min +6.1, pts +4.3, reb +0.9, ast -0.2 (n=3 vs 5)
-- Without Bronny James: Austin Reaves min +3.1, pts +6, reb +1.4, ast +0.3 (n=15 vs 6)
-- Without Bronny James: Quentin Grimes min +3.1, pts +5, reb +0.1, ast -0.1 (n=19 vs 6)
-- Without Bronny James: Sandro Mamukelashvili min -3, pts -1.2, reb +0, ast +0.1 (n=20 vs 7)
+- Without Luka Doncic: Matisse Thybulle min +4.4, pts +3.2, reb +0, ast -0.2 (n=4 vs 23)
+- Without Luka Doncic: Collin Sexton min +4, pts +6.9, reb +0.7, ast +0.3 (n=4 vs 22)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Austin Reaves | – | 37.4 (4.1) → 36.9 (29.3) | 32.2/25.8 → 28 (16–40) | 5.6/4.2 → 5 (2–9) | 7/5 → 6 (3–10) | 2.8/2.6 → 3 (1–5) | 39 (24–54) |
-| Luka Doncic | – | 36.8 (1.6) → 36.5 (28.8) | 36.4/36.4 → 35 (22–49) | 6.8/6.6 → 7 (3–11) | 8.6/7.8 → 8 (4–13) | 5.2/4.8 → 4 (2–8) | 50 (33–69) |
+| Luka Doncic | Out | 36.8 (1.6) | 36.4/36.4 | 6.8/6.6 | 8.6/7.8 | 5.2/4.8 | – |
 | Walker Kessler | – | 33.2 (1.7) → 32.6 (24.9) | 9.4/12.6 → 12 (5–20) | 10.6/11 → 11 (6–17) | 3.8/2.1 → 3 (1–6) | 0/0 → 0 (0–1) | 26 (14–38) |
 | Quentin Grimes | – | 32.6 (6.2) → 31.4 (23.2) | 16/12.6 → 14 (6–22) | 3.4/3 → 3 (1–6) | 2.8/3 → 3 (1–6) | 3/2 → 2 (0–5) | 20 (10–32) |
 | Jake LaRavia | – | 27.2 (5.6) → 27.5 (19.9) | 9/6.7 → 8 (3–15) | 4/4.4 → 4 (2–7) | 2.8/2.1 → 2 (0–4) | 1.2/1 → 1 (0–3) | 15 (6–24) |
@@ -152,6 +158,7 @@ Line: DEN -5.5, total 232.5 (DraftKings).
 | Ziaire Williams | – | 19.4 (3.8) → 19.7 (12) | 6.4/8.4 → 7 (2–14) | 2.4/2.6 → 2 (0–5) | 1/1.4 → 1 (0–2) | 1.6/1.6 → 1 (0–3) | 11 (3–19) |
 | Sandro Mamukelashvili | – | 15.8 (5) → 17.1 (9.4) | 5.8/8.2 → 7 (2–14) | 2.4/3.9 → 3 (1–6) | 1/1.5 → 1 (0–3) | 0.6/1.1 → 1 (0–2) | 12 (4–22) |
 | Collin Sexton | – | 15.4 (4.1) → 16.3 (8.7) | 9.2/9.9 → 10 (3–18) | 1.8/1.9 → 2 (0–4) | 1.8/2.2 → 2 (0–4) | 1.2/0.9 → 1 (0–3) | 13 (4–24) |
+| Adou Thiero | Day-To-Day | 10.2 (4.3) → 9.9 (2.2) | 4/2.5 → 3 (0–8) | 1.2/1.4 → 1 (0–4) | 0.4/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 5 (0–12) |
 | Bronny James | Out | 2 (2.1) | 1.2/1.1 | 0/0 | 0/0 | 0/0 | – |
 
 **DEN** (1 rest day). Out: Trevon Brazile. Freed minutes: 18.
