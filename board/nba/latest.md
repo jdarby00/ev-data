@@ -1,6 +1,6 @@
 # NBA board, 2026-12-19
 
-Slate updated 2026-12-19 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-19 17:04 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -16,14 +16,17 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 16:15 Chicago Bulls: Tre Jones not listed → Day-To-Day
 - 16:15 Los Angeles Lakers: Adou Thiero not listed → Day-To-Day
 - 16:15 Los Angeles Lakers: Luka Doncic not listed → Out
+- 17:04 Charlotte Hornets: Brandon Miller Day-To-Day → removed from report
+- 17:04 Portland Trail Blazers: Yang Hansen Out → removed from report
+- 17:04 Portland Trail Blazers: Jrue Holiday Out → removed from report
 
 ## POR @ CHA, 18:00 ET
-Line: POR -3.5, total 213.5 (Draft Kings).
-**POR** (1 rest day). Out: Damian Lillard, Jrue Holiday, Vit Krejci, Yang Hansen. Freed minutes: 76.9. Out all season so far (already in the lines): Shaedon Sharpe.
-- Without Jrue Holiday: Jayson Kent min +8.5, pts +4.6, reb +1.3, ast +0 (n=5 vs 11)
-- Without Yang Hansen: Ja Morant min +8.5, pts +4.5, reb -0.5, ast -0.2 (n=10 vs 2)
-- Without Jrue Holiday: Ja Morant min +8.1, pts +3.9, reb +1.2, ast -0.6 (n=5 vs 7)
+Line: POR -4.5, total 213.5 (DraftKings).
+**POR** (1 rest day). Out: Damian Lillard, Vit Krejci. Freed minutes: 40.3. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Damian Lillard: Chris Youngblood min -6.9, pts -4.4, reb -0.5, ast -0.8 (n=5 vs 6)
+- Without Damian Lillard: Ja Morant min +6.1, pts +3, reb +0.9, ast -0.3 (n=8 vs 4)
+- Without Vit Krejci: Ja Morant min +6.1, pts +3, reb +0.9, ast -0.3 (n=8 vs 4)
+- Without Damian Lillard: Scoot Henderson min +5.4, pts +5.1, reb +1.1, ast +1.7 (n=9 vs 18)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -31,7 +34,7 @@ Line: POR -3.5, total 213.5 (Draft Kings).
 | Toumani Camara | – | 35.6 (2.5) → 34.8 (27.1) | 14.6/13 → 14 (7–23) | 4.8/4.3 → 5 (2–9) | 2/1.5 → 2 (0–4) | 3.6/2.8 → 3 (1–6) | 21 (11–33) |
 | Ja Morant | – | 34.8 (4.5) → 32.4 (24.7) | 20/17.8 → 20 (10–30) | 3.8/3.1 → 3 (1–6) | 5/5.3 → 7 (3–12) | 1.6/1.6 → 1 (0–3) | 31 (18–45) |
 | Damian Lillard | Out | 32.4 (4.8) | 24/20.9 | 3.6/3.2 | 4/4.2 | 3.4/3.1 | – |
-| Jrue Holiday | Out | 31.4 (2.8) | 13/13.8 | 4.2/3.8 | 4.8/4.5 | 2/2.4 | – |
+| Jrue Holiday | – | 31.4 (2.8) → 30 (22.3) | 13/13.8 → 15 (7–23) | 4.2/3.8 → 4 (2–7) | 4.8/4.5 → 5 (2–9) | 2/2.4 → 2 (0–5) | 24 (13–37) |
 | Donovan Clingan | – | 28.6 (4.1) → 29.1 (21.4) | 10/11.3 → 11 (5–19) | 9/11 → 11 (6–17) | 2.8/2.2 → 2 (0–5) | 0.4/0.8 → 0 (0–2) | 25 (13–38) |
 | Scoot Henderson | – | 26.2 (4.8) → 26.4 (18.7) | 12/11.6 → 13 (6–22) | 2.8/2.7 → 3 (1–5) | 2.8/2.1 → 3 (1–6) | 2.6/1.6 → 2 (0–4) | 20 (9–31) |
 | Sidy Cissoko | – | 25.6 (3.8) → 26 (18.3) | 7.2/7.9 → 7 (2–13) | 4.4/3.9 → 3 (1–7) | 2.2/1.8 → 2 (0–4) | 1.4/1.4 → 1 (0–3) | 12 (5–21) |
@@ -46,7 +49,7 @@ Line: POR -3.5, total 213.5 (Draft Kings).
 | Naz Reid | – | 33.8 (3.1) → 33.5 (25.8) | 11/16.6 → 14 (7–23) | 9/8.3 → 8 (4–13) | 3/2.5 → 3 (1–5) | 2/2.3 → 2 (0–4) | 25 (14–38) |
 | Coby White | – | 31 (2.3) → 29.1 (21.4) | 19.8/18.1 → 20 (10–31) | 3.2/2.8 → 3 (1–6) | 5.6/4.3 → 4 (2–8) | 2.8/2.4 → 3 (1–5) | 28 (16–42) |
 | Grayson Allen | – | 30.8 (3.9) → 30.2 (22.5) | 15.2/14.5 → 16 (8–25) | 2.2/3.1 → 3 (1–5) | 3/3.1 → 3 (1–6) | 2.8/3 → 3 (1–6) | 22 (12–34) |
-| Brandon Miller | Day-To-Day | 30 (5.1) → 29.5 (21.8) | 17.8/19.2 → 18 (9–28) | 7.2/4.8 → 5 (2–9) | 3.6/3 → 3 (1–6) | 2.2/2.6 → 2 (0–5) | 27 (15–40) |
+| Brandon Miller | – | 30 (5.1) → 29.5 (21.8) | 17.8/19.2 → 18 (9–28) | 7.2/4.8 → 5 (2–9) | 3.6/3 → 3 (1–6) | 2.2/2.6 → 2 (0–5) | 27 (15–40) |
 | Moussa Diabate | – | 26.6 (6) → 26.8 (18.8) | 10.6/10.3 → 9 (3–16) | 9.8/10.3 → 9 (5–15) | 1.2/2.1 → 1 (0–4) | 0/0 → 0 (0–0) | 20 (10–32) |
 | Grant Williams | – | 21.8 (3.5) → 22.1 (14.4) | 7.6/7.8 → 7 (2–14) | 2/2.7 → 3 (1–6) | 1.2/0.8 → 1 (0–3) | 2/1.8 → 2 (0–4) | 12 (4–21) |
 | Royce O'Neale | – | 19.6 (6.9) → 19.3 (10.4) | 4.4/4.9 → 5 (1–11) | 2.8/3.1 → 3 (1–6) | 0.8/0.7 → 1 (0–3) | 1.4/1.3 → 1 (0–3) | 9 (2–18) |
@@ -56,7 +59,7 @@ Line: POR -3.5, total 213.5 (Draft Kings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## ORL @ ATL, 19:00 ET
-Line: ATL -4.5, total 217.5 (Draft Kings).
+Line: ATL -4.5, total 216.5 (DraftKings).
 **ORL** (back-to-back). Out: Paolo Banchero, Franz Wagner. Freed minutes: 69.1. Out all season so far (already in the lines): Noah Penda, Jonathan Isaac, Izaiyah Nelson.
 - Without Franz Wagner: Goga Bitadze min +14.3, pts +7.1, reb +4, ast +0.9 (n=3 vs 21)
 - Without Franz Wagner: Jase Richardson min -9.8, pts -0.4, reb -0.4, ast -0.8 (n=2 vs 16)
@@ -98,7 +101,7 @@ Line: ATL -4.5, total 217.5 (Draft Kings).
 | Jock Landale | – | 15 (6.5) → 15.5 (7) | 8.8/7.2 → 7 (1–15) | 4.2/4.6 → 4 (1–8) | 0.6/1.4 → 1 (0–3) | 1.4/0.8 → 1 (0–2) | 12 (3–23) |
 
 ## CHI @ DAL, 20:00 ET
-Line: DAL -6.5, total 226.5 (Draft Kings).
+Line: DAL -6.5, total 226.5 (DraftKings).
 **CHI** (back-to-back). Out: Caleb Wilson. Freed minutes: 30.7.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Caleb Wilson: Isaac Okoro min +10.1, pts +4.9, reb +2.2, ast +0.8 (n=17 vs 10)
@@ -140,7 +143,7 @@ Line: DAL -6.5, total 226.5 (Draft Kings).
 | Jett Howard | Out | 4.2 (1.8) | 1.6/1.9 | 0.2/0.1 | 0.2/0.1 | 0.4/0.4 | – |
 
 ## LAL @ DEN, 21:00 ET
-Line: DEN -7.5, total 231.5 (Draft Kings).
+Line: DEN -7.5, total 231.5 (DraftKings).
 **LAL** (back-to-back). Out: Luka Doncic, Bronny James. Freed minutes: 39.
 - Without Luka Doncic: Quentin Grimes min +9.4, pts +8.2, reb +0.5, ast +1.5 (n=4 vs 21)
 - Without Bronny James: Cameron Carr min +6.1, pts +4.3, reb +0.9, ast -0.2 (n=3 vs 5)

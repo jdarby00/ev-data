@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_et": "2026-12-19 16:15",
+ "updated_et": "2026-12-19 17:04",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,10 +12,10 @@
    "away_name": "Portland Trail Blazers",
    "home_name": "Charlotte Hornets",
    "state": "pre",
-   "spread_text": "POR -3.5",
-   "spread": 3.5,
+   "spread_text": "POR -4.5",
+   "spread": 4.5,
    "total": 213.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -28,8 +28,8 @@
    "state": "pre",
    "spread_text": "ATL -4.5",
    "spread": -4.5,
-   "total": 217.5,
-   "odds_source": "Draft Kings",
+   "total": 216.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "DAL -6.5",
    "spread": -6.5,
    "total": 226.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -57,7 +57,7 @@
    "spread_text": "DEN -7.5",
    "spread": -7.5,
    "total": 231.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -66,9 +66,9 @@
    {
     "player": "Aaron Wiggins",
     "status": "Out",
-    "detail": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+    "detail": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.",
     "type": "out",
-    "updated": "2026-12-18T22:07Z"
+    "updated": "2026-12-19T21:43Z"
    },
    {
     "player": "Mouhamed Gueye",
@@ -107,13 +107,6 @@
    }
   ],
   "Charlotte Hornets": [
-   {
-    "player": "Brandon Miller",
-    "status": "Day-To-Day",
-    "detail": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T18:26Z"
-   },
    {
     "player": "Kon Knueppel",
     "status": "Out",
@@ -302,20 +295,6 @@
   ],
   "Portland Trail Blazers": [
    {
-    "player": "Yang Hansen",
-    "status": "Out",
-    "detail": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
-    "type": "out",
-    "updated": "2026-12-18T22:08Z"
-   },
-   {
-    "player": "Jrue Holiday",
-    "status": "Out",
-    "detail": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
-    "type": "out",
-    "updated": "2026-12-18T22:04Z"
-   },
-   {
     "player": "Damian Lillard",
     "status": "Out",
     "detail": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
@@ -408,6 +387,27 @@
    "player": "Luka Doncic",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-19 17:04",
+   "team": "Charlotte Hornets",
+   "player": "Brandon Miller",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 17:04",
+   "team": "Portland Trail Blazers",
+   "player": "Yang Hansen",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 17:04",
+   "team": "Portland Trail Blazers",
+   "player": "Jrue Holiday",
+   "from": "Out",
+   "to": "removed from report"
   }
  ]
 }
