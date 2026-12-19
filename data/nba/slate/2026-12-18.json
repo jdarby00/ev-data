@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated_et": "2026-12-18 17:45",
+ "updated_et": "2026-12-18 19:36",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "CHA",
    "away_name": "Oklahoma City Thunder",
    "home_name": "Charlotte Hornets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -3.5",
    "spread": 3.5,
    "total": 211.5,
@@ -25,7 +25,7 @@
    "home": "TOR",
    "away_name": "Golden State Warriors",
    "home_name": "Toronto Raptors",
-   "state": "pre",
+   "state": "in",
    "spread_text": "GS -2.5",
    "spread": 2.5,
    "total": 226.5,
@@ -39,7 +39,7 @@
    "home": "WSH",
    "away_name": "New York Knicks",
    "home_name": "Washington Wizards",
-   "state": "pre",
+   "state": "in",
    "spread_text": "NY -7.5",
    "spread": 7.5,
    "total": 219.5,
@@ -54,9 +54,9 @@
    "away_name": "Orlando Magic",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "ORL -3.5",
-   "spread": 3.5,
-   "total": 214.5,
+   "spread_text": "ORL -2.5",
+   "spread": 2.5,
+   "total": 215.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "BOS -12.5",
    "spread": -12.5,
-   "total": 223.5,
+   "total": 225.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -82,9 +82,9 @@
    "away_name": "Cleveland Cavaliers",
    "home_name": "Detroit Pistons",
    "state": "pre",
-   "spread_text": "DET -1.5",
-   "spread": -1.5,
-   "total": 222.5,
+   "spread_text": "CLE -1.5",
+   "spread": 1.5,
+   "total": 223.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -98,7 +98,7 @@
    "state": "pre",
    "spread_text": "HOU -5.5",
    "spread": 5.5,
-   "total": 222.5,
+   "total": 223.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -110,9 +110,9 @@
    "away_name": "LA Clippers",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -10.5",
-   "spread": -10.5,
-   "total": 230.5,
+   "spread_text": "MIA -9.5",
+   "spread": -9.5,
+   "total": 231.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -124,9 +124,9 @@
    "away_name": "Phoenix Suns",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "PHX -6.5",
-   "spread": 6.5,
-   "total": 226.5,
+   "spread_text": "PHX -7.5",
+   "spread": 7.5,
+   "total": 223.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -138,9 +138,9 @@
    "away_name": "Los Angeles Lakers",
    "home_name": "Minnesota Timberwolves",
    "state": "pre",
-   "spread_text": "MIN -2.5",
-   "spread": -2.5,
-   "total": 224.5,
+   "spread_text": "MIN -1.5",
+   "spread": -1.5,
+   "total": 225.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -154,7 +154,7 @@
    "state": "pre",
    "spread_text": "NO -8.5",
    "spread": -8.5,
-   "total": 231.5,
+   "total": 232.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   },
@@ -168,7 +168,7 @@
    "state": "pre",
    "spread_text": "SA -12.5",
    "spread": -12.5,
-   "total": 224.5,
+   "total": 225.5,
    "odds_source": "Draft Kings",
    "season_type": 2
   }
@@ -177,26 +177,19 @@
   "Boston Celtics": [
    {
     "player": "Baylor Scheierman",
-    "status": "Day-To-Day",
-    "detail": "Scheierman (rest) is listed as questionable for Friday's game against the Jazz.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T22:17Z"
-   },
-   {
-    "player": "Payton Pritchard",
     "status": "Out",
-    "detail": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
+    "detail": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
     "type": "out",
-    "updated": "2026-12-17T22:14Z"
+    "updated": "2026-12-18T23:29Z"
    }
   ],
   "Brooklyn Nets": [
    {
     "player": "Egor Demin",
-    "status": "Day-To-Day",
-    "detail": "Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-18T15:33Z"
+    "status": "Out",
+    "detail": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
+    "type": "out",
+    "updated": "2026-12-18T22:43Z"
    },
    {
     "player": "Nolan Traore",
@@ -225,10 +218,10 @@
   "Chicago Bulls": [
    {
     "player": "Noa Essengue",
-    "status": "Day-To-Day",
-    "detail": "Essengue (neck) is probable to play Friday against the Spurs.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T18:33Z"
+    "status": "Out",
+    "detail": "Essengue (neck) is out for Friday's game against the Spurs.",
+    "type": "out",
+    "updated": "2026-12-18T23:48Z"
    },
    {
     "player": "Caleb Wilson",
@@ -263,13 +256,6 @@
     "updated": "2026-12-18T18:00Z"
    },
    {
-    "player": "Isaiah Joe",
-    "status": "Day-To-Day",
-    "detail": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T22:10Z"
-   },
-   {
     "player": "Cade Cunningham",
     "status": "Out",
     "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
@@ -300,13 +286,6 @@
     "updated": "2026-12-18T17:50Z"
    },
    {
-    "player": "Stephen Curry",
-    "status": "Day-To-Day",
-    "detail": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T21:35Z"
-   },
-   {
     "player": "Moses Moody",
     "status": "Out",
     "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
@@ -331,26 +310,26 @@
   "Houston Rockets": [
    {
     "player": "Steven Adams",
-    "status": "Day-To-Day",
-    "detail": "Adams (back) is questionable for Friday's game against Memphis.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T23:17Z"
+    "status": "Out",
+    "detail": "Adams (back) has been ruled out for Friday's game at Memphis.",
+    "type": "out",
+    "updated": "2026-12-18T23:47Z"
    }
   ],
   "LA Clippers": [
+   {
+    "player": "Aaron Gordon",
+    "status": "Out",
+    "detail": "Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
+    "type": "out",
+    "updated": "2026-12-18T22:43Z"
+   },
    {
     "player": "Zeke Nnaji",
     "status": "Out",
     "detail": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
     "type": "out",
     "updated": "2026-12-17T22:16Z"
-   },
-   {
-    "player": "Aaron Gordon",
-    "status": "Out",
-    "detail": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
-    "type": "out",
-    "updated": "2026-12-17T22:15Z"
    },
    {
     "player": "Bradley Beal",
@@ -369,13 +348,6 @@
   ],
   "Los Angeles Lakers": [
    {
-    "player": "Luka Doncic",
-    "status": "Day-To-Day",
-    "detail": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T23:10Z"
-   },
-   {
     "player": "Bronny James",
     "status": "Out",
     "detail": "James (illness) is listed as out for Friday's game in Minnesota.",
@@ -386,10 +358,10 @@
   "Memphis Grizzlies": [
    {
     "player": "Quinten Post",
-    "status": "Day-To-Day",
+    "status": "Out",
     "detail": "Post (ankle) is doubtful for Friday's game against Houston.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T23:19Z"
+    "type": "out",
+    "updated": "2026-12-19T00:31Z"
    },
    {
     "player": "Karim Lopez",
@@ -436,41 +408,41 @@
   ],
   "Miami Heat": [
    {
+    "player": "Davion Mitchell",
+    "status": "Out",
+    "detail": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.",
+    "type": "out",
+    "updated": "2026-12-18T23:20Z"
+   },
+   {
     "player": "Andrew Wiggins",
     "status": "Out",
     "detail": "Wiggins (personal) is out for Friday's game against the Clippers.",
     "type": "out",
     "updated": "2026-12-18T18:06Z"
-   },
-   {
-    "player": "Davion Mitchell",
-    "status": "Day-To-Day",
-    "detail": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
-    "type": "day-to-day",
-    "updated": "2026-12-18T18:04Z"
    }
   ],
   "Milwaukee Bucks": [
+   {
+    "player": "Caris LeVert",
+    "status": "Out",
+    "detail": "LeVert (knee) won't play Friday against the Suns.",
+    "type": "out",
+    "updated": "2026-12-19T00:10Z"
+   },
+   {
+    "player": "Tyler Herro",
+    "status": "Out",
+    "detail": "Herro (foot) has been ruled out for Friday's game against the Suns.",
+    "type": "out",
+    "updated": "2026-12-19T00:09Z"
+   },
    {
     "player": "Nate Ament",
     "status": "Out",
     "detail": "Ament (back) is listed as out for Friday's game against the Suns.",
     "type": "out",
     "updated": "2026-12-18T19:03Z"
-   },
-   {
-    "player": "Caris LeVert",
-    "status": "Day-To-Day",
-    "detail": "LeVert (left knee soreness) is questionable for Friday's game against Phoenix.",
-    "type": "day-to-day",
-    "updated": "2026-12-18T19:00Z"
-   },
-   {
-    "player": "Tyler Herro",
-    "status": "Day-To-Day",
-    "detail": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
-    "type": "day-to-day",
-    "updated": "2026-12-18T00:05Z"
    },
    {
     "player": "Jaime Jaquez Jr.",
@@ -551,9 +523,16 @@
    {
     "player": "Mohamed Diawara",
     "status": "Out",
-    "detail": "Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+    "detail": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
     "type": "out",
-    "updated": "2026-12-18T15:23Z"
+    "updated": "2026-12-18T22:56Z"
+   },
+   {
+    "player": "Landry Shamet",
+    "status": "Out",
+    "detail": "Shamet won't play Friday against the Wizards due to a right calf injury.",
+    "type": "out",
+    "updated": "2026-12-18T22:49Z"
    },
    {
     "player": "Miles McBride",
@@ -610,10 +589,10 @@
   "Orlando Magic": [
    {
     "player": "Wendell Carter Jr.",
-    "status": "Day-To-Day",
-    "detail": "Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
-    "type": "day-to-day",
-    "updated": "2026-12-18T17:33Z"
+    "status": "Out",
+    "detail": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+    "type": "out",
+    "updated": "2026-12-18T23:07Z"
    },
    {
     "player": "Noah Penda",
@@ -655,9 +634,9 @@
    {
     "player": "Luke Kennard",
     "status": "Out",
-    "detail": "Kennard (back) won't play in Friday's game against the Bucks.",
+    "detail": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-18T22:26Z"
+    "updated": "2026-12-19T00:31Z"
    },
    {
     "player": "Koa Peat",
@@ -775,11 +754,11 @@
   ],
   "Washington Wizards": [
    {
-    "player": "Alex Sarr",
-    "status": "Day-To-Day",
-    "detail": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
-    "type": "day-to-day",
-    "updated": "2026-12-18T17:55Z"
+    "player": "Anthony Davis",
+    "status": "Out",
+    "detail": "Davis (back) has been ruled out for Friday's game against the Knicks.",
+    "type": "out",
+    "updated": "2026-12-18T23:07Z"
    },
    {
     "player": "Tristan Vukcevic",
@@ -922,6 +901,118 @@
    "team": "Toronto Raptors",
    "player": "Collin Murray-Boyles",
    "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Boston Celtics",
+   "player": "Baylor Scheierman",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Boston Celtics",
+   "player": "Payton Pritchard",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Brooklyn Nets",
+   "player": "Egor Demin",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Chicago Bulls",
+   "player": "Noa Essengue",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Detroit Pistons",
+   "player": "Isaiah Joe",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Golden State Warriors",
+   "player": "Stephen Curry",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Houston Rockets",
+   "player": "Steven Adams",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Los Angeles Lakers",
+   "player": "Luka Doncic",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Memphis Grizzlies",
+   "player": "Quinten Post",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Miami Heat",
+   "player": "Davion Mitchell",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Milwaukee Bucks",
+   "player": "Caris LeVert",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Milwaukee Bucks",
+   "player": "Tyler Herro",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "New York Knicks",
+   "player": "Landry Shamet",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Orlando Magic",
+   "player": "Wendell Carter Jr.",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Washington Wizards",
+   "player": "Anthony Davis",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-18 19:36",
+   "team": "Washington Wizards",
+   "player": "Alex Sarr",
+   "from": "Day-To-Day",
    "to": "removed from report"
   }
  ]
