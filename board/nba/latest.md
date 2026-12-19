@@ -1,6 +1,6 @@
 # NBA board, 2026-12-19
 
-Slate updated 2026-12-19 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-19 14:18 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -85,7 +85,7 @@ Line: ATL -4.5, total 216.5 (DraftKings).
 | Jock Landale | – | 15 (6.5) → 15.5 (7) | 8.8/7.2 → 7 (1–15) | 4.2/4.6 → 4 (1–8) | 0.6/1.4 → 1 (0–3) | 1.4/0.8 → 1 (0–2) | 12 (3–23) |
 
 ## CHI @ DAL, 20:00 ET
-Line: DAL -6.5, total 227.5 (DraftKings).
+Line: DAL -6.5, total 226.5 (DraftKings).
 **CHI** (back-to-back). Out: Caleb Wilson. Freed minutes: 30.7.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Caleb Wilson: Isaac Okoro min +10.1, pts +4.9, reb +2.2, ast +0.8 (n=17 vs 10)
