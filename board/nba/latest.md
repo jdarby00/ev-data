@@ -1,14 +1,11 @@
 # NBA board, 2026-12-19
 
-Slate updated 2026-12-19 17:04 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-19 18:54 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:45 Chicago Bulls: Josh Giddey not listed → Day-To-Day
-- 14:45 Denver Nuggets: Derrick Jones Jr. Day-To-Day → removed from report
-- 14:45 Denver Nuggets: Rui Hachimura Day-To-Day → removed from report
 - 14:45 Denver Nuggets: Kris Dunn Day-To-Day → removed from report
 - 16:15 Chicago Bulls: Norman Powell not listed → Day-To-Day
 - 16:15 Chicago Bulls: Patrick Williams not listed → Day-To-Day
@@ -19,6 +16,11 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 17:04 Charlotte Hornets: Brandon Miller Day-To-Day → removed from report
 - 17:04 Portland Trail Blazers: Yang Hansen Out → removed from report
 - 17:04 Portland Trail Blazers: Jrue Holiday Out → removed from report
+- 18:54 Chicago Bulls: Noa Essengue Day-To-Day → Out
+- 18:54 Chicago Bulls: Jalen Smith Day-To-Day → Out
+- 18:54 Chicago Bulls: Norman Powell Day-To-Day → removed from report
+- 18:54 Chicago Bulls: Tre Jones Day-To-Day → removed from report
+- 18:54 Orlando Magic: Wendell Carter Jr. Day-To-Day → removed from report
 
 ## POR @ CHA, 18:00 ET
 Line: POR -4.5, total 213.5 (DraftKings).
@@ -59,7 +61,7 @@ Line: POR -4.5, total 213.5 (DraftKings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## ORL @ ATL, 19:00 ET
-Line: ATL -4.5, total 216.5 (DraftKings).
+Line: ATL -3.5, total 218.5 (DraftKings).
 **ORL** (back-to-back). Out: Paolo Banchero, Franz Wagner. Freed minutes: 69.1. Out all season so far (already in the lines): Noah Penda, Jonathan Isaac, Izaiyah Nelson.
 - Without Franz Wagner: Goga Bitadze min +14.3, pts +7.1, reb +4, ast +0.9 (n=3 vs 21)
 - Without Franz Wagner: Jase Richardson min -9.8, pts -0.4, reb -0.4, ast -0.8 (n=2 vs 16)
@@ -75,7 +77,7 @@ Line: ATL -4.5, total 216.5 (DraftKings).
 | Anthony Black | – | 30 (4.3) → 30.6 (23) | 11.4/13.5 → 13 (5–21) | 4.6/5 → 4 (2–8) | 5.2/5.2 → 4 (2–8) | 1.8/1.6 → 1 (0–3) | 21 (11–33) |
 | Goga Bitadze | – | 29.6 (6.3) → 26.4 (18.1) | 9.6/5.8 → 9 (3–16) | 9.6/5.8 → 8 (4–14) | 1.4/0.9 → 1 (0–3) | 0/0 → 0 (0–0) | 19 (9–30) |
 | Jalen Suggs | – | 28.2 (4.5) → 28.8 (21.1) | 21.4/12.4 → 17 (8–27) | 6.2/5.5 → 5 (2–9) | 5.6/4.8 → 5 (2–9) | 2.6/1.7 → 2 (0–4) | 28 (15–42) |
-| Wendell Carter Jr. | Day-To-Day | 27.2 (5.3) → 28.6 (20.9) | 11/12.1 → 11 (4–18) | 8.6/8.8 → 8 (4–13) | 0.6/1.4 → 1 (0–3) | 1/1 → 1 (0–2) | 20 (10–31) |
+| Wendell Carter Jr. | – | 27.2 (5.3) → 28.6 (20.9) | 11/12.1 → 11 (4–18) | 8.6/8.8 → 8 (4–13) | 0.6/1.4 → 1 (0–3) | 1/1 → 1 (0–2) | 20 (10–31) |
 | Kevin Porter Jr. | – | 19.8 (3.3) → 20.3 (12.7) | 13.4/10.3 → 11 (4–19) | 3.2/3.6 → 3 (1–6) | 2.4/2.4 → 3 (1–7) | 1.4/1 → 1 (0–2) | 17 (7–29) |
 | Nikola Vucevic | – | 15.8 (7.4) → 18 (8.5) | 4.6/4.3 → 7 (1–15) | 6/4 → 5 (2–10) | 1.4/1.2 → 2 (0–4) | 0.2/0.5 → 0 (0–2) | 15 (4–27) |
 | Jevon Carter | – | 12 (7.4) → 13.4 (3.8) | 3.2/4.7 → 4 (0–11) | 0.2/1 → 1 (0–3) | 1.6/1.6 → 1 (0–3) | 0.4/1.2 → 1 (0–3) | 7 (0–15) |
@@ -101,24 +103,24 @@ Line: ATL -4.5, total 216.5 (DraftKings).
 | Jock Landale | – | 15 (6.5) → 15.5 (7) | 8.8/7.2 → 7 (1–15) | 4.2/4.6 → 4 (1–8) | 0.6/1.4 → 1 (0–3) | 1.4/0.8 → 1 (0–2) | 12 (3–23) |
 
 ## CHI @ DAL, 20:00 ET
-Line: DAL -6.5, total 226.5 (DraftKings).
-**CHI** (back-to-back). Out: Caleb Wilson. Freed minutes: 30.7.
+Line: DAL -5.5, total 227.5 (DraftKings).
+**CHI** (back-to-back). Out: Caleb Wilson, Jalen Smith, Noa Essengue. Freed minutes: 69.7.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
+- Without Jalen Smith: Zach Collins min +12, pts +3.9, reb +1.1, ast +2.8 (n=3 vs 12)
 - Without Caleb Wilson: Isaac Okoro min +10.1, pts +4.9, reb +2.2, ast +0.8 (n=17 vs 10)
 - Without Caleb Wilson: Buddy Hield min +9.6, pts +7.6, reb +2.1, ast +0.6 (n=17 vs 8)
-- Without Caleb Wilson: Leonard Miller min -7.1, pts -2.8, reb -1.4, ast +0.3 (n=6 vs 9)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Isaac Okoro | – | 30 (5.3) → 28.2 (20.5) | 13.6/8.3 → 10 (4–18) | 3.4/2.8 → 3 (1–5) | 2.4/1.9 → 2 (0–4) | 1.8/1.1 → 1 (0–3) | 15 (7–25) |
-| Norman Powell | Day-To-Day | 29.8 (3.9) → 29.4 (21.7) | 20.4/21 → 21 (11–32) | 2/2.6 → 2 (1–5) | 1.8/2.2 → 2 (0–4) | 2.6/2.5 → 2 (1–5) | 26 (14–39) |
+| Norman Powell | – | 29.8 (3.9) → 29.4 (21.7) | 20.4/21 → 21 (11–32) | 2/2.6 → 2 (1–5) | 1.8/2.2 → 2 (0–4) | 2.6/2.5 → 2 (1–5) | 26 (14–39) |
 | Josh Giddey | Day-To-Day | 29.4 (5.1) → 29.7 (22) | 12.6/10.8 → 13 (6–21) | 7.8/6.6 → 8 (4–12) | 7.6/8.8 → 8 (4–13) | 1.6/1.2 → 1 (0–3) | 29 (16–43) |
 | Matas Buzelis | – | 27.6 (5.2) → 27.9 (20.2) | 14.2/15.7 → 15 (7–24) | 4/4.7 → 4 (2–8) | 2.4/2 → 2 (0–4) | 2.2/2.1 → 2 (0–4) | 22 (11–34) |
 | Caleb Wilson | Out | 26.8 (6.7) | 17/18.9 | 5.4/6.2 | 1.6/1.9 | 3/2.3 | – |
-| Jalen Smith | Day-To-Day | 25.8 (3.6) → 25.5 (17.8) | 9.4/12.8 → 11 (4–19) | 7.8/7.5 → 7 (3–12) | 2.4/2.4 → 2 (0–4) | 1.4/2 → 2 (0–4) | 21 (10–33) |
+| Jalen Smith | Out | 25.8 (3.6) | 9.4/12.8 | 7.8/7.5 | 2.4/2.4 | 1.4/2 | – |
 | Nic Claxton | – | 22.2 (4) → 21.7 (14) | 8/8.1 → 8 (2–15) | 5.2/4.5 → 5 (2–9) | 1.4/1.2 → 2 (0–4) | 0/0 → 0 (0–0) | 15 (6–26) |
 | Patrick Williams | Day-To-Day | 20.4 (3.6) → 20.2 (12.5) | 5.8/6.4 → 6 (1–12) | 2.4/2.8 → 3 (1–5) | 1.6/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–3) | 11 (3–19) |
-| Tre Jones | Day-To-Day | 19.8 (5.3) → 20.9 (13.3) | 13.8/12.1 → 12 (5–21) | 1.8/2.4 → 2 (0–5) | 5/4.6 → 5 (2–9) | 0.2/0.3 → 0 (0–1) | 19 (9–32) |
+| Tre Jones | – | 19.8 (5.3) → 20.9 (13.3) | 13.8/12.1 → 12 (5–21) | 1.8/2.4 → 2 (0–5) | 5/4.6 → 5 (2–9) | 0.2/0.3 → 0 (0–1) | 19 (9–32) |
 | Jordan Hawkins | – | 19.2 (8.5) → 16.2 (5.5) | 8/6.8 → 6 (0–14) | 1.6/1.4 → 1 (0–4) | 1.6/1.1 → 1 (0–3) | 1.6/1.2 → 1 (0–3) | 9 (1–19) |
 | Buddy Hield | – | 17.8 (6.2) → 19.2 (11.1) | 10.6/10.8 → 10 (3–18) | 3.8/3.2 → 3 (1–6) | 2/2 → 2 (0–4) | 2.4/2.6 → 2 (0–5) | 15 (5–26) |
 

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_et": "2026-12-19 17:04",
+ "updated_et": "2026-12-19 18:54",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "CHA",
    "away_name": "Portland Trail Blazers",
    "home_name": "Charlotte Hornets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "POR -4.5",
    "spread": 4.5,
    "total": 213.5,
@@ -26,9 +26,9 @@
    "away_name": "Orlando Magic",
    "home_name": "Atlanta Hawks",
    "state": "pre",
-   "spread_text": "ATL -4.5",
-   "spread": -4.5,
-   "total": 216.5,
+   "spread_text": "ATL -3.5",
+   "spread": -3.5,
+   "total": 218.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -40,9 +40,9 @@
    "away_name": "Chicago Bulls",
    "home_name": "Dallas Mavericks",
    "state": "pre",
-   "spread_text": "DAL -6.5",
-   "spread": -6.5,
-   "total": 226.5,
+   "spread_text": "DAL -5.5",
+   "spread": -5.5,
+   "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -117,11 +117,18 @@
   ],
   "Chicago Bulls": [
    {
-    "player": "Norman Powell",
-    "status": "Day-To-Day",
-    "detail": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T19:47Z"
+    "player": "Noa Essengue",
+    "status": "Out",
+    "detail": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+    "type": "out",
+    "updated": "2026-12-19T23:46Z"
+   },
+   {
+    "player": "Jalen Smith",
+    "status": "Out",
+    "detail": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
+    "type": "out",
+    "updated": "2026-12-19T23:44Z"
    },
    {
     "player": "Patrick Williams",
@@ -129,27 +136,6 @@
     "detail": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
     "type": "day-to-day",
     "updated": "2026-12-19T19:44Z"
-   },
-   {
-    "player": "Jalen Smith",
-    "status": "Day-To-Day",
-    "detail": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T19:43Z"
-   },
-   {
-    "player": "Tre Jones",
-    "status": "Day-To-Day",
-    "detail": "Jones is questionable for Saturday's game against Dallas due to an illness.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T19:40Z"
-   },
-   {
-    "player": "Noa Essengue",
-    "status": "Day-To-Day",
-    "detail": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T19:36Z"
    },
    {
     "player": "Josh Giddey",
@@ -170,9 +156,9 @@
    {
     "player": "Sergio de Larrea",
     "status": "Out",
-    "detail": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
+    "detail": "De Larrea (knee) won't play Saturday versus the Bulls.",
     "type": "out",
-    "updated": "2026-12-19T19:30Z"
+    "updated": "2026-12-19T23:24Z"
    },
    {
     "player": "Tarik Biberovic",
@@ -250,13 +236,6 @@
    }
   ],
   "Orlando Magic": [
-   {
-    "player": "Wendell Carter Jr.",
-    "status": "Day-To-Day",
-    "detail": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T18:22Z"
-   },
    {
     "player": "Noah Penda",
     "status": "Out",
@@ -407,6 +386,41 @@
    "team": "Portland Trail Blazers",
    "player": "Jrue Holiday",
    "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 18:54",
+   "team": "Chicago Bulls",
+   "player": "Noa Essengue",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-19 18:54",
+   "team": "Chicago Bulls",
+   "player": "Jalen Smith",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-19 18:54",
+   "team": "Chicago Bulls",
+   "player": "Norman Powell",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 18:54",
+   "team": "Chicago Bulls",
+   "player": "Tre Jones",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-19 18:54",
+   "team": "Orlando Magic",
+   "player": "Wendell Carter Jr.",
+   "from": "Day-To-Day",
    "to": "removed from report"
   }
  ]
