@@ -57,7 +57,8 @@
   "recheck_1457": "2026-12-20T19:57:00Z",
   "recheck_1525": "2026-12-20T20:25:00Z",
   "record_0640": "2026-12-20T11:40:00Z",
-  "sgo_1045": "2026-12-20T15:45:00Z"
+  "sgo_1045": "2026-12-20T15:45:00Z",
+  "sgo_1620": "2026-12-20T21:20:06Z"
  },
  "log": [
   "2026-12-20T06:10:36Z hand-over to a fresh clock run",
@@ -129,7 +130,8 @@
   "2026-12-20T21:13:00Z fclose@2026-12-20T21:13:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-20T21:15:00Z mscreen_1615: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)",
   "2026-12-20T21:19:06Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-20T21:20:03Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)"
+  "2026-12-20T21:20:03Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
+  "2026-12-20T21:20:06Z sgo_1620: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)"
  ],
  "watch": "91656a2bf6576a39c808db91c6c094e3a47fab4a"
 }
