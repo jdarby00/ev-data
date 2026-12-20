@@ -12,8 +12,10 @@
   "cbbscreen_1605": "2026-12-19T21:05:00Z",
   "close:2026-12-19T23:10:00Z": "2026-12-19T22:58:00Z",
   "close:2026-12-20T00:10:00Z": "2026-12-19T23:58:00Z",
+  "close:2026-12-20T01:10:00Z": "2026-12-20T00:58:00Z",
   "close@2026-12-19T22:58:00Z": "2026-12-19T22:58:00Z",
   "close@2026-12-19T23:58:00Z": "2026-12-19T23:58:00Z",
+  "close@2026-12-20T00:58:00Z": "2026-12-20T00:58:00Z",
   "escreen_1040": "2026-12-19T15:40:02Z",
   "escreen_1620": "2026-12-19T21:20:00Z",
   "fclose:2026-12-19T12:30:00Z": "2026-12-19T12:18:00Z",
@@ -159,7 +161,8 @@
   "2026-12-19T23:58:00Z close@2026-12-19T23:58:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-20T00:34:44Z hand-over to a fresh clock run",
   "2026-12-20T00:35:35Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
-  "2026-12-20T00:48:00Z fclose@2026-12-20T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
+  "2026-12-20T00:48:00Z fclose@2026-12-20T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
+  "2026-12-20T00:58:00Z close@2026-12-20T00:58:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
- "watch": "b85b1cc2a912b7ad222b1177707f38a6b275c1f6"
+ "watch": "236868324dc11e2f8cd12773152fc76367752095"
 }
