@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_et": "2026-12-20 14:35",
+ "updated_et": "2026-12-20 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "OKC -1.5",
    "spread": 1.5,
-   "total": 228.5,
+   "total": 229.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -677,13 +677,6 @@
     "updated": "2026-12-17T19:26Z"
    },
    {
-    "player": "Kevin McCullar Jr.",
-    "status": "Day-To-Day",
-    "detail": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
-    "type": "day-to-day",
-    "updated": "2026-12-17T16:15Z"
-   },
-   {
     "player": "Trayce Jackson-Davis",
     "status": "Out",
     "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
@@ -806,6 +799,13 @@
    "at_et": "2026-12-20 14:35",
    "team": "Washington Wizards",
    "player": "Anthony Davis",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 14:45",
+   "team": "Toronto Raptors",
+   "player": "Kevin McCullar Jr.",
    "from": "Day-To-Day",
    "to": "removed from report"
   }

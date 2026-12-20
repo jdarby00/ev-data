@@ -1,6 +1,6 @@
 # NBA board, 2026-12-20
 
-Slate updated 2026-12-20 14:35 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-20 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -16,6 +16,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:35 Toronto Raptors: Jamal Shead Day-To-Day → removed from report
 - 14:35 Washington Wizards: Tre Johnson Day-To-Day → Out
 - 14:35 Washington Wizards: Anthony Davis Day-To-Day → removed from report
+- 14:45 Toronto Raptors: Kevin McCullar Jr. Day-To-Day → removed from report
 
 ## WSH @ BKN, 15:00 ET
 Line: BKN -1.5, total 223.5 (DraftKings).
@@ -218,7 +219,7 @@ Line: MIA -13.5, total 232.5 (DraftKings).
 | Myron Gardner | – | 14.6 (6.2) → 13.3 (5.1) | 3.8/3.2 → 4 (0–9) | 2.6/2.2 → 3 (0–7) | 0.8/0.7 → 1 (0–3) | 0.6/0.5 → 0 (0–2) | 8 (1–17) |
 
 ## OKC @ ATL, 19:00 ET
-Line: OKC -1.5, total 228.5 (DraftKings).
+Line: OKC -1.5, total 229.5 (DraftKings).
 **OKC** (1 rest day). Out: Jalen Williams, Chet Holmgren, Ajay Mitchell, Alex Caruso, Cason Wallace. Freed minutes: 128.3. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +18, pts +6.2, reb +3.2, ast +1.4 (n=24 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +18, pts +6.2, reb +3.2, ast +1.4 (n=24 vs 3)
