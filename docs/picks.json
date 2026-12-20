@@ -1,365 +1,61 @@
 {
- "date": "2026-12-19",
- "built_at": "2026-12-20T04:45:50Z",
+ "date": "2026-12-20",
+ "built_at": "2026-12-20T11:41:54Z",
  "code_card": [],
  "value": [],
- "likely": [],
- "boost_plays": [
+ "likely": [
   {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "IPS @ BHA",
+   "start_utc": "2026-12-20T14:00Z",
+   "event_id": "401878739",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "BHA to win",
    "book": "draftkings",
-   "sgp": "SGP",
-   "same_game": "ORL @ ATL",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Desmond Bane 3+ threes",
-     "price": -246,
-     "p": 0.6707,
-     "tier": "Best bet",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Wendell Carter Jr. 8+ reb+ast",
-     "price": -220,
-     "p": 0.6486,
-     "tier": "Straight",
-     "event_id": "401910146",
-     "team": "ORL"
-    }
-   ],
-   "p": 0.435,
-   "decimal": 2.047,
-   "american": 105,
-   "ev": -0.1094,
-   "ev_boost30": 0.0272,
-   "ev_boost50": 0.1183,
-   "min_price_boost30": 105,
-   "min_price_boost50": -110,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Desmond Bane 3+ threes; Wendell Carter Jr. 8+ reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 3",
-   "same_game": "ORL @ ATL",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Desmond Bane 3+ threes",
-     "price": -246,
-     "p": 0.6707,
-     "tier": "Best bet",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Wendell Carter Jr. 8+ reb+ast",
-     "price": -220,
-     "p": 0.6486,
-     "tier": "Straight",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Deni Avdija 12+ reb+ast",
-     "price": -250,
-     "p": 0.6739,
-     "tier": "Best bet",
-     "event_id": "401910145",
-     "team": "POR"
-    }
-   ],
-   "p": 0.2932,
-   "decimal": 2.866,
-   "american": 187,
-   "ev": -0.1598,
-   "ev_boost30": 0.0043,
-   "ev_boost50": 0.1137,
-   "min_price_boost30": 193,
-   "min_price_boost50": 168,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Desmond Bane 3+ threes; Wendell Carter Jr. 8+ reb+ast; Deni Avdija 12+ reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 4",
-   "same_game": "POR @ CHA",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Deni Avdija 12+ reb+ast",
-     "price": -250,
-     "p": 0.6739,
-     "tier": "Best bet",
-     "event_id": "401910145",
-     "team": "POR"
-    },
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Sidy Cissoko 3+ rebounds",
-     "price": -248,
-     "p": 0.6723,
-     "tier": "Best bet",
-     "event_id": "401910145",
-     "team": "POR"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Desmond Bane 3+ threes",
-     "price": -246,
-     "p": 0.6707,
-     "tier": "Best bet",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Wendell Carter Jr. 8+ reb+ast",
-     "price": -220,
-     "p": 0.6486,
-     "tier": "Straight",
-     "event_id": "401910146",
-     "team": "ORL"
-    }
-   ],
-   "p": 0.1971,
-   "decimal": 4.021,
-   "american": 302,
-   "ev": -0.2075,
-   "ev_boost30": -0.0289,
-   "ev_boost50": 0.0902,
-   "min_price_boost30": 325,
-   "min_price_boost50": 282,
-   "boost_needed": "50% only",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Deni Avdija 12+ reb+ast; Sidy Cissoko 3+ rebounds; Desmond Bane 3+ threes; Wendell Carter Jr. 8+ reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "LAL @ DEN",
-     "bet": "Luka Doncic 4+ threes",
-     "price": -184,
-     "p": 0.6112,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Scoot Henderson 2+ rebounds",
-     "price": -183,
-     "p": 0.61,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.3728,
-   "decimal": 2.385,
-   "american": 139,
-   "ev": -0.1106,
-   "ev_boost30": 0.0443,
-   "ev_boost50": 0.1477,
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Luka Doncic 4+ threes; Scoot Henderson 2+ rebounds"
+   "price": -310,
+   "p": 0.7253,
+   "p_mkt": 0.7253,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "anchor_only": true,
+   "tier": "Straight",
+   "decimal": 1.323,
+   "edge": -0.0404,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   }
  ],
- "candidates": [],
- "parlays": [
+ "boost_plays": [],
+ "candidates": [
   {
+   "lane": "likely",
+   "sport": "soccer",
+   "game": "IPS @ BHA",
+   "start_utc": "2026-12-20T14:00Z",
+   "event_id": "401878739",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "BHA to win",
    "book": "draftkings",
-   "sgp": "SGP",
-   "same_game": "ORL @ ATL",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Desmond Bane 3+ threes",
-     "price": -246,
-     "p": 0.6707,
-     "tier": "Best bet",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Wendell Carter Jr. 8+ reb+ast",
-     "price": -220,
-     "p": 0.6486,
-     "tier": "Straight",
-     "event_id": "401910146",
-     "team": "ORL"
-    }
-   ],
-   "p": 0.435,
-   "decimal": 2.047,
-   "american": 105,
-   "ev": -0.1094,
-   "ev_boost30": 0.0272,
-   "ev_boost50": 0.1183,
-   "min_price_boost30": 105,
-   "min_price_boost50": -110,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Desmond Bane 3+ threes; Wendell Carter Jr. 8+ reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 3",
-   "same_game": "ORL @ ATL",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Desmond Bane 3+ threes",
-     "price": -246,
-     "p": 0.6707,
-     "tier": "Best bet",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Wendell Carter Jr. 8+ reb+ast",
-     "price": -220,
-     "p": 0.6486,
-     "tier": "Straight",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Deni Avdija 12+ reb+ast",
-     "price": -250,
-     "p": 0.6739,
-     "tier": "Best bet",
-     "event_id": "401910145",
-     "team": "POR"
-    }
-   ],
-   "p": 0.2932,
-   "decimal": 2.866,
-   "american": 187,
-   "ev": -0.1598,
-   "ev_boost30": 0.0043,
-   "ev_boost50": 0.1137,
-   "min_price_boost30": 193,
-   "min_price_boost50": 168,
-   "boost_needed": "30% or 50%",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Desmond Bane 3+ threes; Wendell Carter Jr. 8+ reb+ast; Deni Avdija 12+ reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "sgp": "SGPx 4",
-   "same_game": "POR @ CHA",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Deni Avdija 12+ reb+ast",
-     "price": -250,
-     "p": 0.6739,
-     "tier": "Best bet",
-     "event_id": "401910145",
-     "team": "POR"
-    },
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Sidy Cissoko 3+ rebounds",
-     "price": -248,
-     "p": 0.6723,
-     "tier": "Best bet",
-     "event_id": "401910145",
-     "team": "POR"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Desmond Bane 3+ threes",
-     "price": -246,
-     "p": 0.6707,
-     "tier": "Best bet",
-     "event_id": "401910146",
-     "team": "ORL"
-    },
-    {
-     "sport": "nba",
-     "game": "ORL @ ATL",
-     "bet": "Wendell Carter Jr. 8+ reb+ast",
-     "price": -220,
-     "p": 0.6486,
-     "tier": "Straight",
-     "event_id": "401910146",
-     "team": "ORL"
-    }
-   ],
-   "p": 0.1971,
-   "decimal": 4.021,
-   "american": 302,
-   "ev": -0.2075,
-   "ev_boost30": -0.0289,
-   "ev_boost50": 0.0902,
-   "min_price_boost30": 325,
-   "min_price_boost50": 282,
-   "boost_needed": "50% only",
-   "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Deni Avdija 12+ reb+ast; Sidy Cissoko 3+ rebounds; Desmond Bane 3+ threes; Wendell Carter Jr. 8+ reb+ast"
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "LAL @ DEN",
-     "bet": "Luka Doncic 4+ threes",
-     "price": -184,
-     "p": 0.6112,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "POR @ CHA",
-     "bet": "Scoot Henderson 2+ rebounds",
-     "price": -183,
-     "p": 0.61,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.3728,
-   "decimal": 2.385,
-   "american": 139,
-   "ev": -0.1106,
-   "ev_boost30": 0.0443,
-   "ev_boost50": 0.1477,
-   "first_shown": "2026-12-19T15:07:20Z",
-   "changed": "no longer passes the checks, moved price or has started: Luka Doncic 4+ threes; Scoot Henderson 2+ rebounds"
+   "price": -310,
+   "p": 0.7253,
+   "p_mkt": 0.7253,
+   "basis": "all-books fair (6 books)",
+   "flags": [],
+   "anchor_only": true,
+   "tier": "Straight",
+   "decimal": 1.323,
+   "edge": -0.0404,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   }
  ],
+ "parlays": [],
  "cut_by_checks": []
 }
