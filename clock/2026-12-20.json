@@ -5,6 +5,7 @@
   "fclose:2026-12-20T11:30:00Z": "2026-12-20T11:18:00Z",
   "fclose@2026-12-20T11:18:00Z": "2026-12-20T11:18:00Z",
   "lab_0610": "2026-12-20T11:10:00Z",
+  "mscreen_0645": "2026-12-20T11:45:00Z",
   "record_0640": "2026-12-20T11:40:00Z"
  },
  "log": [
@@ -14,7 +15,8 @@
   "2026-12-20T11:10:00Z lab_0610: dispatched jdarby00/ev-data ops.yml lab (HTTP 204)",
   "2026-12-20T11:18:00Z fclose@2026-12-20T11:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-20T11:40:00Z record_0640: dispatched jdarby00/ev-data ops.yml record (HTTP 204)",
-  "2026-12-20T11:42:05Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)"
+  "2026-12-20T11:42:05Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-20T11:45:00Z mscreen_0645: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)"
  ],
- "watch": "c84e1b7d3c1e0012f1201b0f372e064395834af9"
+ "watch": "15ee28f33b7fca7d5c4ff9dac671fc9e63935a21"
 }
