@@ -4,6 +4,8 @@
   "boosts_1040": "2026-12-20T15:40:00Z",
   "box_0520": "2026-12-20T10:20:00Z",
   "cbbscreen_1005": "2026-12-20T15:05:00Z",
+  "close:2026-12-20T18:00:00Z": "2026-12-20T17:48:00Z",
+  "close@2026-12-20T17:48:00Z": "2026-12-20T17:48:00Z",
   "escreen_1040": "2026-12-20T15:40:03Z",
   "fclose:2026-12-20T11:30:00Z": "2026-12-20T11:18:00Z",
   "fclose:2026-12-20T13:00:00Z": "2026-12-20T12:48:01Z",
@@ -70,7 +72,9 @@
   "2026-12-20T17:17:22Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-20T17:18:05Z fclose@2026-12-20T17:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-20T17:19:08Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-20T17:21:55Z hand-over to a fresh clock run"
+  "2026-12-20T17:21:55Z hand-over to a fresh clock run",
+  "2026-12-20T17:22:34Z ops.yml runs: boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-20T17:48:00Z close@2026-12-20T17:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
- "watch": "5a036285b10eb5f45e6c2a216a604cbb1e2bde34"
+ "watch": "3c1aa01851eca3d6aa558ce447c74ccf514a9acf"
 }
