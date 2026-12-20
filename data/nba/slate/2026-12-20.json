@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_et": "2026-12-20 10:42",
+ "updated_et": "2026-12-20 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "Washington Wizards",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "BKN -3.5",
-   "spread": -3.5,
-   "total": 224.5,
+   "spread_text": "BKN -2.5",
+   "spread": -2.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "CLE -7.5",
    "spread": -7.5,
-   "total": 236.5,
+   "total": 237.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "OKC -1.5",
    "spread": 1.5,
-   "total": 224.5,
+   "total": 228.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -110,9 +110,9 @@
    "away_name": "Detroit Pistons",
    "home_name": "Boston Celtics",
    "state": "pre",
-   "spread_text": "BOS -8.5",
-   "spread": -8.5,
-   "total": 213.5,
+   "spread_text": "BOS -9.5",
+   "spread": -9.5,
+   "total": 214.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -124,8 +124,8 @@
    "away_name": "Golden State Warriors",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "GS -4.5",
-   "spread": 4.5,
+   "spread_text": "GS -3.5",
+   "spread": 3.5,
    "total": 232.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "IND -5.5",
    "spread": 5.5,
-   "total": 224.5,
+   "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -219,6 +219,13 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "Jalen Duren",
+    "status": "Out",
+    "detail": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+    "type": "out",
+    "updated": "2026-12-20T18:34Z"
+   },
+   {
     "player": "Javonte Green",
     "status": "Out",
     "detail": "Green (adductor) is questionable for Sunday's game against the Celtics.",
@@ -231,13 +238,6 @@
     "detail": "Reed (ankle) is questionable to face the Celtics on Sunday.",
     "type": "out",
     "updated": "2026-12-19T22:32Z"
-   },
-   {
-    "player": "Jalen Duren",
-    "status": "Day-To-Day",
-    "detail": "Duren (hamstring) is questionable for Sunday's game in Boston.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:30Z"
    },
    {
     "player": "Cade Cunningham",
@@ -258,9 +258,16 @@
    {
     "player": "Gui Santos",
     "status": "Day-To-Day",
-    "detail": "Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee.",
+    "detail": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
     "type": "day-to-day",
-    "updated": "2026-12-19T23:13Z"
+    "updated": "2026-12-20T18:54Z"
+   },
+   {
+    "player": "Draymond Green",
+    "status": "Out",
+    "detail": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+    "type": "out",
+    "updated": "2026-12-20T18:51Z"
    },
    {
     "player": "De'Anthony Melton",
@@ -268,13 +275,6 @@
     "detail": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
     "type": "day-to-day",
     "updated": "2026-12-19T23:09Z"
-   },
-   {
-    "player": "Draymond Green",
-    "status": "Day-To-Day",
-    "detail": "Green (abdomen) is questionable to face the Bucks on Sunday.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T23:00Z"
    },
    {
     "player": "Stephen Curry",
@@ -397,6 +397,13 @@
   ],
   "Memphis Grizzlies": [
    {
+    "player": "Cameron Boozer",
+    "status": "Out",
+    "detail": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+    "type": "out",
+    "updated": "2026-12-20T16:03Z"
+   },
+   {
     "player": "Karim Lopez",
     "status": "Out",
     "detail": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix.",
@@ -409,13 +416,6 @@
     "detail": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
     "type": "out",
     "updated": "2026-12-19T23:29Z"
-   },
-   {
-    "player": "Cameron Boozer",
-    "status": "Out",
-    "detail": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-    "type": "out",
-    "updated": "2026-12-19T23:26Z"
    },
    {
     "player": "Lawson Lovering",
@@ -446,36 +446,20 @@
     "updated": "2026-11-07T17:24Z"
    }
   ],
-  "Miami Heat": [
-   {
-    "player": "Andrew Wiggins",
-    "status": "Day-To-Day",
-    "detail": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T21:46Z"
-   },
-   {
-    "player": "Davion Mitchell",
-    "status": "Day-To-Day",
-    "detail": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T21:42Z"
-   }
-  ],
   "Milwaukee Bucks": [
    {
-    "player": "Nate Ament",
-    "status": "Day-To-Day",
-    "detail": "Ament (back) is questionable for Sunday's game against Golden State.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:48Z"
+    "player": "Caris LeVert",
+    "status": "Out",
+    "detail": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+    "type": "out",
+    "updated": "2026-12-20T18:07Z"
    },
    {
-    "player": "Caris LeVert",
-    "status": "Day-To-Day",
-    "detail": "LeVert (knee) is questionable for Sunday's game versus the Warriors.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:47Z"
+    "player": "Nate Ament",
+    "status": "Out",
+    "detail": "Ament (back) has been ruled out for Sunday's game against Golden State.",
+    "type": "out",
+    "updated": "2026-12-20T18:06Z"
    },
    {
     "player": "Jaime Jaquez Jr.",
@@ -586,7 +570,7 @@
     "status": "Out",
     "detail": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
     "type": "out",
-    "updated": "2026-12-20T15:29Z"
+    "updated": "2026-12-20T18:59Z"
    },
    {
     "player": "Koa Peat",
@@ -768,5 +752,34 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-20 14:05",
+   "team": "Detroit Pistons",
+   "player": "Jalen Duren",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 14:05",
+   "team": "Golden State Warriors",
+   "player": "Draymond Green",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 14:05",
+   "team": "Milwaukee Bucks",
+   "player": "Caris LeVert",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 14:05",
+   "team": "Milwaukee Bucks",
+   "player": "Nate Ament",
+   "from": "Day-To-Day",
+   "to": "Out"
+  }
+ ]
 }
