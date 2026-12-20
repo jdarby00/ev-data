@@ -1,6 +1,6 @@
 # NBA board, 2026-12-20
 
-Slate updated 2026-12-20 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-20 14:35 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -10,18 +10,24 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Golden State Warriors: Draymond Green Day-To-Day → Out
 - 14:05 Milwaukee Bucks: Caris LeVert Day-To-Day → Out
 - 14:05 Milwaukee Bucks: Nate Ament Day-To-Day → Out
+- 14:35 Memphis Grizzlies: Olivier-Maxence Prosper not listed → Day-To-Day
+- 14:35 Toronto Raptors: Jakob Poeltl Day-To-Day → Out
+- 14:35 Toronto Raptors: Jamison Battle Day-To-Day → removed from report
+- 14:35 Toronto Raptors: Jamal Shead Day-To-Day → removed from report
+- 14:35 Washington Wizards: Tre Johnson Day-To-Day → Out
+- 14:35 Washington Wizards: Anthony Davis Day-To-Day → removed from report
 
 ## WSH @ BKN, 15:00 ET
-Line: BKN -2.5, total 222.5 (DraftKings).
-**WSH** (1 rest day). Out: Justin Champagnie. Freed minutes: 18.5. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
+Line: BKN -1.5, total 223.5 (DraftKings).
+**WSH** (1 rest day). Out: Justin Champagnie, Tre Johnson. Freed minutes: 37.3. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
 - Without Justin Champagnie: Will Riley min +9.7, pts +3.5, reb +1.3, ast +0.6 (n=22 vs 3)
+- Without Tre Johnson: Bub Carrington min +7.2, pts +3, reb -0.9, ast +2.1 (n=2 vs 20)
+- Without Tre Johnson: AJ Dybantsa min -6.5, pts +0.4, reb -3.1, ast -1.6 (n=2 vs 22)
 - Without Justin Champagnie: Bub Carrington min -5.9, pts -3.3, reb +0.4, ast -0.6 (n=18 vs 4)
-- Without Justin Champagnie: Tre Johnson min -4.8, pts -4.6, reb -0.4, ast -0.2 (n=22 vs 4)
-- Without Justin Champagnie: Kyshawn George min +4.2, pts -0.8, reb -0.4, ast +1.6 (n=24 vs 4)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Anthony Davis | Day-To-Day | 35.2 (2.7) → 35 (27.3) | 24/24.8 → 23 (13–34) | 14.6/11.2 → 13 (7–19) | 3.4/2.6 → 3 (1–6) | 0.2/0.6 → 0 (0–1) | 39 (25–56) |
+| Anthony Davis | – | 35.2 (2.7) → 35 (27.3) | 24/24.8 → 23 (13–34) | 14.6/11.2 → 13 (7–19) | 3.4/2.6 → 3 (1–6) | 0.2/0.6 → 0 (0–1) | 39 (25–56) |
 | AJ Dybantsa | – | 34.4 (2.3) → 34.7 (27) | 16/17.1 → 16 (8–24) | 7/7.4 → 7 (3–11) | 2.6/3 → 3 (1–6) | 1.4/1.2 → 1 (0–3) | 26 (14–38) |
 | Trae Young | – | 33.4 (2) → 32.5 (24.8) | 17.8/17.3 → 18 (9–28) | 2.6/2.6 → 2 (0–5) | 8.8/8.9 → 9 (5–15) | 2.2/2.3 → 2 (0–4) | 30 (17–44) |
 | Kyshawn George | – | 32.6 (3.1) → 32.6 (24.9) | 12.2/17.1 → 15 (7–24) | 6.4/4.9 → 5 (2–9) | 3.6/4.4 → 4 (2–8) | 1.4/2.4 → 2 (0–4) | 25 (14–37) |
@@ -29,7 +35,7 @@ Line: BKN -2.5, total 222.5 (DraftKings).
 | Will Riley | – | 21.8 (6.3) → 20.6 (12.3) | 8.2/4.4 → 8 (2–16) | 1.4/1.1 → 2 (0–4) | 0.8/0.5 → 1 (0–3) | 1.4/0.6 → 1 (0–3) | 12 (4–21) |
 | Bilal Coulibaly | – | 20.2 (4) → 21.7 (14) | 4.8/6.4 → 7 (2–13) | 2.4/3.7 → 3 (1–6) | 0.6/0.7 → 1 (0–3) | 0.4/0.7 → 1 (0–2) | 12 (4–21) |
 | Justin Champagnie | Out | 18.5 (8.6) | 7.2/7.2 | 7.5/7.5 | 1.2/1.2 | 0.5/0.5 | – |
-| Tre Johnson | Day-To-Day | 16 (5.2) → 16.7 (9) | 7.6/8.1 → 8 (2–15) | 1.4/1.7 → 2 (0–4) | 0.8/0.8 → 1 (0–3) | 1.8/1.5 → 1 (0–3) | 11 (3–20) |
+| Tre Johnson | Out | 16 (5.2) | 7.6/8.1 | 1.4/1.7 | 0.8/0.8 | 1.8/1.5 | – |
 | Khris Middleton | – | 14.2 (5.4) → 14.6 (6.9) | 3.2/3.6 → 5 (0–11) | 1.8/1.9 → 2 (0–4) | 1.6/1.1 → 1 (0–4) | 0.4/0.7 → 0 (0–2) | 8 (2–17) |
 | Deandre Ayton | – | 13.2 (5.2) → 13.9 (6.2) | 4/3.7 → 5 (0–11) | 4.8/4.2 → 4 (1–8) | 0/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 10 (2–19) |
 
@@ -54,7 +60,7 @@ Line: BKN -2.5, total 222.5 (DraftKings).
 | Keon Ellis | – | 14.8 (6.2) → 16.8 (8.7) | 1.6/4.2 → 4 (0–9) | 1.8/1.7 → 1 (0–4) | 1.4/1.6 → 1 (0–3) | 0.4/0.9 → 1 (0–2) | 7 (1–14) |
 
 ## HOU @ TOR, 15:30 ET
-Line: HOU -8.5, total 223.5 (DraftKings).
+Line: HOU -8.5, total 222.5 (DraftKings).
 **HOU** (1 rest day). Out: Steven Adams. Freed minutes: 13.4.
 - Without Steven Adams: Oscar Tshiebwe min -5.4, pts -1.7, reb -4.2, ast -2.7 (n=10 vs 2)
 - Without Steven Adams: Clint Capela min +4.8, pts +0.5, reb +1.3, ast +1.3 (n=10 vs 2)
@@ -73,11 +79,11 @@ Line: HOU -8.5, total 223.5 (DraftKings).
 | Reed Sheppard | – | 18.4 (3.1) → 19.9 (12.2) | 7.8/9.2 → 10 (3–17) | 1.4/1.7 → 2 (0–4) | 1.6/2.4 → 2 (0–5) | 1.4/2 → 2 (0–4) | 14 (5–24) |
 | Steven Adams | Out | 13.4 (3) | 3.6/4 | 5.8/5.3 | 0.8/1 | 0/0 | – |
 
-**TOR** (1 rest day). Out: Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 69.7.
+**TOR** (1 rest day). Out: Scottie Barnes, Jakob Poeltl, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 95.6.
+- Without Jakob Poeltl: Allen Graves min -12.1, pts -5.3, reb -4.3, ast +0.3 (n=2 vs 25)
 - Without Scottie Barnes: Alijah Martin min +11.8, pts +7, reb +1.2, ast +0.7 (n=7 vs 18)
 - Without Kawhi Leonard: Alijah Martin min +11.1, pts +3.8, reb +2.2, ast +0.8 (n=23 vs 2)
 - Without Kawhi Leonard: Jamison Battle min +9.5, pts +3.5, reb +0.5, ast +0.5 (n=23 vs 2)
-- Without Scottie Barnes: Jamison Battle min +9.3, pts +4.3, reb +0.1, ast +0 (n=6 vs 19)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -85,11 +91,11 @@ Line: HOU -8.5, total 223.5 (DraftKings).
 | Immanuel Quickley | – | 33.2 (2.8) → 33.2 (25.5) | 16.8/17.1 → 17 (8–26) | 4.6/3.9 → 4 (1–7) | 7.2/7.2 → 7 (3–11) | 1.8/2.5 → 2 (0–5) | 28 (16–41) |
 | Ja'Kobe Walter | – | 33 (4.9) → 31 (23.4) | 11.2/11.3 → 11 (4–18) | 4.4/3.9 → 4 (1–7) | 2.6/2.1 → 2 (0–4) | 2/2.1 → 2 (0–4) | 17 (8–27) |
 | RJ Barrett | – | 32.6 (4.9) → 33.5 (25.8) | 18.2/20.1 → 19 (10–29) | 4.4/5.9 → 5 (2–9) | 4.2/4.2 → 4 (1–7) | 1.6/1.5 → 1 (0–3) | 29 (17–43) |
-| Jakob Poeltl | Day-To-Day | 26 (5.6) → 26.3 (18.6) | 13.2/10.6 → 12 (5–20) | 6.4/7.3 → 7 (3–11) | 0.4/1.7 → 1 (0–3) | 0/0 → 0 (0–0) | 20 (10–32) |
+| Jakob Poeltl | Out | 26 (5.6) | 13.2/10.6 | 6.4/7.3 | 0.4/1.7 | 0/0 | – |
 | Kawhi Leonard | Out | 26 (2) | 19.5/19.5 | 7.5/7.5 | 1.5/1.5 | 2/2 | – |
-| Jamison Battle | Day-To-Day | 25 (5.2) → 22.1 (14.4) | 13.8/9.8 → 10 (3–17) | 5.8/3 → 4 (1–8) | 1/0.5 → 1 (0–2) | 3/2.1 → 2 (0–4) | 15 (6–25) |
+| Jamison Battle | – | 25 (5.2) → 22.1 (14.4) | 13.8/9.8 → 10 (3–17) | 5.8/3 → 4 (1–8) | 1/0.5 → 1 (0–2) | 3/2.1 → 2 (0–4) | 15 (6–25) |
 | Collin Murray-Boyles | – | 23.8 (9.1) → 24 (12.6) | 12.4/10.3 → 10 (3–19) | 5.2/5.1 → 5 (2–10) | 2/1.8 → 2 (0–4) | 0.6/0.5 → 0 (0–1) | 18 (7–31) |
-| Jamal Shead | Day-To-Day | 22 (6) → 23.4 (15.4) | 5.8/7.7 → 6 (1–12) | 1.4/1.7 → 1 (0–3) | 4.6/6 → 5 (2–10) | 0.6/0.9 → 1 (0–2) | 14 (5–23) |
+| Jamal Shead | – | 22 (6) → 23.4 (15.4) | 5.8/7.7 → 6 (1–12) | 1.4/1.7 → 1 (0–3) | 4.6/6 → 5 (2–10) | 0.6/0.9 → 1 (0–2) | 14 (5–23) |
 | Allen Graves | – | 20.6 (7.9) → 23.7 (13.6) | 5/6.4 → 8 (2–15) | 4.8/4 → 5 (2–9) | 0.4/0.7 → 1 (0–3) | 0.4/0.9 → 1 (0–2) | 14 (5–24) |
 | Alijah Martin | – | 14.2 (7.9) → 14.5 (4.4) | 5/5 → 5 (0–11) | 3/2 → 2 (0–5) | 0.6/0.8 → 1 (0–3) | 0.8/0.7 → 0 (0–1) | 8 (0–17) |
 
@@ -376,7 +382,7 @@ Line: GS -3.5, total 232.5 (DraftKings).
 | Ousmane Dieng | – | 17.8 (7.8) → 19.5 (9.5) | 4.8/5.7 → 6 (1–13) | 2/2.5 → 3 (1–6) | 3.2/2.7 → 3 (0–6) | 0.6/0.9 → 1 (0–2) | 12 (3–23) |
 
 ## IND @ LAC, 22:00 ET
-Line: IND -5.5, total 223.5 (DraftKings).
+Line: IND -5.5, total 224.5 (DraftKings).
 **IND** (2 rest days). Out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard. Freed minutes: 59.8. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Braden Smith min -10.9, pts -4.3, reb -0.3, ast -3.1 (n=3 vs 13)
 - Without Quenton Jackson: Jarace Walker min -10.9, pts -3.2, reb -3.6, ast -1 (n=4 vs 18)
