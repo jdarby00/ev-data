@@ -1,6 +1,6 @@
 # NBA board, 2026-12-20
 
-Slate updated 2026-12-20 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-20 17:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -17,6 +17,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:35 Washington Wizards: Tre Johnson Day-To-Day → Out
 - 14:35 Washington Wizards: Anthony Davis Day-To-Day → removed from report
 - 14:45 Toronto Raptors: Kevin McCullar Jr. Day-To-Day → removed from report
+- 17:20 Houston Rockets: Jabari Smith Jr. not listed → Out
+- 17:20 Memphis Grizzlies: Olivier-Maxence Prosper Day-To-Day → removed from report
+- 17:20 Phoenix Suns: Dillon Brooks Day-To-Day → Out
+- 17:20 Phoenix Suns: Luke Kennard Out → removed from report
 
 ## WSH @ BKN, 15:00 ET
 Line: BKN -1.5, total 223.5 (DraftKings).
@@ -62,18 +66,18 @@ Line: BKN -1.5, total 223.5 (DraftKings).
 
 ## HOU @ TOR, 15:30 ET
 Line: HOU -8.5, total 222.5 (DraftKings).
-**HOU** (1 rest day). Out: Steven Adams. Freed minutes: 13.4.
+**HOU** (1 rest day). Out: Jabari Smith Jr., Steven Adams. Freed minutes: 45.6.
 - Without Steven Adams: Oscar Tshiebwe min -5.4, pts -1.7, reb -4.2, ast -2.7 (n=10 vs 2)
 - Without Steven Adams: Clint Capela min +4.8, pts +0.5, reb +1.3, ast +1.3 (n=10 vs 2)
-- Without Steven Adams: Jabari Smith Jr. min +3.4, pts +1.1, reb +1.4, ast -0.4 (n=17 vs 11)
 - Without Steven Adams: Alperen Sengun min +3.1, pts +1, reb -0.3, ast -0.3 (n=15 vs 10)
+- Without Steven Adams: Amen Thompson min +2.3, pts -1.5, reb -1.2, ast -0.6 (n=16 vs 11)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Kevin Durant | – | 33.6 (4.2) → 32.9 (25.2) | 24.6/21.5 → 22 (12–33) | 3.4/4.9 → 4 (1–7) | 4.6/3.9 → 4 (1–7) | 1.6/1.6 → 1 (0–3) | 30 (18–44) |
 | Alperen Sengun | – | 32.6 (3.5) → 32.5 (24.9) | 22.8/22.2 → 21 (11–31) | 8.2/8.8 → 8 (4–13) | 8.4/7.4 → 7 (3–11) | 0.4/0.9 → 0 (0–2) | 36 (22–52) |
 | Amen Thompson | – | 32 (6.3) → 32.4 (24.1) | 19/17.1 → 17 (8–27) | 8.2/6.9 → 7 (3–11) | 3.4/3.3 → 4 (1–7) | 1.2/0.6 → 1 (0–2) | 28 (16–42) |
-| Jabari Smith Jr. | – | 31 (4.8) → 31 (23.3) | 14/15.4 → 14 (6–23) | 7.6/6.5 → 6 (3–11) | 1.8/1.9 → 2 (0–4) | 1.4/2.1 → 1 (0–3) | 23 (12–35) |
+| Jabari Smith Jr. | Out | 31 (4.8) | 14/15.4 | 7.6/6.5 | 1.8/1.9 | 1.4/2.1 | – |
 | Fred VanVleet | – | 27.6 (4.1) → 28.3 (20.6) | 8/12.3 → 10 (3–17) | 2.4/2.7 → 3 (1–7) | 6.6/5.9 → 4 (2–8) | 1.6/2.5 → 1 (0–4) | 18 (9–29) |
 | Tari Eason | – | 25.8 (6.2) → 24.5 (16.3) | 13.4/10.6 → 11 (4–19) | 5.8/5.8 → 6 (2–10) | 1.8/1.7 → 1 (0–4) | 1.8/1.2 → 1 (0–3) | 19 (8–30) |
 | Marcus Smart | – | 23.4 (4.4) → 23.9 (16.2) | 10.2/7.4 → 9 (3–15) | 2.4/2.5 → 2 (0–4) | 3.6/3 → 3 (1–6) | 1.6/1.3 → 1 (0–3) | 14 (6–23) |
@@ -102,24 +106,24 @@ Line: HOU -8.5, total 222.5 (DraftKings).
 
 ## PHX @ MEM, 16:00 ET
 Line: MEM -5.5, total 220.5 (DraftKings).
-**PHX** (1 rest day). Out: Collin Gillespie, Luke Kennard, Koa Peat. Freed minutes: 47.3. Out all season so far (already in the lines): Mark Williams.
+**PHX** (1 rest day). Out: Collin Gillespie, Dillon Brooks, Koa Peat. Freed minutes: 59.2. Out all season so far (already in the lines): Mark Williams.
 - Without Collin Gillespie: Jamaree Bouyea min +17.2, pts +5.8, reb +2.6, ast +3.3 (n=2 vs 12)
 - Without Koa Peat: Jamaree Bouyea min +10.7, pts +2.9, reb +1.9, ast +2.6 (n=3 vs 11)
-- Without Collin Gillespie: Dillon Brooks min -9.3, pts -0.4, reb -2, ast -0.9 (n=2 vs 25)
 - Without Collin Gillespie: Dejounte Murray min +7.3, pts -2.3, reb +0.7, ast -0.3 (n=2 vs 3)
+- Without Collin Gillespie: Khaman Maluach min +6.4, pts +6.9, reb +3.2, ast -0.4 (n=2 vs 25)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Devin Booker | – | 36 (1.6) → 35.4 (27.8) | 29.6/25.7 → 28 (17–41) | 3/2.8 → 3 (1–6) | 4.4/5 → 5 (2–9) | 2.8/2.2 → 2 (1–5) | 37 (23–53) |
 | Collin Gillespie | Out | 29.4 (4.2) | 12.6/10.4 | 4.2/3.3 | 5.4/3.9 | 3.2/2.3 | – |
 | Miles Bridges | – | 29.2 (3) → 29.6 (21.9) | 18.8/14.9 → 17 (8–26) | 5.4/6.7 → 5 (2–10) | 2.2/2.9 → 2 (1–5) | 2.2/1.7 → 2 (0–4) | 25 (14–38) |
-| Dillon Brooks | Day-To-Day | 27.8 (7.6) → 27.2 (17.5) | 22.2/17.3 → 19 (9–30) | 2.4/3.4 → 3 (1–5) | 2/2.3 → 2 (0–4) | 2.2/2 → 2 (0–4) | 23 (11–37) |
+| Dillon Brooks | Out | 27.8 (7.6) | 22.2/17.3 | 2.4/3.4 | 2/2.3 | 2.2/2 | – |
 | Khaman Maluach | – | 24.6 (5.3) → 22.2 (14.5) | 9/8.1 → 8 (2–15) | 8.6/6.6 → 7 (3–12) | 0.8/0.9 → 0 (0–2) | 0/0.1 → 0 (0–1) | 16 (7–27) |
 | Jordan Goodwin | – | 23.4 (4.4) → 22.7 (15.1) | 7.2/7.6 → 7 (2–13) | 4.8/4.5 → 4 (2–8) | 2.6/2.7 → 2 (0–5) | 1.2/1.6 → 1 (0–3) | 14 (6–24) |
 | Dejounte Murray | – | 21.6 (8.2) → 25 (14.5) | 9.4/12 → 12 (4–21) | 3.6/4.2 → 4 (1–8) | 2.2/3.6 → 4 (1–7) | 0.8/0.9 → 1 (0–3) | 20 (8–33) |
 | Ryan Dunn | – | 20.6 (4.7) → 18.6 (10.9) | 3.2/4.1 → 4 (0–9) | 4.4/3.9 → 4 (1–8) | 1.2/1.1 → 1 (0–3) | 0.4/0.7 → 0 (0–2) | 10 (3–18) |
 | Oso Ighodaro | – | 19 (5.4) → 20.8 (13.1) | 3/5.6 → 5 (0–10) | 4/4.8 → 4 (1–8) | 2/3 → 2 (0–4) | 0/0 → 0 (0–0) | 11 (4–20) |
-| Luke Kennard | Out | 17.2 (3.9) | 4/7.3 | 2/1.7 | 0.8/1.5 | 0.8/1.6 | – |
+| Luke Kennard | – | 17.2 (3.9) → 17.9 (10.2) | 4/7.3 → 6 (1–12) | 2/1.7 → 2 (0–4) | 0.8/1.5 → 1 (0–3) | 0.8/1.6 → 1 (0–3) | 9 (2–17) |
 | Koa Peat | Out | 4.4 (3.8) | 2/2.6 | 0.6/0.7 | 0.2/0.1 | 0/0 | – |
 
 **MEM** (1 rest day). Out: Cameron Boozer, Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 87.9. Out all season so far (already in the lines): Richie Saunders.
@@ -143,7 +147,7 @@ Line: MEM -5.5, total 220.5 (DraftKings).
 | Javon Small | – | 16.4 (3.6) → 17.1 (9.4) | 11.2/9 → 9 (2–16) | 2.6/2.8 → 2 (0–5) | 6/4.6 → 4 (1–7) | 2/1.3 → 1 (0–3) | 15 (5–27) |
 
 ## UTAH @ CLE, 18:00 ET
-Line: CLE -7.5, total 237.5 (DraftKings).
+Line: CLE -8.5, total 237.5 (Draft Kings).
 **UTAH** (1 rest day). Out: Darryn Peterson, Josh Green. Freed minutes: 50.5.
 - Without Josh Green: Mo Bamba min -15.7, pts -7.4, reb -6.3, ast -0.7 (n=3 vs 16)
 - Without Darryn Peterson: Jaren Jackson Jr. min -7.7, pts -1.1, reb -3.3, ast -1.5 (n=2 vs 5)
@@ -181,7 +185,7 @@ Line: CLE -7.5, total 237.5 (DraftKings).
 | Tyrese Proctor | – | 12.2 (7.6) → 13.2 (3.4) | 2.8/7.1 → 5 (0–11) | 1.8/2.6 → 1 (0–4) | 0.4/2 → 1 (0–3) | 0.2/1.2 → 1 (0–2) | 8 (0–17) |
 
 ## SAC @ MIA, 18:00 ET
-Line: MIA -13.5, total 232.5 (DraftKings).
+Line: MIA -14.5, total 233.5 (Draft Kings).
 **SAC** (1 rest day). Out: Keegan Murray. Freed minutes: 30.7. Out all season so far (already in the lines): Ben Simmons.
 - Without Keegan Murray: Jonathan Mogbo min +15.3, pts +5, reb +3.7, ast +1.3 (n=3 vs 2)
 - Without Keegan Murray: Precious Achiuwa min +6.6, pts +1.2, reb +1.2, ast -0.2 (n=9 vs 14)
@@ -219,7 +223,7 @@ Line: MIA -13.5, total 232.5 (DraftKings).
 | Myron Gardner | – | 14.6 (6.2) → 13.3 (5.1) | 3.8/3.2 → 4 (0–9) | 2.6/2.2 → 3 (0–7) | 0.8/0.7 → 1 (0–3) | 0.6/0.5 → 0 (0–2) | 8 (1–17) |
 
 ## OKC @ ATL, 19:00 ET
-Line: OKC -1.5, total 229.5 (DraftKings).
+Line: OKC -1.5, total 229.5 (Draft Kings).
 **OKC** (1 rest day). Out: Jalen Williams, Chet Holmgren, Ajay Mitchell, Alex Caruso, Cason Wallace. Freed minutes: 128.3. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +18, pts +6.2, reb +3.2, ast +1.4 (n=24 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +18, pts +6.2, reb +3.2, ast +1.4 (n=24 vs 3)
@@ -261,7 +265,7 @@ Line: OKC -1.5, total 229.5 (DraftKings).
 | Jock Landale | – | 15.8 (6.9) → 16.9 (7.9) | 8.2/7.3 → 8 (2–15) | 4.2/4.6 → 4 (1–8) | 1.4/1.6 → 1 (0–3) | 1.2/0.8 → 1 (0–2) | 13 (4–25) |
 
 ## SA @ NO, 19:00 ET
-Line: SA -10.5, total 225.5 (DraftKings).
+Line: SA -10.5, total 225.5 (Draft Kings).
 **SA** (1 rest day). Out: De'Aaron Fox, Tobias Harris, Keldon Johnson. Freed minutes: 72.6. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +12, pts +2.4, reb +0.7, ast +0.6 (n=5 vs 24)
 - Without Tobias Harris: Carter Bryant min -11.4, pts -0.5, reb -0.9, ast -1.6 (n=26 vs 3)
@@ -303,7 +307,7 @@ Line: SA -10.5, total 225.5 (DraftKings).
 | DeAndre Jordan | – | 14.2 (6.1) → 14.6 (6.4) | 3.6/4.3 → 4 (0–8) | 5/5.4 → 5 (1–10) | 0.8/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 10 (2–19) |
 
 ## DET @ BOS, 20:00 ET
-Line: BOS -9.5, total 214.5 (DraftKings).
+Line: BOS -9.5, total 214.5 (Draft Kings).
 **DET** (1 rest day). Out: Cade Cunningham, Paul Reed, Jalen Duren, Javonte Green, Taurean Prince. Freed minutes: 103.9.
 - Without Paul Reed: Tolu Smith min +16.4, pts +5.5, reb +6.2, ast +1.4 (n=6 vs 11)
 - Without Javonte Green: Tolu Smith min +15.7, pts +4.1, reb +5.5, ast +1.4 (n=5 vs 12)
@@ -341,7 +345,7 @@ Line: BOS -9.5, total 214.5 (DraftKings).
 | Mike Conley | – | 13.8 (6.2) → 14.8 (6.5) | 5.2/5.8 → 4 (0–10) | 1.4/1.4 → 1 (0–3) | 4.8/2.7 → 3 (0–6) | 0.8/1.3 → 1 (0–2) | 9 (2–18) |
 
 ## GS @ MIL, 20:00 ET
-Line: GS -3.5, total 232.5 (DraftKings).
+Line: GS -3.5, total 232.5 (Draft Kings).
 **GS** (1 rest day). Out: Draymond Green. Freed minutes: 26. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without Draymond Green: Al Horford min +5.5, pts +4.2, reb +0.6, ast +1.1 (n=5 vs 19)
 - Without Draymond Green: Brandon Williams min +5.1, pts +2.1, reb -0.3, ast +0.5 (n=5 vs 15)
@@ -383,7 +387,7 @@ Line: GS -3.5, total 232.5 (DraftKings).
 | Ousmane Dieng | – | 17.8 (7.8) → 19.5 (9.5) | 4.8/5.7 → 6 (1–13) | 2/2.5 → 3 (1–6) | 3.2/2.7 → 3 (0–6) | 0.6/0.9 → 1 (0–2) | 12 (3–23) |
 
 ## IND @ LAC, 22:00 ET
-Line: IND -5.5, total 224.5 (DraftKings).
+Line: IND -4.5, total 224.5 (Draft Kings).
 **IND** (2 rest days). Out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard. Freed minutes: 59.8. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Braden Smith min -10.9, pts -4.3, reb -0.3, ast -3.1 (n=3 vs 13)
 - Without Quenton Jackson: Jarace Walker min -10.9, pts -3.2, reb -3.6, ast -1 (n=4 vs 18)

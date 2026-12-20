@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_et": "2026-12-20 14:45",
+ "updated_et": "2026-12-20 17:20",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "BKN",
    "away_name": "Washington Wizards",
    "home_name": "Brooklyn Nets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BKN -1.5",
    "spread": -1.5,
    "total": 223.5,
@@ -25,7 +25,7 @@
    "home": "TOR",
    "away_name": "Houston Rockets",
    "home_name": "Toronto Raptors",
-   "state": "pre",
+   "state": "in",
    "spread_text": "HOU -8.5",
    "spread": 8.5,
    "total": 222.5,
@@ -39,7 +39,7 @@
    "home": "MEM",
    "away_name": "Phoenix Suns",
    "home_name": "Memphis Grizzlies",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MEM -5.5",
    "spread": -5.5,
    "total": 220.5,
@@ -54,10 +54,10 @@
    "away_name": "Utah Jazz",
    "home_name": "Cleveland Cavaliers",
    "state": "pre",
-   "spread_text": "CLE -7.5",
-   "spread": -7.5,
+   "spread_text": "CLE -8.5",
+   "spread": -8.5,
    "total": 237.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -68,10 +68,10 @@
    "away_name": "Sacramento Kings",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -13.5",
-   "spread": -13.5,
-   "total": 232.5,
-   "odds_source": "DraftKings",
+   "spread_text": "MIA -14.5",
+   "spread": -14.5,
+   "total": 233.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -85,7 +85,7 @@
    "spread_text": "OKC -1.5",
    "spread": 1.5,
    "total": 229.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -99,7 +99,7 @@
    "spread_text": "SA -10.5",
    "spread": 10.5,
    "total": 225.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -113,7 +113,7 @@
    "spread_text": "BOS -9.5",
    "spread": -9.5,
    "total": 214.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -127,7 +127,7 @@
    "spread_text": "GS -3.5",
    "spread": 3.5,
    "total": 232.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -138,10 +138,10 @@
    "away_name": "Indiana Pacers",
    "home_name": "LA Clippers",
    "state": "pre",
-   "spread_text": "IND -5.5",
-   "spread": 5.5,
+   "spread_text": "IND -4.5",
+   "spread": 4.5,
    "total": 224.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -307,6 +307,13 @@
   ],
   "Houston Rockets": [
    {
+    "player": "Jabari Smith Jr.",
+    "status": "Out",
+    "detail": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
+    "type": "out",
+    "updated": "2026-12-20T22:03Z"
+   },
+   {
     "player": "Steven Adams",
     "status": "Out",
     "detail": "Adams (back) won't play Sunday in Toronto.",
@@ -355,23 +362,23 @@
    {
     "player": "Yanic Konan Niederhauser",
     "status": "Out",
-    "detail": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.",
+    "detail": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
     "type": "out",
-    "updated": "2026-12-20T01:43Z"
-   },
-   {
-    "player": "Isaiah Jackson",
-    "status": "Day-To-Day",
-    "detail": "Jackson (head) is listed as questionable for Sunday's game against the Pacers.",
-    "type": "day-to-day",
-    "updated": "2026-12-20T01:36Z"
+    "updated": "2026-12-20T20:33Z"
    },
    {
     "player": "Brandon Ingram",
     "status": "Day-To-Day",
-    "detail": "Ingram (head) is questionable for Sunday's game against the Pacers.",
+    "detail": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
     "type": "day-to-day",
-    "updated": "2026-12-20T01:29Z"
+    "updated": "2026-12-20T20:27Z"
+   },
+   {
+    "player": "Isaiah Jackson",
+    "status": "Day-To-Day",
+    "detail": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-20T20:26Z"
    },
    {
     "player": "Aaron Gordon",
@@ -396,13 +403,6 @@
    }
   ],
   "Memphis Grizzlies": [
-   {
-    "player": "Olivier-Maxence Prosper",
-    "status": "Day-To-Day",
-    "detail": "Prosper (head) has been downgraded to questionable for Sunday's game against Phoenix.",
-    "type": "day-to-day",
-    "updated": "2026-12-20T19:21Z"
-   },
    {
     "player": "Cameron Boozer",
     "status": "Out",
@@ -573,11 +573,11 @@
   ],
   "Phoenix Suns": [
    {
-    "player": "Luke Kennard",
+    "player": "Dillon Brooks",
     "status": "Out",
-    "detail": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
+    "detail": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
     "type": "out",
-    "updated": "2026-12-20T19:26Z"
+    "updated": "2026-12-20T19:47Z"
    },
    {
     "player": "Koa Peat",
@@ -592,13 +592,6 @@
     "detail": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
     "type": "out",
     "updated": "2026-12-19T23:55Z"
-   },
-   {
-    "player": "Dillon Brooks",
-    "status": "Day-To-Day",
-    "detail": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T23:52Z"
    },
    {
     "player": "Mark Williams",
@@ -807,6 +800,34 @@
    "team": "Toronto Raptors",
    "player": "Kevin McCullar Jr.",
    "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 17:20",
+   "team": "Houston Rockets",
+   "player": "Jabari Smith Jr.",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 17:20",
+   "team": "Memphis Grizzlies",
+   "player": "Olivier-Maxence Prosper",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 17:20",
+   "team": "Phoenix Suns",
+   "player": "Dillon Brooks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 17:20",
+   "team": "Phoenix Suns",
+   "player": "Luke Kennard",
+   "from": "Out",
    "to": "removed from report"
   }
  ]
