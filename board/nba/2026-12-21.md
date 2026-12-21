@@ -1,14 +1,11 @@
 # NBA board, 2026-12-21
 
-Slate updated 2026-12-21 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-21 17:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:05 San Antonio Spurs: Devin Vassell not listed → Out
-- 14:05 San Antonio Spurs: Victor Wembanyama not listed → Out
-- 14:45 Memphis Grizzlies: Isaiah Stewart not listed → Day-To-Day
 - 14:45 Milwaukee Bucks: Caris LeVert Day-To-Day → Out
 - 14:45 Milwaukee Bucks: Kyle Kuzma not listed → Out
 - 14:45 Milwaukee Bucks: Tyler Herro Day-To-Day → Out
@@ -21,9 +18,12 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 16:15 LA Clippers: Darius Garland not listed → Out
 - 16:15 LA Clippers: Yanic Konan Niederhauser Out → removed from report
 - 16:15 LA Clippers: Aaron Gordon Out → removed from report
+- 17:44 Brooklyn Nets: Day'Ron Sharpe Day-To-Day → Out
+- 17:44 Indiana Pacers: Johnny Furphy not listed → Day-To-Day
+- 17:44 Los Angeles Lakers: Adou Thiero Day-To-Day → Out
 
 ## PHI @ CHA, 19:00 ET
-Line: PHI -1.5, total 212.5 (DraftKings).
+Line: PHI -1.5, total 213.5 (DraftKings).
 **PHI** (3 rest days). Out: Joel Embiid, Rayan Rupert. Freed minutes: 41.6. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Rayan Rupert: Adem Bona min -10.5, pts -6.5, reb -5.9, ast -1.2 (n=17 vs 3)
 - Without Rayan Rupert: Tacko Fall min -9.4, pts -3.8, reb -1.4, ast -0.5 (n=8 vs 2)
@@ -61,7 +61,7 @@ Line: PHI -1.5, total 212.5 (DraftKings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## NY @ CLE, 19:00 ET
-Line: CLE -1.5, total 218.5 (DraftKings).
+Line: CLE -1.5, total 219.5 (DraftKings).
 **NY** (2 rest days). Out: Jalen Brunson, Landry Shamet, Miles McBride, Mohamed Diawara, Jordan Clarkson. Freed minutes: 102.3.
 - Without Miles McBride: Mikal Bridges min +7.6, pts +6.5, reb +1.4, ast -0.2 (n=7 vs 21)
 - Without Jordan Clarkson: Mikal Bridges min +6.7, pts +6.8, reb +0, ast +1.1 (n=15 vs 13)
@@ -162,7 +162,7 @@ Line: POR -9.5, total 220.5 (DraftKings).
 | Robert Williams III | – | 16.6 (2.5) → 17 (9.3) | 4.6/5.8 → 6 (1–12) | 7.2/6.6 → 7 (3–12) | 0.8/1 → 1 (0–2) | 0/0 → 0 (0–0) | 14 (5–25) |
 | Vit Krejci | Out | 10.6 (7.2) | 3.6/2.7 | 1.4/1.6 | 1/1.1 | 0.6/0.4 | – |
 
-**BKN** (back-to-back). Out: Trey Murphy III, Mikel Brown Jr., Nolan Traore. Freed minutes: 81.8.
+**BKN** (back-to-back). Out: Trey Murphy III, Mikel Brown Jr., Day'Ron Sharpe, Nolan Traore. Freed minutes: 107.6.
 - Without Mikel Brown Jr.: Josh Minott min +8, pts +7, reb +3.4, ast +0.9 (n=3 vs 9)
 - Without Mikel Brown Jr.: Chaney Johnson min +7.7, pts -1.1, reb +0.3, ast +0 (n=4 vs 13)
 - Without Trey Murphy III: Moritz Wagner min +7.6, pts +6, reb -0.4, ast -0.5 (n=17 vs 2)
@@ -173,7 +173,7 @@ Line: POR -9.5, total 220.5 (DraftKings).
 | Julius Randle | – | 35.4 (2.9) → 35.6 (27.9) | 23.6/22.6 → 23 (13–34) | 8.2/6.5 → 7 (4–12) | 3.8/4.4 → 4 (2–8) | 2.4/1.8 → 2 (0–4) | 35 (21–49) |
 | Trey Murphy III | Out | 33.8 (1.5) | 17.6/17.1 | 3.8/4.5 | 2.4/2.8 | 3.8/2.7 | – |
 | Mikel Brown Jr. | Out | 31.2 (2.1) | 20.2/15 | 3.8/2.4 | 4.2/3.8 | 4/2.7 | – |
-| Day'Ron Sharpe | Day-To-Day | 28.4 (2.6) → 27.4 (19.7) | 9.4/9.1 → 10 (4–17) | 9.4/8 → 9 (4–14) | 3.4/3.9 → 3 (1–6) | 0.4/0.3 → 0 (0–1) | 23 (12–35) |
+| Day'Ron Sharpe | Out | 28.4 (2.6) | 9.4/9.1 | 9.4/8 | 3.4/3.9 | 0.4/0.3 | – |
 | Noah Clowney | – | 24.2 (7.3) → 23.5 (14.1) | 7.8/8 → 9 (2–16) | 3.6/3.9 → 3 (1–7) | 1.2/1.2 → 1 (0–3) | 1.2/1.3 → 1 (0–3) | 13 (5–24) |
 | Danny Wolf | – | 24 (5.5) → 23.9 (16.2) | 5.6/9.1 → 9 (3–15) | 4.6/5.5 → 5 (2–9) | 1.8/2.1 → 2 (0–4) | 1.2/2.1 → 1 (0–3) | 16 (7–27) |
 | Nolan Traore | Out | 22.4 (3.8) | 13/12.9 | 0.8/1.6 | 2.8/2.7 | 1/1.5 | – |
@@ -214,7 +214,7 @@ Line: MIA -7.5, total 235.5 (DraftKings).
 | Pelle Larsson | – | 27.4 (4) → 27.4 (19.7) | 10.2/10.8 → 11 (4–18) | 2.8/3.1 → 3 (1–6) | 2.4/3.1 → 3 (1–5) | 0.8/1.2 → 1 (0–2) | 17 (8–27) |
 | Klay Thompson | – | 25.2 (3.5) → 25 (17.3) | 13/14.1 → 13 (5–21) | 2.4/2 → 2 (0–5) | 1.4/2.2 → 2 (0–4) | 3.4/3.6 → 3 (1–6) | 17 (8–28) |
 | Ryan Conwell | – | 23.8 (3.5) → 23 (15.3) | 10.4/8.5 → 9 (3–16) | 1.2/1.8 → 3 (1–5) | 1.2/1.4 → 1 (0–4) | 2.8/1.9 → 2 (0–4) | 13 (5–23) |
-| Andrew Wiggins | Day-To-Day | 19.2 (2.6) → 20.9 (13.2) | 7.2/8.5 → 9 (3–16) | 2.6/2.7 → 3 (1–6) | 1/1.4 → 1 (0–3) | 1.2/1.2 → 1 (0–3) | 13 (5–22) |
+| Andrew Wiggins | – | 19.2 (2.6) → 20.9 (13.2) | 7.2/8.5 → 9 (3–16) | 2.6/2.7 → 3 (1–6) | 1/1.4 → 1 (0–3) | 1.2/1.2 → 1 (0–3) | 13 (5–22) |
 | Nikola Jovic | – | 18 (6.7) → 17.7 (8.9) | 9.4/5.6 → 8 (2–15) | 3/2.8 → 3 (1–6) | 2.2/2.2 → 2 (0–5) | 2.4/1.1 → 1 (0–3) | 13 (4–24) |
 | Dru Smith | – | 16.4 (7.8) → 14 (4.1) | 2.6/2.2 → 3 (0–9) | 2/1.2 → 2 (0–4) | 2.8/1.8 → 2 (0–5) | 0.2/0.3 → 0 (0–1) | 7 (0–16) |
 | Bobby Portis | – | 15.8 (2.2) → 17.3 (9.6) | 5.8/7.3 → 8 (2–15) | 5.2/5.5 → 5 (2–9) | 0.8/1.1 → 1 (0–2) | 1.6/1.3 → 1 (0–3) | 14 (5–25) |
@@ -347,7 +347,7 @@ Line: SA -11.5, total 223.5 (DraftKings).
 | Jordan McLaughlin | – | 13.4 (3.9) → 11.3 (3.6) | 2/2.6 → 3 (0–7) | 2.8/1.8 → 1 (0–4) | 2/1.4 → 1 (0–3) | 0.2/0.3 → 0 (0–2) | 6 (0–13) |
 
 ## IND @ LAL, 22:00 ET
-Line: LAL -10.5, total 230.5 (DraftKings).
+Line: LAL -9.5, total 231.5 (DraftKings).
 **IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, Braden Smith, Ben Sheppard. Freed minutes: 75.
 - Without Quenton Jackson: Jarace Walker min -10.9, pts -3.2, reb -3.6, ast -1 (n=4 vs 18)
 - Without Braden Smith: Kobe Brown min -10.9, pts -4.9, reb -2.1, ast -1 (n=2 vs 7)
@@ -356,11 +356,11 @@ Line: LAL -10.5, total 230.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Andrew Nembhard | – | 33 (4.7) → 31.1 (23.4) | 10.8/13.5 → 13 (6–21) | 3.6/2.5 → 3 (1–6) | 7.8/7.5 → 7 (4–12) | 1.6/1.9 → 1 (0–4) | 24 (13–36) |
-| Aaron Nesmith | – | 30.8 (4) → 29.1 (21.4) | 18.6/12.7 → 15 (7–23) | 3.8/3.6 → 3 (1–7) | 2.4/2.3 → 2 (0–4) | 3.4/1.8 → 2 (0–5) | 20 (10–32) |
-| Pascal Siakam | – | 30.6 (4.4) → 29.8 (22.2) | 19/22 → 20 (10–31) | 3.8/5.3 → 4 (2–8) | 2.8/3.4 → 3 (1–6) | 2/1.9 → 1 (0–4) | 28 (15–41) |
-| Ivica Zubac | – | 29.8 (5) → 26.8 (19.1) | 16.2/12 → 13 (5–21) | 12/10.3 → 10 (5–16) | 1.8/2 → 2 (0–4) | 0/0 → 0 (0–0) | 25 (13–38) |
-| Kelly Oubre Jr. | – | 28.8 (5.5) → 26.7 (19) | 15.2/13.3 → 13 (6–22) | 3.4/3.5 → 3 (1–6) | 1/1.1 → 1 (0–3) | 2.6/1.7 → 2 (0–4) | 18 (8–29) |
+| Andrew Nembhard | – | 33 (4.7) → 32.6 (24.9) | 10.8/13.5 → 14 (6–22) | 3.6/2.5 → 3 (1–6) | 7.8/7.5 → 8 (4–13) | 1.6/1.9 → 2 (0–4) | 25 (13–37) |
+| Aaron Nesmith | – | 30.8 (4) → 30.6 (22.9) | 18.6/12.7 → 15 (7–24) | 3.8/3.6 → 4 (1–7) | 2.4/2.3 → 2 (0–4) | 3.4/1.8 → 2 (1–5) | 21 (11–33) |
+| Pascal Siakam | – | 30.6 (4.4) → 31.3 (23.7) | 19/22 → 21 (11–32) | 3.8/5.3 → 5 (2–8) | 2.8/3.4 → 3 (1–6) | 2/1.9 → 2 (0–4) | 29 (17–43) |
+| Ivica Zubac | – | 29.8 (5) → 28.3 (20.6) | 16.2/12 → 14 (6–22) | 12/10.3 → 10 (6–17) | 1.8/2 → 2 (0–4) | 0/0 → 0 (0–0) | 26 (14–40) |
+| Kelly Oubre Jr. | – | 28.8 (5.5) → 28.2 (20.5) | 15.2/13.3 → 14 (6–23) | 3.4/3.5 → 4 (1–7) | 1/1.1 → 1 (0–3) | 2.6/1.7 → 2 (0–4) | 19 (9–30) |
 | Tyrese Haliburton | Out | 23.4 (6.9) | 18.8/19.9 | 3/3.4 | 6.8/7.9 | 3.2/2.8 | – |
 | Obi Toppin | – | 20 (3) → 19.7 (12) | 11.6/11.3 → 12 (4–21) | 4.2/4 → 4 (1–8) | 1.8/1.5 → 2 (0–4) | 2.4/1.6 → 2 (0–4) | 18 (8–31) |
 | Quenton Jackson | Out | 18.2 (4.1) | 8.2/9.1 | 2/3.2 | 1.4/2.6 | 0.6/1 | – |
@@ -368,23 +368,27 @@ Line: LAL -10.5, total 230.5 (DraftKings).
 | T.J. McConnell | Day-To-Day | 16.2 (2.3) → 16 (8.3) | 7.8/7.7 → 8 (2–16) | 2/2.1 → 2 (0–4) | 4.4/4.4 → 4 (1–9) | 0/0.1 → 0 (0–1) | 15 (5–27) |
 | Braden Smith | Out | 13.2 (7.3) | 2.4/4.2 | 1.8/1.6 | 2.8/3.2 | 0.4/0.5 | – |
 
-**LAL** (1 rest day). Out: none listed. Freed minutes: 0.
+**LAL** (1 rest day). Out: Adou Thiero. Freed minutes: 8.8.
+- Without Adou Thiero: Quentin Grimes min -4.5, pts -7.2, reb -0.4, ast +0.3 (n=16 vs 10)
+- Without Adou Thiero: Kevon Looney min -3, pts +0, reb -3, ast +0.2 (n=4 vs 2)
+- Without Adou Thiero: Ziaire Williams min +2.2, pts -0.3, reb +1, ast +0.5 (n=13 vs 12)
+- Without Adou Thiero: Matisse Thybulle min +1.8, pts +4.2, reb -0.2, ast +0 (n=15 vs 12)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Austin Reaves | – | 36.8 (1.6) → 35.2 (27.5) | 32.4/25.9 → 26 (15–38) | 5.4/4.2 → 5 (2–8) | 7.4/5.2 → 6 (3–10) | 3.2/2.6 → 3 (1–5) | 37 (23–52) |
-| Luka Doncic | – | 36.8 (1.6) → 35 (27.3) | 36.4/36.4 → 34 (21–48) | 6.8/6.6 → 6 (3–11) | 8.6/7.8 → 8 (4–12) | 5.2/4.8 → 4 (2–8) | 48 (31–67) |
-| Quentin Grimes | – | 35.8 (6.6) → 30.9 (22.2) | 18.2/13.1 → 15 (7–24) | 3.8/3 → 3 (1–6) | 3.8/3.1 → 3 (1–6) | 3/2 → 2 (0–4) | 21 (11–33) |
-| Walker Kessler | – | 33.6 (1.6) → 31.5 (23.8) | 10.6/12.6 → 12 (5–19) | 11/11.1 → 10 (6–16) | 2.6/2 → 2 (1–5) | 0/0 → 0 (0–1) | 25 (13–37) |
-| Jake LaRavia | – | 30.4 (5.6) → 27.7 (20) | 9.4/7 → 9 (3–15) | 4/4.3 → 4 (1–7) | 2.8/2 → 2 (0–4) | 1.2/1 → 1 (0–3) | 14 (6–24) |
+| Austin Reaves | – | 36.8 (1.6) → 36.7 (29) | 32.4/25.9 → 27 (16–39) | 5.4/4.2 → 5 (2–8) | 7.4/5.2 → 6 (3–10) | 3.2/2.6 → 3 (1–6) | 38 (24–54) |
+| Luka Doncic | – | 36.8 (1.6) → 36.5 (28.8) | 36.4/36.4 → 35 (22–49) | 6.8/6.6 → 7 (3–11) | 8.6/7.8 → 8 (4–13) | 5.2/4.8 → 4 (2–8) | 50 (33–69) |
+| Quentin Grimes | – | 35.8 (6.6) → 32.4 (23.7) | 18.2/13.1 → 15 (7–24) | 3.8/3 → 3 (1–6) | 3.8/3.1 → 3 (1–7) | 3/2 → 2 (0–5) | 22 (11–34) |
+| Walker Kessler | – | 33.6 (1.6) → 33 (25.3) | 10.6/12.6 → 12 (5–20) | 11/11.1 → 11 (6–17) | 2.6/2 → 2 (1–5) | 0/0 → 0 (0–1) | 26 (14–39) |
+| Jake LaRavia | – | 30.4 (5.6) → 29.2 (21.5) | 9.4/7 → 9 (3–16) | 4/4.3 → 4 (1–7) | 2.8/2 → 2 (0–4) | 1.2/1 → 1 (0–3) | 15 (7–25) |
 | Matisse Thybulle | Day-To-Day | 21.8 (6.8) → 19.9 (11.1) | 4.4/6.7 → 6 (1–11) | 2.8/2.5 → 2 (0–5) | 1.4/1 → 1 (0–2) | 0.6/1.4 → 1 (0–3) | 9 (2–17) |
 | Ziaire Williams | – | 20.6 (5.3) → 22 (14.3) | 5.8/8.6 → 9 (3–16) | 3/2.7 → 3 (1–5) | 1.2/1.5 → 1 (0–3) | 1.2/1.7 → 1 (0–4) | 12 (5–22) |
 | Collin Sexton | – | 17.8 (4.1) → 17.7 (10) | 10.6/10.1 → 10 (3–19) | 2/1.9 → 2 (0–4) | 2.6/2.3 → 2 (0–5) | 1/0.9 → 1 (0–2) | 15 (5–26) |
 | Sandro Mamukelashvili | – | 16.8 (4.9) → 17.6 (9.9) | 5.8/8.1 → 7 (2–14) | 2.4/4 → 3 (1–7) | 1.4/1.5 → 1 (0–3) | 0.4/1.1 → 1 (0–2) | 12 (4–22) |
-| Adou Thiero | Day-To-Day | 10.2 (4.3) → 9.9 (2.2) | 4/2.5 → 3 (0–8) | 1.2/1.4 → 1 (0–4) | 0.4/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 5 (0–12) |
+| Adou Thiero | Out | 10.2 (4.3) | 4/2.5 | 1.2/1.4 | 0.4/0.7 | 0/0 | – |
 
 ## DEN @ LAC, 22:30 ET
-Line: DEN -11.5, total 232.5 (DraftKings).
+Line: DEN -11.5, total 230.5 (DraftKings).
 **DEN** (1 rest day). Out: Trevon Brazile. Freed minutes: 18.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |

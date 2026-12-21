@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated_et": "2026-12-21 16:15",
+ "updated_et": "2026-12-21 17:44",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "PHI -1.5",
    "spread": 1.5,
-   "total": 212.5,
+   "total": 213.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -28,7 +28,7 @@
    "state": "pre",
    "spread_text": "CLE -1.5",
    "spread": -1.5,
-   "total": 218.5,
+   "total": 219.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -124,9 +124,9 @@
    "away_name": "Indiana Pacers",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "LAL -10.5",
-   "spread": -10.5,
-   "total": 230.5,
+   "spread_text": "LAL -9.5",
+   "spread": -9.5,
+   "total": 231.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "DEN -11.5",
    "spread": 11.5,
-   "total": 232.5,
+   "total": 230.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -148,18 +148,18 @@
  "injuries": {
   "Brooklyn Nets": [
    {
+    "player": "Day'Ron Sharpe",
+    "status": "Out",
+    "detail": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
+    "type": "out",
+    "updated": "2026-12-21T21:38Z"
+   },
+   {
     "player": "Egor Demin",
     "status": "Day-To-Day",
     "detail": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
     "type": "day-to-day",
     "updated": "2026-12-21T18:32Z"
-   },
-   {
-    "player": "Day'Ron Sharpe",
-    "status": "Day-To-Day",
-    "detail": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.",
-    "type": "day-to-day",
-    "updated": "2026-12-21T18:27Z"
    },
    {
     "player": "Mikel Brown Jr.",
@@ -249,18 +249,25 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "Johnny Furphy",
+    "status": "Day-To-Day",
+    "detail": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T21:11Z"
+   },
+   {
     "player": "T.J. McConnell",
     "status": "Day-To-Day",
-    "detail": "McConnell (left hamstring injury management) will play Thursday against the Trail Blazers, per Tony East of Forbes.com.",
+    "detail": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
     "type": "day-to-day",
-    "updated": "2026-12-21T21:04Z"
+    "updated": "2026-12-21T21:06Z"
    },
    {
     "player": "Braden Smith",
     "status": "Out",
-    "detail": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+    "detail": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
     "type": "out",
-    "updated": "2026-12-21T21:03Z"
+    "updated": "2026-12-21T21:05Z"
    },
    {
     "player": "Tyrese Haliburton",
@@ -316,18 +323,18 @@
   ],
   "Los Angeles Lakers": [
    {
+    "player": "Adou Thiero",
+    "status": "Out",
+    "detail": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
+    "type": "out",
+    "updated": "2026-12-21T21:13Z"
+   },
+   {
     "player": "Matisse Thybulle",
     "status": "Day-To-Day",
     "detail": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "type": "day-to-day",
     "updated": "2026-12-21T01:20Z"
-   },
-   {
-    "player": "Adou Thiero",
-    "status": "Day-To-Day",
-    "detail": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-21T01:16Z"
    }
   ],
   "Memphis Grizzlies": [
@@ -386,15 +393,6 @@
     "detail": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
     "type": "out",
     "updated": "2026-11-07T17:24Z"
-   }
-  ],
-  "Miami Heat": [
-   {
-    "player": "Andrew Wiggins",
-    "status": "Day-To-Day",
-    "detail": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
-    "type": "day-to-day",
-    "updated": "2026-12-21T18:04Z"
    }
   ],
   "Milwaukee Bucks": [
@@ -943,6 +941,27 @@
    "player": "Aaron Gordon",
    "from": "Out",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-21 17:44",
+   "team": "Brooklyn Nets",
+   "player": "Day'Ron Sharpe",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-21 17:44",
+   "team": "Indiana Pacers",
+   "player": "Johnny Furphy",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 17:44",
+   "team": "Los Angeles Lakers",
+   "player": "Adou Thiero",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
