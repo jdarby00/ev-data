@@ -118,6 +118,10 @@ OPS_JOBS = [  # (key, ET time, action, weekdays, minutes it is still worth firin
     ("recheck_1457", (14, 57), "recheck", SAT_SUN, 15),
     ("recheck_1525", (15, 25), "recheck", SAT_SUN, 20),
     ("recheck_1905", (19, 5), "recheck", SUN_MON_THU, 30),
+    # 21 Dec (R47, Jake: "Sure"): the card built by code. Claude's runs post at about 11:36 am and 4:52-5:06 pm; when one
+    # hasn't, this posts the card, otherwise it only logs what it would have listed (dk-odds ops/autocard.sh)
+    ("autocard_1150", (11, 50), "autocard_early", ALL, 20),
+    ("autocard_1712", (17, 12), "autocard_night", ALL, 40),
 ]
 ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
     "board": ("jdarby00/ev-data", "nba.yml", {"boxscores": "true"}, "GITHUB_TOKEN"),
@@ -136,6 +140,8 @@ ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
     "cbbscreen": ("jdarby00/dk-odds", "market-screen.yml", {"sport": "cbb"}, "DK_ODDS_DISPATCH"),
     "recheck": ("jdarby00/dk-odds", "recheck.yml", {}, "DK_ODDS_DISPATCH"),
     "record": ("jdarby00/dk-odds", "record.yml", {}, "DK_ODDS_DISPATCH"),
+    "autocard_early": ("jdarby00/ev-data", "ops.yml", {"job": "autocard", "mode": "early"}, "GITHUB_TOKEN"),
+    "autocard_night": ("jdarby00/ev-data", "ops.yml", {"job": "autocard", "mode": "night"}, "GITHUB_TOKEN"),
     "self": ("jdarby00/ev-data", "clock.yml", {}, "GITHUB_TOKEN"),
     # Token check: a dk-odds job that does nothing when its data is already there (no credits).
     "check": ("jdarby00/dk-odds", "fetch-espn.yml", {}, "DK_ODDS_DISPATCH"),
@@ -145,7 +151,7 @@ ACTIONS = {  # action -> (repo, workflow file, inputs, token env var)
 # the last good list (write {"jobs": []} to send every job back to dk-odds, then switch its dk-odds workflow on).
 OPS_CONFIG = os.path.join("clock", "ops.json")
 OPS_JOB_NAMES = ("espn-screen", "market-screen", "boosts", "record", "ledger-import", "research", "closes", "lab",
-                 "tests", "sharp-links", "sgo-links", "odds", "recheck")
+                 "tests", "sharp-links", "sgo-links", "odds", "recheck", "autocard")
 MOVE_ACTIONS = {  # clock action -> (ops.yml job, mode), once clock/ops.json lists the job
     "escreen": ("espn-screen", ""),
     "mscreen": ("market-screen", ""),
