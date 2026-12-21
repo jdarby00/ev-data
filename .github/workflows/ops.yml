@@ -24,7 +24,7 @@ on:
         options: [check, espn-screen, market-screen, boosts, record, ledger-import, research, closes, lab, tests, sharp-links, sgo-links, odds, recheck, autocard]
         default: check
       mode:
-        description: "market-screen: empty = soccer + NFL, cbb = college/NHL/NBA lines and UFC; market-screen, sgo-links, sharp-links: request = their request files in dk-odds; autocard: early or night"
+        description: "market-screen: empty = soccer + NFL, cbb = college/NHL/NBA lines and UFC; market-screen, sgo-links, sharp-links: request = their request files in dk-odds; autocard: early, night or boosts"
         required: false
         default: ""
 permissions:

@@ -183,6 +183,8 @@ PUSH_RULES = [
     (("data-requests/sgo_links.txt",), (), "sgo-links", "request"),
     (("requests/**",), (), "odds", ""),  # before research: its run waits for a collector already started
     (("research/20*.json", "research/sent/**"), (), "research", ""),
+    # 21 Dec (R49): Jake sent a boost from his phone (dk-odds boost_text.py): its play goes on the card that is up
+    (("boosts/shot.json",), (), "autocard", "boosts"),
     (("**.py",), (), "tests", ""),  # main's code tests (dk-odds tests.yml still tests other branches)
 ]
 WATCH_SEC = 60            # look for dk-odds pushes about this often while any job in PUSH_RULES runs here

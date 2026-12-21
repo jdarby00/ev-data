@@ -476,6 +476,8 @@ class OpsRouting(unittest.TestCase):
         self.assertEqual(C.push_jobs(["research/2026-12-14.json"], rules), [("research", "")])
         self.assertEqual(C.push_jobs(["research/sent/2026-12-14.json"], rules), [("research", "")])
         self.assertEqual(C.push_jobs(["research/takes/2026-12-14.json", "research/README.md"], rules), [])
+        self.assertEqual(C.push_jobs(["boosts/mine.json", "boosts/shot.json"], rules), [("autocard", "boosts")])
+        self.assertEqual(C.push_jobs(["boosts/mine.json", "boosts/2026-12-21.json"], rules), [])   # a picks run's own push
         self.assertEqual(C.push_jobs(["requests/boosts.txt", "requests/2026-12-14.json"], rules), [("boosts", ""), ("odds", "")])
         # a card push: the collector is started before the page build that waits for it
         self.assertEqual(C.push_jobs(["inbox/a.jsonl", "requests/2026-12-15.json", "requests/sharp_links.txt",
