@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated_et": "2026-12-21 05:20",
+ "updated_et": "2026-12-21 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "Philadelphia 76ers",
    "home_name": "Charlotte Hornets",
    "state": "pre",
-   "spread_text": "PHI -2.5",
-   "spread": 2.5,
-   "total": 212.5,
+   "spread_text": "PHI -1.5",
+   "spread": 1.5,
+   "total": 214.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,8 +26,8 @@
    "away_name": "New York Knicks",
    "home_name": "Cleveland Cavaliers",
    "state": "pre",
-   "spread_text": "CLE -2.5",
-   "spread": -2.5,
+   "spread_text": "CLE -1.5",
+   "spread": -1.5,
    "total": 219.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -42,7 +42,7 @@
    "state": "pre",
    "spread_text": "ORL -11.5",
    "spread": -11.5,
-   "total": 217.5,
+   "total": 216.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -54,9 +54,9 @@
    "away_name": "Portland Trail Blazers",
    "home_name": "Brooklyn Nets",
    "state": "pre",
-   "spread_text": "POR -6.5",
-   "spread": 6.5,
-   "total": 221.5,
+   "spread_text": "POR -9.5",
+   "spread": 9.5,
+   "total": 219.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "MIA -7.5",
    "spread": -7.5,
-   "total": 235.5,
+   "total": 236.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -82,8 +82,8 @@
    "away_name": "Phoenix Suns",
    "home_name": "Minnesota Timberwolves",
    "state": "pre",
-   "spread_text": "MIN -9.5",
-   "spread": -9.5,
+   "spread_text": "MIN -8.5",
+   "spread": -8.5,
    "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -96,9 +96,9 @@
    "away_name": "Memphis Grizzlies",
    "home_name": "New Orleans Pelicans",
    "state": "pre",
-   "spread_text": "MEM -3.5",
-   "spread": 3.5,
-   "total": 228.5,
+   "spread_text": "MEM -4.5",
+   "spread": 4.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -110,9 +110,9 @@
    "away_name": "Milwaukee Bucks",
    "home_name": "San Antonio Spurs",
    "state": "pre",
-   "spread_text": "SA -14.5",
-   "spread": -14.5,
-   "total": 223.5,
+   "spread_text": "SA -9.5",
+   "spread": -9.5,
+   "total": 224.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -124,9 +124,9 @@
    "away_name": "Indiana Pacers",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "LAL -10.5",
-   "spread": -10.5,
-   "total": 228.5,
+   "spread_text": "LAL -9.5",
+   "spread": -9.5,
+   "total": 230.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -138,15 +138,43 @@
    "away_name": "Denver Nuggets",
    "home_name": "LA Clippers",
    "state": "pre",
-   "spread_text": "DEN -8.5",
-   "spread": 8.5,
-   "total": 230.5,
+   "spread_text": "DEN -9.5",
+   "spread": 9.5,
+   "total": 234.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Brooklyn Nets": [
+   {
+    "player": "Egor Demin",
+    "status": "Day-To-Day",
+    "detail": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T18:32Z"
+   },
+   {
+    "player": "Day'Ron Sharpe",
+    "status": "Day-To-Day",
+    "detail": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T18:27Z"
+   },
+   {
+    "player": "Mikel Brown Jr.",
+    "status": "Out",
+    "detail": "Brown (back/rest) has been ruled out for Monday's game against the Trail Blazers.",
+    "type": "out",
+    "updated": "2026-12-21T18:20Z"
+   },
+   {
+    "player": "Trey Murphy III",
+    "status": "Out",
+    "detail": "Murphy (knees/rest) has been ruled out for Monday's game against the Trail Blazers.",
+    "type": "out",
+    "updated": "2026-12-21T18:18Z"
+   },
    {
     "player": "Nolan Traore",
     "status": "Out",
@@ -196,6 +224,13 @@
   ],
   "Cleveland Cavaliers": [
    {
+    "player": "Peyton Watson",
+    "status": "Day-To-Day",
+    "detail": "Watson is listed as questionable for Monday's game against the Knicks due to lower-back soreness.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T17:35Z"
+   },
+   {
     "player": "Nae'Qwan Tomlin",
     "status": "Out",
     "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
@@ -215,10 +250,10 @@
   "Indiana Pacers": [
    {
     "player": "Braden Smith",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
-    "type": "out",
-    "updated": "2026-12-21T02:55Z"
+    "type": "day-to-day",
+    "updated": "2026-12-21T15:28Z"
    },
    {
     "player": "Tyrese Haliburton",
@@ -349,26 +384,26 @@
   "Miami Heat": [
    {
     "player": "Andrew Wiggins",
-    "status": "Out",
-    "detail": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
-    "type": "out",
-    "updated": "2026-12-20T22:18Z"
+    "status": "Day-To-Day",
+    "detail": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T18:04Z"
    }
   ],
   "Milwaukee Bucks": [
    {
-    "player": "Tyler Herro",
-    "status": "Out",
-    "detail": "Herro (back) is listed as out for Sunday's game against the Warriors.",
-    "type": "out",
-    "updated": "2026-12-21T00:06Z"
+    "player": "Caris LeVert",
+    "status": "Day-To-Day",
+    "detail": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T15:27Z"
    },
    {
-    "player": "Caris LeVert",
-    "status": "Out",
-    "detail": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
-    "type": "out",
-    "updated": "2026-12-20T18:07Z"
+    "player": "Tyler Herro",
+    "status": "Day-To-Day",
+    "detail": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T15:27Z"
    },
    {
     "player": "Nate Ament",
@@ -394,18 +429,18 @@
   ],
   "Minnesota Timberwolves": [
    {
+    "player": "Bones Hyland",
+    "status": "Out",
+    "detail": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
+    "type": "out",
+    "updated": "2026-12-21T18:30Z"
+   },
+   {
     "player": "Terrence Shannon Jr.",
     "status": "Out",
     "detail": "Shannon (wrist) is questionable for Monday's game against Phoenix.",
     "type": "out",
     "updated": "2026-12-20T23:01Z"
-   },
-   {
-    "player": "Bones Hyland",
-    "status": "Day-To-Day",
-    "detail": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
-    "type": "day-to-day",
-    "updated": "2026-12-20T22:57Z"
    },
    {
     "player": "Anthony Edwards",
@@ -432,10 +467,17 @@
   "New Orleans Pelicans": [
    {
     "player": "Trendon Watford",
-    "status": "Out",
-    "detail": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
-    "type": "out",
-    "updated": "2026-12-20T22:31Z"
+    "status": "Day-To-Day",
+    "detail": "Watford (ankle) is listed as questionable for Monday's game against Memphis.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T18:25Z"
+   },
+   {
+    "player": "Michael Porter Jr.",
+    "status": "Day-To-Day",
+    "detail": "Porter (illness) is questionable for Monday's game against the Grizzlies.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T18:24Z"
    },
    {
     "player": "Bennedict Mathurin",
@@ -450,13 +492,6 @@
     "detail": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs.",
     "type": "out",
     "updated": "2026-12-19T22:25Z"
-   },
-   {
-    "player": "AJ Johnson",
-    "status": "Day-To-Day",
-    "detail": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-    "type": "day-to-day",
-    "updated": "2026-12-16T17:28Z"
    }
   ],
   "New York Knicks": [
@@ -498,6 +533,20 @@
   ],
   "Orlando Magic": [
    {
+    "player": "Paolo Banchero",
+    "status": "Out",
+    "detail": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
+    "type": "out",
+    "updated": "2026-12-21T16:20Z"
+   },
+   {
+    "player": "Franz Wagner",
+    "status": "Out",
+    "detail": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
+    "type": "out",
+    "updated": "2026-12-21T16:18Z"
+   },
+   {
     "player": "Goga Bitadze",
     "status": "Out",
     "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
@@ -519,20 +568,6 @@
     "updated": "2026-12-15T22:34Z"
    },
    {
-    "player": "Paolo Banchero",
-    "status": "Out",
-    "detail": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
-    "type": "out",
-    "updated": "2026-12-15T22:33Z"
-   },
-   {
-    "player": "Franz Wagner",
-    "status": "Out",
-    "detail": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports.",
-    "type": "out",
-    "updated": "2026-12-13T21:38Z"
-   },
-   {
     "player": "Izaiyah Nelson",
     "status": "Out",
     "detail": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
@@ -543,10 +578,10 @@
   "Philadelphia 76ers": [
    {
     "player": "Rayan Rupert",
-    "status": "Day-To-Day",
-    "detail": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte.",
-    "type": "day-to-day",
-    "updated": "2026-12-20T22:18Z"
+    "status": "Out",
+    "detail": "Rupert (personal) has been ruled out for Monday's game against Charlotte.",
+    "type": "out",
+    "updated": "2026-12-21T17:50Z"
    },
    {
     "player": "Joel Embiid",
@@ -572,11 +607,18 @@
   ],
   "Phoenix Suns": [
    {
+    "player": "Jordan Goodwin",
+    "status": "Day-To-Day",
+    "detail": "Goodwin registered 12 points (4-7 FG, 4-6 3Pt), two rebounds, two assists, one block and two steals in 20 minutes during Sunday's 105-96 win over Memphis.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T18:48Z"
+   },
+   {
     "player": "Dillon Brooks",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
-    "type": "out",
-    "updated": "2026-12-20T19:47Z"
+    "type": "day-to-day",
+    "updated": "2026-12-21T15:20Z"
    },
    {
     "player": "Koa Peat",
@@ -634,9 +676,9 @@
    {
     "player": "Keegan Murray",
     "status": "Out",
-    "detail": "Murray (ankle) has been ruled out for Sunday's game against the Heat.",
+    "detail": "Murray (ankle) has been ruled out for Monday's game against the Magic.",
     "type": "out",
-    "updated": "2026-12-19T22:22Z"
+    "updated": "2026-12-21T17:51Z"
    },
    {
     "player": "Ben Simmons",
@@ -647,6 +689,20 @@
    }
   ],
   "San Antonio Spurs": [
+   {
+    "player": "Devin Vassell",
+    "status": "Out",
+    "detail": "Vassell (hip) will not play in Monday's game against Milwaukee due to right hip tightness, Don Harris of News 4 San Antonio reports.",
+    "type": "out",
+    "updated": "2026-12-21T18:02Z"
+   },
+   {
+    "player": "Victor Wembanyama",
+    "status": "Out",
+    "detail": "Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports.",
+    "type": "out",
+    "updated": "2026-12-21T18:00Z"
+   },
    {
     "player": "Jayden Quaintance",
     "status": "Out",
@@ -670,5 +726,132 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Brooklyn Nets",
+   "player": "Egor Demin",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Brooklyn Nets",
+   "player": "Day'Ron Sharpe",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Brooklyn Nets",
+   "player": "Mikel Brown Jr.",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Brooklyn Nets",
+   "player": "Trey Murphy III",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Cleveland Cavaliers",
+   "player": "Peyton Watson",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Indiana Pacers",
+   "player": "Braden Smith",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Miami Heat",
+   "player": "Andrew Wiggins",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Milwaukee Bucks",
+   "player": "Caris LeVert",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Milwaukee Bucks",
+   "player": "Tyler Herro",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Bones Hyland",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "Trendon Watford",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "Michael Porter Jr.",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "New Orleans Pelicans",
+   "player": "AJ Johnson",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Philadelphia 76ers",
+   "player": "Rayan Rupert",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Phoenix Suns",
+   "player": "Jordan Goodwin",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "Phoenix Suns",
+   "player": "Dillon Brooks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "San Antonio Spurs",
+   "player": "Devin Vassell",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-21 14:05",
+   "team": "San Antonio Spurs",
+   "player": "Victor Wembanyama",
+   "from": "not listed",
+   "to": "Out"
+  }
+ ]
 }
