@@ -1,0 +1,13 @@
+name: probe free feeds (temporary)
+on:
+  push:
+    branches: [probe/free-feeds]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pypdf && python3 -I probe.py
