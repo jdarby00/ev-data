@@ -86,7 +86,12 @@
   "2026-12-21T21:15:03Z mscreen_1615: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)",
   "2026-12-21T21:20:00Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
   "2026-12-21T21:20:04Z sgo_1620: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)",
-  "2026-12-21T21:20:20Z hand-over to a fresh clock run"
+  "2026-12-21T21:20:20Z hand-over to a fresh clock run",
+  "2026-12-21T21:21:01Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-21T22:00:24Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-21T22:00:24Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-21T22:00:24Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-21T22:00:24Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -98,5 +103,5 @@
    "e8f67436dd": "688a983f30"
   }
  },
- "watch": "d3687f4c9c456ba86183e0b43b05c51315a5db70"
+ "watch": "d7dcc6119dc868eac06af3a25a720a643e2574dc"
 }
