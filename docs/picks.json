@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "built_at": "2026-12-21T21:06:47Z",
+ "built_at": "2026-12-21T21:16:36Z",
  "code_card": [
   {
    "lane": "value",
@@ -193,41 +193,16 @@
    "line": 0.0,
    "side": "yes",
    "book": "fanduel",
-   "price": 500,
-   "p": 0.1818,
-   "p_mkt": 0.1818,
+   "price": 550,
+   "p": 0.1667,
+   "p_mkt": 0.1667,
    "one_sided": true,
    "basis": "median of 3 other books, margin left in",
    "flags": [],
    "tier": "Value",
-   "decimal": 6.0,
-   "edge": 0.0908,
+   "decimal": 6.5,
+   "edge": 0.0836,
    "gate_evidence": "cleared 5 of 13 this season, 3 of 5 in the last 5; role check by hand",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
-   "sport": "nfl",
-   "game": "NE @ KC",
-   "start_utc": "2026-12-22T01:15Z",
-   "bet": "Patrick Mahomes anytime TD",
-   "event_id": "401873139",
-   "kind": "td",
-   "player": "Patrick Mahomes",
-   "stat": "anytime_td",
-   "line": 0.0,
-   "side": "yes",
-   "book": "fanduel",
-   "price": 700,
-   "p": 0.1356,
-   "p_mkt": 0.1356,
-   "one_sided": true,
-   "basis": "median of 4 other books, margin left in",
-   "flags": [],
-   "tier": "Value",
-   "decimal": 8.0,
-   "edge": 0.0848,
-   "gate_evidence": "cleared 1 of 13 this season, 0 of 5 in the last 5; role check by hand",
    "parlay_ok": false
   },
   {
@@ -253,6 +228,56 @@
    "decimal": 8.5,
    "edge": 0.0625,
    "gate_evidence": "cleared 3 of 11 this season, 1 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "NE @ KC",
+   "start_utc": "2026-12-22T01:15Z",
+   "bet": "Patrick Mahomes anytime TD",
+   "event_id": "401873139",
+   "kind": "td",
+   "player": "Patrick Mahomes",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 750,
+   "p": 0.125,
+   "p_mkt": 0.125,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 8.5,
+   "edge": 0.0625,
+   "gate_evidence": "cleared 1 of 13 this season, 0 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "NE @ KC",
+   "start_utc": "2026-12-22T01:15Z",
+   "bet": "Mack Hollins anytime TD",
+   "event_id": "401873139",
+   "kind": "td",
+   "player": "Mack Hollins",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 650,
+   "p": 0.1404,
+   "p_mkt": 0.1404,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 7.5,
+   "edge": 0.053,
+   "gate_evidence": "cleared 2 of 9 this season, 2 of 5 in the last 5; role check by hand",
    "parlay_ok": false
   },
   {
@@ -827,7 +852,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 10 of 11 this season, 9 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -862,7 +887,7 @@
    "min_floor": 0.89,
    "gate_evidence": "cleared 13 of 30 this season, 4 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 28; minutes tonight +6.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -1379,7 +1404,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 9 of 11 this season, 8 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -1471,7 +1496,7 @@
    "min_floor": 0.89,
    "gate_evidence": "cleared 16 of 30 this season, 6 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 28; minutes tonight +6.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -1850,7 +1875,7 @@
    "min_floor": 0.75,
    "gate_evidence": "cleared 18 of 27 this season, 6 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 18; minutes tonight -0.7",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -1884,7 +1909,7 @@
    "min_floor": 0.71,
    "gate_evidence": "cleared 18 of 27 this season, 5 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 23; minutes tonight -0.9",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -2253,7 +2278,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 8 of 11 this season, 7 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -2814,7 +2839,7 @@
    "min_floor": 0.71,
    "gate_evidence": "cleared 19 of 27 this season, 7 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 23; minutes tonight -0.9",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -2880,7 +2905,7 @@
    "min_floor": 1.06,
    "gate_evidence": "cleared 12 of 31 this season, 3 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 30; minutes tonight +9.4 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -3071,7 +3096,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 7 of 11 this season, 6 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -3105,7 +3130,7 @@
    "min_floor": 0.89,
    "gate_evidence": "cleared 16 of 30 this season, 6 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 28; minutes tonight +6.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -3173,7 +3198,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 7 of 11 this season, 6 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -3874,7 +3899,7 @@
    "min_floor": 1.06,
    "gate_evidence": "cleared 8 of 31 this season, 2 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 30; minutes tonight +9.4 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -4176,7 +4201,7 @@
    "min_floor": 1.06,
    "gate_evidence": "cleared 13 of 31 this season, 3 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 30; minutes tonight +9.4 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -5094,41 +5119,16 @@
    "line": 0.0,
    "side": "yes",
    "book": "fanduel",
-   "price": 500,
-   "p": 0.1818,
-   "p_mkt": 0.1818,
+   "price": 550,
+   "p": 0.1667,
+   "p_mkt": 0.1667,
    "one_sided": true,
    "basis": "median of 3 other books, margin left in",
    "flags": [],
    "tier": "Value",
-   "decimal": 6.0,
-   "edge": 0.0908,
+   "decimal": 6.5,
+   "edge": 0.0836,
    "gate_evidence": "cleared 5 of 13 this season, 3 of 5 in the last 5; role check by hand",
-   "parlay_ok": false
-  },
-  {
-   "lane": "value",
-   "sport": "nfl",
-   "game": "NE @ KC",
-   "start_utc": "2026-12-22T01:15Z",
-   "bet": "Patrick Mahomes anytime TD",
-   "event_id": "401873139",
-   "kind": "td",
-   "player": "Patrick Mahomes",
-   "stat": "anytime_td",
-   "line": 0.0,
-   "side": "yes",
-   "book": "fanduel",
-   "price": 700,
-   "p": 0.1356,
-   "p_mkt": 0.1356,
-   "one_sided": true,
-   "basis": "median of 4 other books, margin left in",
-   "flags": [],
-   "tier": "Value",
-   "decimal": 8.0,
-   "edge": 0.0848,
-   "gate_evidence": "cleared 1 of 13 this season, 0 of 5 in the last 5; role check by hand",
    "parlay_ok": false
   },
   {
@@ -5154,6 +5154,56 @@
    "decimal": 8.5,
    "edge": 0.0625,
    "gate_evidence": "cleared 3 of 11 this season, 1 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "NE @ KC",
+   "start_utc": "2026-12-22T01:15Z",
+   "bet": "Patrick Mahomes anytime TD",
+   "event_id": "401873139",
+   "kind": "td",
+   "player": "Patrick Mahomes",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 750,
+   "p": 0.125,
+   "p_mkt": 0.125,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 8.5,
+   "edge": 0.0625,
+   "gate_evidence": "cleared 1 of 13 this season, 0 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "NE @ KC",
+   "start_utc": "2026-12-22T01:15Z",
+   "bet": "Mack Hollins anytime TD",
+   "event_id": "401873139",
+   "kind": "td",
+   "player": "Mack Hollins",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 650,
+   "p": 0.1404,
+   "p_mkt": 0.1404,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 7.5,
+   "edge": 0.053,
+   "gate_evidence": "cleared 2 of 9 this season, 2 of 5 in the last 5; role check by hand",
    "parlay_ok": false
   },
   {
@@ -5726,7 +5776,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 10 of 11 this season, 9 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -5761,7 +5811,7 @@
    "min_floor": 0.89,
    "gate_evidence": "cleared 13 of 30 this season, 4 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 28; minutes tonight +6.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -6278,7 +6328,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 9 of 11 this season, 8 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -6370,7 +6420,7 @@
    "min_floor": 0.89,
    "gate_evidence": "cleared 16 of 30 this season, 6 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 28; minutes tonight +6.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -6749,7 +6799,7 @@
    "min_floor": 0.75,
    "gate_evidence": "cleared 18 of 27 this season, 6 of 10 in the last 10; minutes 24 a game, fewest in the last 5: 18; minutes tonight -0.7",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -6783,7 +6833,7 @@
    "min_floor": 0.71,
    "gate_evidence": "cleared 18 of 27 this season, 5 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 23; minutes tonight -0.9",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -7152,7 +7202,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 8 of 11 this season, 7 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -7713,7 +7763,7 @@
    "min_floor": 0.71,
    "gate_evidence": "cleared 19 of 27 this season, 7 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 23; minutes tonight -0.9",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -7779,7 +7829,7 @@
    "min_floor": 1.06,
    "gate_evidence": "cleared 12 of 31 this season, 3 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 30; minutes tonight +9.4 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -7970,7 +8020,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 7 of 11 this season, 6 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -8004,7 +8054,7 @@
    "min_floor": 0.89,
    "gate_evidence": "cleared 16 of 30 this season, 6 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 28; minutes tonight +6.6 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -8072,7 +8122,7 @@
    "min_floor": 0.3,
    "gate_evidence": "cleared 7 of 11 this season, 6 of 10 in the last 10; minutes 30 a game, fewest in the last 5: 9; minutes tonight -0.8",
    "parlay_ok": true,
-   "team_spread": 10.5
+   "team_spread": 11.5
   },
   {
    "lane": "likely",
@@ -8773,7 +8823,7 @@
    "min_floor": 1.06,
    "gate_evidence": "cleared 8 of 31 this season, 2 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 30; minutes tonight +9.4 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -9075,7 +9125,7 @@
    "min_floor": 1.06,
    "gate_evidence": "cleared 13 of 31 this season, 3 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 30; minutes tonight +9.4 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
-   "team_spread": -10.5
+   "team_spread": -11.5
   },
   {
    "lane": "likely",
@@ -9980,32 +10030,6 @@
   }
  ],
  "cut_by_checks": [
-  {
-   "lane": "value",
-   "sport": "nfl",
-   "game": "NE @ KC",
-   "start_utc": "2026-12-22T01:15Z",
-   "bet": "Josh Downs anytime TD",
-   "event_id": "401873139",
-   "kind": "td",
-   "player": "Josh Downs",
-   "stat": "anytime_td",
-   "line": 0.0,
-   "side": "yes",
-   "book": "fanduel",
-   "price": 250,
-   "p": 0.3031,
-   "p_mkt": 0.3031,
-   "one_sided": true,
-   "basis": "median of 4 other books, margin left in",
-   "flags": [],
-   "tier": "Value",
-   "decimal": 3.5,
-   "edge": 0.0608,
-   "gate_evidence": "cleared 2 of 14 this season, 1 of 5 in the last 5; role check by hand",
-   "parlay_ok": false,
-   "gate_cut": "own record 14% vs 30% given (more than 10% below)"
-  },
   {
    "lane": "value",
    "sport": "nba",
