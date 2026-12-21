@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_et": "2026-12-20 17:20",
+ "updated_et": "2026-12-20 19:27",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "BKN",
    "away_name": "Washington Wizards",
    "home_name": "Brooklyn Nets",
-   "state": "in",
+   "state": "post",
    "spread_text": "BKN -1.5",
    "spread": -1.5,
    "total": 223.5,
@@ -25,7 +25,7 @@
    "home": "TOR",
    "away_name": "Houston Rockets",
    "home_name": "Toronto Raptors",
-   "state": "in",
+   "state": "post",
    "spread_text": "HOU -8.5",
    "spread": 8.5,
    "total": 222.5,
@@ -39,7 +39,7 @@
    "home": "MEM",
    "away_name": "Phoenix Suns",
    "home_name": "Memphis Grizzlies",
-   "state": "in",
+   "state": "post",
    "spread_text": "MEM -5.5",
    "spread": -5.5,
    "total": 220.5,
@@ -53,7 +53,7 @@
    "home": "CLE",
    "away_name": "Utah Jazz",
    "home_name": "Cleveland Cavaliers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "CLE -8.5",
    "spread": -8.5,
    "total": 237.5,
@@ -67,7 +67,7 @@
    "home": "MIA",
    "away_name": "Sacramento Kings",
    "home_name": "Miami Heat",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIA -14.5",
    "spread": -14.5,
    "total": 233.5,
@@ -81,7 +81,7 @@
    "home": "ATL",
    "away_name": "Oklahoma City Thunder",
    "home_name": "Atlanta Hawks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -1.5",
    "spread": 1.5,
    "total": 229.5,
@@ -95,7 +95,7 @@
    "home": "NO",
    "away_name": "San Antonio Spurs",
    "home_name": "New Orleans Pelicans",
-   "state": "pre",
+   "state": "in",
    "spread_text": "SA -10.5",
    "spread": 10.5,
    "total": 225.5,
@@ -110,10 +110,10 @@
    "away_name": "Detroit Pistons",
    "home_name": "Boston Celtics",
    "state": "pre",
-   "spread_text": "BOS -9.5",
-   "spread": -9.5,
-   "total": 214.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "BOS -8.5",
+   "spread": -8.5,
+   "total": 213.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -124,10 +124,10 @@
    "away_name": "Golden State Warriors",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "GS -3.5",
-   "spread": 3.5,
-   "total": 232.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "GS -8.5",
+   "spread": 8.5,
+   "total": 233.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -141,7 +141,7 @@
    "spread_text": "IND -4.5",
    "spread": 4.5,
    "total": 224.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -193,10 +193,10 @@
   "Boston Celtics": [
    {
     "player": "Neemias Queta",
-    "status": "Day-To-Day",
-    "detail": "Queta (knee) is questionable for Sunday's game against the Pistons.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T21:21Z"
+    "status": "Out",
+    "detail": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
+    "type": "out",
+    "updated": "2026-12-20T23:18Z"
    }
   ],
   "Brooklyn Nets": [
@@ -226,20 +226,6 @@
     "updated": "2026-12-20T18:34Z"
    },
    {
-    "player": "Javonte Green",
-    "status": "Out",
-    "detail": "Green (adductor) is questionable for Sunday's game against the Celtics.",
-    "type": "out",
-    "updated": "2026-12-19T22:36Z"
-   },
-   {
-    "player": "Paul Reed",
-    "status": "Out",
-    "detail": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-    "type": "out",
-    "updated": "2026-12-19T22:32Z"
-   },
-   {
     "player": "Cade Cunningham",
     "status": "Out",
     "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
@@ -256,6 +242,13 @@
   ],
   "Golden State Warriors": [
    {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "detail": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
+    "type": "out",
+    "updated": "2026-12-21T00:19Z"
+   },
+   {
     "player": "Gui Santos",
     "status": "Day-To-Day",
     "detail": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
@@ -268,20 +261,6 @@
     "detail": "Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
     "type": "out",
     "updated": "2026-12-20T18:51Z"
-   },
-   {
-    "player": "De'Anthony Melton",
-    "status": "Day-To-Day",
-    "detail": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T23:09Z"
-   },
-   {
-    "player": "Stephen Curry",
-    "status": "Day-To-Day",
-    "detail": "Curry (elbow) is questionable for Sunday's game against the Bucks.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:59Z"
    },
    {
     "player": "Moses Moody",
@@ -308,10 +287,10 @@
   "Houston Rockets": [
    {
     "player": "Jabari Smith Jr.",
-    "status": "Out",
-    "detail": "Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
-    "type": "out",
-    "updated": "2026-12-20T22:03Z"
+    "status": "Day-To-Day",
+    "detail": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-20T22:10Z"
    },
    {
     "player": "Steven Adams",
@@ -453,7 +432,23 @@
     "updated": "2026-11-07T17:24Z"
    }
   ],
+  "Miami Heat": [
+   {
+    "player": "Andrew Wiggins",
+    "status": "Out",
+    "detail": "Wiggins (back) has been ruled out for Sunday's game against the Kings.",
+    "type": "out",
+    "updated": "2026-12-20T22:18Z"
+   }
+  ],
   "Milwaukee Bucks": [
+   {
+    "player": "Tyler Herro",
+    "status": "Out",
+    "detail": "Herro (back) is listed as out for Sunday's game against the Warriors.",
+    "type": "out",
+    "updated": "2026-12-21T00:06Z"
+   },
    {
     "player": "Caris LeVert",
     "status": "Out",
@@ -485,6 +480,13 @@
   ],
   "New Orleans Pelicans": [
    {
+    "player": "Trendon Watford",
+    "status": "Out",
+    "detail": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports.",
+    "type": "out",
+    "updated": "2026-12-20T22:31Z"
+   },
+   {
     "player": "Bennedict Mathurin",
     "status": "Out",
     "detail": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
@@ -499,20 +501,6 @@
     "updated": "2026-12-19T22:25Z"
    },
    {
-    "player": "Bryce McGowens",
-    "status": "Day-To-Day",
-    "detail": "McGowens (illness) is probable to face the Spurs on Sunday.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:23Z"
-   },
-   {
-    "player": "Trendon Watford",
-    "status": "Day-To-Day",
-    "detail": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:23Z"
-   },
-   {
     "player": "AJ Johnson",
     "status": "Day-To-Day",
     "detail": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
@@ -522,18 +510,18 @@
   ],
   "Oklahoma City Thunder": [
    {
+    "player": "Jaylin Williams",
+    "status": "Out",
+    "detail": "Williams (back) is out for Sunday's game against the Hawks.",
+    "type": "out",
+    "updated": "2026-12-20T22:34Z"
+   },
+   {
     "player": "Alex Caruso",
     "status": "Out",
     "detail": "Caruso (ankle) is out for Sunday's game in Atlanta.",
     "type": "out",
     "updated": "2026-12-19T22:54Z"
-   },
-   {
-    "player": "Jaylin Williams",
-    "status": "Day-To-Day",
-    "detail": "Williams (back) is listed as questionable for Sunday's game against the Hawks.",
-    "type": "day-to-day",
-    "updated": "2026-12-19T22:52Z"
    },
    {
     "player": "Ajay Mitchell",
@@ -829,6 +817,83 @@
    "player": "Luke Kennard",
    "from": "Out",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Boston Celtics",
+   "player": "Neemias Queta",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Detroit Pistons",
+   "player": "Javonte Green",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Detroit Pistons",
+   "player": "Paul Reed",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Golden State Warriors",
+   "player": "De'Anthony Melton",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Golden State Warriors",
+   "player": "Stephen Curry",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Houston Rockets",
+   "player": "Jabari Smith Jr.",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Miami Heat",
+   "player": "Andrew Wiggins",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Milwaukee Bucks",
+   "player": "Tyler Herro",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "New Orleans Pelicans",
+   "player": "Trendon Watford",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "New Orleans Pelicans",
+   "player": "Bryce McGowens",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-20 19:27",
+   "team": "Oklahoma City Thunder",
+   "player": "Jaylin Williams",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
