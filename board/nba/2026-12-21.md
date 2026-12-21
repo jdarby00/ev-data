@@ -1,17 +1,11 @@
 # NBA board, 2026-12-21
 
-Slate updated 2026-12-21 14:50 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-21 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:05 New Orleans Pelicans: Trendon Watford Out → Day-To-Day
-- 14:05 New Orleans Pelicans: Michael Porter Jr. not listed → Day-To-Day
-- 14:05 New Orleans Pelicans: AJ Johnson Day-To-Day → removed from report
-- 14:05 Philadelphia 76ers: Rayan Rupert Day-To-Day → Out
-- 14:05 Phoenix Suns: Jordan Goodwin not listed → Day-To-Day
-- 14:05 Phoenix Suns: Dillon Brooks Out → Day-To-Day
 - 14:05 San Antonio Spurs: Devin Vassell not listed → Out
 - 14:05 San Antonio Spurs: Victor Wembanyama not listed → Out
 - 14:45 Memphis Grizzlies: Isaiah Stewart not listed → Day-To-Day
@@ -21,9 +15,15 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Milwaukee Bucks: Nate Ament Out → removed from report
 - 14:45 Phoenix Suns: Dillon Brooks Day-To-Day → Out
 - 14:45 Phoenix Suns: Jordan Goodwin Day-To-Day → removed from report
+- 16:15 Indiana Pacers: T.J. McConnell not listed → Day-To-Day
+- 16:15 Indiana Pacers: Braden Smith Day-To-Day → Out
+- 16:15 LA Clippers: Isaiah Jackson Day-To-Day → Out
+- 16:15 LA Clippers: Darius Garland not listed → Out
+- 16:15 LA Clippers: Yanic Konan Niederhauser Out → removed from report
+- 16:15 LA Clippers: Aaron Gordon Out → removed from report
 
 ## PHI @ CHA, 19:00 ET
-Line: PHI -1.5, total 214.5 (Draft Kings).
+Line: PHI -1.5, total 212.5 (DraftKings).
 **PHI** (3 rest days). Out: Joel Embiid, Rayan Rupert. Freed minutes: 41.6. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Rayan Rupert: Adem Bona min -10.5, pts -6.5, reb -5.9, ast -1.2 (n=17 vs 3)
 - Without Rayan Rupert: Tacko Fall min -9.4, pts -3.8, reb -1.4, ast -0.5 (n=8 vs 2)
@@ -61,7 +61,7 @@ Line: PHI -1.5, total 214.5 (Draft Kings).
 | Hannes Steinbach | – | 13.8 (7.4) → 11.9 (2.4) | 4.4/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 0.8/0.6 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–18) |
 
 ## NY @ CLE, 19:00 ET
-Line: CLE -1.5, total 219.5 (Draft Kings).
+Line: CLE -1.5, total 218.5 (DraftKings).
 **NY** (2 rest days). Out: Jalen Brunson, Landry Shamet, Miles McBride, Mohamed Diawara, Jordan Clarkson. Freed minutes: 102.3.
 - Without Miles McBride: Mikal Bridges min +7.6, pts +6.5, reb +1.4, ast -0.2 (n=7 vs 21)
 - Without Jordan Clarkson: Mikal Bridges min +6.7, pts +6.8, reb +0, ast +1.1 (n=15 vs 13)
@@ -99,7 +99,7 @@ Line: CLE -1.5, total 219.5 (Draft Kings).
 | Craig Porter Jr. | – | 12.2 (8.4) → 14.5 (3.9) | 3.8/2.4 → 3 (0–9) | 2.6/2.4 → 3 (0–6) | 2.8/2 → 2 (0–6) | 0.4/0.2 → 0 (0–1) | 9 (0–19) |
 
 ## SAC @ ORL, 19:00 ET
-Line: ORL -11.5, total 216.5 (Draft Kings).
+Line: ORL -11.5, total 216.5 (DraftKings).
 **SAC** (back-to-back). Out: Keegan Murray. Freed minutes: 30.7. Out all season so far (already in the lines): Ben Simmons.
 - Without Keegan Murray: Jonathan Mogbo min +15.3, pts +5, reb +3.7, ast +1.3 (n=3 vs 2)
 - Without Keegan Murray: Precious Achiuwa min +7.3, pts +0.9, reb +1, ast -0.2 (n=10 vs 14)
@@ -141,7 +141,7 @@ Line: ORL -11.5, total 216.5 (Draft Kings).
 | Jevon Carter | – | 12 (7.4) → 13.4 (3.8) | 3.2/4.7 → 4 (0–11) | 0.2/1 → 1 (0–3) | 1.6/1.6 → 1 (0–3) | 0.4/1.2 → 1 (0–3) | 7 (0–15) |
 
 ## POR @ BKN, 19:30 ET
-Line: POR -9.5, total 219.5 (Draft Kings).
+Line: POR -9.5, total 220.5 (DraftKings).
 **POR** (1 rest day). Out: Damian Lillard, Vit Krejci. Freed minutes: 40.3. Out all season so far (already in the lines): Shaedon Sharpe.
 - Without Damian Lillard: Ja Morant min +6.9, pts +4.3, reb +0.8, ast -0.1 (n=9 vs 4)
 - Without Damian Lillard: Chris Youngblood min -6.9, pts -4.4, reb -0.5, ast -0.8 (n=5 vs 6)
@@ -183,7 +183,7 @@ Line: POR -9.5, total 219.5 (Draft Kings).
 | Grant Nelson | – | 15 (4.4) → 13.9 (6.2) | 3.6/2.9 → 5 (0–11) | 3/3.2 → 2 (0–5) | 2.6/2.2 → 2 (0–4) | 0.2/0.1 → 0 (0–0) | 9 (2–19) |
 
 ## CHI @ MIA, 19:30 ET
-Line: MIA -7.5, total 236.5 (Draft Kings).
+Line: MIA -7.5, total 235.5 (DraftKings).
 **CHI** (1 rest day). Out: Caleb Wilson, Jalen Smith. Freed minutes: 56.2.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Jalen Smith: Zach Collins min +10.8, pts +3.7, reb +0.6, ast +2 (n=4 vs 12)
@@ -221,7 +221,7 @@ Line: MIA -7.5, total 236.5 (Draft Kings).
 | Myron Gardner | – | 14.6 (6.2) → 13.3 (5.1) | 3.8/3.2 → 4 (0–9) | 2.6/2.2 → 3 (0–7) | 0.8/0.7 → 1 (0–3) | 0.6/0.5 → 0 (0–2) | 8 (1–17) |
 
 ## PHX @ MIN, 20:00 ET
-Line: MIN -8.5, total 221.5 (Draft Kings).
+Line: MIN -8.5, total 220.5 (DraftKings).
 **PHX** (back-to-back). Out: Collin Gillespie, Dillon Brooks, Koa Peat. Freed minutes: 59.2. Out all season so far (already in the lines): Mark Williams.
 - Without Collin Gillespie: Jamaree Bouyea min +15.2, pts +4.8, reb +1.6, ast +1.8 (n=3 vs 12)
 - Without Koa Peat: Jamaree Bouyea min +10.8, pts +2.8, reb +1.4, ast +1.7 (n=4 vs 11)
@@ -263,7 +263,7 @@ Line: MIN -8.5, total 221.5 (Draft Kings).
 | Zyon Pullin | – | 15.6 (6.4) → 12.4 (4) | 8.6/5.3 → 6 (0–13) | 1.4/1.4 → 1 (0–3) | 2.2/1.4 → 2 (0–5) | 0.2/0.1 → 0 (0–1) | 9 (1–19) |
 
 ## MEM @ NO, 20:00 ET
-Line: MEM -4.5, total 226.5 (Draft Kings).
+Line: MEM -4.5, total 228.5 (DraftKings).
 **MEM** (back-to-back). Out: Cameron Boozer, Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 87.9. Out all season so far (already in the lines): Richie Saunders.
 - Without Cameron Boozer: Kris Murray min +17.5, pts +5.5, reb +3.2, ast +1.2 (n=14 vs 12)
 - Without GG Jackson: Kris Murray min +11.6, pts +4.5, reb +2.2, ast +0.7 (n=18 vs 8)
@@ -305,7 +305,7 @@ Line: MEM -4.5, total 226.5 (Draft Kings).
 | DeAndre Jordan | – | 14.2 (6.1) → 14.6 (6.4) | 3.6/4.3 → 4 (0–8) | 5/5.4 → 5 (1–10) | 0.8/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 10 (2–19) |
 
 ## MIL @ SA, 20:00 ET
-Line: SA -10.5, total 224.5 (Draft Kings).
+Line: SA -11.5, total 223.5 (DraftKings).
 **MIL** (back-to-back). Out: Tyler Herro, Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Caris LeVert. Freed minutes: 124.1.
 - Without Kyle Kuzma: Pete Nance min +13.1, pts +2.7, reb +0.8, ast +1.1 (n=5 vs 8)
 - Without Tyler Herro: Brayden Burries min +10.5, pts -1.5, reb +0.5, ast +1.3 (n=4 vs 26)
@@ -347,10 +347,10 @@ Line: SA -10.5, total 224.5 (Draft Kings).
 | Jordan McLaughlin | – | 13.4 (3.9) → 11.3 (3.6) | 2/2.6 → 3 (0–7) | 2.8/1.8 → 1 (0–4) | 2/1.4 → 1 (0–3) | 0.2/0.3 → 0 (0–2) | 6 (0–13) |
 
 ## IND @ LAL, 22:00 ET
-Line: LAL -10.5, total 230.5 (Draft Kings).
-**IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard. Freed minutes: 59.8.
-- Without Quenton Jackson: Braden Smith min -10.9, pts -4.3, reb -0.3, ast -3.1 (n=3 vs 13)
+Line: LAL -10.5, total 230.5 (DraftKings).
+**IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, Braden Smith, Ben Sheppard. Freed minutes: 75.
 - Without Quenton Jackson: Jarace Walker min -10.9, pts -3.2, reb -3.6, ast -1 (n=4 vs 18)
+- Without Braden Smith: Kobe Brown min -10.9, pts -4.9, reb -2.1, ast -1 (n=2 vs 7)
 - Without Quenton Jackson: Jay Huff min -7.2, pts -3.8, reb -0.6, ast +0 (n=5 vs 17)
 - Without Quenton Jackson: Kelly Oubre Jr. min +5.8, pts +3.5, reb +0.3, ast -0.3 (n=7 vs 19)
 
@@ -365,8 +365,8 @@ Line: LAL -10.5, total 230.5 (Draft Kings).
 | Obi Toppin | – | 20 (3) → 19.7 (12) | 11.6/11.3 → 12 (4–21) | 4.2/4 → 4 (1–8) | 1.8/1.5 → 2 (0–4) | 2.4/1.6 → 2 (0–4) | 18 (8–31) |
 | Quenton Jackson | Out | 18.2 (4.1) | 8.2/9.1 | 2/3.2 | 1.4/2.6 | 0.6/1 | – |
 | Jalen Slawson | – | 16.8 (6.4) → 16.7 (8.2) | 4.2/4.4 → 4 (0–10) | 4/3.6 → 3 (1–7) | 2.2/1.5 → 2 (0–4) | 0.8/0.4 → 0 (0–2) | 10 (2–19) |
-| T.J. McConnell | – | 16.2 (2.3) → 16 (8.3) | 7.8/7.7 → 8 (2–16) | 2/2.1 → 2 (0–4) | 4.4/4.4 → 4 (1–9) | 0/0.1 → 0 (0–1) | 15 (5–27) |
-| Braden Smith | Day-To-Day | 13.2 (7.3) → 13.2 (3.7) | 2.4/4.2 → 4 (0–9) | 1.8/1.6 → 2 (0–5) | 2.8/3.2 → 1 (0–4) | 0.4/0.5 → 0 (0–2) | 8 (0–17) |
+| T.J. McConnell | Day-To-Day | 16.2 (2.3) → 16 (8.3) | 7.8/7.7 → 8 (2–16) | 2/2.1 → 2 (0–4) | 4.4/4.4 → 4 (1–9) | 0/0.1 → 0 (0–1) | 15 (5–27) |
+| Braden Smith | Out | 13.2 (7.3) | 2.4/4.2 | 1.8/1.6 | 2.8/3.2 | 0.4/0.5 | – |
 
 **LAL** (1 rest day). Out: none listed. Freed minutes: 0.
 
@@ -384,12 +384,8 @@ Line: LAL -10.5, total 230.5 (Draft Kings).
 | Adou Thiero | Day-To-Day | 10.2 (4.3) → 9.9 (2.2) | 4/2.5 → 3 (0–8) | 1.2/1.4 → 1 (0–4) | 0.4/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 5 (0–12) |
 
 ## DEN @ LAC, 22:30 ET
-Line: DEN -10.5, total 233.5 (Draft Kings).
-**DEN** (1 rest day). Out: Aaron Gordon, Trevon Brazile. Freed minutes: 46.2.
-- Without Aaron Gordon: Ryan Nembhard min +11.5, pts +0.7, reb +1.7, ast +3 (n=2 vs 10)
-- Without Aaron Gordon: Marvin Bagley III min +7.5, pts -0.4, reb +1.4, ast -0.2 (n=3 vs 23)
-- Without Aaron Gordon: DeMar DeRozan min -4.9, pts -2.4, reb +1.9, ast +0.3 (n=2 vs 22)
-- Without Aaron Gordon: Jamal Murray min +3, pts +5.4, reb +1.7, ast +4.9 (n=2 vs 23)
+Line: DEN -11.5, total 232.5 (DraftKings).
+**DEN** (1 rest day). Out: Trevon Brazile. Freed minutes: 18.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -399,29 +395,25 @@ Line: DEN -10.5, total 233.5 (Draft Kings).
 | Rui Hachimura | – | 27.8 (5.4) → 27.8 (20.1) | 10.4/13.8 → 11 (4–19) | 6.6/6.3 → 5 (2–8) | 0.2/1.6 → 1 (0–2) | 1.8/2.2 → 2 (0–4) | 17 (8–27) |
 | Derrick Jones Jr. | – | 25.6 (4.2) → 25.8 (18.1) | 10.2/10.9 → 10 (4–18) | 4/4.4 → 3 (1–7) | 1/1.1 → 1 (0–2) | 1.2/1.5 → 1 (0–3) | 15 (6–25) |
 | Cameron Johnson | – | 25.2 (4.8) → 27.1 (19.4) | 11.4/12.1 → 11 (4–19) | 3.4/3.4 → 3 (1–6) | 2.2/2.3 → 2 (0–4) | 2/2 → 2 (0–4) | 17 (7–27) |
-| Aaron Gordon | Out | 24.6 (4.6) | 5.4/10 | 4.8/4.9 | 3.2/2.4 | 0.6/0.9 | – |
+| Aaron Gordon | – | 24.6 (4.6) → 26.4 (18.7) | 5.4/10 → 11 (4–18) | 4.8/4.9 → 5 (2–9) | 3.2/2.4 → 2 (1–5) | 0.6/0.9 → 1 (0–2) | 19 (9–30) |
 | Trevon Brazile | Out | 22 (7.8) | 8.4/6.1 | 4.2/4.6 | 0.4/0.3 | 1/0.7 | – |
 | DeMar DeRozan | – | 20 (5.3) → 20.7 (13) | 11.4/10.2 → 11 (4–20) | 3/2.3 → 2 (0–5) | 2.6/2.2 → 2 (0–5) | 0.2/0.2 → 0 (0–1) | 16 (7–27) |
 | Spencer Jones | – | 17.6 (3.8) → 17.5 (9.8) | 2.4/3.5 → 3 (0–8) | 2.2/2.3 → 2 (0–5) | 0.4/0.6 → 0 (0–2) | 0.4/0.6 → 0 (0–2) | 6 (1–13) |
 | Julian Strawther | – | 17.2 (5.1) → 16.5 (8.8) | 10.8/9.8 → 8 (2–15) | 2.8/2.9 → 2 (0–5) | 2/2.1 → 1 (0–3) | 1.4/1.5 → 1 (0–3) | 12 (3–22) |
 
-**LAC** (back-to-back). Out: Yanic Konan Niederhauser. Freed minutes: 13.8. Out all season so far (already in the lines): Aaron Gordon, Bradley Beal, Jordan Miller.
-- Without Yanic Konan Niederhauser: Isaiah Jackson min +9.9, pts +3.4, reb +2.3, ast +0.8 (n=20 vs 6)
-- Without Yanic Konan Niederhauser: Brandon Ingram min +9.8, pts +5.8, reb -0.3, ast +1.4 (n=7 vs 4)
-- Without Yanic Konan Niederhauser: Kobe Sanders min +7.8, pts +4, reb +1.5, ast +1.8 (n=20 vs 6)
-- Without Yanic Konan Niederhauser: Baba Miller min +3.6, pts +1.9, reb +1.6, ast +0 (n=16 vs 5)
+**LAC** (back-to-back). Out: Darius Garland, Isaiah Jackson. Freed minutes: 48.3. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Darius Garland | – | 31.8 (5.6) → 29.7 (22) | 18.8/19.5 → 17 (9–27) | 2.2/2.1 → 2 (0–4) | 8/7 → 7 (3–12) | 1.8/2.3 → 2 (0–4) | 27 (15–40) |
+| Darius Garland | Out | 31.8 (5.6) | 18.8/19.5 | 2.2/2.1 | 8/7 | 1.8/2.3 | – |
 | Brandon Ingram | – | 28.2 (8.3) → 27.1 (16.6) | 15.8/17.2 → 16 (7–27) | 4.2/5 → 4 (1–8) | 4/4.4 → 3 (1–6) | 1.4/1.4 → 1 (0–3) | 24 (11–38) |
 | Max Strus | – | 25.4 (4.5) → 26.3 (18.6) | 8.8/8.1 → 11 (4–18) | 4.6/4.1 → 5 (2–9) | 1.2/2.8 → 2 (0–4) | 2.4/2 → 2 (1–5) | 18 (8–28) |
 | Brook Lopez | – | 23.6 (4.5) → 23.8 (16.1) | 8.8/13.1 → 10 (3–17) | 3.4/5.1 → 4 (1–8) | 1.2/1.7 → 1 (0–3) | 1.4/1.7 → 1 (0–4) | 16 (7–26) |
 | Keaton Wagler | – | 22.2 (5.4) → 22.2 (14.5) | 12/11.4 → 10 (3–18) | 4/3.3 → 3 (1–7) | 1.8/2.4 → 2 (0–4) | 1.4/1.3 → 1 (0–3) | 16 (6–26) |
 | Kobe Sanders | – | 21.4 (10) → 20.1 (7.6) | 7.2/6.5 → 6 (1–14) | 1.8/2.2 → 2 (0–4) | 1/1.7 → 1 (0–3) | 1.6/1.2 → 1 (0–3) | 9 (2–19) |
 | Baba Miller | – | 21 (9.9) → 17.4 (5.1) | 9.2/4.9 → 6 (0–14) | 4.8/2.4 → 3 (0–7) | 1.8/1 → 1 (0–4) | 0.4/0.2 → 0 (0–2) | 11 (1–24) |
-| Yanic Konan Niederhauser | Out | 14.4 (4.4) | 4.6/4.2 | 3.6/3.5 | 0.4/0.3 | 0/0 | – |
-| Isaiah Jackson | Day-To-Day | 12.8 (6.3) → 13.2 (4.9) | 3.8/7.1 → 5 (0–11) | 3.8/4.5 → 4 (1–8) | 1/1.5 → 1 (0–2) | 0/0.1 → 0 (0–0) | 10 (1–20) |
+| Yanic Konan Niederhauser | – | 14.4 (4.4) → 14.1 (6.4) | 4.6/4.2 → 5 (0–11) | 3.6/3.5 → 3 (1–7) | 0.4/0.3 → 0 (0–1) | 0/0 → 0 (0–0) | 9 (2–18) |
+| Isaiah Jackson | Out | 12.8 (6.3) | 3.8/7.1 | 3.8/4.5 | 1/1.5 | 0/0.1 | – |
 | Gradey Dick | – | 12 (4.5) → 14.2 (6.5) | 4.6/6.5 → 5 (1–12) | 2.4/2.7 → 2 (0–5) | 0.6/0.7 → 0 (0–2) | 0.6/0.8 → 0 (0–2) | 8 (2–17) |
-| Aaron Gordon | Out | none this season; last season 27.9 min, 16.2 pts | | | | |
+| Bradley Beal | Out | none this season; last season 20.2 min, 8.2 pts | | | | |
 
