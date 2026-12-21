@@ -24,6 +24,9 @@ job is due and dispatches it:
             dk-odds autorequest.py counts what each mode already requested today, so a second run of
             either never spends past one run's budget.
 
+  news      R48 (21 Dec): newswatch.py looks at ESPN's injury lists, NHL goalies and soccer line-ups for the public
+            card's games every 5-10 minutes and starts a re-check only on a change; and one re-check about 40 minutes
+            before each group of late starts the fixed ones don't cover.
   ops.yml   MINUTES_PLAN (14 Dec 2026, Jake: "i shouldn't have to pay for anything"): dk-odds is private, so its
             Actions minutes count against the account's free 2,000 a month; this repo's are free. dk-odds' free
             jobs move here one at a time: clock/ops.json lists the ones that run in this repo's ops.yml now (it
@@ -59,6 +62,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ET, ROOT  # noqa: E402
+import newswatch as NW  # noqa: E402
 
 UTC = dt.timezone.utc
 CLOSE_LEAD_MIN = 12       # fire the collector this long before the earliest tip in a cluster
@@ -286,11 +290,21 @@ def ops_jobs(now, day, nba_tips, done):
     return jobs
 
 
-def plan(now, day, slate, prices, done, starts=()):
+def late_jobs(now, day, card, done):
+    """The extra re-checks before late starts (R48, 21 Dec; newswatch.late_checks)."""
+    fixed = [dt.datetime.combine(day, dt.time(h, m), ET).astimezone(UTC) for _, (h, m), a, days, _ in OPS_JOBS
+             if a == "recheck" and day.weekday() in days]
+    # a late check that has run covers its starts too, so a rebuilt card never brings it back a few minutes later
+    fixed += [parse_utc(k.split("@", 1)[1]) for k in done if k.startswith("lcheck@")]
+    return [(t, f"lcheck@{iso(t)}", "ops:recheck:late", []) for t in NW.late_checks(card, day, fixed, now)
+            if f"lcheck@{iso(t)}" not in done]
+
+
+def plan(now, day, slate, prices, done, starts=(), card=None):
     """Jobs still to fire today: a sorted list of (fire_at UTC, key, action, covers).
     starts: every NBA/NFL/soccer start time today (for the free closes); tips a collector call covers are skipped."""
     nba_tips = slate_tips(slate)
-    jobs = ops_jobs(now, day, nba_tips, done)
+    jobs = ops_jobs(now, day, nba_tips, done) + late_jobs(now, day, card, done)
     first_tip = min(nba_tips) if nba_tips else None
     if nba_tips:
         for key, (h, m), action in DAY_JOBS:
@@ -568,6 +582,35 @@ def watch_and_start(ctx, state, rules, now, dry_run, changes):
     return sent
 
 
+def news_look(ctx, state, card, day, now, get, dry_run):
+    """The news watch (newswatch.py): start a re-check when something on the card changed, at most one every NW.GAP. The
+    signs are saved with the state's next push. It must never stop the clock."""
+    if get is None:
+        from common import get_json  # noqa: E402
+        get = lambda u: get_json(u, tries=2, timeout=15)  # noqa: E731 - the next look is minutes away
+    try:
+        want = NW.legs(card, day, now)
+        if want:
+            ctx["news_due"] = ctx.get("news_due", 0) + NW.watch(state, want, now, get)
+        ctx.pop("news_error", None)
+    except Exception as e:  # noqa: BLE001 - say each new error once
+        err = f"error: {type(e).__name__}"
+        if ctx.get("news_error") != err:
+            log(state, f"{iso(now)} news watch: {err}")
+        ctx["news_error"] = err
+        return
+    last = state.get("news", {}).get("fired")
+    if not ctx.get("news_due") or (last and now - parse_utc(last) < NW.GAP):
+        return
+    ok, note = dispatch("ops:recheck:news", dry_run)
+    log(state, f"{iso(now)} news watch: {ctx['news_due']} changed; {note}")
+    if ok or note.startswith("skipped"):
+        ctx["news_due"] = 0
+        state["news"]["fired"] = iso(now)
+        if not dry_run:
+            save_state(ctx["state_path"], state, f"clock: news watch {day.isoformat()}")
+
+
 def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None, changes=None):
     ctx = {} if ctx is None else ctx
     changes = changes or dk_changes
@@ -617,7 +660,10 @@ def _run(once, dry_run, now_fn, sleep, get, chain, ctx=None, changes=None):
             board["starts"] = sorted(set(board["starts"]) | set(fetched))  # merge: a failed league never drops games
             board["at"], board["ok"] = now, ok
         starts = sorted(set(board["starts"]) | set(screen_starts(ROOT, day)) | set(slate_tips(slate)))
-        jobs = plan(now, day, slate, prices, state["done"], starts)
+        card = read_json(os.path.join(ROOT, "docs", "card.json"))
+        if "recheck" in moved and not once:
+            news_look(ctx, state, card, day, now, get, dry_run)
+        jobs = plan(now, day, slate, prices, state["done"], starts, card if "recheck" in moved else None)
         if not jobs and not chain:
             print("nothing left today")
             return state

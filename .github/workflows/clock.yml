@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Tests (offline)
-        run: python3 -I tests/test_clock.py
+        run: python3 -I tests/test_clock.py && python3 -I tests/test_newswatch.py
       - name: Run the clock
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
