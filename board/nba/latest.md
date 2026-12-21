@@ -1,12 +1,11 @@
 # NBA board, 2026-12-20
 
-Slate updated 2026-12-20 19:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-20 20:32 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 17:20 Houston Rockets: Jabari Smith Jr. not listed → Out
 - 17:20 Memphis Grizzlies: Olivier-Maxence Prosper Day-To-Day → removed from report
 - 17:20 Phoenix Suns: Dillon Brooks Day-To-Day → Out
 - 17:20 Phoenix Suns: Luke Kennard Out → removed from report
@@ -21,6 +20,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:27 New Orleans Pelicans: Trendon Watford Day-To-Day → Out
 - 19:27 New Orleans Pelicans: Bryce McGowens Day-To-Day → removed from report
 - 19:27 Oklahoma City Thunder: Jaylin Williams Day-To-Day → Out
+- 20:32 Golden State Warriors: Gui Santos Day-To-Day → removed from report
 
 ## WSH @ BKN, 15:00 ET
 Line: BKN -1.5, total 223.5 (DraftKings).
@@ -363,7 +363,7 @@ Line: GS -8.5, total 233.5 (DraftKings).
 | Stephen Curry | – | 31 (8.3) → 29.3 (18.8) | 30.6/28.7 → 26 (13–41) | 3.6/3.7 → 3 (1–7) | 4.2/4 → 4 (1–8) | 5.6/4.7 → 4 (1–8) | 34 (18–53) |
 | Draymond Green | Out | 26.6 (2.3) | 5.6/4.1 | 4.2/4.6 | 4.8/6 | 0.8/0.6 | – |
 | De'Anthony Melton | Out | 25 (2.9) | 10.2/10 | 3.4/3.8 | 4/3.2 | 1.8/2.2 | – |
-| Gui Santos | Day-To-Day | 24.6 (5.3) → 23 (15.3) | 11.2/8.5 → 10 (4–18) | 2/3.7 → 3 (1–7) | 3.4/2 → 2 (0–5) | 1.2/0.9 → 1 (0–3) | 16 (7–27) |
+| Gui Santos | – | 24.6 (5.3) → 23 (15.3) | 11.2/8.5 → 10 (4–18) | 2/3.7 → 3 (1–7) | 3.4/2 → 2 (0–5) | 1.2/0.9 → 1 (0–3) | 16 (7–27) |
 | Charles Bassey | – | 20.6 (2.8) → 19.9 (12.2) | 8.6/9.3 → 9 (3–16) | 5.6/6.4 → 6 (3–11) | 2/1.1 → 1 (0–3) | 0/0 → 0 (0–0) | 17 (7–28) |
 | Georges Niang | – | 17.2 (4) → 16.7 (9) | 5.2/6.3 → 5 (1–11) | 2/2.6 → 2 (0–5) | 1.8/1.3 → 1 (0–3) | 0.8/1.1 → 1 (0–2) | 9 (2–18) |
 | Al Horford | – | 17 (5.7) → 16.6 (8.9) | 6.2/4.3 → 6 (1–11) | 2.8/3.8 → 3 (1–7) | 2.2/2 → 2 (0–4) | 1.8/1 → 1 (0–3) | 11 (3–21) |
@@ -391,7 +391,7 @@ Line: GS -8.5, total 233.5 (DraftKings).
 | Ousmane Dieng | – | 17.8 (7.8) → 19.5 (9.5) | 4.8/5.7 → 6 (1–13) | 2/2.5 → 3 (1–6) | 3.2/2.7 → 3 (0–6) | 0.6/0.9 → 1 (0–2) | 12 (3–23) |
 
 ## IND @ LAC, 22:00 ET
-Line: IND -4.5, total 224.5 (DraftKings).
+Line: IND -4.5, total 225.5 (DraftKings).
 **IND** (2 rest days). Out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard. Freed minutes: 59.8. Out all season so far (already in the lines): Johnny Furphy.
 - Without Quenton Jackson: Braden Smith min -10.9, pts -4.3, reb -0.3, ast -3.1 (n=3 vs 13)
 - Without Quenton Jackson: Jarace Walker min -10.9, pts -3.2, reb -3.6, ast -1 (n=4 vs 18)

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_et": "2026-12-20 19:27",
+ "updated_et": "2026-12-20 20:32",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -67,7 +67,7 @@
    "home": "MIA",
    "away_name": "Sacramento Kings",
    "home_name": "Miami Heat",
-   "state": "in",
+   "state": "post",
    "spread_text": "MIA -14.5",
    "spread": -14.5,
    "total": 233.5,
@@ -109,7 +109,7 @@
    "home": "BOS",
    "away_name": "Detroit Pistons",
    "home_name": "Boston Celtics",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BOS -8.5",
    "spread": -8.5,
    "total": 213.5,
@@ -123,7 +123,7 @@
    "home": "MIL",
    "away_name": "Golden State Warriors",
    "home_name": "Milwaukee Bucks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "GS -8.5",
    "spread": 8.5,
    "total": 233.5,
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "IND -4.5",
    "spread": 4.5,
-   "total": 224.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -244,16 +244,9 @@
    {
     "player": "De'Anthony Melton",
     "status": "Out",
-    "detail": "Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
+    "detail": "Melton (knee) is listed as out for Sunday's game versus Milwaukee.",
     "type": "out",
-    "updated": "2026-12-21T00:19Z"
-   },
-   {
-    "player": "Gui Santos",
-    "status": "Day-To-Day",
-    "detail": "Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
-    "type": "day-to-day",
-    "updated": "2026-12-20T18:54Z"
+    "updated": "2026-12-21T00:20Z"
    },
    {
     "player": "Draymond Green",
@@ -894,6 +887,13 @@
    "player": "Jaylin Williams",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-20 20:32",
+   "team": "Golden State Warriors",
+   "player": "Gui Santos",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }
