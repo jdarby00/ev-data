@@ -2850,6 +2850,22 @@
    ],
    "sport": "americanfootball_nfl"
   },
+  "americanfootball_nfl|detroit lions@minnesota vikings|player_pass_attempts_alternate": {
+   "api_away": "Detroit Lions",
+   "api_home": "Minnesota Vikings",
+   "away": "Detroit Lions",
+   "close": false,
+   "commence_time": "2026-12-21T01:23:04Z",
+   "event_id": "b34897a0368d570291d44e176c0c2331",
+   "home": "Minnesota Vikings",
+   "issues": [],
+   "market": "player_pass_attempts_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "americanfootball_nfl"
+  },
   "americanfootball_nfl|indianapolis colts@tennessee titans|player_reception_longest_alternate": {
    "api_away": "Indianapolis Colts",
    "api_home": "Tennessee Titans",
@@ -5485,6 +5501,20 @@
     "2026-12-20T20:27:42Z close skipped: daily cap reached (8/8)"
    ],
    "market": "player_points_rebounds_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
+  "basketball_nba|indiana pacers@la clippers|player_assists_alternate": {
+   "away": "Indiana Pacers",
+   "close": false,
+   "home": "LA Clippers",
+   "issues": [
+    "0 matching events; not priced"
+   ],
+   "market": "player_assists_alternate",
    "players": [],
    "requested_rev": 1,
    "slate": false,
@@ -15683,7 +15713,7 @@
    "close": false,
    "commence_time": "2026-12-21T03:00:00Z",
    "event_id": "slate",
-   "games": 26,
+   "games": 6,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -22455,7 +22485,7 @@
    "close": false,
    "commence_time": "2026-12-21T03:00:00Z",
    "event_id": "slate",
-   "games": 26,
+   "games": 6,
    "home": "*",
    "issues": [
     "2026-12-20T16:38:09Z lock skipped: daily cap reached (8/8)",
@@ -22463,9 +22493,27 @@
     "2026-12-20T16:58:42Z lock skipped: daily cap reached (8/8)",
     "2026-12-20T17:17:58Z lock skipped: daily cap reached (8/8)",
     "2026-12-20T19:59:52Z lock skipped: daily cap reached (8/8)",
-    "2026-12-20T20:27:42Z lock skipped: daily cap reached (8/8)"
+    "2026-12-20T20:27:42Z lock skipped: daily cap reached (8/8)",
+    "2026-12-21T01:52:03Z lock skipped: daily cap reached (8/8)"
    ],
    "market": "spreads",
+   "players": [],
+   "requested_rev": 1,
+   "slate": true,
+   "snapshots": [],
+   "sport": "basketball_ncaab"
+  },
+  "basketball_ncaab|slate|totals": {
+   "away": "*",
+   "close": false,
+   "commence_time": "2026-12-21T03:00:00Z",
+   "event_id": "slate",
+   "games": 6,
+   "home": "*",
+   "issues": [
+    "2026-12-21T01:52:03Z lock skipped: daily cap reached (8/8)"
+   ],
+   "market": "totals",
    "players": [],
    "requested_rev": 1,
    "slate": true,
@@ -22477,5 +22525,5 @@
  "spent_month": 370,
  "spent_today": 8,
  "stop": null,
- "updated": "2026-12-20T20:27:42Z"
+ "updated": "2026-12-21T01:52:03Z"
 }
