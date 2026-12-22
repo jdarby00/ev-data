@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_et": "2026-12-22 16:15",
+ "updated_et": "2026-12-22 18:49",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,8 +12,8 @@
    "away_name": "Toronto Raptors",
    "home_name": "Washington Wizards",
    "state": "pre",
-   "spread_text": "WSH -1.5",
-   "spread": -1.5,
+   "spread_text": "TOR -1.5",
+   "spread": 1.5,
    "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -28,7 +28,7 @@
    "state": "pre",
    "spread_text": "OKC -1.5",
    "spread": -1.5,
-   "total": 218.5,
+   "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -40,8 +40,8 @@
    "away_name": "Dallas Mavericks",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "DAL -2.5",
-   "spread": 2.5,
+   "spread_text": "DAL -3.5",
+   "spread": 3.5,
    "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -196,18 +196,18 @@
   ],
   "Oklahoma City Thunder": [
    {
+    "player": "Jaylin Williams",
+    "status": "Out",
+    "detail": "Williams (back) is out for Tuesday's game against the Pistons.",
+    "type": "out",
+    "updated": "2026-12-22T23:17Z"
+   },
+   {
     "player": "Alex Caruso",
     "status": "Out",
     "detail": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
     "type": "out",
     "updated": "2026-12-21T23:08Z"
-   },
-   {
-    "player": "Jaylin Williams",
-    "status": "Day-To-Day",
-    "detail": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
-    "type": "day-to-day",
-    "updated": "2026-12-21T23:05Z"
    },
    {
     "player": "Ajay Mitchell",
@@ -247,18 +247,18 @@
   ],
   "Toronto Raptors": [
    {
+    "player": "Jakob Poeltl",
+    "status": "Out",
+    "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+    "type": "out",
+    "updated": "2026-12-22T22:42Z"
+   },
+   {
     "player": "Trayce Jackson-Davis",
     "status": "Out",
     "detail": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
     "type": "out",
     "updated": "2026-12-21T21:33Z"
-   },
-   {
-    "player": "Jakob Poeltl",
-    "status": "Day-To-Day",
-    "detail": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-21T21:31Z"
    },
    {
     "player": "Scottie Barnes",
@@ -276,13 +276,6 @@
    }
   ],
   "Washington Wizards": [
-   {
-    "player": "Tre Johnson",
-    "status": "Day-To-Day",
-    "detail": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
-    "type": "day-to-day",
-    "updated": "2026-12-21T22:04Z"
-   },
    {
     "player": "Tristan Vukcevic",
     "status": "Out",
@@ -355,6 +348,27 @@
    "player": "Stephen Curry",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-22 18:49",
+   "team": "Oklahoma City Thunder",
+   "player": "Jaylin Williams",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-22 18:49",
+   "team": "Toronto Raptors",
+   "player": "Jakob Poeltl",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-22 18:49",
+   "team": "Washington Wizards",
+   "player": "Tre Johnson",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }
