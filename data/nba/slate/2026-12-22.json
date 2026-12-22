@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_et": "2026-12-22 14:45",
+ "updated_et": "2026-12-22 16:03",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "WSH -1.5",
    "spread": -1.5,
    "total": 221.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -29,7 +29,7 @@
    "spread_text": "OKC -1.5",
    "spread": -1.5,
    "total": 218.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -40,15 +40,22 @@
    "away_name": "Dallas Mavericks",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "GS -3.5",
-   "spread": -3.5,
-   "total": 227.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "DAL -2.5",
+   "spread": 2.5,
+   "total": 221.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Dallas Mavericks": [
+   {
+    "player": "Tarik Biberovic",
+    "status": "Out",
+    "detail": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
+    "type": "out",
+    "updated": "2026-12-22T20:43Z"
+   },
    {
     "player": "Naji Marshall",
     "status": "Day-To-Day",
@@ -67,13 +74,6 @@
     "player": "Sergio de Larrea",
     "status": "Out",
     "detail": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-    "type": "out",
-    "updated": "2026-12-22T00:35Z"
-   },
-   {
-    "player": "Tarik Biberovic",
-    "status": "Out",
-    "detail": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
     "type": "out",
     "updated": "2026-12-22T00:35Z"
    },
@@ -131,11 +131,32 @@
   ],
   "Golden State Warriors": [
    {
-    "player": "Stephen Curry",
+    "player": "Charles Bassey",
     "status": "Day-To-Day",
-    "detail": "Curry (elbow) is questionable to face the Mavs on Tuesday.",
+    "detail": "Bassey (illness) is expected to play Tuesday against Dallas.",
     "type": "day-to-day",
-    "updated": "2026-12-22T15:02Z"
+    "updated": "2026-12-22T20:27Z"
+   },
+   {
+    "player": "Al Horford",
+    "status": "Out",
+    "detail": "Horford (back) is out for Tuesday's game against the Mavericks.",
+    "type": "out",
+    "updated": "2026-12-22T20:24Z"
+   },
+   {
+    "player": "Draymond Green",
+    "status": "Out",
+    "detail": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+    "type": "out",
+    "updated": "2026-12-22T20:23Z"
+   },
+   {
+    "player": "Stephen Curry",
+    "status": "Out",
+    "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+    "type": "out",
+    "updated": "2026-12-22T20:21Z"
    },
    {
     "player": "Gary Payton II",
@@ -150,20 +171,6 @@
     "detail": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
     "type": "out",
     "updated": "2026-12-22T01:25Z"
-   },
-   {
-    "player": "Al Horford",
-    "status": "Day-To-Day",
-    "detail": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
-    "type": "day-to-day",
-    "updated": "2026-12-22T01:23Z"
-   },
-   {
-    "player": "Draymond Green",
-    "status": "Day-To-Day",
-    "detail": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-22T01:23Z"
    },
    {
     "player": "Moses Moody",
@@ -320,6 +327,34 @@
    "player": "Will Riley",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-22 16:03",
+   "team": "Golden State Warriors",
+   "player": "Charles Bassey",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-22 16:03",
+   "team": "Golden State Warriors",
+   "player": "Al Horford",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-22 16:03",
+   "team": "Golden State Warriors",
+   "player": "Draymond Green",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-22 16:03",
+   "team": "Golden State Warriors",
+   "player": "Stephen Curry",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }

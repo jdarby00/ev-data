@@ -1,6 +1,6 @@
 # NBA board, 2026-12-22
 
-Slate updated 2026-12-22 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-22 16:03 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -9,9 +9,13 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 12:34 Golden State Warriors: Stephen Curry not listed → Day-To-Day
 - 14:05 Detroit Pistons: John Collins not listed → Day-To-Day
 - 14:45 Washington Wizards: Will Riley Day-To-Day → removed from report
+- 16:03 Golden State Warriors: Charles Bassey not listed → Day-To-Day
+- 16:03 Golden State Warriors: Al Horford Day-To-Day → Out
+- 16:03 Golden State Warriors: Draymond Green Day-To-Day → Out
+- 16:03 Golden State Warriors: Stephen Curry Day-To-Day → Out
 
 ## TOR @ WSH, 19:00 ET
-Line: WSH -1.5, total 221.5 (Draft Kings).
+Line: WSH -1.5, total 221.5 (DraftKings).
 **TOR** (1 rest day). Out: Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 69.7.
 - Without Kawhi Leonard: Alijah Martin min +11.1, pts +3.9, reb +2.3, ast +0.8 (n=24 vs 2)
 - Without Scottie Barnes: Alijah Martin min +11, pts +6.5, reb +1.4, ast +0.6 (n=8 vs 18)
@@ -53,7 +57,7 @@ Line: WSH -1.5, total 221.5 (Draft Kings).
 | Bub Carrington | – | 13.2 (6.5) → 13.4 (4.9) | 5/4.4 → 5 (0–11) | 1.8/1.4 → 1 (0–4) | 0.8/1.5 → 1 (0–4) | 1.4/1.2 → 1 (0–3) | 8 (1–17) |
 
 ## DET @ OKC, 20:00 ET
-Line: OKC -1.5, total 218.5 (Draft Kings).
+Line: OKC -1.5, total 218.5 (DraftKings).
 **DET** (1 rest day). Out: Cade Cunningham, Jalen Duren, Taurean Prince. Freed minutes: 60.2.
 - Without Cade Cunningham: Isaiah Joe min +13.1, pts +5.2, reb +1.2, ast +2.4 (n=12 vs 5)
 - Without Cade Cunningham: Ebuka Okorie min +12, pts +6.8, reb +0.1, ast +0.7 (n=6 vs 5)
@@ -95,7 +99,7 @@ Line: OKC -1.5, total 218.5 (Draft Kings).
 | Cason Wallace | Out | 16.3 (7.6) | 6.3/6.3 | 2.3/2.3 | 1.3/1.3 | 1/1 | – |
 
 ## DAL @ GS, 22:30 ET
-Line: GS -3.5, total 227.5 (Draft Kings).
+Line: DAL -2.5, total 221.5 (DraftKings).
 **DAL** (2 rest days). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without Sergio de Larrea: Max Christie min -16.5, pts -4.1, reb -2.3, ast -2 (n=20 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12.7, pts -6.6, reb -1.2, ast -1.3 (n=12 vs 4)
@@ -116,23 +120,23 @@ Line: GS -3.5, total 227.5 (Draft Kings).
 | Walter Clayton Jr. | – | 13.6 (5.6) → 15.3 (7.6) | 10.8/7.6 → 7 (1–14) | 0.6/2.1 → 1 (0–3) | 1.8/2.8 → 2 (0–5) | 2/1.3 → 1 (0–3) | 11 (3–21) |
 | Sergio de Larrea | Out | 11.8 (12.5) | 5.2/5.2 | 2/2 | 1.2/1.2 | 0.8/0.8 | – |
 
-**GS** (1 rest day). Out: De'Anthony Melton. Freed minutes: 23.2. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
+**GS** (1 rest day). Out: Stephen Curry, Draymond Green, De'Anthony Melton, Al Horford. Freed minutes: 93.9. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
+- Without Al Horford: Will Richard min +12.1, pts +7.3, reb -0.8, ast +0.3 (n=3 vs 22)
+- Without Al Horford: Graham Ike min +9.5, pts +1.2, reb +2.4, ast +0.4 (n=3 vs 13)
+- Without Stephen Curry: Will Richard min +6.7, pts +2.2, reb -0.3, ast +0.6 (n=12 vs 13)
 - Without De'Anthony Melton: Charles Bassey min +5.9, pts +0.4, reb +1.5, ast +1.2 (n=4 vs 22)
-- Without De'Anthony Melton: Gui Santos min +5.4, pts +3.9, reb -0.9, ast +1.3 (n=4 vs 21)
-- Without De'Anthony Melton: Gary Payton II min +4.6, pts +3.4, reb +2.2, ast +1.7 (n=4 vs 21)
-- Without De'Anthony Melton: Al Horford min +3.2, pts +3.3, reb -0.6, ast +0.7 (n=4 vs 21)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Brandin Podziemski | – | 33.8 (2.4) → 33.4 (25.8) | 16.6/16.6 → 16 (8–25) | 5.4/4.9 → 5 (2–9) | 4.4/3.8 → 4 (1–7) | 2.4/2.7 → 2 (0–5) | 26 (14–38) |
 | Yaxel Lendeborg | – | 32.2 (3.5) → 31.9 (24.2) | 17.2/18.8 → 15 (7–24) | 5.6/7.2 → 6 (3–10) | 5.2/4 → 4 (1–7) | 1.6/1.8 → 1 (0–3) | 25 (14–38) |
-| Stephen Curry | Day-To-Day | 31 (8.2) → 29.7 (19.2) | 27.4/28.9 → 27 (14–41) | 3.6/3.6 → 3 (1–6) | 4.8/4.1 → 4 (1–8) | 5/4.8 → 4 (2–8) | 35 (19–53) |
-| Draymond Green | Day-To-Day | 26.6 (2.3) → 26.5 (18.8) | 5.6/4.1 → 6 (1–12) | 4.2/4.6 → 4 (2–8) | 4.8/6 → 5 (2–9) | 0.8/0.6 → 1 (0–2) | 16 (7–26) |
+| Stephen Curry | Out | 31 (8.2) | 27.4/28.9 | 3.6/3.6 | 4.8/4.1 | 5/4.8 | – |
+| Draymond Green | Out | 26.6 (2.3) | 5.6/4.1 | 4.2/4.6 | 4.8/6 | 0.8/0.6 | – |
 | De'Anthony Melton | Out | 25 (2.9) | 10.2/10 | 3.4/3.8 | 4/3.2 | 1.8/2.2 | – |
 | Gui Santos | – | 24.6 (5.3) → 23.1 (15.5) | 8.4/8.2 → 9 (3–16) | 2.8/3.7 → 4 (1–7) | 2.8/2.1 → 2 (1–5) | 0.4/0.8 → 1 (0–2) | 16 (7–26) |
-| Charles Bassey | – | 22.2 (3.7) → 21.4 (13.8) | 8.4/9.5 → 10 (3–17) | 6.4/6.7 → 7 (3–12) | 2.6/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 19 (8–31) |
+| Charles Bassey | Day-To-Day | 22.2 (3.7) → 21.4 (13.8) | 8.4/9.5 → 10 (3–17) | 6.4/6.7 → 7 (3–12) | 2.6/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 19 (8–31) |
 | Gary Payton II | Day-To-Day | 16.8 (3.7) → 16.7 (9) | 7.4/5.3 → 7 (2–14) | 3.8/2.4 → 3 (1–7) | 2.8/1 → 2 (0–4) | 0.6/0.4 → 0 (0–2) | 13 (4–24) |
 | Brandon Williams | – | 16.4 (2.1) → 17.1 (9.4) | 11.6/11 → 10 (3–19) | 1.4/2 → 2 (0–4) | 1/2 → 2 (0–5) | 0.8/0.7 → 0 (0–2) | 15 (5–26) |
-| Al Horford | Day-To-Day | 16.2 (5.7) → 17 (9.3) | 4.2/4.2 → 5 (1–11) | 2.6/3.7 → 3 (1–7) | 1.6/1.9 → 2 (0–4) | 1/1 → 1 (0–3) | 11 (3–20) |
+| Al Horford | Out | 16.2 (5.7) | 4.2/4.2 | 2.6/3.7 | 1.6/1.9 | 1/1 | – |
 | Georges Niang | – | 15.8 (4) → 16.8 (9.1) | 3.8/6.1 → 5 (0–10) | 1.6/2.5 → 2 (0–5) | 1.6/1.4 → 1 (0–4) | 0.6/1.1 → 0 (0–2) | 9 (2–17) |
 
