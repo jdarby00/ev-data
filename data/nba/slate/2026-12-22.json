@@ -1,0 +1,296 @@
+{
+ "date": "2026-12-22",
+ "updated_et": "2026-12-22 05:20",
+ "source": "ESPN public scoreboard and injuries feeds",
+ "injuries_fetched": true,
+ "games": [
+  {
+   "event": "401910169",
+   "tip_et": "2026-12-22 19:00",
+   "away": "TOR",
+   "home": "WSH",
+   "away_name": "Toronto Raptors",
+   "home_name": "Washington Wizards",
+   "state": "pre",
+   "spread_text": "WSH -1.5",
+   "spread": -1.5,
+   "total": 221.5,
+   "odds_source": "DraftKings",
+   "season_type": 2
+  },
+  {
+   "event": "401910170",
+   "tip_et": "2026-12-22 20:00",
+   "away": "DET",
+   "home": "OKC",
+   "away_name": "Detroit Pistons",
+   "home_name": "Oklahoma City Thunder",
+   "state": "pre",
+   "spread_text": "OKC -2.5",
+   "spread": -2.5,
+   "total": 218.5,
+   "odds_source": "DraftKings",
+   "season_type": 2
+  },
+  {
+   "event": "401910171",
+   "tip_et": "2026-12-22 22:30",
+   "away": "DAL",
+   "home": "GS",
+   "away_name": "Dallas Mavericks",
+   "home_name": "Golden State Warriors",
+   "state": "pre",
+   "spread_text": "GS -3.5",
+   "spread": -3.5,
+   "total": 227.5,
+   "odds_source": "DraftKings",
+   "season_type": 2
+  }
+ ],
+ "injuries": {
+  "Dallas Mavericks": [
+   {
+    "player": "Naji Marshall",
+    "status": "Day-To-Day",
+    "detail": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-22T00:38Z"
+   },
+   {
+    "player": "Jett Howard",
+    "status": "Out",
+    "detail": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
+    "type": "out",
+    "updated": "2026-12-22T00:36Z"
+   },
+   {
+    "player": "Sergio de Larrea",
+    "status": "Out",
+    "detail": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
+    "type": "out",
+    "updated": "2026-12-22T00:35Z"
+   },
+   {
+    "player": "Tarik Biberovic",
+    "status": "Out",
+    "detail": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
+    "type": "out",
+    "updated": "2026-12-22T00:35Z"
+   },
+   {
+    "player": "Kyrie Irving",
+    "status": "Out",
+    "detail": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
+    "type": "out",
+    "updated": "2026-12-21T17:13Z"
+   },
+   {
+    "player": "Dereck Lively II",
+    "status": "Out",
+    "detail": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
+    "type": "out",
+    "updated": "2026-12-21T15:08Z"
+   },
+   {
+    "player": "P.J. Washington",
+    "status": "Out",
+    "detail": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+    "type": "out",
+    "updated": "2026-12-16T23:07Z"
+   }
+  ],
+  "Detroit Pistons": [
+   {
+    "player": "Jalen Duren",
+    "status": "Out",
+    "detail": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
+    "type": "out",
+    "updated": "2026-12-21T23:09Z"
+   },
+   {
+    "player": "Cade Cunningham",
+    "status": "Out",
+    "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+    "type": "out",
+    "updated": "2026-12-10T20:24Z"
+   },
+   {
+    "player": "Taurean Prince",
+    "status": "Out",
+    "detail": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+    "type": "out",
+    "updated": "2026-11-24T18:33Z"
+   }
+  ],
+  "Golden State Warriors": [
+   {
+    "player": "Gary Payton II",
+    "status": "Day-To-Day",
+    "detail": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
+    "type": "day-to-day",
+    "updated": "2026-12-22T01:28Z"
+   },
+   {
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "detail": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
+    "type": "out",
+    "updated": "2026-12-22T01:25Z"
+   },
+   {
+    "player": "Al Horford",
+    "status": "Day-To-Day",
+    "detail": "Horford (back) is questionable for Tuesday's game against the Mavericks.",
+    "type": "day-to-day",
+    "updated": "2026-12-22T01:23Z"
+   },
+   {
+    "player": "Draymond Green",
+    "status": "Day-To-Day",
+    "detail": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-22T01:23Z"
+   },
+   {
+    "player": "Moses Moody",
+    "status": "Out",
+    "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+    "type": "out",
+    "updated": "2026-12-11T01:09Z"
+   },
+   {
+    "player": "Jimmy Butler III",
+    "status": "Out",
+    "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+    "type": "out",
+    "updated": "2026-12-11T01:02Z"
+   },
+   {
+    "player": "Kristaps Porzingis",
+    "status": "Out",
+    "detail": "Porzingis announced on his social media that he's stepping away from basketball.",
+    "type": "out",
+    "updated": "2026-11-06T21:26Z"
+   }
+  ],
+  "Oklahoma City Thunder": [
+   {
+    "player": "Alex Caruso",
+    "status": "Out",
+    "detail": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
+    "type": "out",
+    "updated": "2026-12-21T23:08Z"
+   },
+   {
+    "player": "Jaylin Williams",
+    "status": "Day-To-Day",
+    "detail": "Williams (back) is listed as questionable for Tuesday's game against the Pistons.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T23:05Z"
+   },
+   {
+    "player": "Ajay Mitchell",
+    "status": "Out",
+    "detail": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+    "type": "out",
+    "updated": "2026-12-19T19:23Z"
+   },
+   {
+    "player": "Jalen Williams",
+    "status": "Out",
+    "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+    "type": "out",
+    "updated": "2026-11-23T18:43Z"
+   },
+   {
+    "player": "Thomas Sorber",
+    "status": "Out",
+    "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
+    "type": "out",
+    "updated": "2026-11-18T00:01Z"
+   },
+   {
+    "player": "Cason Wallace",
+    "status": "Out",
+    "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+    "type": "out",
+    "updated": "2026-10-31T01:16Z"
+   },
+   {
+    "player": "Chet Holmgren",
+    "status": "Out",
+    "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
+    "type": "out",
+    "updated": "2026-10-31T01:02Z"
+   }
+  ],
+  "Toronto Raptors": [
+   {
+    "player": "Trayce Jackson-Davis",
+    "status": "Out",
+    "detail": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+    "type": "out",
+    "updated": "2026-12-21T21:33Z"
+   },
+   {
+    "player": "Jakob Poeltl",
+    "status": "Day-To-Day",
+    "detail": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T21:31Z"
+   },
+   {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "detail": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
+    "type": "out",
+    "updated": "2026-12-20T19:05Z"
+   },
+   {
+    "player": "Kawhi Leonard",
+    "status": "Out",
+    "detail": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+    "type": "out",
+    "updated": "2026-12-17T19:26Z"
+   }
+  ],
+  "Washington Wizards": [
+   {
+    "player": "Will Riley",
+    "status": "Day-To-Day",
+    "detail": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T22:06Z"
+   },
+   {
+    "player": "Tre Johnson",
+    "status": "Day-To-Day",
+    "detail": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
+    "type": "day-to-day",
+    "updated": "2026-12-21T22:04Z"
+   },
+   {
+    "player": "Tristan Vukcevic",
+    "status": "Out",
+    "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+    "type": "out",
+    "updated": "2026-12-02T20:48Z"
+   },
+   {
+    "player": "Justin Champagnie",
+    "status": "Out",
+    "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+    "type": "out",
+    "updated": "2026-10-28T18:38Z"
+   },
+   {
+    "player": "Jamir Watkins",
+    "status": "Out",
+    "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL.",
+    "type": "out",
+    "updated": "2026-07-30T20:11Z"
+   }
+  ]
+ },
+ "status_changes": []
+}
