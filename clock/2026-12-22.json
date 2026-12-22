@@ -21,7 +21,8 @@
   "lcheck@2026-12-22T21:20:00Z": "2026-12-22T21:20:03Z",
   "mscreen_1040": "2026-12-22T15:40:09Z",
   "record_0640": "2026-12-22T11:40:00Z",
-  "sgo_1045": "2026-12-22T15:45:00Z"
+  "sgo_1045": "2026-12-22T15:45:00Z",
+  "sgo_1620": "2026-12-22T21:20:06Z"
  },
  "log": [
   "2026-12-22T08:31:51Z hand-over to a fresh clock run",
@@ -67,7 +68,8 @@
   "2026-12-22T21:05:00Z cbbscreen_1605: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)",
   "2026-12-22T21:15:00Z board_1615: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
   "2026-12-22T21:20:00Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
-  "2026-12-22T21:20:03Z lcheck@2026-12-22T21:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
+  "2026-12-22T21:20:03Z lcheck@2026-12-22T21:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
+  "2026-12-22T21:20:06Z sgo_1620: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)"
  ],
  "news": {
   "at": {},
