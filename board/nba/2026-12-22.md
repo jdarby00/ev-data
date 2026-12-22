@@ -1,11 +1,15 @@
 # NBA board, 2026-12-22
 
-Slate updated 2026-12-22 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-22 12:34 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 12:34 Golden State Warriors: Stephen Curry not listed → Day-To-Day
+
 ## TOR @ WSH, 19:00 ET
-Line: WSH -1.5, total 221.5 (DraftKings).
+Line: WSH -1.5, total 222.5 (DraftKings).
 **TOR** (1 rest day). Out: Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 69.7.
 - Without Kawhi Leonard: Alijah Martin min +11.1, pts +3.9, reb +2.3, ast +0.8 (n=24 vs 2)
 - Without Scottie Barnes: Alijah Martin min +11, pts +6.5, reb +1.4, ast +0.6 (n=8 vs 18)
@@ -47,7 +51,7 @@ Line: WSH -1.5, total 221.5 (DraftKings).
 | Bub Carrington | – | 13.2 (6.5) → 13.4 (4.9) | 5/4.4 → 5 (0–11) | 1.8/1.4 → 1 (0–4) | 0.8/1.5 → 1 (0–4) | 1.4/1.2 → 1 (0–3) | 8 (1–17) |
 
 ## DET @ OKC, 20:00 ET
-Line: OKC -2.5, total 218.5 (DraftKings).
+Line: OKC -1.5, total 219.5 (DraftKings).
 **DET** (1 rest day). Out: Cade Cunningham, Jalen Duren, Taurean Prince. Freed minutes: 60.2.
 - Without Cade Cunningham: Isaiah Joe min +13.1, pts +5.2, reb +1.2, ast +2.4 (n=12 vs 5)
 - Without Cade Cunningham: Ebuka Okorie min +12, pts +6.8, reb +0.1, ast +0.7 (n=6 vs 5)
@@ -120,7 +124,7 @@ Line: GS -3.5, total 227.5 (DraftKings).
 |---|---|---|---|---|---|---|---|
 | Brandin Podziemski | – | 33.8 (2.4) → 33.4 (25.8) | 16.6/16.6 → 16 (8–25) | 5.4/4.9 → 5 (2–9) | 4.4/3.8 → 4 (1–7) | 2.4/2.7 → 2 (0–5) | 26 (14–38) |
 | Yaxel Lendeborg | – | 32.2 (3.5) → 31.9 (24.2) | 17.2/18.8 → 15 (7–24) | 5.6/7.2 → 6 (3–10) | 5.2/4 → 4 (1–7) | 1.6/1.8 → 1 (0–3) | 25 (14–38) |
-| Stephen Curry | – | 31 (8.2) → 29.7 (19.2) | 27.4/28.9 → 27 (14–41) | 3.6/3.6 → 3 (1–6) | 4.8/4.1 → 4 (1–8) | 5/4.8 → 4 (2–8) | 35 (19–53) |
+| Stephen Curry | Day-To-Day | 31 (8.2) → 29.7 (19.2) | 27.4/28.9 → 27 (14–41) | 3.6/3.6 → 3 (1–6) | 4.8/4.1 → 4 (1–8) | 5/4.8 → 4 (2–8) | 35 (19–53) |
 | Draymond Green | Day-To-Day | 26.6 (2.3) → 26.5 (18.8) | 5.6/4.1 → 6 (1–12) | 4.2/4.6 → 4 (2–8) | 4.8/6 → 5 (2–9) | 0.8/0.6 → 1 (0–2) | 16 (7–26) |
 | De'Anthony Melton | Out | 25 (2.9) | 10.2/10 | 3.4/3.8 | 4/3.2 | 1.8/2.2 | – |
 | Gui Santos | – | 24.6 (5.3) → 23.1 (15.5) | 8.4/8.2 → 9 (3–16) | 2.8/3.7 → 4 (1–7) | 2.8/2.1 → 2 (1–5) | 0.4/0.8 → 1 (0–2) | 16 (7–26) |
