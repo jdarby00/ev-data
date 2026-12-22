@@ -28,6 +28,7 @@
   "recheck_1740": "2026-12-21T22:40:00Z",
   "recheck_1820": "2026-12-21T23:20:00Z",
   "recheck_1852": "2026-12-21T23:52:00Z",
+  "recheck_1905": "2026-12-22T00:05:00Z",
   "record_0640": "2026-12-21T11:40:00Z",
   "sgo_1045": "2026-12-21T15:45:19Z",
   "sgo_1620": "2026-12-21T21:20:04Z"
@@ -131,13 +132,14 @@
   "2026-12-21T23:58:00Z close@2026-12-21T23:58:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-21T23:59:03Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-21T23:59:03Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-21T23:59:03Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-21T23:59:03Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-22T00:05:00Z recheck_1905: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-21T23:55:07Z",
-   "nfl": "2026-12-21T23:54:04Z",
-   "nhl": "2026-12-21T23:55:07Z",
+   "nba": "2026-12-22T00:05:00Z",
+   "nfl": "2026-12-22T00:04:11Z",
+   "nhl": "2026-12-22T00:05:00Z",
    "soccer": "2026-12-21T19:56:10Z"
   },
   "fired": "2026-12-21T23:03:32Z",
@@ -188,6 +190,7 @@
    "676780aa41": "676780aa41",
    "67d3fd4eff": "67d3fd4eff",
    "6aa2eff387": "6aa2eff387",
+   "6be8484bed": "6be8484bed",
    "6e3dab5e6c": "6e3dab5e6c",
    "6fb0f57257": "6fb0f57257",
    "71294ebbfb": "71294ebbfb",
@@ -197,16 +200,19 @@
    "7ce9e91b68": "7ce9e91b68",
    "7fca2bd9ee": "7fca2bd9ee",
    "827a3c4437": "827a3c4437",
+   "8302ea9ddf": "04b2c3ceef",
    "8449e38c4f": "8449e38c4f",
    "844aeaebd9": "5721cb0f17",
    "85bb9dc484": "85bb9dc484",
    "88c0794c4b": "88c0794c4b",
+   "89087430df": "89087430df",
    "8a78ce0bdf": "8a78ce0bdf",
    "8d2d408205": "8d2d408205",
    "914b8128f5": "914b8128f5",
    "9190bee125": "9190bee125",
    "951f9c3855": "951f9c3855",
    "97476f9e2e": "040d145b47",
+   "9811816253": "9811816253",
    "9b00fc773f": "9b00fc773f",
    "9b99bdb927": "9b99bdb927",
    "9d69bc1286": "9d69bc1286",
@@ -215,6 +221,7 @@
    "a00ea3c728": "79070299d9",
    "a07b97afc6": "a07b97afc6",
    "a18358164e": "a18358164e",
+   "a1ccef6ac8": "a1ccef6ac8",
    "a2c80cd356": "a2c80cd356",
    "a370ba95f8": "a370ba95f8",
    "a52ce44449": "a52ce44449",
@@ -250,8 +257,11 @@
    "da65c9e66f": "da65c9e66f",
    "dba19b4ecf": "dba19b4ecf",
    "dbc384cd19": "dbc384cd19",
+   "de25cb8908": "e10296fc64",
    "de712fcf96": "de712fcf96",
    "e3b6dedb31": "e3b6dedb31",
+   "e41be31f7e": "e41be31f7e",
+   "e6ad6136cd": "e6ad6136cd",
    "e6bf6159c3": "f851b103b3",
    "e717cf63c7": "7ef9934fa7",
    "e7bcc90807": "e7bcc90807",
@@ -271,5 +281,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "fc54f94272b731afc0cbfe83bdd4ff3e2d5d0098"
+ "watch": "22d93730d841688093f4b39fe79c5b42c8ada456"
 }
