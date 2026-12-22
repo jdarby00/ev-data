@@ -1,17 +1,11 @@
 # NBA board, 2026-12-21
 
-Slate updated 2026-12-21 20:22 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-21 21:42 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 16:15 LA Clippers: Aaron Gordon Out → removed from report
-- 17:44 Brooklyn Nets: Day'Ron Sharpe Day-To-Day → Out
-- 17:44 Indiana Pacers: Johnny Furphy not listed → Day-To-Day
-- 17:44 Los Angeles Lakers: Adou Thiero Day-To-Day → Out
-- 20:22 Brooklyn Nets: Egor Demin Day-To-Day → removed from report
-- 20:22 Chicago Bulls: Noa Essengue Day-To-Day → removed from report
 - 20:22 Chicago Bulls: Nic Claxton Day-To-Day → removed from report
 - 20:22 Cleveland Cavaliers: Peyton Watson Day-To-Day → Out
 - 20:22 Memphis Grizzlies: Cameron Boozer Out → removed from report
@@ -21,6 +15,12 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 20:22 New Orleans Pelicans: Michael Porter Jr. Day-To-Day → removed from report
 - 20:22 Philadelphia 76ers: Dominick Barlow Day-To-Day → removed from report
 - 20:22 Portland Trail Blazers: Jrue Holiday Day-To-Day → removed from report
+- 21:42 Indiana Pacers: T.J. McConnell Day-To-Day → Out
+- 21:42 Indiana Pacers: Johnny Furphy Day-To-Day → removed from report
+- 21:42 Los Angeles Lakers: Matisse Thybulle Day-To-Day → removed from report
+- 21:42 Memphis Grizzlies: Jaylen Wells not listed → Day-To-Day
+- 21:42 Portland Trail Blazers: Ja Morant not listed → Out
+- 21:42 Portland Trail Blazers: Robert Williams III not listed → Day-To-Day
 
 ## PHI @ CHA, 19:00 ET
 Line: PHI -1.5, total 213.5 (DraftKings).
@@ -146,16 +146,16 @@ Line: ORL -11.5, total 216.5 (DraftKings).
 
 ## POR @ BKN, 19:30 ET
 Line: POR -9.5, total 220.5 (DraftKings).
-**POR** (1 rest day). Out: Damian Lillard, Vit Krejci. Freed minutes: 40.3. Out all season so far (already in the lines): Shaedon Sharpe.
-- Without Damian Lillard: Ja Morant min +6.9, pts +4.3, reb +0.8, ast -0.1 (n=9 vs 4)
+**POR** (1 rest day). Out: Ja Morant, Damian Lillard, Vit Krejci. Freed minutes: 71.1. Out all season so far (already in the lines): Shaedon Sharpe.
+- Without Ja Morant: Chris Youngblood min +6.9, pts +4.4, reb +0.5, ast +0.8 (n=6 vs 5)
 - Without Damian Lillard: Chris Youngblood min -6.9, pts -4.4, reb -0.5, ast -0.8 (n=5 vs 6)
-- Without Vit Krejci: Ja Morant min +6.9, pts +4.3, reb +0.8, ast -0.1 (n=9 vs 4)
 - Without Vit Krejci: Toumani Camara min +5.6, pts -0.5, reb +1.9, ast +0.3 (n=21 vs 7)
+- Without Damian Lillard: Jayson Kent min +5.5, pts +2.8, reb +1.4, ast -0.2 (n=8 vs 9)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Deni Avdija | – | 36.2 (6.7) → 35.3 (26.6) | 23/23.7 → 23 (13–35) | 8.4/7.4 → 8 (4–13) | 7.4/6.3 → 7 (3–11) | 2/2.2 → 2 (0–4) | 38 (23–55) |
-| Ja Morant | – | 36 (5.1) → 33.6 (25.9) | 21/18.8 → 22 (12–32) | 3.8/3.1 → 3 (1–6) | 6.2/5.5 → 7 (3–12) | 1.6/1.8 → 1 (0–4) | 32 (19–47) |
+| Ja Morant | Out | 36 (5.1) | 21/18.8 | 3.8/3.1 | 6.2/5.5 | 1.6/1.8 | – |
 | Toumani Camara | – | 36 (2.6) → 35.5 (27.9) | 18.2/13.4 → 16 (8–24) | 4.2/4.3 → 5 (2–8) | 1.8/1.5 → 2 (0–4) | 4.8/2.9 → 3 (1–7) | 22 (12–34) |
 | Damian Lillard | Out | 32.4 (4.8) | 24/20.9 | 3.6/3.2 | 4/4.2 | 3.4/3.1 | – |
 | Jrue Holiday | – | 31.8 (2.3) → 30.7 (23) | 12.6/13.6 → 14 (6–23) | 4.8/4 → 5 (2–8) | 4.6/4.6 → 5 (2–9) | 1.6/2.3 → 2 (0–4) | 25 (13–37) |
@@ -163,7 +163,7 @@ Line: POR -9.5, total 220.5 (DraftKings).
 | Scoot Henderson | – | 25.2 (4.5) → 26.9 (19.2) | 12.6/11.9 → 14 (6–23) | 2.8/2.7 → 3 (1–5) | 2.8/2.1 → 3 (1–6) | 2.4/1.6 → 2 (0–4) | 20 (10–32) |
 | Sidy Cissoko | – | 24.2 (5.5) → 23.7 (16) | 7.2/7.7 → 6 (1–12) | 4/3.8 → 3 (1–6) | 1.8/1.8 → 1 (0–3) | 1.4/1.3 → 1 (0–2) | 11 (4–19) |
 | Jayson Kent | – | 22.4 (9.4) → 17.8 (6.1) | 9.4/5.1 → 7 (1–15) | 3.6/2.1 → 3 (0–7) | 0.4/0.4 → 0 (0–1) | 2.6/1.4 → 1 (0–3) | 10 (1–21) |
-| Robert Williams III | – | 16.6 (2.5) → 17 (9.3) | 4.6/5.8 → 6 (1–12) | 7.2/6.6 → 7 (3–12) | 0.8/1 → 1 (0–2) | 0/0 → 0 (0–0) | 14 (5–25) |
+| Robert Williams III | Day-To-Day | 16.6 (2.5) → 17 (9.3) | 4.6/5.8 → 6 (1–12) | 7.2/6.6 → 7 (3–12) | 0.8/1 → 1 (0–2) | 0/0 → 0 (0–0) | 14 (5–25) |
 | Vit Krejci | Out | 10.6 (7.2) | 3.6/2.7 | 1.4/1.6 | 1/1.1 | 0.6/0.4 | – |
 
 **BKN** (back-to-back). Out: Trey Murphy III, Mikel Brown Jr., Day'Ron Sharpe, Nolan Traore. Freed minutes: 107.6.
@@ -282,7 +282,7 @@ Line: MEM -4.5, total 228.5 (DraftKings).
 | Cameron Boozer | – | 27.6 (3.6) → 29.1 (21.4) | 18/16.6 → 14 (7–23) | 7.8/9.2 → 7 (3–11) | 5/5.3 → 4 (1–7) | 1.8/1.8 → 1 (0–3) | 26 (14–39) |
 | Ty Jerome | Out | 27.2 (1.8) | 14.6/21.9 | 3/3.4 | 3.6/4.8 | 1/2.3 | – |
 | Zach Edey | – | 23.8 (5.5) → 22.5 (14.9) | 10/8.8 → 10 (3–17) | 6.8/7 → 8 (4–13) | 1.4/1 → 1 (0–3) | 0.2/0.1 → 0 (0–1) | 19 (9–31) |
-| Jaylen Wells | – | 22.8 (2.1) → 24.1 (16.4) | 6.2/10.1 → 9 (3–16) | 3.6/3.4 → 3 (1–6) | 1.4/1.2 → 1 (0–3) | 1.2/1.8 → 1 (0–3) | 13 (5–23) |
+| Jaylen Wells | Day-To-Day | 22.8 (2.1) → 24.1 (16.4) | 6.2/10.1 → 9 (3–16) | 3.6/3.4 → 3 (1–6) | 1.4/1.2 → 1 (0–3) | 1.2/1.8 → 1 (0–3) | 13 (5–23) |
 | Jerami Grant | – | 20.8 (5.5) → 21.1 (13.4) | 11.4/10.8 → 12 (4–21) | 1.4/1.6 → 2 (0–4) | 1.8/1.8 → 1 (0–3) | 1.4/1.6 → 1 (0–3) | 15 (6–26) |
 | Isaiah Stewart | – | 20.4 (1.4) → 20.5 (12.8) | 10.6/10.5 → 9 (3–17) | 5.2/4.3 → 5 (2–9) | 0.2/0.6 → 0 (0–2) | 1/0.8 → 0 (0–2) | 15 (6–25) |
 | Javon Small | – | 16.6 (3.6) → 16.2 (8.5) | 11/8.7 → 8 (2–15) | 2.4/2.8 → 2 (0–5) | 5.6/4.4 → 3 (1–7) | 1.8/1.3 → 1 (0–3) | 14 (4–25) |
@@ -351,25 +351,25 @@ Line: SA -11.5, total 223.5 (DraftKings).
 | Jordan McLaughlin | – | 13.4 (3.9) → 11.3 (3.6) | 2/2.6 → 3 (0–7) | 2.8/1.8 → 1 (0–4) | 2/1.4 → 1 (0–3) | 0.2/0.3 → 0 (0–2) | 6 (0–13) |
 
 ## IND @ LAL, 22:00 ET
-Line: LAL -9.5, total 232.5 (Draft Kings).
-**IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, Braden Smith, Ben Sheppard. Freed minutes: 75.
+Line: LAL -10.5, total 232.5 (Draft Kings).
+**IND** (back-to-back). Out: Tyrese Haliburton, Quenton Jackson, T.J. McConnell, Braden Smith, Ben Sheppard. Freed minutes: 89.9.
+- Without T.J. McConnell: Kobe Brown min +12.7, pts +4.6, reb +2, ast +1.2 (n=6 vs 3)
 - Without Quenton Jackson: Jarace Walker min -10.9, pts -3.2, reb -3.6, ast -1 (n=4 vs 18)
 - Without Braden Smith: Kobe Brown min -10.9, pts -4.9, reb -2.1, ast -1 (n=2 vs 7)
-- Without Quenton Jackson: Jay Huff min -7.2, pts -3.8, reb -0.6, ast +0 (n=5 vs 17)
-- Without Quenton Jackson: Kelly Oubre Jr. min +5.8, pts +3.5, reb +0.3, ast -0.3 (n=7 vs 19)
+- Without T.J. McConnell: Jarace Walker min +9.7, pts +2.4, reb +3.7, ast +0.9 (n=12 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Andrew Nembhard | – | 33 (4.7) → 32.6 (24.9) | 10.8/13.5 → 14 (6–22) | 3.6/2.5 → 3 (1–6) | 7.8/7.5 → 8 (4–13) | 1.6/1.9 → 2 (0–4) | 25 (13–37) |
-| Aaron Nesmith | – | 30.8 (4) → 30.6 (22.9) | 18.6/12.7 → 15 (7–24) | 3.8/3.6 → 4 (1–7) | 2.4/2.3 → 2 (0–4) | 3.4/1.8 → 2 (1–5) | 21 (11–33) |
-| Pascal Siakam | – | 30.6 (4.4) → 31.3 (23.7) | 19/22 → 21 (11–32) | 3.8/5.3 → 5 (2–8) | 2.8/3.4 → 3 (1–6) | 2/1.9 → 2 (0–4) | 29 (17–43) |
-| Ivica Zubac | – | 29.8 (5) → 28.3 (20.6) | 16.2/12 → 14 (6–22) | 12/10.3 → 10 (6–17) | 1.8/2 → 2 (0–4) | 0/0 → 0 (0–0) | 26 (14–40) |
-| Kelly Oubre Jr. | – | 28.8 (5.5) → 28.2 (20.5) | 15.2/13.3 → 14 (6–23) | 3.4/3.5 → 4 (1–7) | 1/1.1 → 1 (0–3) | 2.6/1.7 → 2 (0–4) | 19 (9–30) |
+| Andrew Nembhard | – | 33 (4.7) → 31.1 (23.4) | 10.8/13.5 → 13 (6–21) | 3.6/2.5 → 3 (1–6) | 7.8/7.5 → 7 (4–12) | 1.6/1.9 → 1 (0–4) | 24 (13–36) |
+| Aaron Nesmith | – | 30.8 (4) → 29.1 (21.4) | 18.6/12.7 → 15 (7–23) | 3.8/3.6 → 3 (1–7) | 2.4/2.3 → 2 (0–4) | 3.4/1.8 → 2 (0–5) | 20 (10–32) |
+| Pascal Siakam | – | 30.6 (4.4) → 29.8 (22.2) | 19/22 → 20 (10–31) | 3.8/5.3 → 4 (2–8) | 2.8/3.4 → 3 (1–6) | 2/1.9 → 1 (0–4) | 28 (15–41) |
+| Ivica Zubac | – | 29.8 (5) → 26.8 (19.1) | 16.2/12 → 13 (5–21) | 12/10.3 → 10 (5–16) | 1.8/2 → 2 (0–4) | 0/0 → 0 (0–0) | 25 (13–38) |
+| Kelly Oubre Jr. | – | 28.8 (5.5) → 26.7 (19) | 15.2/13.3 → 13 (6–22) | 3.4/3.5 → 3 (1–6) | 1/1.1 → 1 (0–3) | 2.6/1.7 → 2 (0–4) | 18 (8–29) |
 | Tyrese Haliburton | Out | 23.4 (6.9) | 18.8/19.9 | 3/3.4 | 6.8/7.9 | 3.2/2.8 | – |
 | Obi Toppin | – | 20 (3) → 19.7 (12) | 11.6/11.3 → 12 (4–21) | 4.2/4 → 4 (1–8) | 1.8/1.5 → 2 (0–4) | 2.4/1.6 → 2 (0–4) | 18 (8–31) |
 | Quenton Jackson | Out | 18.2 (4.1) | 8.2/9.1 | 2/3.2 | 1.4/2.6 | 0.6/1 | – |
 | Jalen Slawson | – | 16.8 (6.4) → 16.7 (8.2) | 4.2/4.4 → 4 (0–10) | 4/3.6 → 3 (1–7) | 2.2/1.5 → 2 (0–4) | 0.8/0.4 → 0 (0–2) | 10 (2–19) |
-| T.J. McConnell | Day-To-Day | 16.2 (2.3) → 16 (8.3) | 7.8/7.7 → 8 (2–16) | 2/2.1 → 2 (0–4) | 4.4/4.4 → 4 (1–9) | 0/0.1 → 0 (0–1) | 15 (5–27) |
+| T.J. McConnell | Out | 16.2 (2.3) | 7.8/7.7 | 2/2.1 | 4.4/4.4 | 0/0.1 | – |
 | Braden Smith | Out | 13.2 (7.3) | 2.4/4.2 | 1.8/1.6 | 2.8/3.2 | 0.4/0.5 | – |
 
 **LAL** (1 rest day). Out: Adou Thiero. Freed minutes: 8.8.
@@ -380,19 +380,19 @@ Line: LAL -9.5, total 232.5 (Draft Kings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Austin Reaves | – | 36.8 (1.6) → 36.7 (29) | 32.4/25.9 → 27 (16–39) | 5.4/4.2 → 5 (2–8) | 7.4/5.2 → 6 (3–10) | 3.2/2.6 → 3 (1–6) | 38 (24–54) |
-| Luka Doncic | – | 36.8 (1.6) → 36.5 (28.8) | 36.4/36.4 → 35 (22–49) | 6.8/6.6 → 7 (3–11) | 8.6/7.8 → 8 (4–13) | 5.2/4.8 → 4 (2–8) | 50 (33–69) |
-| Quentin Grimes | – | 35.8 (6.6) → 32.4 (23.7) | 18.2/13.1 → 15 (7–24) | 3.8/3 → 3 (1–6) | 3.8/3.1 → 3 (1–7) | 3/2 → 2 (0–5) | 22 (11–34) |
-| Walker Kessler | – | 33.6 (1.6) → 33 (25.3) | 10.6/12.6 → 12 (5–20) | 11/11.1 → 11 (6–17) | 2.6/2 → 2 (1–5) | 0/0 → 0 (0–1) | 26 (14–39) |
-| Jake LaRavia | – | 30.4 (5.6) → 29.2 (21.5) | 9.4/7 → 9 (3–16) | 4/4.3 → 4 (1–7) | 2.8/2 → 2 (0–4) | 1.2/1 → 1 (0–3) | 15 (7–25) |
-| Matisse Thybulle | Day-To-Day | 21.8 (6.8) → 19.9 (11.1) | 4.4/6.7 → 6 (1–11) | 2.8/2.5 → 2 (0–5) | 1.4/1 → 1 (0–2) | 0.6/1.4 → 1 (0–3) | 9 (2–17) |
+| Austin Reaves | – | 36.8 (1.6) → 35.2 (27.5) | 32.4/25.9 → 26 (15–38) | 5.4/4.2 → 5 (2–8) | 7.4/5.2 → 6 (3–10) | 3.2/2.6 → 3 (1–5) | 37 (23–52) |
+| Luka Doncic | – | 36.8 (1.6) → 35 (27.3) | 36.4/36.4 → 34 (21–48) | 6.8/6.6 → 6 (3–11) | 8.6/7.8 → 8 (4–12) | 5.2/4.8 → 4 (2–8) | 48 (31–67) |
+| Quentin Grimes | – | 35.8 (6.6) → 30.9 (22.2) | 18.2/13.1 → 15 (7–24) | 3.8/3 → 3 (1–6) | 3.8/3.1 → 3 (1–6) | 3/2 → 2 (0–4) | 21 (11–33) |
+| Walker Kessler | – | 33.6 (1.6) → 31.5 (23.8) | 10.6/12.6 → 12 (5–19) | 11/11.1 → 10 (6–16) | 2.6/2 → 2 (1–5) | 0/0 → 0 (0–1) | 25 (13–37) |
+| Jake LaRavia | – | 30.4 (5.6) → 27.7 (20) | 9.4/7 → 9 (3–15) | 4/4.3 → 4 (1–7) | 2.8/2 → 2 (0–4) | 1.2/1 → 1 (0–3) | 14 (6–24) |
+| Matisse Thybulle | – | 21.8 (6.8) → 19.9 (11.1) | 4.4/6.7 → 6 (1–11) | 2.8/2.5 → 2 (0–5) | 1.4/1 → 1 (0–2) | 0.6/1.4 → 1 (0–3) | 9 (2–17) |
 | Ziaire Williams | – | 20.6 (5.3) → 22 (14.3) | 5.8/8.6 → 9 (3–16) | 3/2.7 → 3 (1–5) | 1.2/1.5 → 1 (0–3) | 1.2/1.7 → 1 (0–4) | 12 (5–22) |
 | Collin Sexton | – | 17.8 (4.1) → 17.7 (10) | 10.6/10.1 → 10 (3–19) | 2/1.9 → 2 (0–4) | 2.6/2.3 → 2 (0–5) | 1/0.9 → 1 (0–2) | 15 (5–26) |
 | Sandro Mamukelashvili | – | 16.8 (4.9) → 17.6 (9.9) | 5.8/8.1 → 7 (2–14) | 2.4/4 → 3 (1–7) | 1.4/1.5 → 1 (0–3) | 0.4/1.1 → 1 (0–2) | 12 (4–22) |
 | Adou Thiero | Out | 10.2 (4.3) | 4/2.5 | 1.2/1.4 | 0.4/0.7 | 0/0 | – |
 
 ## DEN @ LAC, 22:30 ET
-Line: DEN -10.5, total 229.5 (Draft Kings).
+Line: DEN -10.5, total 228.5 (Draft Kings).
 **DEN** (1 rest day). Out: Trevon Brazile. Freed minutes: 18.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
