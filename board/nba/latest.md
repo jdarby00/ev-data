@@ -1,6 +1,6 @@
 # NBA board, 2026-12-22
 
-Slate updated 2026-12-22 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-22 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -8,9 +8,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 
 - 12:34 Golden State Warriors: Stephen Curry not listed → Day-To-Day
 - 14:05 Detroit Pistons: John Collins not listed → Day-To-Day
+- 14:45 Washington Wizards: Will Riley Day-To-Day → removed from report
 
 ## TOR @ WSH, 19:00 ET
-Line: WSH -1.5, total 221.5 (DraftKings).
+Line: WSH -1.5, total 221.5 (Draft Kings).
 **TOR** (1 rest day). Out: Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 69.7.
 - Without Kawhi Leonard: Alijah Martin min +11.1, pts +3.9, reb +2.3, ast +0.8 (n=24 vs 2)
 - Without Scottie Barnes: Alijah Martin min +11, pts +6.5, reb +1.4, ast +0.6 (n=8 vs 18)
@@ -44,7 +45,7 @@ Line: WSH -1.5, total 221.5 (DraftKings).
 | Trae Young | – | 34.2 (2.3) → 33.2 (25.5) | 16.8/17.4 → 19 (10–29) | 2.2/2.6 → 2 (1–5) | 8.2/8.9 → 9 (5–15) | 2.2/2.4 → 2 (1–5) | 31 (18–45) |
 | Kyshawn George | – | 32 (2.7) → 32.6 (24.9) | 12.4/17.1 → 15 (7–24) | 5.4/4.8 → 5 (2–9) | 3.4/4.2 → 4 (1–7) | 1.4/2.4 → 2 (0–4) | 25 (13–37) |
 | Alex Sarr | – | 26.6 (4.5) → 26.4 (18.7) | 12.8/10.4 → 13 (5–21) | 6/6.2 → 6 (3–11) | 2.2/1.6 → 2 (0–4) | 1.8/1.2 → 1 (0–3) | 21 (11–33) |
-| Will Riley | Day-To-Day | 23.2 (4.3) → 20.9 (13.2) | 8/4.4 → 8 (2–15) | 1.2/1.1 → 2 (0–4) | 0.6/0.5 → 1 (0–3) | 1.2/0.5 → 1 (0–2) | 11 (4–20) |
+| Will Riley | – | 23.2 (4.3) → 20.9 (13.2) | 8/4.4 → 8 (2–15) | 1.2/1.1 → 2 (0–4) | 0.6/0.5 → 1 (0–3) | 1.2/0.5 → 1 (0–2) | 11 (4–20) |
 | Bilal Coulibaly | – | 19 (4.3) → 20.9 (13.2) | 4.2/6.3 → 7 (2–13) | 2.4/3.6 → 3 (1–6) | 0.6/0.8 → 1 (0–3) | 0.2/0.7 → 0 (0–2) | 11 (4–20) |
 | Justin Champagnie | Out | 18.5 (8.6) | 7.2/7.2 | 7.5/7.5 | 1.2/1.2 | 0.5/0.5 | – |
 | Tre Johnson | Day-To-Day | 16 (5.2) → 16.7 (9) | 7.6/8.1 → 8 (2–15) | 1.4/1.7 → 2 (0–4) | 0.8/0.8 → 1 (0–3) | 1.8/1.5 → 1 (0–3) | 11 (3–20) |
@@ -52,7 +53,7 @@ Line: WSH -1.5, total 221.5 (DraftKings).
 | Bub Carrington | – | 13.2 (6.5) → 13.4 (4.9) | 5/4.4 → 5 (0–11) | 1.8/1.4 → 1 (0–4) | 0.8/1.5 → 1 (0–4) | 1.4/1.2 → 1 (0–3) | 8 (1–17) |
 
 ## DET @ OKC, 20:00 ET
-Line: OKC -1.5, total 218.5 (DraftKings).
+Line: OKC -1.5, total 218.5 (Draft Kings).
 **DET** (1 rest day). Out: Cade Cunningham, Jalen Duren, Taurean Prince. Freed minutes: 60.2.
 - Without Cade Cunningham: Isaiah Joe min +13.1, pts +5.2, reb +1.2, ast +2.4 (n=12 vs 5)
 - Without Cade Cunningham: Ebuka Okorie min +12, pts +6.8, reb +0.1, ast +0.7 (n=6 vs 5)
@@ -94,7 +95,7 @@ Line: OKC -1.5, total 218.5 (DraftKings).
 | Cason Wallace | Out | 16.3 (7.6) | 6.3/6.3 | 2.3/2.3 | 1.3/1.3 | 1/1 | – |
 
 ## DAL @ GS, 22:30 ET
-Line: GS -2.5, total 227.5 (DraftKings).
+Line: GS -3.5, total 227.5 (Draft Kings).
 **DAL** (2 rest days). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without Sergio de Larrea: Max Christie min -16.5, pts -4.1, reb -2.3, ast -2 (n=20 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12.7, pts -6.6, reb -1.2, ast -1.3 (n=12 vs 4)
