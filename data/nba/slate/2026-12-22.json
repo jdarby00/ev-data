@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_et": "2026-12-22 12:34",
+ "updated_et": "2026-12-22 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "WSH -1.5",
    "spread": -1.5,
-   "total": 222.5,
+   "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -28,7 +28,7 @@
    "state": "pre",
    "spread_text": "OKC -1.5",
    "spread": -1.5,
-   "total": 219.5,
+   "total": 218.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -40,8 +40,8 @@
    "away_name": "Dallas Mavericks",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "GS -3.5",
-   "spread": -3.5,
+   "spread_text": "GS -2.5",
+   "spread": -2.5,
    "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -100,6 +100,13 @@
    }
   ],
   "Detroit Pistons": [
+   {
+    "player": "John Collins",
+    "status": "Day-To-Day",
+    "detail": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
+    "type": "day-to-day",
+    "updated": "2026-12-22T18:48Z"
+   },
    {
     "player": "Jalen Duren",
     "status": "Out",
@@ -304,6 +311,13 @@
    "at_et": "2026-12-22 12:34",
    "team": "Golden State Warriors",
    "player": "Stephen Curry",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-22 14:05",
+   "team": "Detroit Pistons",
+   "player": "John Collins",
    "from": "not listed",
    "to": "Day-To-Day"
   }
