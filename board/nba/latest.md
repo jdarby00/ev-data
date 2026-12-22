@@ -1,6 +1,6 @@
 # NBA board, 2026-12-21
 
-Slate updated 2026-12-21 21:42 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-21 22:29 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -392,7 +392,7 @@ Line: LAL -10.5, total 232.5 (Draft Kings).
 | Adou Thiero | Out | 10.2 (4.3) | 4/2.5 | 1.2/1.4 | 0.4/0.7 | 0/0 | – |
 
 ## DEN @ LAC, 22:30 ET
-Line: DEN -10.5, total 228.5 (Draft Kings).
+Line: DEN -10.5, total 229.5 (Draft Kings).
 **DEN** (1 rest day). Out: Trevon Brazile. Freed minutes: 18.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
