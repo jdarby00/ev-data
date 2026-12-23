@@ -96,12 +96,14 @@
   "2026-12-23T22:40:00Z recheck_1740: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)",
   "2026-12-23T22:42:05Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-23T22:42:05Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-23T22:42:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-23T22:42:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-23T22:42:05Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-23T22:36:26Z"
+   "nba": "2026-12-23T22:42:05Z"
   },
+  "fired": "2026-12-23T22:42:05Z",
   "seen": {
    "0182484d5a": "0182484d5a",
    "02eee33064": "02eee33064",
@@ -201,7 +203,7 @@
    "9ed5a174af": "9ed5a174af",
    "9f53256791": "9f53256791",
    "9f74526034": "9f74526034",
-   "a0538d3965": "d3acbaede1",
+   "a0538d3965": "a0538d3965",
    "a24be65793": "a24be65793",
    "a2c80cd356": "a2c80cd356",
    "a332f0e8a9": "a332f0e8a9",
