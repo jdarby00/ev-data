@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated_et": "2026-12-23 14:45",
+ "updated_et": "2026-12-23 15:54",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -28,7 +28,7 @@
    "state": "pre",
    "spread_text": "ORL -3.5",
    "spread": -3.5,
-   "total": 207.5,
+   "total": 208.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -82,8 +82,8 @@
    "away_name": "Chicago Bulls",
    "home_name": "Miami Heat",
    "state": "pre",
-   "spread_text": "MIA -9.5",
-   "spread": -9.5,
+   "spread_text": "MIA -8.5",
+   "spread": -8.5,
    "total": 236.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -98,7 +98,7 @@
    "state": "pre",
    "spread_text": "NY -6.5",
    "spread": -6.5,
-   "total": 223.5,
+   "total": 224.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "HOU -5.5",
    "spread": 5.5,
-   "total": 225.5,
+   "total": 224.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -126,7 +126,7 @@
    "state": "pre",
    "spread_text": "MEM -6.5",
    "spread": -6.5,
-   "total": 217.5,
+   "total": 218.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -140,7 +140,7 @@
    "state": "pre",
    "spread_text": "MIN -11.5",
    "spread": 11.5,
-   "total": 227.5,
+   "total": 226.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -168,7 +168,7 @@
    "state": "pre",
    "spread_text": "PHX -2.5",
    "spread": -2.5,
-   "total": 224.5,
+   "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -196,7 +196,7 @@
    "state": "pre",
    "spread_text": "DAL -7.5",
    "spread": 7.5,
-   "total": 227.5,
+   "total": 228.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -789,17 +789,17 @@
   "Oklahoma City Thunder": [
    {
     "player": "Jaylin Williams",
-    "status": "Day-To-Day",
-    "detail": "Williams (back) is out for Tuesday's game against the Pistons.",
-    "type": "day-to-day",
-    "updated": "2026-12-23T15:01Z"
+    "status": "Out",
+    "detail": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
+    "type": "out",
+    "updated": "2026-12-23T19:35Z"
    },
    {
     "player": "Alex Caruso",
     "status": "Out",
-    "detail": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
+    "detail": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
     "type": "out",
-    "updated": "2026-12-21T23:08Z"
+    "updated": "2026-12-23T19:33Z"
    },
    {
     "player": "Ajay Mitchell",
@@ -1255,6 +1255,13 @@
    "player": "Jamison Battle",
    "from": "not listed",
    "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-23 15:54",
+   "team": "Oklahoma City Thunder",
+   "player": "Jaylin Williams",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
