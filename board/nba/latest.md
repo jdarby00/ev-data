@@ -1,6 +1,6 @@
 # NBA board, 2026-12-22
 
-Slate updated 2026-12-22 18:49 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-22 20:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -16,6 +16,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 18:49 Oklahoma City Thunder: Jaylin Williams Day-To-Day → Out
 - 18:49 Toronto Raptors: Jakob Poeltl Day-To-Day → Out
 - 18:49 Washington Wizards: Tre Johnson Day-To-Day → removed from report
+- 20:27 Detroit Pistons: John Collins Day-To-Day → removed from report
 
 ## TOR @ WSH, 19:00 ET
 Line: TOR -1.5, total 221.5 (DraftKings).
@@ -74,7 +75,7 @@ Line: OKC -1.5, total 217.5 (DraftKings).
 | Duncan Robinson | – | 31.4 (5) → 30.3 (22.6) | 14.2/15.4 → 13 (6–22) | 2.6/2 → 2 (1–5) | 3.2/2.3 → 2 (1–5) | 3/3.3 → 3 (1–6) | 19 (9–29) |
 | Isaiah Joe | – | 31.2 (2.8) → 29.4 (21.7) | 10.2/13.6 → 13 (6–21) | 3.2/2.5 → 3 (1–6) | 4.6/2.9 → 3 (1–5) | 1.8/2.7 → 3 (1–5) | 19 (9–30) |
 | Ausar Thompson | – | 30.2 (2.5) → 30.2 (22.5) | 12.6/11.4 → 12 (5–20) | 9.8/8.6 → 8 (4–13) | 4.8/5.6 → 5 (2–8) | 0/0 → 0 (0–0) | 25 (13–38) |
-| John Collins | Day-To-Day | 28.2 (4.3) → 27.5 (19.8) | 14.2/12.5 → 14 (6–22) | 7.6/5.7 → 6 (3–10) | 2.6/1 → 1 (0–4) | 1.8/1.7 → 2 (0–4) | 22 (11–34) |
+| John Collins | – | 28.2 (4.3) → 27.5 (19.8) | 14.2/12.5 → 14 (6–22) | 7.6/5.7 → 6 (3–10) | 2.6/1 → 1 (0–4) | 1.8/1.7 → 2 (0–4) | 22 (11–34) |
 | Kevin Huerter | – | 25.8 (4.3) → 27.3 (19.6) | 12/10.2 → 12 (5–19) | 1.8/3.1 → 3 (1–6) | 4/3.2 → 3 (1–7) | 1.8/1.4 → 1 (0–4) | 19 (9–29) |
 | Paul Reed | – | 21.2 (4.7) → 20.9 (13.3) | 9/11 → 10 (3–17) | 4.8/6.8 → 6 (2–10) | 1.6/2 → 2 (0–4) | 0.6/0.4 → 0 (0–1) | 17 (7–29) |
 | Tolu Smith | – | 20.8 (8.6) → 15.2 (4.4) | 6/3.1 → 5 (0–12) | 7.6/3.7 → 5 (1–11) | 1.6/0.6 → 1 (0–3) | 0/0 → 0 (0–0) | 11 (1–24) |
@@ -102,7 +103,7 @@ Line: OKC -1.5, total 217.5 (DraftKings).
 | Cason Wallace | Out | 16.3 (7.6) | 6.3/6.3 | 2.3/2.3 | 1.3/1.3 | 1/1 | – |
 
 ## DAL @ GS, 22:30 ET
-Line: DAL -3.5, total 221.5 (DraftKings).
+Line: DAL -3.5, total 221.5 (Draft Kings).
 **DAL** (2 rest days). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without Sergio de Larrea: Max Christie min -16.5, pts -4.1, reb -2.3, ast -2 (n=20 vs 4)
 - Without Sergio de Larrea: Marcus Sasser min -12.7, pts -6.6, reb -1.2, ast -1.3 (n=12 vs 4)

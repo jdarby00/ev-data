@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_et": "2026-12-22 18:49",
+ "updated_et": "2026-12-22 20:27",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "WSH",
    "away_name": "Toronto Raptors",
    "home_name": "Washington Wizards",
-   "state": "pre",
+   "state": "in",
    "spread_text": "TOR -1.5",
    "spread": 1.5,
    "total": 221.5,
@@ -25,7 +25,7 @@
    "home": "OKC",
    "away_name": "Detroit Pistons",
    "home_name": "Oklahoma City Thunder",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -1.5",
    "spread": -1.5,
    "total": 217.5,
@@ -43,7 +43,7 @@
    "spread_text": "DAL -3.5",
    "spread": 3.5,
    "total": 221.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -100,13 +100,6 @@
    }
   ],
   "Detroit Pistons": [
-   {
-    "player": "John Collins",
-    "status": "Day-To-Day",
-    "detail": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.",
-    "type": "day-to-day",
-    "updated": "2026-12-22T18:48Z"
-   },
    {
     "player": "Jalen Duren",
     "status": "Out",
@@ -367,6 +360,13 @@
    "at_et": "2026-12-22 18:49",
    "team": "Washington Wizards",
    "player": "Tre Johnson",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-22 20:27",
+   "team": "Detroit Pistons",
+   "player": "John Collins",
    "from": "Day-To-Day",
    "to": "removed from report"
   }
