@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_et": "2026-12-22 20:27",
+ "updated_et": "2026-12-22 21:53",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "WSH",
    "away_name": "Toronto Raptors",
    "home_name": "Washington Wizards",
-   "state": "in",
+   "state": "post",
    "spread_text": "TOR -1.5",
    "spread": 1.5,
    "total": 221.5,
@@ -42,8 +42,8 @@
    "state": "pre",
    "spread_text": "DAL -3.5",
    "spread": 3.5,
-   "total": 221.5,
-   "odds_source": "Draft Kings",
+   "total": 222.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -57,25 +57,11 @@
     "updated": "2026-12-22T20:43Z"
    },
    {
-    "player": "Naji Marshall",
-    "status": "Day-To-Day",
-    "detail": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-22T00:38Z"
-   },
-   {
     "player": "Jett Howard",
     "status": "Out",
     "detail": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
     "type": "out",
     "updated": "2026-12-22T00:36Z"
-   },
-   {
-    "player": "Sergio de Larrea",
-    "status": "Out",
-    "detail": "De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-    "type": "out",
-    "updated": "2026-12-22T00:35Z"
    },
    {
     "player": "Kyrie Irving",
@@ -124,11 +110,11 @@
   ],
   "Golden State Warriors": [
    {
-    "player": "Charles Bassey",
-    "status": "Day-To-Day",
-    "detail": "Bassey (illness) is expected to play Tuesday against Dallas.",
-    "type": "day-to-day",
-    "updated": "2026-12-22T20:27Z"
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "detail": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+    "type": "out",
+    "updated": "2026-12-23T02:39Z"
    },
    {
     "player": "Al Horford",
@@ -150,20 +136,6 @@
     "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
     "type": "out",
     "updated": "2026-12-22T20:21Z"
-   },
-   {
-    "player": "Gary Payton II",
-    "status": "Day-To-Day",
-    "detail": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain.",
-    "type": "day-to-day",
-    "updated": "2026-12-22T01:28Z"
-   },
-   {
-    "player": "De'Anthony Melton",
-    "status": "Out",
-    "detail": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-    "type": "out",
-    "updated": "2026-12-22T01:25Z"
    },
    {
     "player": "Moses Moody",
@@ -367,6 +339,34 @@
    "at_et": "2026-12-22 20:27",
    "team": "Detroit Pistons",
    "player": "John Collins",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-22 21:53",
+   "team": "Dallas Mavericks",
+   "player": "Naji Marshall",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-22 21:53",
+   "team": "Dallas Mavericks",
+   "player": "Sergio de Larrea",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-22 21:53",
+   "team": "Golden State Warriors",
+   "player": "Charles Bassey",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-22 21:53",
+   "team": "Golden State Warriors",
+   "player": "Gary Payton II",
    "from": "Day-To-Day",
    "to": "removed from report"
   }

@@ -1,6 +1,6 @@
 # NBA board, 2026-12-22
 
-Slate updated 2026-12-22 20:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-22 21:53 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -17,6 +17,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 18:49 Toronto Raptors: Jakob Poeltl Day-To-Day → Out
 - 18:49 Washington Wizards: Tre Johnson Day-To-Day → removed from report
 - 20:27 Detroit Pistons: John Collins Day-To-Day → removed from report
+- 21:53 Dallas Mavericks: Naji Marshall Day-To-Day → removed from report
+- 21:53 Dallas Mavericks: Sergio de Larrea Out → removed from report
+- 21:53 Golden State Warriors: Charles Bassey Day-To-Day → removed from report
+- 21:53 Golden State Warriors: Gary Payton II Day-To-Day → removed from report
 
 ## TOR @ WSH, 19:00 ET
 Line: TOR -1.5, total 221.5 (DraftKings).
@@ -103,12 +107,12 @@ Line: OKC -1.5, total 217.5 (DraftKings).
 | Cason Wallace | Out | 16.3 (7.6) | 6.3/6.3 | 2.3/2.3 | 1.3/1.3 | 1/1 | – |
 
 ## DAL @ GS, 22:30 ET
-Line: DAL -3.5, total 221.5 (Draft Kings).
-**DAL** (2 rest days). Out: P.J. Washington, Kyrie Irving, Sergio de Larrea, Jett Howard. Freed minutes: 77. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
-- Without Sergio de Larrea: Max Christie min -16.5, pts -4.1, reb -2.3, ast -2 (n=20 vs 4)
-- Without Sergio de Larrea: Marcus Sasser min -12.7, pts -6.6, reb -1.2, ast -1.3 (n=12 vs 4)
+Line: DAL -3.5, total 222.5 (DraftKings).
+**DAL** (2 rest days). Out: P.J. Washington, Kyrie Irving, Jett Howard. Freed minutes: 65.2. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without P.J. Washington: Moussa Cisse min +11.1, pts +1.4, reb +6.9, ast +0.4 (n=2 vs 14)
 - Without Kyrie Irving: Santi Aldama min +8.1, pts +3.1, reb +2.1, ast +2.9 (n=4 vs 14)
+- Without P.J. Washington: Marcus Sasser min -7.4, pts -4.4, reb -1, ast -1.4 (n=2 vs 14)
+- Without P.J. Washington: Santi Aldama min +6, pts +3.3, reb +1.4, ast +1 (n=5 vs 13)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -118,11 +122,11 @@ Line: DAL -3.5, total 221.5 (Draft Kings).
 | Daniel Gafford | – | 27.4 (5.2) → 25.9 (18.2) | 14.4/10.4 → 12 (5–20) | 8/6.1 → 7 (3–12) | 1/1.9 → 1 (0–3) | 0.8/0.3 → 0 (0–1) | 21 (10–32) |
 | Caleb Martin | – | 26.4 (6.6) → 24.8 (16.2) | 6.2/6.5 → 6 (1–12) | 3/3.4 → 3 (1–7) | 3.2/2.8 → 3 (1–5) | 0.8/1.2 → 1 (0–2) | 13 (5–22) |
 | Zaccharie Risacher | – | 24.8 (5) → 25.1 (17.4) | 12.2/9.3 → 11 (4–18) | 2.8/4.4 → 4 (1–7) | 1/1.1 → 1 (0–3) | 1.4/1 → 1 (0–3) | 16 (7–26) |
-| Naji Marshall | Day-To-Day | 23 (6.7) → 22.8 (14) | 12.2/10.5 → 11 (4–20) | 2.6/2.5 → 3 (1–6) | 1.4/2.9 → 2 (0–4) | 1/0.9 → 1 (0–2) | 16 (7–28) |
+| Naji Marshall | – | 23 (6.7) → 22.8 (14) | 12.2/10.5 → 11 (4–20) | 2.6/2.5 → 3 (1–6) | 1.4/2.9 → 2 (0–4) | 1/0.9 → 1 (0–2) | 16 (7–28) |
 | Santi Aldama | – | 23 (10.3) → 22.3 (9.5) | 10.6/7.4 → 10 (2–19) | 4.4/3.6 → 5 (1–10) | 2.6/1.3 → 2 (0–5) | 1.4/0.9 → 1 (0–3) | 17 (5–32) |
 | Morez Johnson Jr. | – | 22.6 (7.6) → 21.9 (12.2) | 8/6.8 → 8 (2–15) | 6/4.9 → 5 (2–9) | 2/1.6 → 2 (0–4) | 0/0.2 → 0 (0–2) | 14 (5–26) |
 | Walter Clayton Jr. | – | 13.6 (5.6) → 15.3 (7.6) | 10.8/7.6 → 7 (1–14) | 0.6/2.1 → 1 (0–3) | 1.8/2.8 → 2 (0–5) | 2/1.3 → 1 (0–3) | 11 (3–21) |
-| Sergio de Larrea | Out | 11.8 (12.5) | 5.2/5.2 | 2/2 | 1.2/1.2 | 0.8/0.8 | – |
+| Jett Howard | Out | 4.2 (1.8) | 1.6/1.9 | 0.2/0.1 | 0.2/0.1 | 0.4/0.4 | – |
 
 **GS** (1 rest day). Out: Stephen Curry, Draymond Green, De'Anthony Melton, Al Horford. Freed minutes: 93.9. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without Al Horford: Will Richard min +12.1, pts +7.3, reb -0.8, ast +0.3 (n=3 vs 22)
@@ -138,8 +142,8 @@ Line: DAL -3.5, total 221.5 (Draft Kings).
 | Draymond Green | Out | 26.6 (2.3) | 5.6/4.1 | 4.2/4.6 | 4.8/6 | 0.8/0.6 | – |
 | De'Anthony Melton | Out | 25 (2.9) | 10.2/10 | 3.4/3.8 | 4/3.2 | 1.8/2.2 | – |
 | Gui Santos | – | 24.6 (5.3) → 23.1 (15.5) | 8.4/8.2 → 9 (3–16) | 2.8/3.7 → 4 (1–7) | 2.8/2.1 → 2 (1–5) | 0.4/0.8 → 1 (0–2) | 16 (7–26) |
-| Charles Bassey | Day-To-Day | 22.2 (3.7) → 21.4 (13.8) | 8.4/9.5 → 10 (3–17) | 6.4/6.7 → 7 (3–12) | 2.6/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 19 (8–31) |
-| Gary Payton II | Day-To-Day | 16.8 (3.7) → 16.7 (9) | 7.4/5.3 → 7 (2–14) | 3.8/2.4 → 3 (1–7) | 2.8/1 → 2 (0–4) | 0.6/0.4 → 0 (0–2) | 13 (4–24) |
+| Charles Bassey | – | 22.2 (3.7) → 21.4 (13.8) | 8.4/9.5 → 10 (3–17) | 6.4/6.7 → 7 (3–12) | 2.6/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 19 (8–31) |
+| Gary Payton II | – | 16.8 (3.7) → 16.7 (9) | 7.4/5.3 → 7 (2–14) | 3.8/2.4 → 3 (1–7) | 2.8/1 → 2 (0–4) | 0.6/0.4 → 0 (0–2) | 13 (4–24) |
 | Brandon Williams | – | 16.4 (2.1) → 17.1 (9.4) | 11.6/11 → 10 (3–19) | 1.4/2 → 2 (0–4) | 1/2 → 2 (0–5) | 0.8/0.7 → 0 (0–2) | 15 (5–26) |
 | Al Horford | Out | 16.2 (5.7) | 4.2/4.2 | 2.6/3.7 | 1.6/1.9 | 1/1 | – |
 | Georges Niang | – | 15.8 (4) → 16.8 (9.1) | 3.8/6.1 → 5 (0–10) | 1.6/2.5 → 2 (0–5) | 1.6/1.4 → 1 (0–4) | 0.6/1.1 → 0 (0–2) | 9 (2–17) |
