@@ -1,12 +1,11 @@
 # NBA board, 2026-12-23
 
-Slate updated 2026-12-23 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-23 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 12:21 Boston Celtics: Amari Williams not listed → Out
 - 12:21 Brooklyn Nets: Day'Ron Sharpe Day-To-Day → removed from report
 - 12:21 Chicago Bulls: Patrick Williams not listed → Day-To-Day
 - 12:21 Golden State Warriors: Al Horford Out → Day-To-Day
@@ -20,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Phoenix Suns: Miles Bridges not listed → Day-To-Day
 - 14:05 Portland Trail Blazers: Ja Morant Day-To-Day → Out
 - 14:05 Washington Wizards: Anthony Davis not listed → Day-To-Day
+- 14:45 Indiana Pacers: Kelly Oubre Jr. not listed → Day-To-Day
+- 14:45 Toronto Raptors: Jamison Battle not listed → Day-To-Day
 
 ## DET @ ATL, 19:00 ET
 Line: ATL -2.5, total 219.5 (DraftKings).
@@ -228,7 +229,7 @@ Line: BOS -10.5, total 215.5 (DraftKings).
 | Luka Garza | – | 16 (5.8) → 15.6 (7.7) | 8/5.8 → 7 (1–14) | 2.4/2.7 → 3 (1–6) | 1.8/1.3 → 1 (0–3) | 1.4/0.9 → 1 (0–2) | 11 (3–21) |
 
 ## CHI @ MIA, 19:30 ET
-Line: MIA -9.5, total 237.5 (DraftKings).
+Line: MIA -9.5, total 236.5 (DraftKings).
 **CHI** (1 rest day). Out: Caleb Wilson, Jalen Smith. Freed minutes: 56.2.
 - Without Caleb Wilson: Jaylin Sellers min +16.2, pts +6.7, reb +0.3, ast +2.2 (n=2 vs 6)
 - Without Caleb Wilson: Isaac Okoro min +9.6, pts +4.1, reb +2.2, ast +0.7 (n=19 vs 10)
@@ -308,7 +309,7 @@ Line: NY -6.5, total 223.5 (DraftKings).
 | Andre Drummond | – | 12.6 (4.5) → 13.6 (5.9) | 2.6/3.6 → 4 (0–8) | 4.6/6.9 → 5 (1–11) | 0.4/0.9 → 0 (0–2) | 0.2/0.1 → 0 (0–1) | 10 (2–19) |
 
 ## HOU @ PHI, 19:30 ET
-Line: HOU -5.5, total 224.5 (DraftKings).
+Line: HOU -5.5, total 225.5 (DraftKings).
 **HOU** (2 rest days). Out: Jabari Smith Jr.. Freed minutes: 31.6.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -344,7 +345,7 @@ Line: HOU -5.5, total 224.5 (DraftKings).
 | Adem Bona | – | 12.8 (7.7) → 14.9 (5.1) | 2.8/2.8 → 3 (0–8) | 3/4.2 → 3 (0–7) | 0.4/0.7 → 0 (0–1) | 0/0 → 0 (0–0) | 7 (1–16) |
 
 ## TOR @ MEM, 20:00 ET
-Line: MEM -7.5, total 217.5 (DraftKings).
+Line: MEM -6.5, total 217.5 (DraftKings).
 **TOR** (back-to-back). Out: Scottie Barnes, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 69.7.
 - Without Kawhi Leonard: Alijah Martin min +11.2, pts +3.8, reb +2.4, ast +0.8 (n=25 vs 2)
 - Without Scottie Barnes: Alijah Martin min +10.4, pts +5.8, reb +1.5, ast +0.5 (n=9 vs 18)
@@ -362,7 +363,7 @@ Line: MEM -7.5, total 217.5 (DraftKings).
 | Kawhi Leonard | Out | 26 (2) | 19.5/19.5 | 7.5/7.5 | 1.5/1.5 | 2/2 | – |
 | Jamal Shead | – | 25.8 (6.3) → 25.7 (17.3) | 5.8/7.8 → 7 (2–13) | 1.8/1.8 → 2 (0–4) | 5/5.9 → 5 (2–10) | 0.4/0.9 → 1 (0–2) | 15 (6–25) |
 | Allen Graves | – | 25.6 (7.6) → 24.7 (15) | 5.8/6.2 → 7 (2–13) | 5.6/4.1 → 5 (2–9) | 0.4/0.7 → 1 (0–3) | 0.4/0.8 → 1 (0–2) | 13 (5–23) |
-| Jamison Battle | – | 23 (3.9) → 22 (14.3) | 13.2/9.8 → 9 (3–17) | 5.2/3.1 → 4 (1–7) | 0.8/0.5 → 1 (0–2) | 3/2.1 → 2 (0–4) | 14 (6–24) |
+| Jamison Battle | Day-To-Day | 23 (3.9) → 22 (14.3) | 13.2/9.8 → 9 (3–17) | 5.2/3.1 → 4 (1–7) | 0.8/0.5 → 1 (0–2) | 3/2.1 → 2 (0–4) | 14 (6–24) |
 | Alijah Martin | – | 16 (7.1) → 14.6 (5.3) | 4.8/5 → 5 (0–11) | 3.8/2.2 → 2 (0–5) | 0.6/0.7 → 1 (0–2) | 0.8/0.7 → 0 (0–2) | 8 (1–17) |
 
 **MEM** (1 rest day). Out: Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 57.1. Out all season so far (already in the lines): Richie Saunders.
@@ -386,7 +387,7 @@ Line: MEM -7.5, total 217.5 (DraftKings).
 | Scotty Pippen Jr. | – | 14.4 (2.7) → 15.9 (8.2) | 5.2/6.2 → 7 (1–14) | 2/2.1 → 2 (0–4) | 1.4/1.8 → 2 (0–5) | 1/0.8 → 1 (0–2) | 11 (3–21) |
 
 ## MIN @ MIL, 20:00 ET
-Line: MIN -10.5, total 228.5 (DraftKings).
+Line: MIN -11.5, total 227.5 (DraftKings).
 **MIN** (1 rest day). Out: Anthony Edwards, Terrence Shannon Jr., Joan Beringer. Freed minutes: 76.1. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without Anthony Edwards: Jaylen Clark min +12.7, pts +4, reb +0.8, ast +0.2 (n=12 vs 3)
 - Without Anthony Edwards: Bones Hyland min +11.6, pts +12.3, reb +0.8, ast +2.9 (n=24 vs 4)
@@ -483,7 +484,7 @@ Line: PHX -2.5, total 224.5 (DraftKings).
 | Pascal Siakam | – | 32.2 (4.4) → 32.2 (24.5) | 19.4/22 → 21 (12–32) | 3.6/5.2 → 5 (2–8) | 2.6/3.4 → 3 (1–6) | 1.6/1.9 → 2 (0–4) | 30 (17–43) |
 | Aaron Nesmith | – | 30.8 (3.2) → 31 (23.3) | 21.2/13.1 → 16 (8–25) | 3.4/3.6 → 4 (1–7) | 2.6/2.4 → 2 (1–5) | 3.8/1.9 → 2 (1–5) | 23 (12–34) |
 | Ivica Zubac | Day-To-Day | 28.4 (4.9) → 27.7 (20) | 15/11.8 → 13 (5–21) | 11.2/10.2 → 10 (5–16) | 1.6/1.9 → 2 (0–4) | 0/0 → 0 (0–0) | 25 (13–38) |
-| Kelly Oubre Jr. | – | 28 (3.9) → 28.4 (20.7) | 14.6/13.3 → 13 (6–22) | 2.6/3.5 → 4 (1–7) | 1/1 → 1 (0–3) | 2.4/1.6 → 2 (0–4) | 18 (9–29) |
+| Kelly Oubre Jr. | Day-To-Day | 28 (3.9) → 28.4 (20.7) | 14.6/13.3 → 13 (6–22) | 2.6/3.5 → 4 (1–7) | 1/1 → 1 (0–3) | 2.4/1.6 → 2 (0–4) | 18 (9–29) |
 | Tyrese Haliburton | Out | 23.4 (6.9) | 18.8/19.9 | 3/3.4 | 6.8/7.9 | 3.2/2.8 | – |
 | Obi Toppin | – | 20 (2.6) → 19.7 (12) | 12.2/11.3 → 12 (4–21) | 4.2/4 → 4 (1–8) | 2.4/1.6 → 2 (0–5) | 2.6/1.6 → 2 (0–4) | 19 (8–31) |
 | Jalen Slawson | – | 18.2 (6.3) → 16.7 (8.4) | 4.8/4.5 → 5 (0–10) | 4.4/3.5 → 3 (1–6) | 2.2/1.5 → 2 (0–4) | 1/0.5 → 1 (0–2) | 10 (2–19) |

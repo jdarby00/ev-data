@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated_et": "2026-12-23 14:05",
+ "updated_et": "2026-12-23 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -84,7 +84,7 @@
    "state": "pre",
    "spread_text": "MIA -9.5",
    "spread": -9.5,
-   "total": 237.5,
+   "total": 236.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "HOU -5.5",
    "spread": 5.5,
-   "total": 224.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -124,8 +124,8 @@
    "away_name": "Toronto Raptors",
    "home_name": "Memphis Grizzlies",
    "state": "pre",
-   "spread_text": "MEM -7.5",
-   "spread": -7.5,
+   "spread_text": "MEM -6.5",
+   "spread": -6.5,
    "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -138,9 +138,9 @@
    "away_name": "Minnesota Timberwolves",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "MIN -10.5",
-   "spread": 10.5,
-   "total": 228.5,
+   "spread_text": "MIN -11.5",
+   "spread": 11.5,
+   "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -499,6 +499,13 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "Kelly Oubre Jr.",
+    "status": "Day-To-Day",
+    "detail": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
+    "type": "day-to-day",
+    "updated": "2026-12-23T19:18Z"
+   },
+   {
     "player": "T.J. McConnell",
     "status": "Day-To-Day",
     "detail": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
@@ -591,9 +598,9 @@
    {
     "player": "Jaylen Wells",
     "status": "Day-To-Day",
-    "detail": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
+    "detail": "Wells (neck) is now questionable for Wednesday's game against Toronto.",
     "type": "day-to-day",
-    "updated": "2026-12-22T23:11Z"
+    "updated": "2026-12-23T19:04Z"
    },
    {
     "player": "Quinten Post",
@@ -649,9 +656,9 @@
    {
     "player": "Tyler Herro",
     "status": "Out",
-    "detail": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
+    "detail": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
     "type": "out",
-    "updated": "2026-12-22T22:55Z"
+    "updated": "2026-12-23T19:07Z"
    },
    {
     "player": "Caris LeVert",
@@ -1054,11 +1061,18 @@
   ],
   "Toronto Raptors": [
    {
+    "player": "Jamison Battle",
+    "status": "Day-To-Day",
+    "detail": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-23T18:57Z"
+   },
+   {
     "player": "Jakob Poeltl",
     "status": "Day-To-Day",
-    "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+    "detail": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
     "type": "day-to-day",
-    "updated": "2026-12-23T15:00Z"
+    "updated": "2026-12-23T18:54Z"
    },
    {
     "player": "Trayce Jackson-Davis",
@@ -1225,6 +1239,20 @@
    "at_et": "2026-12-23 14:05",
    "team": "Washington Wizards",
    "player": "Anthony Davis",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-23 14:45",
+   "team": "Indiana Pacers",
+   "player": "Kelly Oubre Jr.",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-23 14:45",
+   "team": "Toronto Raptors",
+   "player": "Jamison Battle",
    "from": "not listed",
    "to": "Day-To-Day"
   }
