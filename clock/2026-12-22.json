@@ -26,6 +26,7 @@
   "lcheck@2026-12-22T21:20:00Z": "2026-12-22T21:20:03Z",
   "lcheck@2026-12-23T00:50:00Z": "2026-12-23T00:50:00Z",
   "lcheck@2026-12-23T01:50:00Z": "2026-12-23T01:50:00Z",
+  "lcheck@2026-12-23T02:50:00Z": "2026-12-23T02:50:00Z",
   "mscreen_1040": "2026-12-22T15:40:09Z",
   "news_1810": "2026-12-22T23:10:00Z",
   "recheck_1740": "2026-12-22T22:40:00Z",
@@ -127,12 +128,13 @@
   "2026-12-23T01:50:00Z lcheck@2026-12-23T01:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
   "2026-12-23T01:52:04Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-23T01:52:04Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-23T01:52:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-23T01:52:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-23T02:50:00Z lcheck@2026-12-23T02:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-23T01:49:14Z",
-   "nhl": "2026-12-23T01:49:14Z"
+   "nba": "2026-12-23T02:49:52Z",
+   "nhl": "2026-12-23T02:39:44Z"
   },
   "seen": {
    "0182484d5a": "0182484d5a",
@@ -179,5 +181,5 @@
    "f707a6c301": "f707a6c301"
   }
  },
- "watch": "8d905c7152b6539b2f1c5f5fbb1e8dd2566e9cb2"
+ "watch": "c5f41f4fb10aa4b5f1997d64bc8a660dfc249208"
 }
