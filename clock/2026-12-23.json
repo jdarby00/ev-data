@@ -25,6 +25,7 @@
   "lcheck@2026-12-23T18:20:00Z": "2026-12-23T18:20:00Z",
   "lcheck@2026-12-23T19:20:00Z": "2026-12-23T19:20:00Z",
   "lcheck@2026-12-23T21:50:00Z": "2026-12-23T21:50:01Z",
+  "lcheck@2026-12-24T01:20:00Z": "2026-12-24T01:20:00Z",
   "mscreen_1040": "2026-12-23T15:40:09Z",
   "news_1810": "2026-12-23T23:10:01Z",
   "recheck_1740": "2026-12-23T22:40:00Z",
@@ -131,11 +132,12 @@
   "2026-12-23T23:54:05Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-23T23:54:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-24T00:18:00Z fclose@2026-12-24T00:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-24T00:48:01Z close@2026-12-24T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
+  "2026-12-24T00:48:01Z close@2026-12-24T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
+  "2026-12-24T01:20:00Z lcheck@2026-12-24T01:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-24T00:45:24Z"
+   "nba": "2026-12-24T01:15:27Z"
   },
   "fired": "2026-12-23T23:43:59Z",
   "seen": {
@@ -307,5 +309,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "97a89bc658aff5ac9779bc871cc0ae39db80414b"
+ "watch": "bdd201c13c2c036dd4ed5d6587618b4904fa98ba"
 }
