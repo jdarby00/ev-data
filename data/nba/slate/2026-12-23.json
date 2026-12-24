@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated_et": "2026-12-23 20:31",
+ "updated_et": "2026-12-23 21:54",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "ATL",
    "away_name": "Detroit Pistons",
    "home_name": "Atlanta Hawks",
-   "state": "in",
+   "state": "post",
    "spread_text": "ATL -2.5",
    "spread": -2.5,
    "total": 219.5,
@@ -25,7 +25,7 @@
    "home": "ORL",
    "away_name": "Charlotte Hornets",
    "home_name": "Orlando Magic",
-   "state": "in",
+   "state": "post",
    "spread_text": "ORL -3.5",
    "spread": -3.5,
    "total": 208.5,
@@ -39,7 +39,7 @@
    "home": "WSH",
    "away_name": "Cleveland Cavaliers",
    "home_name": "Washington Wizards",
-   "state": "in",
+   "state": "post",
    "spread_text": "CLE -10.5",
    "spread": 10.5,
    "total": 226.5,
@@ -165,7 +165,7 @@
    "home": "PHX",
    "away_name": "Indiana Pacers",
    "home_name": "Phoenix Suns",
-   "state": "pre",
+   "state": "in",
    "spread_text": "PHX -1.5",
    "spread": -1.5,
    "total": 223.5,
@@ -180,9 +180,9 @@
    "away_name": "Denver Nuggets",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "LAL -3.5",
-   "spread": -3.5,
-   "total": 233.5,
+   "spread_text": "LAL -2.5",
+   "spread": -2.5,
+   "total": 232.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -196,7 +196,7 @@
    "state": "pre",
    "spread_text": "DAL -7.5",
    "spread": 7.5,
-   "total": 226.5,
+   "total": 227.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -280,6 +280,20 @@
   ],
   "Charlotte Hornets": [
    {
+    "player": "Coby White",
+    "status": "Day-To-Day",
+    "detail": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+    "type": "day-to-day",
+    "updated": "2026-12-24T01:36Z"
+   },
+   {
+    "player": "Grayson Allen",
+    "status": "Day-To-Day",
+    "detail": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+    "type": "day-to-day",
+    "updated": "2026-12-24T01:33Z"
+   },
+   {
     "player": "Moussa Diabate",
     "status": "Out",
     "detail": "Diabate (concussion) is out for Wednesday's game against the Magic.",
@@ -342,6 +356,13 @@
   ],
   "Dallas Mavericks": [
    {
+    "player": "Naji Marshall",
+    "status": "Out",
+    "detail": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+    "type": "out",
+    "updated": "2026-12-24T02:45Z"
+   },
+   {
     "player": "Tobi Lawal",
     "status": "Out",
     "detail": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
@@ -361,13 +382,6 @@
     "detail": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
     "type": "out",
     "updated": "2026-12-23T21:07Z"
-   },
-   {
-    "player": "Naji Marshall",
-    "status": "Day-To-Day",
-    "detail": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-    "type": "day-to-day",
-    "updated": "2026-12-23T20:56Z"
    },
    {
     "player": "Kyrie Irving",
@@ -515,18 +529,18 @@
   ],
   "LA Clippers": [
    {
+    "player": "Keaton Wagler",
+    "status": "Out",
+    "detail": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+    "type": "out",
+    "updated": "2026-12-24T01:47Z"
+   },
+   {
     "player": "Isaiah Jackson",
     "status": "Out",
     "detail": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
     "type": "out",
     "updated": "2026-12-23T01:07Z"
-   },
-   {
-    "player": "Keaton Wagler",
-    "status": "Out",
-    "detail": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-    "type": "out",
-    "updated": "2026-12-23T01:04Z"
    },
    {
     "player": "Bradley Beal",
@@ -1349,6 +1363,27 @@
    "at_et": "2026-12-23 20:31",
    "team": "Toronto Raptors",
    "player": "Jamison Battle",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-23 21:54",
+   "team": "Charlotte Hornets",
+   "player": "Coby White",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-23 21:54",
+   "team": "Charlotte Hornets",
+   "player": "Grayson Allen",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-23 21:54",
+   "team": "Dallas Mavericks",
+   "player": "Naji Marshall",
    "from": "Day-To-Day",
    "to": "Out"
   }

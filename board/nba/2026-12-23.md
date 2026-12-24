@@ -1,14 +1,11 @@
 # NBA board, 2026-12-23
 
-Slate updated 2026-12-23 20:31 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-23 21:54 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 18:43 Sacramento Kings: Domantas Sabonis Day-To-Day → removed from report
-- 18:43 Sacramento Kings: Daeqwon Plowden Day-To-Day → removed from report
-- 18:43 Toronto Raptors: Jakob Poeltl Day-To-Day → Out
 - 18:43 Washington Wizards: Anthony Davis Day-To-Day → Out
 - 20:31 Indiana Pacers: Braden Smith Day-To-Day → Out
 - 20:31 Indiana Pacers: Kelly Oubre Jr. Day-To-Day → removed from report
@@ -21,6 +18,9 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 20:31 Minnesota Timberwolves: Bones Hyland Day-To-Day → removed from report
 - 20:31 Phoenix Suns: Miles Bridges Day-To-Day → removed from report
 - 20:31 Toronto Raptors: Jamison Battle Day-To-Day → Out
+- 21:54 Charlotte Hornets: Coby White not listed → Day-To-Day
+- 21:54 Charlotte Hornets: Grayson Allen not listed → Day-To-Day
+- 21:54 Dallas Mavericks: Naji Marshall Day-To-Day → Out
 
 ## DET @ ATL, 19:00 ET
 Line: ATL -2.5, total 219.5 (Draft Kings).
@@ -75,8 +75,8 @@ Line: ORL -3.5, total 208.5 (Draft Kings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Naz Reid | – | 36.2 (4) → 35.3 (27.6) | 14/17 → 17 (8–26) | 9.4/8.6 → 9 (5–14) | 3.6/2.5 → 3 (1–5) | 1.6/2.2 → 2 (0–4) | 29 (17–42) |
-| Grayson Allen | – | 33.6 (4.5) → 32.5 (24.8) | 16.2/14.6 → 16 (8–25) | 2.8/3.2 → 3 (1–6) | 3.4/3.1 → 3 (1–6) | 3/3 → 3 (1–6) | 23 (13–35) |
-| Coby White | – | 30.4 (2.8) → 29.2 (21.5) | 21.2/18.6 → 21 (11–32) | 2/2.5 → 3 (1–5) | 4.8/4.3 → 4 (2–8) | 2.8/2.5 → 3 (1–6) | 28 (16–42) |
+| Grayson Allen | Day-To-Day | 33.6 (4.5) → 32.5 (24.8) | 16.2/14.6 → 16 (8–25) | 2.8/3.2 → 3 (1–6) | 3.4/3.1 → 3 (1–6) | 3/3 → 3 (1–6) | 23 (13–35) |
+| Coby White | Day-To-Day | 30.4 (2.8) → 29.2 (21.5) | 21.2/18.6 → 21 (11–32) | 2/2.5 → 3 (1–5) | 4.8/4.3 → 4 (2–8) | 2.8/2.5 → 3 (1–6) | 28 (16–42) |
 | Brandon Miller | – | 30.2 (5.4) → 31 (23.3) | 17/18.9 → 18 (9–28) | 5.8/4.7 → 5 (2–9) | 4.2/3 → 3 (1–6) | 1.6/2.6 → 2 (0–5) | 27 (15–40) |
 | Moussa Diabate | Out | 24.8 (6) | 7/9.8 | 9.2/10.2 | 2/2.2 | 0/0 | – |
 | Ryan Kalkbrenner | – | 21.6 (4.9) → 20 (12.3) | 8.4/5 → 7 (1–13) | 7.8/5.3 → 6 (2–10) | 1.2/1.3 → 1 (0–2) | 0/0 → 0 (0–0) | 13 (5–23) |
@@ -513,7 +513,7 @@ Line: PHX -1.5, total 223.5 (DraftKings).
 | Jamaree Bouyea | – | 15.6 (7.9) → 12.8 (2.7) | 5.4/3.3 → 5 (0–11) | 1.6/0.8 → 1 (0–3) | 3/1.7 → 2 (0–4) | 0.4/0.2 → 0 (0–1) | 8 (0–18) |
 
 ## DEN @ LAL, 22:00 ET
-Line: LAL -3.5, total 233.5 (DraftKings).
+Line: LAL -2.5, total 232.5 (DraftKings).
 **DEN** (1 rest day). Out: Trevon Brazile. Freed minutes: 18.
 - Without Trevon Brazile: Christian Braun min -7, pts -6.4, reb +0, ast -0.1 (n=2 vs 24)
 - Without Trevon Brazile: DeMar DeRozan min -6.8, pts -4, reb +1.8, ast -0.8 (n=2 vs 23)
@@ -549,8 +549,8 @@ Line: LAL -3.5, total 233.5 (DraftKings).
 | Sandro Mamukelashvili | – | 15.6 (5.1) → 16.4 (8.8) | 4.8/8 → 7 (1–14) | 2.6/3.9 → 3 (1–7) | 1.4/1.4 → 1 (0–3) | 0.2/1.1 → 1 (0–2) | 12 (3–21) |
 
 ## DAL @ SAC, 22:00 ET
-Line: DAL -7.5, total 226.5 (DraftKings).
-**DAL** (back-to-back). Out: P.J. Washington, Kyrie Irving, Tobi Lawal, Jett Howard. Freed minutes: 69.8. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
+Line: DAL -7.5, total 227.5 (DraftKings).
+**DAL** (back-to-back). Out: P.J. Washington, Kyrie Irving, Naji Marshall, Tobi Lawal, Jett Howard. Freed minutes: 92.4. Out all season so far (already in the lines): Tarik Biberovic, Dereck Lively II.
 - Without Tobi Lawal: Marcus Sasser min -11.9, pts -4.4, reb -0.7, ast -1.5 (n=9 vs 7)
 - Without Tobi Lawal: Sergio de Larrea min -10.5, pts -10.5, reb -1, ast -1.5 (n=2 vs 2)
 - Without P.J. Washington: Moussa Cisse min +7.9, pts +0.6, reb +6.1, ast +0.2 (n=3 vs 14)
@@ -566,7 +566,7 @@ Line: DAL -7.5, total 226.5 (DraftKings).
 | Zaccharie Risacher | – | 27.6 (5) → 25.8 (18.1) | 15.6/9.6 → 12 (5–20) | 3/4.3 → 3 (1–7) | 1.2/1.2 → 1 (0–3) | 1.6/1 → 1 (0–3) | 17 (7–27) |
 | Morez Johnson Jr. | – | 25.2 (8.1) → 23.7 (13.4) | 9.4/7.1 → 9 (2–16) | 8.2/5.2 → 6 (2–10) | 2/1.6 → 2 (0–4) | 0/0.2 → 0 (0–2) | 17 (6–29) |
 | Santi Aldama | – | 22.6 (9.9) → 21.8 (9.5) | 9.8/7.3 → 9 (2–19) | 4.4/3.5 → 4 (1–9) | 3/1.4 → 2 (0–5) | 1/0.9 → 1 (0–3) | 17 (5–31) |
-| Naji Marshall | Day-To-Day | 21.6 (7.3) → 20.9 (11.6) | 11/10.2 → 10 (3–18) | 2.4/2.4 → 3 (1–5) | 1.4/2.8 → 2 (0–4) | 1/0.9 → 1 (0–2) | 14 (5–26) |
+| Naji Marshall | Out | 21.6 (7.3) | 11/10.2 | 2.4/2.4 | 1.4/2.8 | 1/0.9 | – |
 | Walter Clayton Jr. | – | 16.2 (5.7) → 15.7 (8) | 9.8/7.4 → 7 (1–13) | 0.8/2.1 → 1 (0–3) | 2.8/2.9 → 3 (1–6) | 1.8/1.3 → 1 (0–3) | 11 (3–20) |
 | Max Christie | – | 14 (6.7) → 17.2 (8.4) | 6.8/6.4 → 7 (1–15) | 1.4/2.3 → 2 (0–4) | 0.6/0.9 → 1 (0–3) | 1.8/1.4 → 1 (0–4) | 10 (3–20) |
 
