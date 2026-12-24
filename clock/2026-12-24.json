@@ -1,6 +1,7 @@
 {
  "date": "2026-12-24",
  "done": {
+  "autocard_1150": "2026-12-24T16:50:00Z",
   "boosts_1040": "2026-12-24T15:40:00Z",
   "box_0520": "2026-12-24T10:20:00Z",
   "lab_0610": "2026-12-24T11:10:00Z",
@@ -23,7 +24,8 @@
   "2026-12-24T16:30:09Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-24T16:37:14Z push market-screen (request): dispatched jdarby00/ev-data ops.yml market-screen (request) (HTTP 204)",
   "2026-12-24T16:37:14Z push sgo-links (request): dispatched jdarby00/ev-data ops.yml sgo-links (request) (HTTP 204)",
-  "2026-12-24T16:39:18Z push autocard (boosts): dispatched jdarby00/ev-data ops.yml autocard (boosts) (HTTP 204)"
+  "2026-12-24T16:39:18Z push autocard (boosts): dispatched jdarby00/ev-data ops.yml autocard (boosts) (HTTP 204)",
+  "2026-12-24T16:50:00Z autocard_1150: dispatched jdarby00/ev-data ops.yml autocard (early) (HTTP 204)"
  ],
- "watch": "0fd1417d386fdb463fa0392265946643d62bca5e"
+ "watch": "c88906097803779415984f588fbef326c96418ef"
 }
