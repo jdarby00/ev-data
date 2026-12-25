@@ -1,8 +1,12 @@
 # NBA board, 2026-12-25
 
-Slate updated 2026-12-25 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-25 12:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
+
+## Status changes today
+
+- 12:15 New York Knicks: Jordan Clarkson Out → removed from report
 
 ## SA @ NY, 12:00 ET
 Line: SA -5.5, total 212.5 (DraftKings).
@@ -26,7 +30,7 @@ Line: SA -5.5, total 212.5 (DraftKings).
 | Luke Kornet | – | 12.4 (5.2) → 13.7 (6) | 2/3.6 → 3 (0–8) | 2.6/3.6 → 3 (1–7) | 0.8/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 8 (1–16) |
 | Maliq Brown | Day-To-Day | 1.3 (0.5) → 1.4 (0) | 0/0 → 0 (0–4) | 0.3/0.3 → 0 (0–2) | 0.3/0.3 → 0 (0–1) | 0/0 → 0 (0–1) | 1 (0–7) |
 
-**NY** (1 rest day). Out: Landry Shamet, Miles McBride, Mohamed Diawara, Jordan Clarkson. Freed minutes: 67.1.
+**NY** (1 rest day). Out: Landry Shamet, Miles McBride, Mohamed Diawara. Freed minutes: 57.5.
 - Without Landry Shamet: Jose Alvarado min +9.8, pts +4, reb +0.7, ast +0.3 (n=3 vs 19)
 - Without Landry Shamet: Dalton Knecht min +9.7, pts +0.1, reb +1.9, ast -0.3 (n=2 vs 7)
 - Without Miles McBride: Mikal Bridges min +8.2, pts +7.5, reb +1.1, ast +0.2 (n=9 vs 21)
@@ -47,7 +51,7 @@ Line: SA -5.5, total 212.5 (DraftKings).
 | James Wiseman | – | 12.8 (4.9) → 11.6 (3.9) | 4.2/3.4 → 3 (0–7) | 4.8/3.8 → 2 (0–5) | 0.6/0.3 → 0 (0–2) | 0/0 → 0 (0–0) | 5 (0–13) |
 
 ## MIA @ BOS, 14:30 ET
-Line: BOS -6.5, total 226.5 (DraftKings).
+Line: BOS -6.5, total 226.5 (Draft Kings).
 **MIA** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -81,7 +85,7 @@ Line: BOS -6.5, total 226.5 (DraftKings).
 | Luka Garza | – | 16 (5.8) → 15.6 (7.7) | 8/5.8 → 7 (1–14) | 2.4/2.7 → 3 (1–6) | 1.8/1.3 → 1 (0–3) | 1.4/0.9 → 1 (0–2) | 11 (3–21) |
 
 ## PHI @ LAL, 17:00 ET
-Line: PHI -1.5, total 219.5 (DraftKings).
+Line: LAL -1.5, total 219.5 (Draft Kings).
 **PHI** (1 rest day). Out: Joel Embiid. Freed minutes: 31.8. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Joel Embiid: Adem Bona min +9.2, pts +4.3, reb +4.3, ast +0.7 (n=8 vs 14)
 - Without Joel Embiid: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
@@ -122,7 +126,7 @@ Line: PHI -1.5, total 219.5 (DraftKings).
 | Adou Thiero | – | 12.6 (4.7) → 11 (3.3) | 4.6/2.5 → 3 (0–8) | 2.2/1.8 → 2 (0–5) | 0.6/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 6 (0–13) |
 
 ## OKC @ MIN, 20:00 ET
-Line: MIN -5.5, total 223.5 (DraftKings).
+Line: MIN -4.5, total 223.5 (Draft Kings).
 **OKC** (1 rest day). Out: Jalen Williams, Chet Holmgren, Ajay Mitchell, Cason Wallace, Jaylin Williams. Freed minutes: 124.1. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +18.4, pts +6.6, reb +3.1, ast +1.5 (n=27 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +18.4, pts +6.6, reb +3.1, ast +1.5 (n=27 vs 3)
@@ -164,7 +168,7 @@ Line: MIN -5.5, total 223.5 (DraftKings).
 | Jaylen Clark | – | 12.4 (5.9) → 14.6 (6.7) | 2.8/4.2 → 4 (0–9) | 1.8/2.1 → 2 (0–5) | 1/0.9 → 1 (0–2) | 0.2/0.6 → 0 (0–1) | 7 (1–14) |
 
 ## DEN @ GS, 22:30 ET
-Line: DEN -4.5, total 233.5 (DraftKings).
+Line: DEN -4.5, total 235.5 (Draft Kings).
 **DEN** (1 rest day). Out: Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 55.3.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without DeMar DeRozan: Bryce Hopkins min +11.6, pts +7.1, reb +1.9, ast +0.2 (n=2 vs 7)
