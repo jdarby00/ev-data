@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "built_at": "2026-12-25T20:54:00Z",
+ "built_at": "2026-12-25T21:06:43Z",
  "code_card": [
   {
    "lane": "likely",
@@ -143,31 +143,6 @@
   }
  ],
  "value": [
-  {
-   "lane": "value",
-   "sport": "nfl",
-   "game": "BUF @ DEN",
-   "start_utc": "2026-12-25T21:30Z",
-   "bet": "Dalton Kincaid anytime TD",
-   "event_id": "401873142",
-   "kind": "td",
-   "player": "Dalton Kincaid",
-   "stat": "anytime_td",
-   "line": 0.0,
-   "side": "yes",
-   "book": "fanduel",
-   "price": 260,
-   "p": 0.292,
-   "p_mkt": 0.292,
-   "one_sided": true,
-   "basis": "median of 4 other books, margin left in",
-   "flags": [],
-   "tier": "Value",
-   "decimal": 3.6,
-   "edge": 0.0512,
-   "gate_evidence": "cleared 3 of 13 this season, 1 of 5 in the last 5; role check by hand",
-   "parlay_ok": false
-  },
   {
    "lane": "value",
    "sport": "nba",
@@ -1859,31 +1834,6 @@
   }
  ],
  "candidates": [
-  {
-   "lane": "value",
-   "sport": "nfl",
-   "game": "BUF @ DEN",
-   "start_utc": "2026-12-25T21:30Z",
-   "bet": "Dalton Kincaid anytime TD",
-   "event_id": "401873142",
-   "kind": "td",
-   "player": "Dalton Kincaid",
-   "stat": "anytime_td",
-   "line": 0.0,
-   "side": "yes",
-   "book": "fanduel",
-   "price": 260,
-   "p": 0.292,
-   "p_mkt": 0.292,
-   "one_sided": true,
-   "basis": "median of 4 other books, margin left in",
-   "flags": [],
-   "tier": "Value",
-   "decimal": 3.6,
-   "edge": 0.0512,
-   "gate_evidence": "cleared 3 of 13 this season, 1 of 5 in the last 5; role check by hand",
-   "parlay_ok": false
-  },
   {
    "lane": "value",
    "sport": "nba",
@@ -3598,32 +3548,6 @@
    "gate_evidence": "cleared 3 of 10 this season, 1 of 5 in the last 5; role check by hand",
    "parlay_ok": false,
    "gate_cut": "own record 30% vs 40% given (more than 10% below)"
-  },
-  {
-   "lane": "value",
-   "sport": "nfl",
-   "game": "BUF @ DEN",
-   "start_utc": "2026-12-25T21:30Z",
-   "bet": "Bo Nix over 22.5 completions",
-   "book": "fanduel",
-   "price": -100,
-   "event_id": "401873142",
-   "kind": "prop",
-   "market": null,
-   "player": "Bo Nix",
-   "stat": "pass_cmp",
-   "line": 22.5,
-   "side": "over",
-   "p": 0.5152,
-   "p_mkt": 0.5152,
-   "basis": "other books' fair price (4 books)",
-   "flags": [],
-   "tier": "Value",
-   "decimal": 2.0,
-   "edge": 0.0304,
-   "gate_evidence": "cleared 5 of 14 this season, 3 of 5 in the last 5; role check by hand",
-   "parlay_ok": false,
-   "gate_cut": "own record 36% vs 52% given (more than 10% below)"
   },
   {
    "lane": "early",
