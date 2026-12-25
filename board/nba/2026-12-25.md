@@ -1,6 +1,6 @@
 # NBA board, 2026-12-25
 
-Slate updated 2026-12-25 15:52 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-25 18:26 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -10,6 +10,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 15:52 Denver Nuggets: Rui Hachimura not listed → Out
 - 15:52 Minnesota Timberwolves: Jonathan Kuminga Day-To-Day → Out
 - 15:52 Philadelphia 76ers: Adem Bona Day-To-Day → removed from report
+- 18:26 Philadelphia 76ers: LeBron James Day-To-Day → removed from report
 
 ## SA @ NY, 12:00 ET
 Line: SA -5.5, total 212.5 (DraftKings).
@@ -98,7 +99,7 @@ Line: LAL -1.5, total 218.5 (DraftKings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | VJ Edgecombe | – | 35.6 (3.4) → 34.4 (26.7) | 9.2/13 → 12 (5–20) | 4.2/5.6 → 4 (2–8) | 4.4/4.5 → 4 (2–7) | 1/1.6 → 1 (0–3) | 21 (11–33) |
-| LeBron James | Day-To-Day | 33.2 (3.5) → 33.4 (25.7) | 16.8/17.8 → 20 (10–30) | 5/6.4 → 5 (2–9) | 6/6.5 → 6 (3–11) | 2.8/1.8 → 2 (0–5) | 32 (19–46) |
+| LeBron James | – | 33.2 (3.5) → 33.4 (25.7) | 16.8/17.8 → 20 (10–30) | 5/6.4 → 5 (2–9) | 6/6.5 → 6 (3–11) | 2.8/1.8 → 2 (0–5) | 32 (19–46) |
 | Tyrese Maxey | – | 33 (3.7) → 33.8 (26.1) | 22/24 → 22 (12–33) | 2.6/3.3 → 3 (1–6) | 2.6/5.1 → 4 (2–8) | 1.4/2 → 2 (0–4) | 30 (18–44) |
 | Joel Embiid | Out | 31.4 (3.1) | 21.6/20.1 | 7.6/8.8 | 4.2/4.3 | 0.6/0.5 | – |
 | Jaylen Brown | – | 26.8 (5.4) → 29.9 (22.2) | 15.4/20.7 → 21 (11–32) | 2.8/5.6 → 5 (2–9) | 3/3.4 → 3 (1–7) | 0.8/1.6 → 1 (0–3) | 30 (17–44) |

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated_et": "2026-12-25 15:52",
+ "updated_et": "2026-12-25 18:26",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -25,7 +25,7 @@
    "home": "BOS",
    "away_name": "Miami Heat",
    "home_name": "Boston Celtics",
-   "state": "in",
+   "state": "post",
    "spread_text": "BOS -6.5",
    "spread": -6.5,
    "total": 226.5,
@@ -39,7 +39,7 @@
    "home": "LAL",
    "away_name": "Philadelphia 76ers",
    "home_name": "Los Angeles Lakers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "LAL -1.5",
    "spread": -1.5,
    "total": 218.5,
@@ -288,13 +288,6 @@
     "updated": "2026-12-25T16:11Z"
    },
    {
-    "player": "LeBron James",
-    "status": "Day-To-Day",
-    "detail": "James (back) is probable for Friday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-25T01:07Z"
-   },
-   {
     "player": "Ariel Hukporti",
     "status": "Out",
     "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
@@ -359,6 +352,13 @@
    "at_et": "2026-12-25 15:52",
    "team": "Philadelphia 76ers",
    "player": "Adem Bona",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-25 18:26",
+   "team": "Philadelphia 76ers",
+   "player": "LeBron James",
    "from": "Day-To-Day",
    "to": "removed from report"
   }
