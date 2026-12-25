@@ -6,6 +6,7 @@
   "boosts_1040": "2026-12-25T15:40:00Z",
   "boosts_1550": "2026-12-25T20:50:00Z",
   "box_0520": "2026-12-25T10:20:00Z",
+  "cbbscreen_1605": "2026-12-25T21:05:00Z",
   "close:2026-12-25T18:00:00Z": "2026-12-25T17:48:00Z",
   "close:2026-12-25T19:30:00Z": "2026-12-25T19:18:00Z",
   "close:2026-12-25T19:47:00Z": "2026-12-25T19:42:19Z",
@@ -106,12 +107,13 @@
   "2026-12-25T20:50:03Z lcheck@2026-12-25T20:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
   "2026-12-25T20:52:07Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-25T20:52:07Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-25T20:52:07Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-25T20:52:07Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-25T21:05:00Z cbbscreen_1605: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-25T20:48:29Z",
-   "nfl": "2026-12-25T20:42:24Z"
+   "nba": "2026-12-25T21:03:23Z",
+   "nfl": "2026-12-25T21:02:21Z"
   },
   "fired": "2026-12-25T20:27:58Z",
   "seen": {
@@ -180,5 +182,5 @@
    "f9845658e2": "f9845658e2"
   }
  },
- "watch": "4334b71b7b1323275ad2e58a1cf12f76822f06de"
+ "watch": "2e222d20d302b194fa62cde2f8286ebcaf33bdaa"
 }
