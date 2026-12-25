@@ -116,7 +116,10 @@
   "2026-12-25T21:18:00Z close@2026-12-25T21:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-25T21:20:00Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
   "2026-12-25T21:20:04Z sgo_1620: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)",
-  "2026-12-25T21:28:12Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
+  "2026-12-25T21:28:12Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
+  "2026-12-25T21:30:16Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-25T21:30:16Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-25T21:30:16Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -190,5 +193,5 @@
    "f9845658e2": "f9845658e2"
   }
  },
- "watch": "44c1230abc4c6002d8c67dcda2a6daf58481d326"
+ "watch": "b21c86cd87243b28455cf69aa58efb7b35defd8f"
 }
