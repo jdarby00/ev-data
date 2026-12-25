@@ -8096,6 +8096,24 @@
    ],
    "sport": "americanfootball_nfl"
   },
+  "basketball_nba|denver nuggets@golden state warriors|player_rebounds": {
+   "api_away": "Denver Nuggets",
+   "api_home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "close": false,
+   "commence_time": "2026-12-26T03:30:00Z",
+   "event_id": "85a2379bc49135f2759709e55af0c4c6",
+   "home": "Golden State Warriors",
+   "issues": [
+    "2026-12-25T19:41:52Z lock skipped: daily cap reached (10/10)"
+   ],
+   "market": "player_rebounds",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [],
+   "sport": "basketball_nba"
+  },
   "basketball_nba|denver nuggets@golden state warriors|player_rebounds_assists_alternate": {
    "api_away": "Denver Nuggets",
    "api_home": "Golden State Warriors",
@@ -11168,7 +11186,7 @@
    "api_home": "Boston Celtics",
    "away": "Miami Heat",
    "close": false,
-   "commence_time": "2026-12-25T19:30:00Z",
+   "commence_time": "2026-12-25T19:47:00Z",
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
    "home": "Boston Celtics",
    "issues": [],
@@ -16172,7 +16190,7 @@
    "api_home": "Boston Celtics",
    "away": "Miami Heat",
    "close": false,
-   "commence_time": "2026-12-25T19:30:00Z",
+   "commence_time": "2026-12-25T19:47:00Z",
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
    "home": "Boston Celtics",
    "issues": [],
@@ -19512,7 +19530,7 @@
    "api_home": "Boston Celtics",
    "away": "Miami Heat",
    "close": false,
-   "commence_time": "2026-12-25T19:30:00Z",
+   "commence_time": "2026-12-25T19:47:00Z",
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
    "home": "Boston Celtics",
    "issues": [],
@@ -22483,13 +22501,14 @@
    "api_home": "Boston Celtics",
    "away": "Miami Heat",
    "close": false,
-   "commence_time": "2026-12-25T19:30:00Z",
+   "commence_time": "2026-12-25T19:47:00Z",
    "event_id": "d60e7fc0690e4dff121a086395e24de4",
    "home": "Boston Celtics",
    "issues": [
     "2026-12-25T18:51:46Z lock skipped: daily cap reached (10/10)",
     "2026-12-25T18:52:52Z lock skipped: daily cap reached (10/10)",
-    "2026-12-25T18:57:58Z lock skipped: daily cap reached (10/10)"
+    "2026-12-25T18:57:58Z lock skipped: daily cap reached (10/10)",
+    "2026-12-25T19:41:52Z close skipped: daily cap reached (10/10)"
    ],
    "market": "player_threes",
    "players": [],
@@ -28133,5 +28152,5 @@
  "spent_month": 390,
  "spent_today": 10,
  "stop": null,
- "updated": "2026-12-25T18:57:58Z"
+ "updated": "2026-12-25T19:41:52Z"
 }
