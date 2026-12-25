@@ -11,10 +11,12 @@
   "close:2026-12-25T19:30:00Z": "2026-12-25T19:18:00Z",
   "close:2026-12-25T19:47:00Z": "2026-12-25T19:42:19Z",
   "close:2026-12-25T21:30:00Z": "2026-12-25T21:18:00Z",
+  "close:2026-12-25T21:40:00Z": "2026-12-25T21:31:23Z",
   "close@2026-12-25T17:48:00Z": "2026-12-25T17:48:00Z",
   "close@2026-12-25T19:18:00Z": "2026-12-25T19:18:00Z",
   "close@2026-12-25T19:35:00Z": "2026-12-25T19:42:19Z",
   "close@2026-12-25T21:18:00Z": "2026-12-25T21:18:00Z",
+  "close@2026-12-25T21:28:00Z": "2026-12-25T21:31:23Z",
   "escreen_1040": "2026-12-25T15:40:03Z",
   "escreen_1620": "2026-12-25T21:20:00Z",
   "fclose:2026-12-25T17:00:00Z": "2026-12-25T16:48:01Z",
@@ -123,7 +125,8 @@
   "2026-12-25T21:31:23Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-25T21:31:23Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-25T21:31:23Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-25T21:31:23Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-25T21:31:23Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-25T21:31:23Z close@2026-12-25T21:28:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
