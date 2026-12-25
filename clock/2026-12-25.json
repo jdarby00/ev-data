@@ -7,8 +7,10 @@
   "box_0520": "2026-12-25T10:20:00Z",
   "close:2026-12-25T18:00:00Z": "2026-12-25T17:48:00Z",
   "close:2026-12-25T19:30:00Z": "2026-12-25T19:18:00Z",
+  "close:2026-12-25T19:47:00Z": "2026-12-25T19:42:19Z",
   "close@2026-12-25T17:48:00Z": "2026-12-25T17:48:00Z",
   "close@2026-12-25T19:18:00Z": "2026-12-25T19:18:00Z",
+  "close@2026-12-25T19:35:00Z": "2026-12-25T19:42:19Z",
   "escreen_1040": "2026-12-25T15:40:03Z",
   "fclose:2026-12-25T17:00:00Z": "2026-12-25T16:48:01Z",
   "fclose@2026-12-25T16:48:00Z": "2026-12-25T16:48:01Z",
@@ -90,12 +92,13 @@
   "2026-12-25T19:41:13Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-25T19:41:13Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-25T19:41:13Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-25T19:41:13Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-25T19:41:13Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-25T19:42:19Z close@2026-12-25T19:35:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-25T19:37:09Z",
-   "nfl": "2026-12-25T19:31:08Z"
+   "nba": "2026-12-25T19:42:19Z",
+   "nfl": "2026-12-25T19:41:13Z"
   },
   "seen": {
    "094c71755c": "094c71755c",
@@ -163,5 +166,5 @@
    "f9845658e2": "f9845658e2"
   }
  },
- "watch": "7b7d60b0df42abc52424687d6ca93d1e48d8634d"
+ "watch": "bd6775da7c4065416d5b29899f83ada393a33a0a"
 }
