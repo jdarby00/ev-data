@@ -1,12 +1,15 @@
 # NBA board, 2026-12-25
 
-Slate updated 2026-12-25 12:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-25 15:52 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
 - 12:15 New York Knicks: Jordan Clarkson Out → removed from report
+- 15:52 Denver Nuggets: Rui Hachimura not listed → Out
+- 15:52 Minnesota Timberwolves: Jonathan Kuminga Day-To-Day → Out
+- 15:52 Philadelphia 76ers: Adem Bona Day-To-Day → removed from report
 
 ## SA @ NY, 12:00 ET
 Line: SA -5.5, total 212.5 (DraftKings).
@@ -85,7 +88,7 @@ Line: BOS -6.5, total 226.5 (Draft Kings).
 | Luka Garza | – | 16 (5.8) → 15.6 (7.7) | 8/5.8 → 7 (1–14) | 2.4/2.7 → 3 (1–6) | 1.8/1.3 → 1 (0–3) | 1.4/0.9 → 1 (0–2) | 11 (3–21) |
 
 ## PHI @ LAL, 17:00 ET
-Line: LAL -1.5, total 219.5 (Draft Kings).
+Line: LAL -1.5, total 218.5 (DraftKings).
 **PHI** (1 rest day). Out: Joel Embiid. Freed minutes: 31.8. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Joel Embiid: Adem Bona min +9.2, pts +4.3, reb +4.3, ast +0.7 (n=8 vs 14)
 - Without Joel Embiid: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
@@ -103,7 +106,7 @@ Line: LAL -1.5, total 219.5 (Draft Kings).
 | Kentavious Caldwell-Pope | – | 22.6 (4.8) → 22.8 (15.1) | 5/5.9 → 7 (1–12) | 2.4/2.5 → 2 (0–5) | 1.4/1.5 → 2 (0–4) | 1/1.3 → 1 (0–3) | 11 (4–19) |
 | Anfernee Simons | – | 19.2 (4.8) → 20.8 (13.1) | 7.2/9.4 → 9 (3–17) | 1.2/1.5 → 1 (0–3) | 0.6/1.1 → 1 (0–3) | 1.6/2.1 → 2 (0–4) | 12 (4–22) |
 | Dominick Barlow | – | 14.6 (5.4) → 17.2 (9.5) | 4.4/8.1 → 6 (1–11) | 2.2/4.3 → 3 (1–6) | 0.2/0.5 → 0 (0–2) | 0.2/0.2 → 0 (0–1) | 10 (2–18) |
-| Adem Bona | Day-To-Day | 14 (7.7) → 15.7 (5.8) | 3.2/3 → 4 (0–9) | 3.4/4.3 → 4 (1–8) | 0.2/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 8 (1–17) |
+| Adem Bona | – | 14 (7.7) → 15.7 (5.8) | 3.2/3 → 4 (0–9) | 3.4/4.3 → 4 (1–8) | 0.2/0.6 → 0 (0–1) | 0/0 → 0 (0–0) | 8 (1–17) |
 | Justin Edwards | – | 12.6 (7.7) → 10.3 (0.5) | 5.4/3 → 4 (0–10) | 1.4/1.1 → 1 (0–3) | 0.6/0.2 → 0 (0–2) | 1.2/0.6 → 0 (0–2) | 5 (0–14) |
 
 **LAL** (1 rest day). Out: Luka Doncic. Freed minutes: 35.9.
@@ -126,7 +129,7 @@ Line: LAL -1.5, total 219.5 (Draft Kings).
 | Adou Thiero | – | 12.6 (4.7) → 11 (3.3) | 4.6/2.5 → 3 (0–8) | 2.2/1.8 → 2 (0–5) | 0.6/0.7 → 0 (0–2) | 0/0 → 0 (0–0) | 6 (0–13) |
 
 ## OKC @ MIN, 20:00 ET
-Line: MIN -4.5, total 223.5 (Draft Kings).
+Line: MIN -4.5, total 223.5 (DraftKings).
 **OKC** (1 rest day). Out: Jalen Williams, Chet Holmgren, Ajay Mitchell, Cason Wallace, Jaylin Williams. Freed minutes: 124.1. Out all season so far (already in the lines): Thomas Sorber.
 - Without Jalen Williams: Kenrich Williams min +18.4, pts +6.6, reb +3.1, ast +1.5 (n=27 vs 3)
 - Without Chet Holmgren: Kenrich Williams min +18.4, pts +6.6, reb +3.1, ast +1.5 (n=27 vs 3)
@@ -147,7 +150,7 @@ Line: MIN -4.5, total 223.5 (Draft Kings).
 | Alex Caruso | – | 24.6 (7.7) → 22 (12.1) | 9.6/8.8 → 8 (2–15) | 4/3.6 → 3 (1–7) | 3.2/2.8 → 2 (0–5) | 1/1.6 → 1 (0–3) | 14 (5–25) |
 | Nique Clifford | – | 19.6 (7) → 17.9 (8.7) | 7.6/3.9 → 6 (1–12) | 3/2.1 → 2 (0–5) | 0.8/0.6 → 1 (0–3) | 0.8/0.3 → 0 (0–2) | 10 (2–19) |
 
-**MIN** (1 rest day). Out: Anthony Edwards, Terrence Shannon Jr., Bones Hyland, Joan Beringer. Freed minutes: 94.1. Out all season so far (already in the lines): Donte DiVincenzo.
+**MIN** (1 rest day). Out: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland, Joan Beringer. Freed minutes: 126.2. Out all season so far (already in the lines): Donte DiVincenzo.
 - Without Anthony Edwards: Jaylen Clark min +12.5, pts +3.6, reb +1, ast +0.2 (n=13 vs 3)
 - Without Bones Hyland: Zyon Pullin min +8.5, pts -0.6, reb +0.1, ast +1.5 (n=2 vs 14)
 - Without Bones Hyland: LaMelo Ball min +8.1, pts +12.5, reb +0.2, ast +6 (n=2 vs 22)
@@ -160,7 +163,7 @@ Line: MIN -4.5, total 223.5 (Draft Kings).
 | Rudy Gobert | – | 34 (6.5) → 33.9 (25.4) | 12.6/9.4 → 12 (5–20) | 11.8/10.4 → 12 (6–18) | 3/2.2 → 2 (1–5) | 0/0 → 0 (0–0) | 27 (15–40) |
 | Anthony Edwards | Out | 33.8 (4.7) | 33.2/33.2 | 4.8/4.8 | 3.5/3.5 | 4.5/4.5 | – |
 | LaMelo Ball | – | 33.4 (2.9) → 31.8 (24.1) | 25.8/19.1 → 22 (12–33) | 4.2/4.3 → 5 (2–8) | 9.4/6.5 → 8 (4–13) | 4.2/3.5 → 4 (1–7) | 35 (21–50) |
-| Jonathan Kuminga | Day-To-Day | 33.2 (3.5) → 32.6 (24.9) | 15/14.4 → 16 (8–25) | 5.8/5.6 → 6 (3–11) | 1.8/2.6 → 2 (1–5) | 1.8/1.7 → 1 (0–3) | 25 (14–38) |
+| Jonathan Kuminga | Out | 33.2 (3.5) | 15/14.4 | 5.8/5.6 | 1.8/2.6 | 1.8/1.7 | – |
 | Terrence Shannon Jr. | Out | 28.6 (4.3) | 17/13.7 | 1.2/3 | 2.4/3 | 2.4/1.5 | – |
 | Bones Hyland | Out | 24.4 (4.3) | 18.6/12.9 | 3.8/2.2 | 4/3.4 | 4.4/2.7 | – |
 | Joan Beringer | Out | 20.8 (8.1) | 8.2/5.3 | 7.2/6.2 | 1.4/0.6 | 0/0 | – |
@@ -168,18 +171,18 @@ Line: MIN -4.5, total 223.5 (Draft Kings).
 | Jaylen Clark | – | 12.4 (5.9) → 14.6 (6.7) | 2.8/4.2 → 4 (0–9) | 1.8/2.1 → 2 (0–5) | 1/0.9 → 1 (0–2) | 0.2/0.6 → 0 (0–1) | 7 (1–14) |
 
 ## DEN @ GS, 22:30 ET
-Line: DEN -4.5, total 235.5 (Draft Kings).
-**DEN** (1 rest day). Out: Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 55.3.
+Line: DEN -4.5, total 235.5 (DraftKings).
+**DEN** (1 rest day). Out: Rui Hachimura, Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 84.8.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without DeMar DeRozan: Bryce Hopkins min +11.6, pts +7.1, reb +1.9, ast +0.2 (n=2 vs 7)
+- Without Rui Hachimura: Christian Braun min +9.7, pts +5.6, reb +0.8, ast +0.3 (n=24 vs 3)
 - Without Trevon Brazile: Christian Braun min -9.7, pts -5.6, reb -0.8, ast -0.3 (n=3 vs 24)
-- Without DeMar DeRozan: Ryan Nembhard min +9.2, pts +1.1, reb +0.6, ast +1.8 (n=2 vs 12)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Nikola Jokic | – | 33.8 (3.5) → 33.6 (25.9) | 20.8/23.3 → 22 (12–33) | 6.8/10 → 9 (5–14) | 8.8/8.9 → 9 (5–15) | 1.4/1.3 → 1 (0–3) | 41 (26–58) |
 | Jamal Murray | – | 33.4 (4) → 33.4 (25.7) | 27.2/26.1 → 26 (15–38) | 4.8/4.5 → 4 (2–8) | 6.8/5.6 → 6 (3–10) | 3.6/3.2 → 3 (1–6) | 37 (22–52) |
-| Rui Hachimura | – | 27.4 (5.6) → 28.3 (20.7) | 12.8/14.1 → 13 (5–21) | 6/6.2 → 5 (2–8) | 0.6/1.5 → 1 (0–2) | 2.2/2.3 → 2 (0–4) | 18 (9–29) |
+| Rui Hachimura | Out | 27.4 (5.6) | 12.8/14.1 | 6/6.2 | 0.6/1.5 | 2.2/2.3 | – |
 | Christian Braun | – | 27 (5.6) → 27.6 (20) | 7.4/12.3 → 10 (3–17) | 4.2/4.4 → 4 (1–7) | 2.2/2.6 → 2 (0–5) | 0.8/1.5 → 1 (0–2) | 16 (7–26) |
 | Cameron Johnson | – | 24.4 (5.4) → 24.9 (17.2) | 10.8/12.1 → 11 (4–18) | 3.8/3.4 → 3 (1–6) | 1.6/2.4 → 2 (0–4) | 1.6/2 → 1 (0–4) | 16 (7–27) |
 | Derrick Jones Jr. | – | 22.8 (4.9) → 24.2 (16.5) | 11.4/10.9 → 10 (4–17) | 4.8/4.6 → 4 (1–7) | 0.4/1.1 → 1 (0–2) | 1.6/1.5 → 1 (0–3) | 15 (6–25) |
