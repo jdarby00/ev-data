@@ -1,5 +1,5 @@
 {
- "credits_remaining": 112,
+ "credits_remaining": 111,
  "date": "2026-12-25",
  "groups": {
   "americanfootball_nfl|buffalo bills@denver broncos|player_pass_attempts_alternate": {
@@ -23219,11 +23219,1559 @@
     }
    ],
    "sport": "basketball_nba"
+  },
+  "basketball_nba|philadelphia 76ers@los angeles lakers|player_assists": {
+   "api_away": "Philadelphia 76ers",
+   "api_home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "close": false,
+   "commence_time": "2026-12-25T22:00:00Z",
+   "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
+   "home": "Los Angeles Lakers",
+   "issues": [],
+   "market": "player_assists",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028726113",
+       "event_sid": "1028726113",
+       "last_update": "2026-12-25T16:57:27Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": 120,
+         "sid": "4466816417",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -125,
+         "sid": "4466859123",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jake LaRavia",
+         "price": -180,
+         "sid": "4466859125",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -159,
+         "sid": "4469564014",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -125,
+         "sid": "4469564305",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": 115,
+         "sid": "4469829801",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": 125,
+         "sid": "4469944405",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": 125,
+         "sid": "4470192164",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": 110,
+         "sid": "4470220167",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/philadelphia-76ers-@-los-angeles-lakers-6%3A53607",
+       "event_sid": "6:53607",
+       "last_update": "2026-12-25T16:56:43Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5231900-8921878&type=Single",
+         "player": "Tyrese Maxey",
+         "price": -150,
+         "sid": "8921878",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5231900-8921879&type=Single",
+         "player": "Tyrese Maxey",
+         "price": 110,
+         "sid": "8921879",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5231961-8921994&type=Single",
+         "player": "Jaylen Brown",
+         "price": 100,
+         "sid": "8921994",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5231961-8921995&type=Single",
+         "player": "Jaylen Brown",
+         "price": -135,
+         "sid": "8921995",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5231957-8921990&type=Single",
+         "player": "LeBron James",
+         "price": -155,
+         "sid": "8921990",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5231957-8921991&type=Single",
+         "player": "LeBron James",
+         "price": 115,
+         "sid": "8921991",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5234635-8927807&type=Single",
+         "player": "Quentin Grimes",
+         "price": -155,
+         "sid": "8927807",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5234635-8927808&type=Single",
+         "player": "Quentin Grimes",
+         "price": 115,
+         "sid": "8927808",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5234720-8927979&type=Single",
+         "player": "Austin Reaves",
+         "price": -111,
+         "sid": "8927979",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5234720-8927980&type=Single",
+         "player": "Austin Reaves",
+         "price": -120,
+         "sid": "8927980",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235129-8928816&type=Single",
+         "player": "VJ Edgecombe",
+         "price": 120,
+         "sid": "8928816",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235129-8928817&type=Single",
+         "player": "VJ Edgecombe",
+         "price": -160,
+         "sid": "8928817",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235687-8929929&type=Single",
+         "player": "Adem Bona",
+         "price": 105,
+         "sid": "8929929",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235687-8929930&type=Single",
+         "player": "Adem Bona",
+         "price": -140,
+         "sid": "8929930",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235769-8930093&type=Single",
+         "player": "Walker Kessler",
+         "price": 115,
+         "sid": "8930093",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235769-8930094&type=Single",
+         "player": "Walker Kessler",
+         "price": -155,
+         "sid": "8930094",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235822-8930199&type=Single",
+         "player": "Collin Sexton",
+         "price": -135,
+         "sid": "8930199",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53607-5235822-8930200&type=Single",
+         "player": "Collin Sexton",
+         "price": 100,
+         "sid": "8930200",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491101339",
+       "event_sid": "491101339",
+       "last_update": "2026-12-25T16:56:48Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": 115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": -149,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": -161,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": 124,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -137,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": 106,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -108,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -120,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": -161,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": 124,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": -152,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": 116,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -122,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -106,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": 117,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": -152,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028726113",
+       "event_sid": "1028726113",
+       "last_update": "2026-12-25T16:57:09Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": 120,
+         "sid": "4466816417",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": -162,
+         "sid": "4466816418",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -122,
+         "sid": "4466859123",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -110,
+         "sid": "4466859124",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jake LaRavia",
+         "price": -175,
+         "sid": "4466859125",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jake LaRavia",
+         "price": 128,
+         "sid": "4466859126",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -155,
+         "sid": "4469564014",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": 115,
+         "sid": "4469564015",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -122,
+         "sid": "4469564305",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -110,
+         "sid": "4469564306",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": 117,
+         "sid": "4469829801",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": -157,
+         "sid": "4469829802",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": 125,
+         "sid": "4469944405",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": -175,
+         "sid": "4469944406",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": 128,
+         "sid": "4470192164",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": -175,
+         "sid": "4470192165",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": 110,
+         "sid": "4470220167",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": -150,
+         "sid": "4470220168",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113",
+       "event_sid": "1028726113",
+       "last_update": "2026-12-25T16:57:21Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4470192164|{wagerAmount}",
+         "player": "Quentin Grimes",
+         "price": 128,
+         "sid": "4470192164",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4470192165|{wagerAmount}",
+         "player": "Quentin Grimes",
+         "price": -175,
+         "sid": "4470192165",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4470220167|{wagerAmount}",
+         "player": "LeBron James",
+         "price": 110,
+         "sid": "4470220167",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4470220168|{wagerAmount}",
+         "player": "LeBron James",
+         "price": -150,
+         "sid": "4470220168",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469829801|{wagerAmount}",
+         "player": "Walker Kessler",
+         "price": 116,
+         "sid": "4469829801",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469829802|{wagerAmount}",
+         "player": "Walker Kessler",
+         "price": -159,
+         "sid": "4469829802",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4466816417|{wagerAmount}",
+         "player": "Jaylen Brown",
+         "price": 120,
+         "sid": "4466816417",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4466816418|{wagerAmount}",
+         "player": "Jaylen Brown",
+         "price": -162,
+         "sid": "4466816418",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469564305|{wagerAmount}",
+         "player": "Austin Reaves",
+         "price": -122,
+         "sid": "4469564305",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469564306|{wagerAmount}",
+         "player": "Austin Reaves",
+         "price": -110,
+         "sid": "4469564306",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469564014|{wagerAmount}",
+         "player": "Collin Sexton",
+         "price": -157,
+         "sid": "4469564014",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469564015|{wagerAmount}",
+         "player": "Collin Sexton",
+         "price": 115,
+         "sid": "4469564015",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469944405|{wagerAmount}",
+         "player": "VJ Edgecombe",
+         "price": 125,
+         "sid": "4469944405",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4469944406|{wagerAmount}",
+         "player": "VJ Edgecombe",
+         "price": -175,
+         "sid": "4469944406",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4466859123|{wagerAmount}",
+         "player": "Tyrese Maxey",
+         "price": -122,
+         "sid": "4466859123",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4466859124|{wagerAmount}",
+         "player": "Tyrese Maxey",
+         "price": -110,
+         "sid": "4466859124",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4466859125|{wagerAmount}",
+         "player": "Jake LaRavia",
+         "price": -177,
+         "sid": "4466859125",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028726113?coupon={pickType}|4466859126|{wagerAmount}",
+         "player": "Jake LaRavia",
+         "price": 128,
+         "sid": "4466859126",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/philadelphia-76ers-los-angeles-lakers-202612251700",
+       "event_sid": "29470182",
+       "last_update": "2026-12-25T16:56:51Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -230,
+         "sid": "2519896766",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": 170,
+         "sid": "2519896767",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -120,
+         "sid": "2519630907",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -110,
+         "sid": "2519630908",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": 150,
+         "sid": "2519896768",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Austin Reaves",
+         "price": -200,
+         "sid": "2519896769",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -120,
+         "sid": "2519901170",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -110,
+         "sid": "2519901171",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": 205,
+         "sid": "2519901301",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Collin Sexton",
+         "price": -280,
+         "sid": "2519901302",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": -200,
+         "sid": "2519419847",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": 150,
+         "sid": "2519419848",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": 125,
+         "sid": "2519419757",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jaylen Brown",
+         "price": -165,
+         "sid": "2519419758",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": -280,
+         "sid": "2519419845",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": 205,
+         "sid": "2519419846",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": -145,
+         "sid": "2519419759",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": 110,
+         "sid": "2519419760",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": 125,
+         "sid": "2519419843",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "LeBron James",
+         "price": -165,
+         "sid": "2519419844",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": -165,
+         "sid": "2519897657",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": 125,
+         "sid": "2519897658",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": 130,
+         "sid": "2519897529",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Quentin Grimes",
+         "price": -170,
+         "sid": "2519897530",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -290,
+         "sid": "2519689305",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": 210,
+         "sid": "2519689306",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -130,
+         "sid": "2519419761",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": 100,
+         "sid": "2519419762",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": 150,
+         "sid": "2519419796",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Tyrese Maxey",
+         "price": -200,
+         "sid": "2519419797",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": -160,
+         "sid": "2519850330",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": 120,
+         "sid": "2519850331",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": 135,
+         "sid": "2519847834",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "VJ Edgecombe",
+         "price": -180,
+         "sid": "2519847835",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": -260,
+         "sid": "2519908853",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": 190,
+         "sid": "2519908854",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": 115,
+         "sid": "2519908833",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Walker Kessler",
+         "price": -150,
+         "sid": "2519908834",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/34510097",
+       "event_sid": "34510097",
+       "last_update": "2026-12-25T16:57:24Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457119%232251138938_13L42648Q1388897612Q20",
+         "player": "LeBron James",
+         "price": -142,
+         "sid": "0QA361457119#2251138938_13L42648Q1388897612Q20",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457119%232251138939_13L42648Q1366225196Q20",
+         "player": "LeBron James",
+         "price": 108,
+         "sid": "0QA361457119#2251138939_13L42648Q1366225196Q20",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457714%232416428863_13L42648Q1388897612Q20",
+         "player": "Austin Reaves",
+         "price": -117,
+         "sid": "0QA361457714#2416428863_13L42648Q1388897612Q20",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457714%232416428864_13L42648Q1366225196Q20",
+         "player": "Austin Reaves",
+         "price": -112,
+         "sid": "0QA361457714#2416428864_13L42648Q1366225196Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457765%232412623217_13L42648Q1738743730Q20",
+         "player": "Tyrese Maxey",
+         "price": -132,
+         "sid": "0QA361457765#2412623217_13L42648Q1738743730Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457765%232412623218_13L42648Q1871198532Q20",
+         "player": "Tyrese Maxey",
+         "price": 100,
+         "sid": "0QA361457765#2412623218_13L42648Q1871198532Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457111%232416425036_13L42648Q1738743730Q20",
+         "player": "Quentin Grimes",
+         "price": 127,
+         "sid": "0QA361457111#2416425036_13L42648Q1738743730Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457111%232416425037_13L42648Q1871198532Q20",
+         "player": "Quentin Grimes",
+         "price": -168,
+         "sid": "0QA361457111#2416425037_13L42648Q1871198532Q20",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361456941%232251138873_13L42648Q1-1851975937Q20",
+         "player": "VJ Edgecombe",
+         "price": -154,
+         "sid": "0QA361456941#2251138873_13L42648Q1-1851975937Q20",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361456941%232251138874_13L42648Q11701984101Q20",
+         "player": "VJ Edgecombe",
+         "price": 117,
+         "sid": "0QA361456941#2251138874_13L42648Q11701984101Q20",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457104%232315054167_13L42648Q1-1851975937Q20",
+         "player": "Jaylen Brown",
+         "price": 123,
+         "sid": "0QA361457104#2315054167_13L42648Q1-1851975937Q20",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457104%232315054168_13L42648Q11701984101Q20",
+         "player": "Jaylen Brown",
+         "price": -162,
+         "sid": "0QA361457104#2315054168_13L42648Q11701984101Q20",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457630%232251128610_13L42648Q1672130158Q20",
+         "player": "Collin Sexton",
+         "price": -121,
+         "sid": "0QA361457630#2251128610_13L42648Q1672130158Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457630%232251128614_13L42648Q1-600373536Q20",
+         "player": "Collin Sexton",
+         "price": -109,
+         "sid": "0QA361457630#2251128614_13L42648Q1-600373536Q20",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457502%232251128435_13L42648Q1672130158Q20",
+         "player": "Walker Kessler",
+         "price": 114,
+         "sid": "0QA361457502#2251128435_13L42648Q1672130158Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA361457502%232251128436_13L42648Q1-600373536Q20",
+         "player": "Walker Kessler",
+         "price": -150,
+         "sid": "0QA361457502#2251128436_13L42648Q1-600373536Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/6a422558-e021-4dc6-9469-51f91bcc68a4",
+       "event_sid": "6a422558-e021-4dc6-9469-51f91bcc68a4",
+       "last_update": "2026-12-25T16:57:36Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6ce147eb-07de-4aa2-a17f-fcb535982410&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "LeBron James",
+         "price": 115,
+         "sid": "6ce147eb-07de-4aa2-a17f-fcb535982410",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1978a7fb-b02f-43a1-b289-01d577a77c74&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "LeBron James",
+         "price": -150,
+         "sid": "1978a7fb-b02f-43a1-b289-01d577a77c74",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e9d7975f-000e-4a4e-874a-e87265febb5c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "VJ Edgecombe",
+         "price": -160,
+         "sid": "e9d7975f-000e-4a4e-874a-e87265febb5c",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=21aefa0f-23b7-4b47-8e63-7f97a95e48fa&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "VJ Edgecombe",
+         "price": 120,
+         "sid": "21aefa0f-23b7-4b47-8e63-7f97a95e48fa",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6eeb727c-3ff1-4971-a1d3-07a666dbd644&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Austin Reaves",
+         "price": -110,
+         "sid": "6eeb727c-3ff1-4971-a1d3-07a666dbd644",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=88c655cc-41a9-46b4-b339-a81eb4b49442&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Austin Reaves",
+         "price": -120,
+         "sid": "88c655cc-41a9-46b4-b339-a81eb4b49442",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c889e235-5b39-4705-b878-a6b595aedace&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyrese Maxey",
+         "price": -130,
+         "sid": "c889e235-5b39-4705-b878-a6b595aedace",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ccb222d3-d9eb-4b61-ad17-cc0b96924849&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyrese Maxey",
+         "price": 100,
+         "sid": "ccb222d3-d9eb-4b61-ad17-cc0b96924849",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=15f0bbdf-a52a-46ec-9dc8-ab9e7f885792&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Quentin Grimes",
+         "price": -160,
+         "sid": "15f0bbdf-a52a-46ec-9dc8-ab9e7f885792",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2a57cf68-1d81-4d5d-8974-4ef97ccf4183&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Quentin Grimes",
+         "price": 120,
+         "sid": "2a57cf68-1d81-4d5d-8974-4ef97ccf4183",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c391178a-a3b5-4093-95a9-bb7e7445a43f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaylen Brown",
+         "price": 115,
+         "sid": "c391178a-a3b5-4093-95a9-bb7e7445a43f",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6a86ce0b-7b9f-4487-8e95-c9650010c295&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaylen Brown",
+         "price": -150,
+         "sid": "6a86ce0b-7b9f-4487-8e95-c9650010c295",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a80d10fa-8f9d-491a-b4a6-0cfc6dbb028d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Collin Sexton",
+         "price": -120,
+         "sid": "a80d10fa-8f9d-491a-b4a6-0cfc6dbb028d",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=af52652b-0f35-4850-b7ce-6af929d7a926&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Collin Sexton",
+         "price": -110,
+         "sid": "af52652b-0f35-4850-b7ce-6af929d7a926",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=42dbdc62-1145-4112-96e0-211476d50432&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Walker Kessler",
+         "price": 115,
+         "sid": "42dbdc62-1145-4112-96e0-211476d50432",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ca488803-3c06-463c-9072-8542a070277c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Walker Kessler",
+         "price": -150,
+         "sid": "ca488803-3c06-463c-9072-8542a070277c",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-%40-los-angeles-lakers-35928398",
+       "event_sid": "35928398",
+       "last_update": "2026-12-25T16:57:50Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636765545&selectionId=42067800",
+         "player": "Quentin Grimes",
+         "price": -158,
+         "sid": "42067800",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636765545&selectionId=42067801",
+         "player": "Quentin Grimes",
+         "price": 118,
+         "sid": "42067801",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636239277&selectionId=38185448",
+         "player": "Tyrese Maxey",
+         "price": -136,
+         "sid": "38185448",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636239277&selectionId=38185450",
+         "player": "Tyrese Maxey",
+         "price": 102,
+         "sid": "38185450",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636240164&selectionId=15552471",
+         "player": "Jaylen Brown",
+         "price": 112,
+         "sid": "15552471",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636240164&selectionId=15552472",
+         "player": "Jaylen Brown",
+         "price": -148,
+         "sid": "15552472",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636239098&selectionId=12260611",
+         "player": "LeBron James",
+         "price": 114,
+         "sid": "12260611",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636239098&selectionId=12260612",
+         "player": "LeBron James",
+         "price": -152,
+         "sid": "12260612",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636760148&selectionId=75784960",
+         "player": "VJ Edgecombe",
+         "price": -160,
+         "sid": "75784960",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636760148&selectionId=75784927",
+         "player": "VJ Edgecombe",
+         "price": 120,
+         "sid": "75784927",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636239490&selectionId=41574998",
+         "player": "Austin Reaves",
+         "price": -112,
+         "sid": "41574998",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636239490&selectionId=41574999",
+         "player": "Austin Reaves",
+         "price": -118,
+         "sid": "41574999",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636765667&selectionId=21175483",
+         "player": "Collin Sexton",
+         "price": -120,
+         "sid": "21175483",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636765667&selectionId=21175484",
+         "player": "Collin Sexton",
+         "price": -110,
+         "sid": "21175484",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/256854861744832938",
+       "event_sid": "256854861744832938",
+       "last_update": "2026-12-25T16:56:46Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1611079199465013679",
+         "player": "Jaylen Brown",
+         "price": 115,
+         "sid": "1611079199465013679",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1135316120079827375",
+         "player": "Jaylen Brown",
+         "price": -150,
+         "sid": "1135316120079827375",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/502428443923841454",
+         "player": "Austin Reaves",
+         "price": -110,
+         "sid": "502428443923841454",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2243914124832670126",
+         "player": "Austin Reaves",
+         "price": -120,
+         "sid": "2243914124832670126",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3573428179091718564",
+         "player": "Tyrese Maxey",
+         "price": -140,
+         "sid": "3573428179091718564",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5774703234457403812",
+         "player": "Tyrese Maxey",
+         "price": 105,
+         "sid": "5774703234457403812",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2467299749659047",
+         "player": "LeBron James",
+         "price": 115,
+         "sid": "2467299749659047",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5597204674339013031",
+         "player": "LeBron James",
+         "price": -145,
+         "sid": "5597204674339013031",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/981909786656375202",
+         "player": "VJ Edgecombe",
+         "price": -165,
+         "sid": "981909786656375202",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8180350841054691746",
+         "player": "VJ Edgecombe",
+         "price": 125,
+         "sid": "8180350841054691746",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7374745830019957154",
+         "player": "Quentin Grimes",
+         "price": -150,
+         "sid": "7374745830019957154",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6466214973942137250",
+         "player": "Quentin Grimes",
+         "price": 115,
+         "sid": "6466214973942137250",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8146834852233216425",
+         "player": "Collin Sexton",
+         "price": -120,
+         "sid": "8146834852233216425",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4558873324102484393",
+         "player": "Collin Sexton",
+         "price": -110,
+         "sid": "4558873324102484393",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8488679992335663536",
+         "player": "Walker Kessler",
+         "price": 120,
+         "sid": "8488679992335663536",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7123807830265692592",
+         "player": "Walker Kessler",
+         "price": -155,
+         "sid": "7123807830265692592",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-25T16:57:49Z",
+     "kind": "lock",
+     "minutes_to_tip": 302.2,
+     "raw": "raw/2026-12-25/dfd908bad3a3bfcae9e08bf128273b18-player_assists-lock-20261225T165749639509Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
   }
  },
  "issues": [],
- "spent_month": 388,
- "spent_today": 8,
+ "spent_month": 389,
+ "spent_today": 9,
  "stop": null,
- "updated": "2026-12-25T16:35:18Z"
+ "updated": "2026-12-25T16:57:49Z"
 }
