@@ -55,7 +55,12 @@
   "2026-12-26T15:40:00Z boosts_1040: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
   "2026-12-26T15:40:03Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
   "2026-12-26T15:45:00Z sgo_1045: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)",
-  "2026-12-26T16:35:40Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
+  "2026-12-26T16:35:40Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
+  "2026-12-26T16:37:44Z push boosts: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
+  "2026-12-26T16:37:44Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-26T16:37:44Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-26T16:37:44Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-26T16:37:44Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -71,5 +76,5 @@
    "c0d2b62b8b": "c61e4e7e3d"
   }
  },
- "watch": "26ccda33d7a95c62ce6e5aad65b476be154a5e36"
+ "watch": "015ee6d371b5105fd30f83113a6975f8bf95ad91"
 }
