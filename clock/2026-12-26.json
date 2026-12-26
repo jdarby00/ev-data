@@ -28,15 +28,21 @@
   "2026-12-26T12:05:21Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-26T12:07:25Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-26T12:18:00Z fclose@2026-12-26T12:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-26T13:15:28Z hand-over to a fresh clock run"
+  "2026-12-26T13:15:28Z hand-over to a fresh clock run",
+  "2026-12-26T13:16:11Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-26T14:02:46Z news watch: 4 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "soccer": "2026-12-26T13:11:45Z"
+   "soccer": "2026-12-26T14:02:46Z"
   },
-  "fired": "2026-12-26T11:34:29Z",
+  "fired": "2026-12-26T14:02:46Z",
   "seen": {
-   "8431653743": "08790e19dd"
+   "1ac023a863": "f0be618ab8",
+   "8431653743": "08790e19dd",
+   "8636c4fe2c": "baa15c6112",
+   "9a7213d4fc": "9e9d1a8e08",
+   "c0d2b62b8b": "c61e4e7e3d"
   }
  },
  "watch": "5fef5c392075a038584b2be951323ea086d8e6ea"
