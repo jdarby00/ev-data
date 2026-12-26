@@ -181,7 +181,10 @@
   "2026-12-26T01:16:23Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-26T02:04:04Z hand-over to a fresh clock run",
   "2026-12-26T02:04:46Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
-  "2026-12-26T02:35:09Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
+  "2026-12-26T02:35:09Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
+  "2026-12-26T02:37:14Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-26T02:37:14Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-26T02:37:14Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -297,5 +300,5 @@
    "f9845658e2": "f9845658e2"
   }
  },
- "watch": "8f9a887a718070772b30a349f59069c058ac1f6d"
+ "watch": "a6f301c3a20153fb245373b6448ee66195de8999"
 }
