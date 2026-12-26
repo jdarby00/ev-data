@@ -1,6 +1,6 @@
 # NBA board, 2026-12-25
 
-Slate updated 2026-12-25 18:26 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-25 20:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,6 +11,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 15:52 Minnesota Timberwolves: Jonathan Kuminga Day-To-Day → Out
 - 15:52 Philadelphia 76ers: Adem Bona Day-To-Day → removed from report
 - 18:26 Philadelphia 76ers: LeBron James Day-To-Day → removed from report
+- 20:15 Minnesota Timberwolves: Donte DiVincenzo Out → removed from report
 
 ## SA @ NY, 12:00 ET
 Line: SA -5.5, total 212.5 (DraftKings).
@@ -151,7 +152,7 @@ Line: MIN -4.5, total 223.5 (DraftKings).
 | Alex Caruso | – | 24.6 (7.7) → 22 (12.1) | 9.6/8.8 → 8 (2–15) | 4/3.6 → 3 (1–7) | 3.2/2.8 → 2 (0–5) | 1/1.6 → 1 (0–3) | 14 (5–25) |
 | Nique Clifford | – | 19.6 (7) → 17.9 (8.7) | 7.6/3.9 → 6 (1–12) | 3/2.1 → 2 (0–5) | 0.8/0.6 → 1 (0–3) | 0.8/0.3 → 0 (0–2) | 10 (2–19) |
 
-**MIN** (1 rest day). Out: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland, Joan Beringer. Freed minutes: 126.2. Out all season so far (already in the lines): Donte DiVincenzo.
+**MIN** (1 rest day). Out: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland, Joan Beringer. Freed minutes: 126.2.
 - Without Anthony Edwards: Jaylen Clark min +12.5, pts +3.6, reb +1, ast +0.2 (n=13 vs 3)
 - Without Bones Hyland: Zyon Pullin min +8.5, pts -0.6, reb +0.1, ast +1.5 (n=2 vs 14)
 - Without Bones Hyland: LaMelo Ball min +8.1, pts +12.5, reb +0.2, ast +6 (n=2 vs 22)

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated_et": "2026-12-25 18:26",
+ "updated_et": "2026-12-25 20:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -39,7 +39,7 @@
    "home": "LAL",
    "away_name": "Philadelphia 76ers",
    "home_name": "Los Angeles Lakers",
-   "state": "in",
+   "state": "post",
    "spread_text": "LAL -1.5",
    "spread": -1.5,
    "total": 218.5,
@@ -53,7 +53,7 @@
    "home": "MIN",
    "away_name": "Oklahoma City Thunder",
    "home_name": "Minnesota Timberwolves",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIN -4.5",
    "spread": -4.5,
    "total": 223.5,
@@ -175,13 +175,6 @@
     "detail": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
     "type": "out",
     "updated": "2026-12-25T19:20Z"
-   },
-   {
-    "player": "Donte DiVincenzo",
-    "status": "Out",
-    "detail": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-    "type": "out",
-    "updated": "2026-12-24T23:22Z"
    },
    {
     "player": "Terrence Shannon Jr.",
@@ -360,6 +353,13 @@
    "team": "Philadelphia 76ers",
    "player": "LeBron James",
    "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-25 20:15",
+   "team": "Minnesota Timberwolves",
+   "player": "Donte DiVincenzo",
+   "from": "Out",
    "to": "removed from report"
   }
  ]
