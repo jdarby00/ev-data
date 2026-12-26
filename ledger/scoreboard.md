@@ -1,12 +1,12 @@
 # Scoreboard
 
-Built Fri 25 Dec 2026, 8:15 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
+Built Fri 25 Dec 2026, 9:37 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
 
 ## Jake's real money
 
 | Contestant | Bets | W–L–P–V | Profit | ROI | Bankroll | Max drawdown | CLV (n, avg, beat close) | Pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| jake | 115 | 29–86–0–0 | $-17.34 | -2.5% | $-17.34 | $202.61 | – | 4 |
+| jake | 115 | 29–86–0–0 | $-17.34 | -2.5% | $-17.34 | $202.61 | – | 5 |
 
 ## Paper contestants at real prices (start $500, logged stake)
 
@@ -70,4 +70,4 @@ Brier score 0.258 (a coin flip is 0.250).
 ## Open items
 
 - a6ac9837fa5c: withdrawal after the start ignored
-- 48 pending (waiting for box scores or a manual settle).
+- 49 pending (waiting for box scores or a manual settle).

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated_et": "2026-12-25 20:15",
+ "updated_et": "2026-12-25 21:37",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -68,10 +68,10 @@
    "away_name": "Denver Nuggets",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "DEN -4.5",
-   "spread": 4.5,
-   "total": 235.5,
-   "odds_source": "DraftKings",
+   "spread_text": "DEN -3.5",
+   "spread": 3.5,
+   "total": 236.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -122,20 +122,6 @@
     "detail": "Melton (knee) has been ruled out for Friday's game against Denver.",
     "type": "out",
     "updated": "2026-12-25T00:52Z"
-   },
-   {
-    "player": "Draymond Green",
-    "status": "Out",
-    "detail": "Green (abdomen) is probable for Friday's game against the Nuggets.",
-    "type": "out",
-    "updated": "2026-12-25T00:48Z"
-   },
-   {
-    "player": "Stephen Curry",
-    "status": "Day-To-Day",
-    "detail": "Curry (elbow) is questionable for Friday's game against Denver.",
-    "type": "day-to-day",
-    "updated": "2026-12-25T00:43Z"
    },
    {
     "player": "Moses Moody",
@@ -360,6 +346,20 @@
    "team": "Minnesota Timberwolves",
    "player": "Donte DiVincenzo",
    "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-25 21:37",
+   "team": "Golden State Warriors",
+   "player": "Draymond Green",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-25 21:37",
+   "team": "Golden State Warriors",
+   "player": "Stephen Curry",
+   "from": "Day-To-Day",
    "to": "removed from report"
   }
  ]

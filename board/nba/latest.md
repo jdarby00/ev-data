@@ -1,6 +1,6 @@
 # NBA board, 2026-12-25
 
-Slate updated 2026-12-25 20:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-25 21:37 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -12,6 +12,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 15:52 Philadelphia 76ers: Adem Bona Day-To-Day → removed from report
 - 18:26 Philadelphia 76ers: LeBron James Day-To-Day → removed from report
 - 20:15 Minnesota Timberwolves: Donte DiVincenzo Out → removed from report
+- 21:37 Golden State Warriors: Draymond Green Out → removed from report
+- 21:37 Golden State Warriors: Stephen Curry Day-To-Day → removed from report
 
 ## SA @ NY, 12:00 ET
 Line: SA -5.5, total 212.5 (DraftKings).
@@ -173,7 +175,7 @@ Line: MIN -4.5, total 223.5 (DraftKings).
 | Jaylen Clark | – | 12.4 (5.9) → 14.6 (6.7) | 2.8/4.2 → 4 (0–9) | 1.8/2.1 → 2 (0–5) | 1/0.9 → 1 (0–2) | 0.2/0.6 → 0 (0–1) | 7 (1–14) |
 
 ## DEN @ GS, 22:30 ET
-Line: DEN -4.5, total 235.5 (DraftKings).
+Line: DEN -3.5, total 236.5 (Draft Kings).
 **DEN** (1 rest day). Out: Rui Hachimura, Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 84.8.
 - Without Spencer Jones: Bryce Hopkins min +15.2, pts +4.1, reb +2, ast +0.5 (n=6 vs 3)
 - Without DeMar DeRozan: Bryce Hopkins min +11.6, pts +7.1, reb +1.9, ast +0.2 (n=2 vs 7)
@@ -194,18 +196,18 @@ Line: DEN -4.5, total 235.5 (DraftKings).
 | DeMar DeRozan | Out | 15.8 (6.7) | 8.4/9.8 | 3.4/2.3 | 1.8/2.2 | 0.2/0.2 | – |
 | Marvin Bagley III | – | 15.6 (5.1) → 15.3 (7.6) | 7.4/6.2 → 7 (1–14) | 3.4/3.5 → 4 (1–8) | 0.8/0.5 → 1 (0–2) | 0.4/0.3 → 0 (0–1) | 12 (3–23) |
 
-**GS** (1 rest day). Out: Draymond Green, De'Anthony Melton. Freed minutes: 49.4. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
-- Without Draymond Green: Charles Bassey min +6.5, pts +2.6, reb +3.7, ast +1 (n=8 vs 20)
+**GS** (1 rest day). Out: De'Anthony Melton. Freed minutes: 23.2. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without De'Anthony Melton: Charles Bassey min +5.9, pts +1.3, reb +1.8, ast +0.8 (n=6 vs 22)
 - Without De'Anthony Melton: Gui Santos min +5.4, pts +3.4, reb -1.2, ast +1.1 (n=6 vs 21)
-- Without Draymond Green: Al Horford min +5.1, pts +3.5, reb +0.5, ast +0.9 (n=6 vs 20)
+- Without De'Anthony Melton: Graham Ike min +3.5, pts -1.4, reb -0.6, ast +2.1 (n=2 vs 15)
+- Without De'Anthony Melton: Stephen Curry min +3.2, pts -3.7, reb +1.4, ast +1.9 (n=4 vs 13)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Brandin Podziemski | – | 34.4 (2.5) → 33.9 (26.2) | 21.6/17.3 → 18 (9–28) | 4.8/4.9 → 5 (2–9) | 4.6/4 → 4 (2–8) | 3.8/2.9 → 3 (1–6) | 28 (16–41) |
-| Stephen Curry | Day-To-Day | 31.8 (8.3) → 30 (19.4) | 29.2/29.1 → 27 (14–42) | 5.4/3.9 → 4 (1–8) | 4.2/4.1 → 4 (1–8) | 4.8/4.8 → 4 (2–8) | 36 (19–55) |
+| Stephen Curry | – | 31.8 (8.3) → 30 (19.4) | 29.2/29.1 → 27 (14–42) | 5.4/3.9 → 4 (1–8) | 4.2/4.1 → 4 (1–8) | 4.8/4.8 → 4 (2–8) | 36 (19–55) |
 | Yaxel Lendeborg | – | 31.8 (2.9) → 32.5 (24.8) | 13.8/18.3 → 14 (6–22) | 5.4/7.2 → 6 (3–10) | 5.6/4.2 → 4 (2–8) | 1/1.7 → 1 (0–3) | 25 (13–37) |
-| Draymond Green | Out | 27.6 (2.7) | 5.2/4.1 | 4.2/4.6 | 6/6 | 0.4/0.6 | – |
+| Draymond Green | – | 27.6 (2.7) → 27.3 (19.6) | 5.2/4.1 → 6 (1–11) | 4.2/4.6 → 5 (2–8) | 6/6 → 5 (2–10) | 0.4/0.6 → 1 (0–2) | 16 (7–27) |
 | Gui Santos | – | 25.2 (1.7) → 23.6 (15.9) | 10/8.4 → 9 (3–17) | 3/3.6 → 3 (1–6) | 2.4/2.1 → 2 (1–5) | 1.2/0.9 → 1 (0–3) | 15 (7–26) |
 | De'Anthony Melton | Out | 25 (2.9) | 10.2/10 | 3.4/3.8 | 4/3.2 | 1.8/2.2 | – |
 | Charles Bassey | – | 23.6 (4.8) → 21.4 (13.7) | 10/9.7 → 10 (3–18) | 8.2/6.9 → 7 (3–13) | 2.2/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 19 (9–31) |
