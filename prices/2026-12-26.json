@@ -1,5 +1,5 @@
 {
- "credits_remaining": 104,
+ "credits_remaining": 102,
  "date": "2026-12-26",
  "groups": {
   "americanfootball_nfl|cincinnati bengals@indianapolis colts|player_pass_attempts_alternate": {
@@ -893,6 +893,874 @@
      "kind": "lock",
      "minutes_to_tip": 291.5,
      "raw": "raw/2026-12-26/ca8982dccb6c3ae01525800317287f02-player_pass_attempts_alternate-lock-20261226T163827081768Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "americanfootball_nfl"
+  },
+  "americanfootball_nfl|cincinnati bengals@indianapolis colts|player_reception_longest_alternate": {
+   "api_away": "Cincinnati Bengals",
+   "api_home": "Indianapolis Colts",
+   "away": "Cincinnati Bengals",
+   "close": false,
+   "commence_time": "2026-12-26T21:30:00Z",
+   "event_id": "ca8982dccb6c3ae01525800317287f02",
+   "home": "Indianapolis Colts",
+   "issues": [],
+   "market": "player_reception_longest_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/football/organization/united-states/competition/nfl/event/5f90e7d0-def9-4ea4-b6fa-0b8c993ce80f",
+       "event_sid": "5f90e7d0-def9-4ea4-b6fa-0b8c993ce80f",
+       "last_update": "2026-12-26T16:42:14Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8dd104d1-567e-434f-8b57-aeac489819ab&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": -1600,
+         "sid": "8dd104d1-567e-434f-8b57-aeac489819ab",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c953349b-2e7d-4401-9b68-88adda8c1601&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": -450,
+         "sid": "c953349b-2e7d-4401-9b68-88adda8c1601",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=253fbdd0-f74d-44a7-bc41-0e9d7013afa1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": -155,
+         "sid": "253fbdd0-f74d-44a7-bc41-0e9d7013afa1",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7799a930-9035-44b5-9fbf-f755acccdb79&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": 120,
+         "sid": "7799a930-9035-44b5-9fbf-f755acccdb79",
+         "side": "Over"
+        },
+        {
+         "line": 34.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1147054b-a274-406b-9cee-f8c1f41dcce8&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": 200,
+         "sid": "1147054b-a274-406b-9cee-f8c1f41dcce8",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=33a13022-bcb1-49aa-b772-806e0fd0a438&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": 300,
+         "sid": "33a13022-bcb1-49aa-b772-806e0fd0a438",
+         "side": "Over"
+        },
+        {
+         "line": 44.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ff7aeb96-2219-4e72-9b4e-9432c066a2cc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": 500,
+         "sid": "ff7aeb96-2219-4e72-9b4e-9432c066a2cc",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5dd0d7a5-f8d9-4725-bdc9-06ffb218bb21&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Marr Chase",
+         "price": 750,
+         "sid": "5dd0d7a5-f8d9-4725-bdc9-06ffb218bb21",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=86979e7d-4431-419e-bf30-893498e74c94&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": -10000,
+         "sid": "86979e7d-4431-419e-bf30-893498e74c94",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=488db7e0-6491-42b3-964c-a703f9603ab1&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": -1600,
+         "sid": "488db7e0-6491-42b3-964c-a703f9603ab1",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e59b7dbc-96a0-44bd-a476-092f890a2490&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": -550,
+         "sid": "e59b7dbc-96a0-44bd-a476-092f890a2490",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb7a11aa-eb5b-47c2-ae96-f956840d3a93&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": -190,
+         "sid": "fb7a11aa-eb5b-47c2-ae96-f956840d3a93",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fb20706d-7a20-4c87-bf2a-77139e23b884&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": 125,
+         "sid": "fb20706d-7a20-4c87-bf2a-77139e23b884",
+         "side": "Over"
+        },
+        {
+         "line": 34.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2595b06a-af2a-43f9-a826-68ba2875d289&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": 225,
+         "sid": "2595b06a-af2a-43f9-a826-68ba2875d289",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=07e9027e-bcaa-4e8c-b594-e66278167885&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": 325,
+         "sid": "07e9027e-bcaa-4e8c-b594-e66278167885",
+         "side": "Over"
+        },
+        {
+         "line": 44.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e3a6ea6c-f4c8-413a-b729-6f4ec9a8a664&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tee Higgins",
+         "price": 550,
+         "sid": "e3a6ea6c-f4c8-413a-b729-6f4ec9a8a664",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a980a404-51cc-4805-954b-b74cc11bc960&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": -525,
+         "sid": "a980a404-51cc-4805-954b-b74cc11bc960",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=25dbd06b-5847-4f08-95d5-8e96d0446e2a&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": -220,
+         "sid": "25dbd06b-5847-4f08-95d5-8e96d0446e2a",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4ca610af-1f73-483e-be85-6f08190d2040&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": 110,
+         "sid": "4ca610af-1f73-483e-be85-6f08190d2040",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c75e0b51-a5bb-436e-8dd3-acc09b10f243&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": 185,
+         "sid": "c75e0b51-a5bb-436e-8dd3-acc09b10f243",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9fe18313-a546-47a0-9007-122eb9178be2&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": 275,
+         "sid": "9fe18313-a546-47a0-9007-122eb9178be2",
+         "side": "Over"
+        },
+        {
+         "line": 34.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=44f3a2d4-e56d-4c94-a2dd-010779d5ea83&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": 375,
+         "sid": "44f3a2d4-e56d-4c94-a2dd-010779d5ea83",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=84ea2294-fabc-40d8-b347-7df6489b61e4&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Anthony Gould",
+         "price": 550,
+         "sid": "84ea2294-fabc-40d8-b347-7df6489b61e4",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=533d183f-94a4-4ced-843e-b58430b90ff2&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Warren",
+         "price": -475,
+         "sid": "533d183f-94a4-4ced-843e-b58430b90ff2",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ae6c6a6a-0410-4ed3-8a42-f602e90a5010&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Warren",
+         "price": -170,
+         "sid": "ae6c6a6a-0410-4ed3-8a42-f602e90a5010",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=77face7a-bdb1-4505-a768-a0dc77b5ff42&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Warren",
+         "price": 115,
+         "sid": "77face7a-bdb1-4505-a768-a0dc77b5ff42",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=438a07cc-2138-4eb3-a456-bda7e8e8f30d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Warren",
+         "price": 225,
+         "sid": "438a07cc-2138-4eb3-a456-bda7e8e8f30d",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=38f76ab6-5eed-4047-acb4-7a8258620ca8&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Warren",
+         "price": 425,
+         "sid": "38f76ab6-5eed-4047-acb4-7a8258620ca8",
+         "side": "Over"
+        },
+        {
+         "line": 34.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=874f6091-0ec9-4e05-860c-56e68230301c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Tyler Warren",
+         "price": 700,
+         "sid": "874f6091-0ec9-4e05-860c-56e68230301c",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1abd2202-1fdc-4c89-b32a-fd992bb8d3ba&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Laquon Treadwell",
+         "price": -450,
+         "sid": "1abd2202-1fdc-4c89-b32a-fd992bb8d3ba",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=029453b6-6d93-4f11-80d7-d1b1c59ba193&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Laquon Treadwell",
+         "price": -170,
+         "sid": "029453b6-6d93-4f11-80d7-d1b1c59ba193",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7b2b4f28-3bfd-46cf-ac11-be0958add907&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Laquon Treadwell",
+         "price": 130,
+         "sid": "7b2b4f28-3bfd-46cf-ac11-be0958add907",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4a26815e-11cb-49e3-be8a-d6de59976008&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Laquon Treadwell",
+         "price": 210,
+         "sid": "4a26815e-11cb-49e3-be8a-d6de59976008",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3223fef8-be7f-4c48-96dd-bbb31e6ea110&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Laquon Treadwell",
+         "price": 300,
+         "sid": "3223fef8-be7f-4c48-96dd-bbb31e6ea110",
+         "side": "Over"
+        },
+        {
+         "line": 34.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5a57fdd5-804b-4406-ad39-8f6be8228f3a&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Laquon Treadwell",
+         "price": 500,
+         "sid": "5a57fdd5-804b-4406-ad39-8f6be8228f3a",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e13d11fd-ef03-481f-9fee-d617e05e33c5&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Mike Gesicki",
+         "price": -275,
+         "sid": "e13d11fd-ef03-481f-9fee-d617e05e33c5",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bdec56b9-9d31-4131-b9f8-0cc0617aea62&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Mike Gesicki",
+         "price": -120,
+         "sid": "bdec56b9-9d31-4131-b9f8-0cc0617aea62",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=319bd72d-7857-40ab-895d-444d0332945d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Mike Gesicki",
+         "price": 185,
+         "sid": "319bd72d-7857-40ab-895d-444d0332945d",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0511e550-da7e-4db5-aa48-17363f9eeed8&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Mike Gesicki",
+         "price": 325,
+         "sid": "0511e550-da7e-4db5-aa48-17363f9eeed8",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f445e52b-f367-4cd1-bb9e-df518a77d4c6&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Mike Gesicki",
+         "price": 550,
+         "sid": "f445e52b-f367-4cd1-bb9e-df518a77d4c6",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=94d07a00-77cc-41ce-bac0-66a9bffe1a9b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jonathan Taylor",
+         "price": -200,
+         "sid": "94d07a00-77cc-41ce-bac0-66a9bffe1a9b",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=83eab546-a132-452c-8fb3-f4e2ef05d4aa&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jonathan Taylor",
+         "price": 120,
+         "sid": "83eab546-a132-452c-8fb3-f4e2ef05d4aa",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=77a01ccb-4064-4cb3-8406-082b6b570fab&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jonathan Taylor",
+         "price": 210,
+         "sid": "77a01ccb-4064-4cb3-8406-082b6b570fab",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a1c0d015-ee3d-4d00-8653-8a1ea2f2229a&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jonathan Taylor",
+         "price": 400,
+         "sid": "a1c0d015-ee3d-4d00-8653-8a1ea2f2229a",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4e3553e9-010b-4b42-a58c-bb4ac7c0cdd5&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ashton Dulin",
+         "price": -155,
+         "sid": "4e3553e9-010b-4b42-a58c-bb4ac7c0cdd5",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e066fb40-6d0c-43f0-b37e-87989bd866e3&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ashton Dulin",
+         "price": 120,
+         "sid": "e066fb40-6d0c-43f0-b37e-87989bd866e3",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3c0eb8f2-7ca9-452a-9ba2-c6efa76500d4&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ashton Dulin",
+         "price": 225,
+         "sid": "3c0eb8f2-7ca9-452a-9ba2-c6efa76500d4",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9d9a52f3-3e3f-4059-9836-5d1ff71b731e&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ashton Dulin",
+         "price": 360,
+         "sid": "9d9a52f3-3e3f-4059-9836-5d1ff71b731e",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=22f98ceb-71c4-4b84-9909-fe5497c5dbbd&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ashton Dulin",
+         "price": 600,
+         "sid": "22f98ceb-71c4-4b84-9909-fe5497c5dbbd",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8004d768-0017-4b01-a56f-ecab80f64782&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Chase Brown",
+         "price": -135,
+         "sid": "8004d768-0017-4b01-a56f-ecab80f64782",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c329fa60-ee98-4fd1-95bc-336adc6b8661&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Chase Brown",
+         "price": 275,
+         "sid": "c329fa60-ee98-4fd1-95bc-336adc6b8661",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=84ebb8f9-a89d-457a-a10a-37717c7498f6&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Chase Brown",
+         "price": 700,
+         "sid": "84ebb8f9-a89d-457a-a10a-37717c7498f6",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=76b49086-c06f-4e08-992e-68efef03b701&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Andrei Iosivas",
+         "price": -105,
+         "sid": "76b49086-c06f-4e08-992e-68efef03b701",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=2eb9efd3-3c8f-485b-abbc-2f0e117ff744&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Andrei Iosivas",
+         "price": 210,
+         "sid": "2eb9efd3-3c8f-485b-abbc-2f0e117ff744",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=99000476-7374-4401-b79a-001df311f05d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Andrei Iosivas",
+         "price": 400,
+         "sid": "99000476-7374-4401-b79a-001df311f05d",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ea250069-49e8-48a4-9751-b6fce5f86032&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Andrei Iosivas",
+         "price": 700,
+         "sid": "ea250069-49e8-48a4-9751-b6fce5f86032",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3870d5de-250c-4679-8830-756563b6909d&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jack Endries",
+         "price": 125,
+         "sid": "3870d5de-250c-4679-8830-756563b6909d",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fd8c75b5-12ae-48a2-9f62-9ba280482d71&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jack Endries",
+         "price": 350,
+         "sid": "fd8c75b5-12ae-48a2-9f62-9ba280482d71",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=01a1ad4f-c671-41db-a0b4-f916d2dc8505&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jack Endries",
+         "price": 700,
+         "sid": "01a1ad4f-c671-41db-a0b4-f916d2dc8505",
+         "side": "Over"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/football/nfl/cincinnati-bengals-%40-indianapolis-colts-36441766",
+       "event_sid": "36441766",
+       "last_update": "2026-12-26T16:42:09Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=16602538",
+         "player": "Tee Higgins",
+         "price": 105,
+         "sid": "16602538",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=26809165",
+         "player": "Ja'Marr Chase",
+         "price": 120,
+         "sid": "26809165",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=48711970",
+         "player": "Anthony Gould",
+         "price": 290,
+         "sid": "48711970",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=11151038",
+         "player": "Laquon Treadwell",
+         "price": 370,
+         "sid": "11151038",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=16580193",
+         "player": "Mike Gesicki",
+         "price": 500,
+         "sid": "16580193",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=26556679",
+         "player": "Ashton Dulin",
+         "price": 550,
+         "sid": "26556679",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=60010430",
+         "player": "Tyler Warren",
+         "price": 650,
+         "sid": "60010430",
+         "side": "Over"
+        },
+        {
+         "line": 29.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154962&selectionId=16195884",
+         "player": "Jonathan Taylor",
+         "price": 950,
+         "sid": "16195884",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=26809165",
+         "player": "Ja'Marr Chase",
+         "price": -425,
+         "sid": "26809165",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=16602538",
+         "player": "Tee Higgins",
+         "price": -380,
+         "sid": "16602538",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=48711970",
+         "player": "Anthony Gould",
+         "price": -105,
+         "sid": "48711970",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=11151038",
+         "player": "Laquon Treadwell",
+         "price": 120,
+         "sid": "11151038",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=60010430",
+         "player": "Tyler Warren",
+         "price": 135,
+         "sid": "60010430",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=16580193",
+         "player": "Mike Gesicki",
+         "price": 155,
+         "sid": "16580193",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=26556679",
+         "player": "Ashton Dulin",
+         "price": 200,
+         "sid": "26556679",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=16195884",
+         "player": "Jonathan Taylor",
+         "price": 320,
+         "sid": "16195884",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=53171835",
+         "player": "Andrei Iosivas",
+         "price": 380,
+         "sid": "53171835",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=72434638",
+         "player": "Dohnte Meyers",
+         "price": 500,
+         "sid": "72434638",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=48289051",
+         "player": "Chase Brown",
+         "price": 550,
+         "sid": "48289051",
+         "side": "Over"
+        },
+        {
+         "line": 19.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154963&selectionId=60315430",
+         "player": "Jack Endries",
+         "price": 950,
+         "sid": "60315430",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=26809165",
+         "player": "Ja'Marr Chase",
+         "price": -2000,
+         "sid": "26809165",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=16602538",
+         "player": "Tee Higgins",
+         "price": -1100,
+         "sid": "16602538",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=48711970",
+         "player": "Anthony Gould",
+         "price": -220,
+         "sid": "48711970",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=60010430",
+         "player": "Tyler Warren",
+         "price": -210,
+         "sid": "60010430",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=11151038",
+         "player": "Laquon Treadwell",
+         "price": -175,
+         "sid": "11151038",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=16580193",
+         "player": "Mike Gesicki",
+         "price": -135,
+         "sid": "16580193",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=26556679",
+         "player": "Ashton Dulin",
+         "price": 110,
+         "sid": "26556679",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=16195884",
+         "player": "Jonathan Taylor",
+         "price": 135,
+         "sid": "16195884",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=53171835",
+         "player": "Andrei Iosivas",
+         "price": 190,
+         "sid": "53171835",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=48289051",
+         "player": "Chase Brown",
+         "price": 220,
+         "sid": "48289051",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=72434638",
+         "player": "Dohnte Meyers",
+         "price": 260,
+         "sid": "72434638",
+         "side": "Over"
+        },
+        {
+         "line": 14.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154964&selectionId=60315430",
+         "player": "Jack Endries",
+         "price": 330,
+         "sid": "60315430",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=16602538",
+         "player": "Tee Higgins",
+         "price": -7000,
+         "sid": "16602538",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=26809165",
+         "player": "Ja'Marr Chase",
+         "price": -20000,
+         "sid": "26809165",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=60010430",
+         "player": "Tyler Warren",
+         "price": -900,
+         "sid": "60010430",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=48711970",
+         "player": "Anthony Gould",
+         "price": -500,
+         "sid": "48711970",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=11151038",
+         "player": "Laquon Treadwell",
+         "price": -400,
+         "sid": "11151038",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=16580193",
+         "player": "Mike Gesicki",
+         "price": -280,
+         "sid": "16580193",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=16195884",
+         "player": "Jonathan Taylor",
+         "price": -230,
+         "sid": "16195884",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=26556679",
+         "player": "Ashton Dulin",
+         "price": -175,
+         "sid": "26556679",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=48289051",
+         "player": "Chase Brown",
+         "price": -155,
+         "sid": "48289051",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=53171835",
+         "player": "Andrei Iosivas",
+         "price": -115,
+         "sid": "53171835",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=60315430",
+         "player": "Jack Endries",
+         "price": 110,
+         "sid": "60315430",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636154965&selectionId=72434638",
+         "player": "Dohnte Meyers",
+         "price": 125,
+         "sid": "72434638",
+         "side": "Over"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-26T16:42:43Z",
+     "kind": "lock",
+     "minutes_to_tip": 287.3,
+     "raw": "raw/2026-12-26/ca8982dccb6c3ae01525800317287f02-player_reception_longest_alternate-lock-20261226T164243173528Z.json",
      "rev": 1
     }
    ],
@@ -3467,6 +4335,1326 @@
      "kind": "lock",
      "minutes_to_tip": 291.5,
      "raw": "raw/2026-12-26/ca8982dccb6c3ae01525800317287f02-player_rush_attempts-lock-20261226T163827081768Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "americanfootball_nfl"
+  },
+  "americanfootball_nfl|cincinnati bengals@indianapolis colts|player_rush_reception_yds_alternate": {
+   "api_away": "Cincinnati Bengals",
+   "api_home": "Indianapolis Colts",
+   "away": "Cincinnati Bengals",
+   "close": false,
+   "commence_time": "2026-12-26T21:30:00Z",
+   "event_id": "ca8982dccb6c3ae01525800317287f02",
+   "home": "Indianapolis Colts",
+   "issues": [],
+   "market": "player_rush_reception_yds_alternate",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1030231057",
+       "event_sid": "1030231057",
+       "last_update": "2026-12-26T16:42:03Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 79.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -143,
+         "sid": "4466789353",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -235,
+         "sid": "4466789371",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 165,
+         "sid": "4466789373",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 900,
+         "sid": "4466789389",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 700,
+         "sid": "4466789413",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 340,
+         "sid": "4466789449",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -345,
+         "sid": "4466789451",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 510,
+         "sid": "4466789453",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 500,
+         "sid": "4466736480",
+         "side": "Over"
+        },
+        {
+         "line": 169.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 1800,
+         "sid": "4466736494",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 700,
+         "sid": "4466736502",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -420,
+         "sid": "4466736506",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 110,
+         "sid": "4466736508",
+         "side": "Over"
+        },
+        {
+         "line": 159.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 1200,
+         "sid": "4466736512",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 245,
+         "sid": "4466736520",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 1000,
+         "sid": "4466736528",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -186,
+         "sid": "4466736536",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 230,
+         "sid": "4466736550",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 350,
+         "sid": "4466751278",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -108,
+         "sid": "4466751316",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 150,
+         "sid": "4466751320",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 1400,
+         "sid": "4466751358",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -910,
+         "sid": "4468221000",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -715,
+         "sid": "4468318106",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/cincinnati-bengals-@-indianapolis-colts-6%3A44127",
+       "event_sid": "6:44127",
+       "last_update": "2026-12-26T16:41:38Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 124.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5198985-8855501&type=Single",
+         "player": "Jonathan Taylor",
+         "price": 340,
+         "sid": "8855501",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5198994-8855519&type=Single",
+         "player": "Jonathan Taylor",
+         "price": 145,
+         "sid": "8855519",
+         "side": "Over"
+        },
+        {
+         "line": 74.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5198975-8855483&type=Single",
+         "player": "Jonathan Taylor",
+         "price": -200,
+         "sid": "8855483",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5199010-8855551&type=Single",
+         "player": "Jonathan Taylor",
+         "price": -1100,
+         "sid": "8855551",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5233729-8925763&type=Single",
+         "player": "Chase Brown",
+         "price": 145,
+         "sid": "8925763",
+         "side": "Over"
+        },
+        {
+         "line": 74.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5233728-8925761&type=Single",
+         "player": "Chase Brown",
+         "price": -210,
+         "sid": "8925761",
+         "side": "Over"
+        },
+        {
+         "line": 124.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5233731-8925771&type=Single",
+         "player": "Chase Brown",
+         "price": 360,
+         "sid": "8925771",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5233737-8925781&type=Single",
+         "player": "Chase Brown",
+         "price": -1200,
+         "sid": "8925781",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44127-5242358-8943881&type=Single",
+         "player": "Chase Brown",
+         "price": 775,
+         "sid": "8943881",
+         "side": "Over"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1030231057",
+       "event_sid": "1030231057",
+       "last_update": "2026-12-26T16:42:32Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 79.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -143,
+         "sid": "4466789353",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -235,
+         "sid": "4466789371",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 165,
+         "sid": "4466789373",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 900,
+         "sid": "4466789389",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 700,
+         "sid": "4466789413",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 340,
+         "sid": "4466789449",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -345,
+         "sid": "4466789451",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 510,
+         "sid": "4466789453",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 500,
+         "sid": "4466736480",
+         "side": "Over"
+        },
+        {
+         "line": 169.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 1800,
+         "sid": "4466736494",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 700,
+         "sid": "4466736502",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -420,
+         "sid": "4466736506",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 110,
+         "sid": "4466736508",
+         "side": "Over"
+        },
+        {
+         "line": 159.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 1200,
+         "sid": "4466736512",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 245,
+         "sid": "4466736520",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 1000,
+         "sid": "4466736528",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -186,
+         "sid": "4466736536",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 230,
+         "sid": "4466736550",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 350,
+         "sid": "4466751278",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -108,
+         "sid": "4466751316",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 150,
+         "sid": "4466751320",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 1400,
+         "sid": "4466751358",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -910,
+         "sid": "4468221000",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -715,
+         "sid": "4468318106",
+         "side": "Over"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057",
+       "event_sid": "1030231057",
+       "last_update": "2026-12-26T16:41:39Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 49.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4468318106|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": -715,
+         "sid": "4468318106",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736536|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": -186,
+         "sid": "4466736536",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736550|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 230,
+         "sid": "4466736550",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736520|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 245,
+         "sid": "4466736520",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736528|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 1000,
+         "sid": "4466736528",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736480|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 500,
+         "sid": "4466736480",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736506|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": -420,
+         "sid": "4466736506",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736508|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 110,
+         "sid": "4466736508",
+         "side": "Over"
+        },
+        {
+         "line": 159.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736512|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 1200,
+         "sid": "4466736512",
+         "side": "Over"
+        },
+        {
+         "line": 169.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736494|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 1800,
+         "sid": "4466736494",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466736502|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 700,
+         "sid": "4466736502",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466751320|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 150,
+         "sid": "4466751320",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466751316|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": -108,
+         "sid": "4466751316",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466751358|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 1400,
+         "sid": "4466751358",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466751278|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 350,
+         "sid": "4466751278",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4468221000|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": -910,
+         "sid": "4468221000",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789413|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 700,
+         "sid": "4466789413",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789449|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 340,
+         "sid": "4466789449",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789451|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": -345,
+         "sid": "4466789451",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789453|{wagerAmount}",
+         "player": "Chase Brown",
+         "price": 510,
+         "sid": "4466789453",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789371|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": -235,
+         "sid": "4466789371",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789373|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 165,
+         "sid": "4466789373",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789353|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": -143,
+         "sid": "4466789353",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1030231057?coupon={pickType}|4466789389|{wagerAmount}",
+         "player": "Jonathan Taylor",
+         "price": 900,
+         "sid": "4466789389",
+         "side": "Over"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/football/nfl/cincinnati-bengals-indianapolis-colts-202612261630",
+       "event_sid": "29514791",
+       "last_update": "2026-12-26T16:42:39Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 39.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -800,
+         "sid": "2520009014",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -410,
+         "sid": "2520009013",
+         "side": "Over"
+        },
+        {
+         "line": 74.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": -130,
+         "sid": "2520009017",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 205,
+         "sid": "2520009010",
+         "side": "Over"
+        },
+        {
+         "line": 124.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 475,
+         "sid": "2520009012",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 1000,
+         "sid": "2520009015",
+         "side": "Over"
+        },
+        {
+         "line": 174.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 2000,
+         "sid": "2520009018",
+         "side": "Over"
+        },
+        {
+         "line": 199.5,
+         "link": null,
+         "player": "Chase Brown",
+         "price": 3300,
+         "sid": "2520009011",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -1600,
+         "sid": "2517325455",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -750,
+         "sid": "2517324028",
+         "side": "Over"
+        },
+        {
+         "line": 74.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": -210,
+         "sid": "2517324031",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 120,
+         "sid": "2517324025",
+         "side": "Over"
+        },
+        {
+         "line": 124.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 285,
+         "sid": "2517324027",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 600,
+         "sid": "2517324029",
+         "side": "Over"
+        },
+        {
+         "line": 174.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 1200,
+         "sid": "2517324032",
+         "side": "Over"
+        },
+        {
+         "line": 199.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 2300,
+         "sid": "2517324026",
+         "side": "Over"
+        },
+        {
+         "line": 249.5,
+         "link": null,
+         "player": "Jonathan Taylor",
+         "price": 4000,
+         "sid": "2517324030",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": -1300,
+         "sid": "2521140217",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": -240,
+         "sid": "2521140211",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": 110,
+         "sid": "2521140214",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": 190,
+         "sid": "2521140213",
+         "side": "Over"
+        },
+        {
+         "line": 74.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": 575,
+         "sid": "2521140216",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": 1500,
+         "sid": "2521140210",
+         "side": "Over"
+        },
+        {
+         "line": 124.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": 3000,
+         "sid": "2521140212",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": null,
+         "player": "Samaje Perine",
+         "price": 4000,
+         "sid": "2521140215",
+         "side": "Over"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/34118268",
+       "event_sid": "34118268",
+       "last_update": "2026-12-26T16:42:39Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 39.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412456953_13L88808Q12036642959Q20",
+         "player": "Jonathan Taylor",
+         "price": -2100,
+         "sid": "0QA399205824#2412456953_13L88808Q12036642959Q20",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412456982_13L88808Q12136691073Q20",
+         "player": "Jonathan Taylor",
+         "price": -870,
+         "sid": "0QA399205824#2412456982_13L88808Q12136691073Q20",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457019_13L88808Q1-652004801Q20",
+         "player": "Jonathan Taylor",
+         "price": -446,
+         "sid": "0QA399205824#2412457019_13L88808Q1-652004801Q20",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457067_13L88808Q12095421743Q20",
+         "player": "Jonathan Taylor",
+         "price": -263,
+         "sid": "0QA399205824#2412457067_13L88808Q12095421743Q20",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457129_13L88808Q1-429819420Q20",
+         "player": "Jonathan Taylor",
+         "price": -167,
+         "sid": "0QA399205824#2412457129_13L88808Q1-429819420Q20",
+         "side": "Over"
+        },
+        {
+         "line": 88.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232413665442_13L88808Q1-1984910843Q20",
+         "player": "Jonathan Taylor",
+         "price": -115,
+         "sid": "0QA399205824#2413665442_13L88808Q1-1984910843Q20",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457188_13L88808Q1-986540236Q20",
+         "player": "Jonathan Taylor",
+         "price": -111,
+         "sid": "0QA399205824#2412457188_13L88808Q1-986540236Q20",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457320_13L88808Q1-288715007Q20",
+         "player": "Jonathan Taylor",
+         "price": 132,
+         "sid": "0QA399205824#2412457320_13L88808Q1-288715007Q20",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457373_13L88808Q1-172936083Q20",
+         "player": "Jonathan Taylor",
+         "price": 190,
+         "sid": "0QA399205824#2412457373_13L88808Q1-172936083Q20",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457494_13L88808Q1-1147105374Q20",
+         "player": "Jonathan Taylor",
+         "price": 271,
+         "sid": "0QA399205824#2412457494_13L88808Q1-1147105374Q20",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457566_13L88808Q1447194705Q20",
+         "player": "Jonathan Taylor",
+         "price": 376,
+         "sid": "0QA399205824#2412457566_13L88808Q1447194705Q20",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457570_13L88808Q1-1547725185Q20",
+         "player": "Jonathan Taylor",
+         "price": 530,
+         "sid": "0QA399205824#2412457570_13L88808Q1-1547725185Q20",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457672_13L88808Q11861136713Q20",
+         "player": "Jonathan Taylor",
+         "price": 740,
+         "sid": "0QA399205824#2412457672_13L88808Q11861136713Q20",
+         "side": "Over"
+        },
+        {
+         "line": 159.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457774_13L88808Q1710136263Q20",
+         "player": "Jonathan Taylor",
+         "price": 1040,
+         "sid": "0QA399205824#2412457774_13L88808Q1710136263Q20",
+         "side": "Over"
+        },
+        {
+         "line": 169.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457850_13L88808Q1697210836Q20",
+         "player": "Jonathan Taylor",
+         "price": 1420,
+         "sid": "0QA399205824#2412457850_13L88808Q1697210836Q20",
+         "side": "Over"
+        },
+        {
+         "line": 179.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412457947_13L88808Q11980316839Q20",
+         "player": "Jonathan Taylor",
+         "price": 1940,
+         "sid": "0QA399205824#2412457947_13L88808Q11980316839Q20",
+         "side": "Over"
+        },
+        {
+         "line": 189.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412458038_13L88808Q11076488908Q20",
+         "player": "Jonathan Taylor",
+         "price": 2500,
+         "sid": "0QA399205824#2412458038_13L88808Q11076488908Q20",
+         "side": "Over"
+        },
+        {
+         "line": 199.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205824%232412458130_13L88808Q1-1266834568Q20",
+         "player": "Jonathan Taylor",
+         "price": 3400,
+         "sid": "0QA399205824#2412458130_13L88808Q1-1266834568Q20",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456548_13L88808Q12036642959Q20",
+         "player": "Chase Brown",
+         "price": -1240,
+         "sid": "0QA399205504#2412456548_13L88808Q12036642959Q20",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456579_13L88808Q12136691073Q20",
+         "player": "Chase Brown",
+         "price": -534,
+         "sid": "0QA399205504#2412456579_13L88808Q12136691073Q20",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456603_13L88808Q1-652004801Q20",
+         "player": "Chase Brown",
+         "price": -282,
+         "sid": "0QA399205504#2412456603_13L88808Q1-652004801Q20",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456648_13L88808Q12095421743Q20",
+         "player": "Chase Brown",
+         "price": -165,
+         "sid": "0QA399205504#2412456648_13L88808Q12095421743Q20",
+         "side": "Over"
+        },
+        {
+         "line": 77.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232413860962_13L88808Q11915542971Q20",
+         "player": "Chase Brown",
+         "price": -111,
+         "sid": "0QA399205504#2413860962_13L88808Q11915542971Q20",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456654_13L88808Q1-429819420Q20",
+         "player": "Chase Brown",
+         "price": -102,
+         "sid": "0QA399205504#2412456654_13L88808Q1-429819420Q20",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456726_13L88808Q1-986540236Q20",
+         "player": "Chase Brown",
+         "price": 148,
+         "sid": "0QA399205504#2412456726_13L88808Q1-986540236Q20",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456753_13L88808Q1-288715007Q20",
+         "player": "Chase Brown",
+         "price": 224,
+         "sid": "0QA399205504#2412456753_13L88808Q1-288715007Q20",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456805_13L88808Q1-172936083Q20",
+         "player": "Chase Brown",
+         "price": 329,
+         "sid": "0QA399205504#2412456805_13L88808Q1-172936083Q20",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456848_13L88808Q1-1147105374Q20",
+         "player": "Chase Brown",
+         "price": 480,
+         "sid": "0QA399205504#2412456848_13L88808Q1-1147105374Q20",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456884_13L88808Q1447194705Q20",
+         "player": "Chase Brown",
+         "price": 700,
+         "sid": "0QA399205504#2412456884_13L88808Q1447194705Q20",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456921_13L88808Q1-1547725185Q20",
+         "player": "Chase Brown",
+         "price": 1040,
+         "sid": "0QA399205504#2412456921_13L88808Q1-1547725185Q20",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412456969_13L88808Q11861136713Q20",
+         "player": "Chase Brown",
+         "price": 1460,
+         "sid": "0QA399205504#2412456969_13L88808Q11861136713Q20",
+         "side": "Over"
+        },
+        {
+         "line": 159.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412457008_13L88808Q1710136263Q20",
+         "player": "Chase Brown",
+         "price": 2000,
+         "sid": "0QA399205504#2412457008_13L88808Q1710136263Q20",
+         "side": "Over"
+        },
+        {
+         "line": 169.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205504%232412457069_13L88808Q1697210836Q20",
+         "player": "Chase Brown",
+         "price": 2800,
+         "sid": "0QA399205504#2412457069_13L88808Q1697210836Q20",
+         "side": "Over"
+        },
+        {
+         "line": 24.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459079_13L88808Q1-745956651Q20",
+         "player": "Samaje Perine",
+         "price": -207,
+         "sid": "0QA399205743#2412459079_13L88808Q1-745956651Q20",
+         "side": "Over"
+        },
+        {
+         "line": 35.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232417032181_13L88808Q11436862854Q20",
+         "player": "Samaje Perine",
+         "price": -112,
+         "sid": "0QA399205743#2417032181_13L88808Q11436862854Q20",
+         "side": "Over"
+        },
+        {
+         "line": 39.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459151_13L88808Q12036642959Q20",
+         "player": "Samaje Perine",
+         "price": 107,
+         "sid": "0QA399205743#2412459151_13L88808Q12036642959Q20",
+         "side": "Over"
+        },
+        {
+         "line": 49.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459175_13L88808Q12136691073Q20",
+         "player": "Samaje Perine",
+         "price": 154,
+         "sid": "0QA399205743#2412459175_13L88808Q12136691073Q20",
+         "side": "Over"
+        },
+        {
+         "line": 59.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459226_13L88808Q1-652004801Q20",
+         "player": "Samaje Perine",
+         "price": 205,
+         "sid": "0QA399205743#2412459226_13L88808Q1-652004801Q20",
+         "side": "Over"
+        },
+        {
+         "line": 69.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459314_13L88808Q12095421743Q20",
+         "player": "Samaje Perine",
+         "price": 265,
+         "sid": "0QA399205743#2412459314_13L88808Q12095421743Q20",
+         "side": "Over"
+        },
+        {
+         "line": 79.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459380_13L88808Q1-429819420Q20",
+         "player": "Samaje Perine",
+         "price": 339,
+         "sid": "0QA399205743#2412459380_13L88808Q1-429819420Q20",
+         "side": "Over"
+        },
+        {
+         "line": 89.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459446_13L88808Q1-986540236Q20",
+         "player": "Samaje Perine",
+         "price": 435,
+         "sid": "0QA399205743#2412459446_13L88808Q1-986540236Q20",
+         "side": "Over"
+        },
+        {
+         "line": 99.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459465_13L88808Q1-288715007Q20",
+         "player": "Samaje Perine",
+         "price": 556,
+         "sid": "0QA399205743#2412459465_13L88808Q1-288715007Q20",
+         "side": "Over"
+        },
+        {
+         "line": 109.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459499_13L88808Q1-172936083Q20",
+         "player": "Samaje Perine",
+         "price": 710,
+         "sid": "0QA399205743#2412459499_13L88808Q1-172936083Q20",
+         "side": "Over"
+        },
+        {
+         "line": 119.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459543_13L88808Q1-1147105374Q20",
+         "player": "Samaje Perine",
+         "price": 920,
+         "sid": "0QA399205743#2412459543_13L88808Q1-1147105374Q20",
+         "side": "Over"
+        },
+        {
+         "line": 129.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459596_13L88808Q1447194705Q20",
+         "player": "Samaje Perine",
+         "price": 1180,
+         "sid": "0QA399205743#2412459596_13L88808Q1447194705Q20",
+         "side": "Over"
+        },
+        {
+         "line": 139.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459619_13L88808Q1-1547725185Q20",
+         "player": "Samaje Perine",
+         "price": 1500,
+         "sid": "0QA399205743#2412459619_13L88808Q1-1547725185Q20",
+         "side": "Over"
+        },
+        {
+         "line": 149.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459668_13L88808Q11861136713Q20",
+         "player": "Samaje Perine",
+         "price": 1980,
+         "sid": "0QA399205743#2412459668_13L88808Q11861136713Q20",
+         "side": "Over"
+        },
+        {
+         "line": 159.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459696_13L88808Q1710136263Q20",
+         "player": "Samaje Perine",
+         "price": 2600,
+         "sid": "0QA399205743#2412459696_13L88808Q1710136263Q20",
+         "side": "Over"
+        },
+        {
+         "line": 169.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA399205743%232412459724_13L88808Q1697210836Q20",
+         "player": "Samaje Perine",
+         "price": 3300,
+         "sid": "0QA399205743#2412459724_13L88808Q1697210836Q20",
+         "side": "Over"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-26T16:42:43Z",
+     "kind": "lock",
+     "minutes_to_tip": 287.3,
+     "raw": "raw/2026-12-26/ca8982dccb6c3ae01525800317287f02-player_rush_reception_yds_alternate-lock-20261226T164243173528Z.json",
      "rev": 1
     }
    ],
@@ -17894,8 +20082,8 @@
   }
  },
  "issues": [],
- "spent_month": 396,
- "spent_today": 6,
+ "spent_month": 398,
+ "spent_today": 8,
  "stop": null,
- "updated": "2026-12-26T16:38:27Z"
+ "updated": "2026-12-26T16:42:43Z"
 }
