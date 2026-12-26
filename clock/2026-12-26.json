@@ -20,6 +20,7 @@
   "lcheck@2026-12-26T11:50:00Z": "2026-12-26T11:50:03Z",
   "lcheck@2026-12-26T14:20:00Z": "2026-12-26T14:20:00Z",
   "lcheck@2026-12-26T18:20:00Z": "2026-12-26T18:20:01Z",
+  "lcheck@2026-12-26T19:20:00Z": "2026-12-26T19:20:00Z",
   "mscreen_0645": "2026-12-26T11:45:01Z",
   "recheck_1155": "2026-12-26T16:55:00Z",
   "record_0640": "2026-12-26T11:40:00Z",
@@ -92,13 +93,14 @@
   "2026-12-26T19:02:12Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
   "2026-12-26T19:04:16Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-26T19:04:16Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-26T19:04:16Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-26T19:04:16Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-26T19:20:00Z lcheck@2026-12-26T19:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-26T19:02:12Z",
-   "nfl": "2026-12-26T19:02:12Z",
-   "soccer": "2026-12-26T19:02:12Z"
+   "nba": "2026-12-26T19:17:30Z",
+   "nfl": "2026-12-26T19:12:26Z",
+   "soccer": "2026-12-26T19:17:30Z"
   },
   "fired": "2026-12-26T19:02:12Z",
   "seen": {
@@ -157,5 +159,5 @@
    "eeb8db76bb": "eeb8db76bb"
   }
  },
- "watch": "363cb56647467cb0a2a42cd452fb572bc2948ef3"
+ "watch": "84dabf6d9ebe1d5afa6c1d4a089019a232e4b80d"
 }
