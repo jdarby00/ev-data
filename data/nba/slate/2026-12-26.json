@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated_et": "2026-12-26 14:42",
+ "updated_et": "2026-12-26 17:46",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "WSH",
    "away_name": "Portland Trail Blazers",
    "home_name": "Washington Wizards",
-   "state": "in",
+   "state": "post",
    "spread_text": "POR -6.5",
    "spread": 6.5,
    "total": 221.5,
@@ -25,7 +25,7 @@
    "home": "ATL",
    "away_name": "Charlotte Hornets",
    "home_name": "Atlanta Hawks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "ATL -5.5",
    "spread": -5.5,
    "total": 211.5,
@@ -39,7 +39,7 @@
    "home": "UTAH",
    "away_name": "Indiana Pacers",
    "home_name": "Utah Jazz",
-   "state": "pre",
+   "state": "in",
    "spread_text": "IND -2.5",
    "spread": 2.5,
    "total": 232.5,
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "BKN -2.5",
    "spread": -2.5,
-   "total": 223.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "ORL -3.5",
    "spread": -3.5,
-   "total": 215.5,
+   "total": 216.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "MEM -9.5",
    "spread": 9.5,
-   "total": 221.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -173,18 +173,18 @@
   ],
   "Charlotte Hornets": [
    {
+    "player": "Coby White",
+    "status": "Out",
+    "detail": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+    "type": "out",
+    "updated": "2026-12-26T19:42Z"
+   },
+   {
     "player": "Grayson Allen",
     "status": "Out",
     "detail": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
     "type": "out",
     "updated": "2026-12-26T19:03Z"
-   },
-   {
-    "player": "Coby White",
-    "status": "Out",
-    "detail": "White (groin) has been ruled out for Saturday's game against the Hawks.",
-    "type": "out",
-    "updated": "2026-12-25T22:36Z"
    },
    {
     "player": "Moussa Diabate",
@@ -284,18 +284,18 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "Cade Cunningham",
+    "status": "Out",
+    "detail": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+    "type": "out",
+    "updated": "2026-12-26T22:11Z"
+   },
+   {
     "player": "Jalen Duren",
     "status": "Out",
     "detail": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
     "type": "out",
     "updated": "2026-12-25T22:58Z"
-   },
-   {
-    "player": "Cade Cunningham",
-    "status": "Out",
-    "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
-    "type": "out",
-    "updated": "2026-12-10T20:24Z"
    },
    {
     "player": "Taurean Prince",
@@ -545,32 +545,25 @@
   ],
   "Utah Jazz": [
    {
-    "player": "Lauri Markkanen",
-    "status": "Day-To-Day",
-    "detail": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-    "type": "day-to-day",
-    "updated": "2026-12-26T00:21Z"
-   },
-   {
     "player": "Jusuf Nurkic",
-    "status": "Day-To-Day",
-    "detail": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
-    "type": "day-to-day",
-    "updated": "2026-12-26T00:15Z"
+    "status": "Out",
+    "detail": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
+    "type": "out",
+    "updated": "2026-12-26T21:14Z"
    },
    {
     "player": "Josh Green",
     "status": "Out",
-    "detail": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+    "detail": "Green (ankle) was cleared to return to practice Saturday.",
     "type": "out",
-    "updated": "2026-12-22T18:34Z"
+    "updated": "2026-12-26T20:08Z"
    },
    {
     "player": "Darryn Peterson",
     "status": "Out",
-    "detail": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+    "detail": "Peterson (adductor) will be re-evaluated in one week.",
     "type": "out",
-    "updated": "2026-12-15T17:32Z"
+    "updated": "2026-12-26T20:06Z"
    }
   ],
   "Washington Wizards": [
@@ -646,6 +639,20 @@
    "player": "Anthony Davis",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-26 17:46",
+   "team": "Utah Jazz",
+   "player": "Jusuf Nurkic",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-26 17:46",
+   "team": "Utah Jazz",
+   "player": "Lauri Markkanen",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }

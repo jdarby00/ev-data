@@ -1,6 +1,6 @@
 # NBA board, 2026-12-26
 
-Slate updated 2026-12-26 14:42 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-26 17:46 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,6 +11,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:42 Orlando Magic: Jase Richardson Day-To-Day → Out
 - 14:42 Washington Wizards: Kyshawn George Day-To-Day → Out
 - 14:42 Washington Wizards: Anthony Davis Day-To-Day → Out
+- 17:46 Utah Jazz: Jusuf Nurkic Day-To-Day → Out
+- 17:46 Utah Jazz: Lauri Markkanen Day-To-Day → removed from report
 
 ## POR @ WSH, 13:00 ET
 Line: POR -6.5, total 221.5 (DraftKings).
@@ -118,28 +120,28 @@ Line: IND -2.5, total 232.5 (DraftKings).
 | Jalen Slawson | – | 17 (6.2) → 15.2 (7) | 3.8/4.3 → 4 (0–9) | 4.2/3.4 → 3 (0–6) | 2.2/1.4 → 1 (0–4) | 0.8/0.5 → 0 (0–2) | 9 (2–17) |
 | Blake Wesley | – | 14.2 (8.7) → 16.2 (5.2) | 2.8/2.8 → 5 (0–11) | 2.6/2.6 → 2 (0–5) | 2.6/2.6 → 3 (0–6) | 0.4/0.4 → 0 (0–1) | 10 (1–20) |
 
-**UTAH** (2 rest days). Out: Darryn Peterson, Josh Green. Freed minutes: 50.5.
+**UTAH** (2 rest days). Out: Darryn Peterson, Jusuf Nurkic, Josh Green. Freed minutes: 71.6.
+- Without Jusuf Nurkic: Mo Bamba min +17, pts +7.5, reb +6.1, ast +0.9 (n=15 vs 4)
 - Without Josh Green: Mo Bamba min -15.7, pts -7.4, reb -6.3, ast -0.7 (n=3 vs 16)
-- Without Josh Green: Josh Okogie min -6.5, pts -1.9, reb -0.8, ast +0 (n=10 vs 20)
-- Without Darryn Peterson: Jaren Jackson Jr. min -6, pts -3.8, reb -1, ast -1 (n=4 vs 5)
-- Without Josh Green: Brice Sensabaugh min +3.6, pts +1.9, reb +0.5, ast -0.8 (n=11 vs 20)
+- Without Jusuf Nurkic: Jaren Jackson Jr. min +8, pts +4.2, reb +1.2, ast +0.8 (n=4 vs 5)
+- Without Jusuf Nurkic: Brice Sensabaugh min -7.4, pts -4.3, reb -0.5, ast -0.3 (n=19 vs 12)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Keyonte George | – | 33.2 (4.3) → 34.2 (26.5) | 17.8/20.3 → 20 (11–31) | 3.4/3.8 → 4 (1–7) | 8.8/7 → 8 (4–13) | 2/2.3 → 2 (0–4) | 32 (19–46) |
-| Lauri Markkanen | Day-To-Day | 32.6 (5.4) → 32.5 (24.8) | 18.6/18 → 21 (12–32) | 5.8/6.1 → 6 (3–10) | 1.6/1.7 → 2 (0–4) | 4/3.5 → 3 (1–6) | 29 (17–43) |
+| Lauri Markkanen | – | 32.6 (5.4) → 32.5 (24.8) | 18.6/18 → 21 (12–32) | 5.8/6.1 → 6 (3–10) | 1.6/1.7 → 2 (0–4) | 4/3.5 → 3 (1–6) | 29 (17–43) |
 | Ace Bailey | – | 31.6 (5.1) → 30.7 (23.1) | 19/14.8 → 17 (8–26) | 2.8/5.3 → 4 (1–7) | 1.8/1.9 → 2 (0–4) | 2.8/1.8 → 2 (0–5) | 22 (12–34) |
 | Darryn Peterson | Out | 29 (7.9) | 12.2/15.6 | 2/4 | 4/3.9 | 0.8/1.6 | – |
 | Brice Sensabaugh | – | 22.2 (5) → 23.7 (16) | 11.2/12.2 → 14 (6–23) | 4.8/3.8 → 3 (1–7) | 0.6/1.6 → 1 (0–3) | 1.6/2.1 → 2 (0–4) | 19 (9–30) |
 | Svi Mykhailiuk | – | 21.6 (4.3) → 22.4 (14.7) | 4.8/6.8 → 8 (2–14) | 1.2/2.1 → 2 (0–4) | 2/1.7 → 2 (0–4) | 1.2/1.6 → 2 (0–4) | 12 (4–21) |
-| Jusuf Nurkic | Day-To-Day | 21.2 (2.5) → 21.5 (13.8) | 5.4/7.1 → 8 (2–14) | 7.2/8 → 8 (3–13) | 5.6/6.8 → 5 (2–9) | 0.2/0.5 → 0 (0–1) | 20 (9–33) |
+| Jusuf Nurkic | Out | 21.2 (2.5) | 5.4/7.1 | 7.2/8 | 5.6/6.8 | 0.2/0.5 | – |
 | Jaxson Hayes | – | 20.6 (4.2) → 21.4 (13.7) | 9.8/9.8 → 9 (3–17) | 4.6/6.3 → 5 (2–9) | 1.8/1.7 → 1 (0–3) | 0/0 → 0 (0–0) | 16 (7–27) |
 | Josh Green | Out | 19.6 (8.1) | 3.2/4.4 | 1.8/1.8 | 1/0.9 | 0.6/0.8 | – |
 | Jaren Jackson Jr. | – | 18 (7.6) → 20.8 (11.1) | 12/13.9 → 13 (4–23) | 3.8/4.3 → 4 (1–8) | 1.2/1.6 → 1 (0–3) | 0.6/0.9 → 1 (0–2) | 18 (7–31) |
 | Isaiah Collier | – | 16.6 (4.4) → 16.9 (9.2) | 6.2/6.5 → 7 (1–14) | 2/2.9 → 2 (0–4) | 3.2/3.9 → 4 (1–8) | 1/0.6 → 0 (0–2) | 13 (4–23) |
 
 ## NO @ BKN, 18:00 ET
-Line: BKN -2.5, total 223.5 (DraftKings).
+Line: BKN -2.5, total 222.5 (DraftKings).
 **NO** (2 rest days). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -177,7 +179,7 @@ Line: BKN -2.5, total 223.5 (DraftKings).
 | Grant Nelson | – | 15 (4.8) → 15.1 (7.4) | 3.4/3 → 5 (1–11) | 2.8/3.1 → 2 (0–5) | 3.4/2.5 → 2 (0–5) | 0.2/0.1 → 0 (0–0) | 10 (2–19) |
 
 ## TOR @ ORL, 19:00 ET
-Line: ORL -3.5, total 215.5 (DraftKings).
+Line: ORL -3.5, total 216.5 (DraftKings).
 **TOR** (2 rest days). Out: Scottie Barnes, Jakob Poeltl, Kawhi Leonard, Trayce Jackson-Davis. Freed minutes: 95.6.
 - Without Kawhi Leonard: Alijah Martin min +11.5, pts +4, reb +2.4, ast +0.8 (n=26 vs 2)
 - Without Scottie Barnes: Alijah Martin min +10.6, pts +6, reb +1.5, ast +0.5 (n=10 vs 18)
@@ -303,7 +305,7 @@ Line: DAL -2.5, total 220.5 (DraftKings).
 | Walter Clayton Jr. | – | 14 (5.6) → 14.8 (7.1) | 6.6/7.1 → 6 (1–12) | 0.4/2 → 1 (0–3) | 3/2.9 → 3 (0–6) | 1.4/1.2 → 1 (0–2) | 9 (2–19) |
 
 ## MEM @ LAC, 22:30 ET
-Line: MEM -9.5, total 221.5 (DraftKings).
+Line: MEM -9.5, total 222.5 (DraftKings).
 **MEM** (2 rest days). Out: Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 57.1. Out all season so far (already in the lines): Richie Saunders.
 - Without GG Jackson: Kris Murray min +11.8, pts +4.6, reb +2.2, ast +0.9 (n=20 vs 8)
 - Without GG Jackson: Jahmai Mashack min +10.3, pts +0.2, reb +1.9, ast +0.9 (n=16 vs 2)
