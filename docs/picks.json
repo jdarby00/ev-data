@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "built_at": "2026-12-26T11:42:13Z",
+ "built_at": "2026-12-26T11:46:32Z",
  "code_card": [
   {
    "lane": "value",
@@ -219,11 +219,61 @@
    "min_price_boost50": 217,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   }
  ],
  "value": [
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "CIN @ IND",
+   "start_utc": "2026-12-26T21:30Z",
+   "bet": "Ashton Dulin anytime TD",
+   "event_id": "401873145",
+   "kind": "td",
+   "player": "Ashton Dulin",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 800,
+   "p": 0.125,
+   "p_mkt": 0.125,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 9.0,
+   "edge": 0.125,
+   "gate_evidence": "cleared 1 of 10 this season, 0 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "CIN @ IND",
+   "start_utc": "2026-12-26T21:30Z",
+   "bet": "Anthony Gould anytime TD",
+   "event_id": "401873145",
+   "kind": "td",
+   "player": "Anthony Gould",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 480,
+   "p": 0.1818,
+   "p_mkt": 0.1818,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 5.8,
+   "edge": 0.0544,
+   "gate_evidence": "cleared 1 of 10 this season, 1 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
   {
    "lane": "value",
    "sport": "nba",
@@ -552,6 +602,30 @@
    "gate_evidence": "cleared 21 of 27 this season, 8 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 17; minutes tonight -1.8",
    "parlay_ok": true,
    "team_spread": -3.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nfl",
+   "game": "WSH @ MIN",
+   "start_utc": "2026-12-27T01:00Z",
+   "event_id": "401873147",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "MIN to win",
+   "book": "fanduel",
+   "price": -335,
+   "p": 0.7406,
+   "p_mkt": 0.7406,
+   "basis": "all-books fair (8 books)",
+   "flags": [],
+   "anchor_only": true,
+   "tier": "Straight",
+   "decimal": 1.299,
+   "edge": -0.038,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   },
   {
    "lane": "likely",
@@ -1655,6 +1729,30 @@
    "gate_evidence": "cleared 15 of 25 this season, 6 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 8; minutes tonight +2.3 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
    "team_spread": 5.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nfl",
+   "game": "WSH @ MIN",
+   "start_utc": "2026-12-27T01:00Z",
+   "event_id": "401873147",
+   "kind": "prop",
+   "player": "Jayden Daniels",
+   "stat": "pass_tds",
+   "line": 0.5,
+   "side": "over",
+   "bet": "Jayden Daniels over 0.5 pass TDs",
+   "book": "fanduel",
+   "price": -215,
+   "p": 0.6505,
+   "p_mkt": 0.6505,
+   "basis": "all-books fair (7 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.465,
+   "edge": -0.047,
+   "gate_evidence": "cleared 8 of 12 this season, 2 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
   },
   {
    "lane": "likely",
@@ -2987,7 +3085,7 @@
    "min_price_boost50": 217,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -3026,7 +3124,7 @@
    "min_price_boost50": 111,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -3065,7 +3163,7 @@
    "min_price_boost50": 114,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -3114,7 +3212,7 @@
    "min_price_boost50": 167,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -3151,7 +3249,7 @@
    "ev": -0.1104,
    "ev_boost30": 0.0883,
    "ev_boost50": 0.2208,
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -3188,7 +3286,7 @@
    "ev": -0.1417,
    "ev_boost30": 0.0442,
    "ev_boost50": 0.1681,
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -3417,6 +3515,56 @@
   }
  ],
  "candidates": [
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "CIN @ IND",
+   "start_utc": "2026-12-26T21:30Z",
+   "bet": "Ashton Dulin anytime TD",
+   "event_id": "401873145",
+   "kind": "td",
+   "player": "Ashton Dulin",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 800,
+   "p": 0.125,
+   "p_mkt": 0.125,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 9.0,
+   "edge": 0.125,
+   "gate_evidence": "cleared 1 of 10 this season, 0 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "CIN @ IND",
+   "start_utc": "2026-12-26T21:30Z",
+   "bet": "Anthony Gould anytime TD",
+   "event_id": "401873145",
+   "kind": "td",
+   "player": "Anthony Gould",
+   "stat": "anytime_td",
+   "line": 0.0,
+   "side": "yes",
+   "book": "fanduel",
+   "price": 480,
+   "p": 0.1818,
+   "p_mkt": 0.1818,
+   "one_sided": true,
+   "basis": "median of 4 other books, margin left in",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 5.8,
+   "edge": 0.0544,
+   "gate_evidence": "cleared 1 of 10 this season, 1 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
   {
    "lane": "value",
    "sport": "nba",
@@ -3743,6 +3891,30 @@
    "gate_evidence": "cleared 21 of 27 this season, 8 of 10 in the last 10; minutes 20 a game, fewest in the last 5: 17; minutes tonight -1.8",
    "parlay_ok": true,
    "team_spread": -3.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nfl",
+   "game": "WSH @ MIN",
+   "start_utc": "2026-12-27T01:00Z",
+   "event_id": "401873147",
+   "kind": "game",
+   "market": "moneyline",
+   "line": 0.0,
+   "side": "home",
+   "bet": "MIN to win",
+   "book": "fanduel",
+   "price": -335,
+   "p": 0.7406,
+   "p_mkt": 0.7406,
+   "basis": "all-books fair (8 books)",
+   "flags": [],
+   "anchor_only": true,
+   "tier": "Straight",
+   "decimal": 1.299,
+   "edge": -0.038,
+   "gate_evidence": "team line: needs injury, rest and form checks by hand",
+   "parlay_ok": false
   },
   {
    "lane": "likely",
@@ -4846,6 +5018,30 @@
    "gate_evidence": "cleared 15 of 25 this season, 6 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 8; minutes tonight +2.3 (minutes moved: straight only, after a role check)",
    "parlay_ok": false,
    "team_spread": 5.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nfl",
+   "game": "WSH @ MIN",
+   "start_utc": "2026-12-27T01:00Z",
+   "event_id": "401873147",
+   "kind": "prop",
+   "player": "Jayden Daniels",
+   "stat": "pass_tds",
+   "line": 0.5,
+   "side": "over",
+   "bet": "Jayden Daniels over 0.5 pass TDs",
+   "book": "fanduel",
+   "price": -215,
+   "p": 0.6505,
+   "p_mkt": 0.6505,
+   "basis": "all-books fair (7 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.465,
+   "edge": -0.047,
+   "gate_evidence": "cleared 8 of 12 this season, 2 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
   },
   {
    "lane": "likely",
@@ -6178,7 +6374,7 @@
    "min_price_boost50": 217,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -6217,7 +6413,7 @@
    "min_price_boost50": 111,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -6256,7 +6452,7 @@
    "min_price_boost50": 114,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -6305,7 +6501,7 @@
    "min_price_boost50": 167,
    "boost_needed": "30% or 50%",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -6342,7 +6538,7 @@
    "ev": -0.1104,
    "ev_boost30": 0.0883,
    "ev_boost50": 0.2208,
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -6379,7 +6575,7 @@
    "ev": -0.1417,
    "ev_boost30": 0.0442,
    "ev_boost50": 0.1681,
-   "first_shown": "2026-12-26T11:42:12Z",
+   "first_shown": "2026-12-26T11:46:32Z",
    "changed": ""
   },
   {
@@ -6608,6 +6804,32 @@
   }
  ],
  "cut_by_checks": [
+  {
+   "lane": "value",
+   "sport": "nfl",
+   "game": "WSH @ MIN",
+   "start_utc": "2026-12-27T01:00Z",
+   "bet": "Kirk Cousins under 0.5 INTs",
+   "book": "fanduel",
+   "price": 128,
+   "event_id": "401873147",
+   "kind": "prop",
+   "market": null,
+   "player": "Kirk Cousins",
+   "stat": "ints",
+   "line": 0.5,
+   "side": "under",
+   "p": 0.4614,
+   "p_mkt": 0.4614,
+   "basis": "other books' fair price (6 books)",
+   "flags": [],
+   "tier": "Value",
+   "decimal": 2.28,
+   "edge": 0.052,
+   "gate_evidence": "cleared 4 of 15 this season, 0 of 5 in the last 5; role check by hand",
+   "parlay_ok": false,
+   "gate_cut": "own record 27% vs 46% given (more than 10% below)"
+  },
   {
    "lane": "value",
    "sport": "nba",
@@ -13001,6 +13223,31 @@
    "gate_evidence": "cleared 19 of 31 this season, 6 of 10 in the last 10; minutes 34 a game, fewest in the last 5: 29; minutes tonight -3.2",
    "parlay_ok": false,
    "gate_cut": "over on a player losing -3.2 minutes"
+  },
+  {
+   "lane": "likely",
+   "sport": "nfl",
+   "game": "WSH @ MIN",
+   "start_utc": "2026-12-27T01:00Z",
+   "event_id": "401873147",
+   "kind": "prop",
+   "player": "Van Jefferson",
+   "stat": "receptions",
+   "line": 0.5,
+   "side": "over",
+   "bet": "Van Jefferson over 0.5 receptions",
+   "book": "fanduel",
+   "price": -230,
+   "p": 0.6504,
+   "p_mkt": 0.6504,
+   "basis": "all-books fair (4 books)",
+   "flags": [],
+   "tier": "Straight",
+   "decimal": 1.435,
+   "edge": -0.0667,
+   "gate_evidence": "cleared 3 of 6 this season, 3 of 5 in the last 5; role check by hand",
+   "parlay_ok": false,
+   "gate_cut": "own record 50% vs 65% given (more than 10% below)"
   },
   {
    "lane": "likely",
