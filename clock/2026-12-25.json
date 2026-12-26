@@ -179,14 +179,16 @@
   "2026-12-26T01:06:09Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-26T01:10:16Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-26T01:16:23Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
-  "2026-12-26T02:04:04Z hand-over to a fresh clock run"
+  "2026-12-26T02:04:04Z hand-over to a fresh clock run",
+  "2026-12-26T02:04:46Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-26T02:35:09Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-26T01:59:58Z",
+   "nba": "2026-12-26T02:35:09Z",
    "nfl": "2026-12-26T01:06:09Z"
   },
-  "fired": "2026-12-25T22:13:03Z",
+  "fired": "2026-12-26T02:35:09Z",
   "seen": {
    "094c71755c": "094c71755c",
    "0a9950a3cb": "50aa894921",
@@ -194,7 +196,7 @@
    "1eb9e8fe8b": "1eb9e8fe8b",
    "2062a0cb1d": "8a193229de",
    "210d049d36": "bd4aef17ae",
-   "2164ec050f": "1801720122",
+   "2164ec050f": "2164ec050f",
    "2303dbf2bb": "333f8e8281",
    "25f36f24b1": "25f36f24b1",
    "2801958df2": "2801958df2",
