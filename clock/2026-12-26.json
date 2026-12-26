@@ -30,7 +30,8 @@
   "2026-12-26T12:18:00Z fclose@2026-12-26T12:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-26T13:15:28Z hand-over to a fresh clock run",
   "2026-12-26T13:16:11Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
-  "2026-12-26T14:02:46Z news watch: 4 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
+  "2026-12-26T14:02:46Z news watch: 4 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
+  "2026-12-26T14:05:54Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -45,5 +46,5 @@
    "c0d2b62b8b": "c61e4e7e3d"
   }
  },
- "watch": "5fef5c392075a038584b2be951323ea086d8e6ea"
+ "watch": "a3ab952872209b7e7ce6c400009616b8eb842f55"
 }
