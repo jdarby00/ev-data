@@ -11,7 +11,8 @@
   "lcheck@2026-12-27T13:20:00Z": "2026-12-27T13:20:00Z",
   "mscreen_0645": "2026-12-27T11:45:01Z",
   "mscreen_1030": "2026-12-27T15:30:01Z",
-  "record_0640": "2026-12-27T11:40:02Z"
+  "record_0640": "2026-12-27T11:40:02Z",
+  "sgo_1045": "2026-12-27T15:45:01Z"
  },
  "log": [
   "2026-12-27T05:04:44Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
@@ -52,11 +53,12 @@
   "2026-12-27T15:34:07Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
   "2026-12-27T15:36:15Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-27T15:40:01Z boosts_1040: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
-  "2026-12-27T15:40:04Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)"
+  "2026-12-27T15:40:04Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
+  "2026-12-27T15:45:01Z sgo_1045: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)"
  ],
  "news": {
   "at": {
-   "soccer": "2026-12-27T15:39:21Z"
+   "soccer": "2026-12-27T15:44:10Z"
   },
   "fired": "2026-12-27T15:34:07Z",
   "seen": {
@@ -64,5 +66,5 @@
    "62645aaf13": "258b220337"
   }
  },
- "watch": "9cefde3e75552caa581d027c9cad4e93d7928a2d"
+ "watch": "9b5706583bb6202bdfa59a571e9cc1e3aa6bdb67"
 }
