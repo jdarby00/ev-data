@@ -1,6 +1,6 @@
 # NBA board, 2026-12-27
 
-Slate updated 2026-12-27 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-27 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -59,7 +59,7 @@ Line: HOU -17.5, total 218.5 (DraftKings).
 | Steven Adams | – | 12.8 (3) → 14.2 (6.5) | 3.8/3.8 → 3 (0–8) | 6/5.2 → 5 (2–10) | 0.6/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 10 (2–19) |
 
 ## WSH @ CLE, 18:00 ET
-Line: CLE -9.5, total 228.5 (DraftKings).
+Line: CLE -10.5, total 228.5 (DraftKings).
 **WSH** (back-to-back). Out: Kyshawn George, Justin Champagnie. Freed minutes: 52.3. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
 - Without Justin Champagnie: Will Riley min +12.2, pts +4.6, reb +1.7, ast +0.8 (n=26 vs 3)
 - Without Justin Champagnie: Bub Carrington min -6.2, pts -3.2, reb +0.5, ast -0.6 (n=22 vs 4)
@@ -68,11 +68,11 @@ Line: CLE -9.5, total 228.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| AJ Dybantsa | – | 35 (1.4) → 34.6 (26.9) | 18.8/17.4 → 17 (8–26) | 5.8/7.1 → 6 (3–10) | 4.4/3.2 → 3 (1–7) | 1/1.1 → 1 (0–3) | 26 (15–39) |
-| Anthony Davis | – | 34.2 (2.6) → 34.5 (26.8) | 21.2/24.3 → 22 (12–33) | 13.6/11.3 → 12 (7–19) | 2/2.5 → 3 (1–5) | 0.4/0.6 → 0 (0–1) | 37 (23–53) |
-| Trae Young | – | 34.2 (1.6) → 33.1 (25.4) | 15.6/17.2 → 18 (9–28) | 3.4/2.7 → 3 (1–5) | 9.2/8.9 → 9 (5–15) | 2.2/2.3 → 2 (0–4) | 31 (18–45) |
+| AJ Dybantsa | – | 35 (1.4) → 33.1 (25.4) | 18.8/17.4 → 16 (8–25) | 5.8/7.1 → 6 (3–10) | 4.4/3.2 → 3 (1–6) | 1/1.1 → 1 (0–3) | 25 (14–38) |
+| Anthony Davis | – | 34.2 (2.6) → 33 (25.3) | 21.2/24.3 → 21 (11–32) | 13.6/11.3 → 12 (7–18) | 2/2.5 → 2 (1–5) | 0.4/0.6 → 0 (0–1) | 36 (22–51) |
+| Trae Young | – | 34.2 (1.6) → 31.6 (23.9) | 15.6/17.2 → 17 (9–27) | 3.4/2.7 → 3 (1–5) | 9.2/8.9 → 9 (4–14) | 2.2/2.3 → 2 (0–4) | 29 (17–43) |
 | Kyshawn George | Out | 33.6 (2.8) | 18.8/17.6 | 3.6/4.7 | 3.2/4.2 | 2/2.4 | – |
-| Alex Sarr | – | 29.4 (4.6) → 28.2 (20.5) | 14.8/10.9 → 15 (7–23) | 6.6/6.2 → 7 (3–11) | 1.4/1.6 → 2 (0–4) | 2.8/1.4 → 2 (0–4) | 23 (12–36) |
+| Alex Sarr | – | 29.4 (4.6) → 26.7 (19) | 14.8/10.9 → 14 (6–22) | 6.6/6.2 → 6 (3–11) | 1.4/1.6 → 2 (0–4) | 2.8/1.4 → 1 (0–4) | 22 (11–34) |
 | Will Riley | Day-To-Day | 28.8 (7.1) → 26.1 (17) | 11.4/5.4 → 11 (4–19) | 3.4/1.5 → 3 (1–6) | 1.6/0.7 → 2 (0–4) | 1.6/0.7 → 1 (0–3) | 16 (7–27) |
 | Bilal Coulibaly | – | 21.4 (4.1) → 22 (14.3) | 6.2/6.4 → 8 (2–14) | 3/3.5 → 3 (1–6) | 1.4/0.9 → 2 (0–4) | 0.8/0.7 → 1 (0–2) | 12 (5–22) |
 | Justin Champagnie | Out | 18.5 (8.6) | 7.2/7.2 | 7.5/7.5 | 1.2/1.2 | 0.5/0.5 | – |
@@ -88,11 +88,11 @@ Line: CLE -9.5, total 228.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Donovan Mitchell | – | 35 (2.3) → 34.7 (27) | 22.2/25 → 25 (14–37) | 2.8/4.2 → 4 (1–7) | 5.4/5.2 → 5 (2–9) | 2.8/2.6 → 3 (1–5) | 34 (21–49) |
-| James Harden | – | 34.8 (3) → 34.7 (27.1) | 20.8/19.2 → 22 (12–32) | 3.8/4.5 → 4 (1–7) | 8/6.7 → 8 (4–13) | 3.4/2.9 → 3 (1–6) | 34 (20–48) |
-| Evan Mobley | – | 33.8 (4.4) → 33.2 (25.5) | 17/16.4 → 17 (8–26) | 9.8/8.1 → 9 (5–14) | 2.8/3.3 → 3 (1–6) | 1.8/1.8 → 1 (0–3) | 29 (17–43) |
-| Sam Merrill | – | 29.6 (4.7) → 28.1 (20.4) | 11.6/8.8 → 12 (5–20) | 2.4/2.6 → 2 (0–5) | 3.2/2.2 → 2 (1–5) | 3.6/2.1 → 3 (1–6) | 17 (8–27) |
-| Jarrett Allen | – | 28.2 (3.1) → 28.4 (20.7) | 13.4/12.9 → 14 (6–23) | 8.2/8.4 → 8 (4–14) | 2.4/1.9 → 2 (0–4) | 0/0.1 → 0 (0–0) | 25 (13–38) |
+| Donovan Mitchell | – | 35 (2.3) → 33.2 (25.5) | 22.2/25 → 24 (14–36) | 2.8/4.2 → 3 (1–6) | 5.4/5.2 → 5 (2–9) | 2.8/2.6 → 3 (1–5) | 33 (20–48) |
+| James Harden | – | 34.8 (3) → 33.2 (25.6) | 20.8/19.2 → 21 (11–31) | 3.8/4.5 → 4 (1–7) | 8/6.7 → 7 (4–12) | 3.4/2.9 → 3 (1–6) | 32 (19–47) |
+| Evan Mobley | – | 33.8 (4.4) → 31.7 (24) | 17/16.4 → 16 (8–25) | 9.8/8.1 → 8 (4–14) | 2.8/3.3 → 3 (1–6) | 1.8/1.8 → 1 (0–3) | 28 (16–41) |
+| Sam Merrill | – | 29.6 (4.7) → 26.6 (18.9) | 11.6/8.8 → 11 (4–19) | 2.4/2.6 → 2 (0–4) | 3.2/2.2 → 2 (1–5) | 3.6/2.1 → 3 (1–6) | 16 (7–26) |
+| Jarrett Allen | – | 28.2 (3.1) → 26.9 (19.2) | 13.4/12.9 → 13 (6–22) | 8.2/8.4 → 8 (4–13) | 2.4/1.9 → 2 (0–4) | 0/0.1 → 0 (0–0) | 23 (12–36) |
 | Peyton Watson | – | 24 (4.2) → 26 (18.3) | 12.6/11.3 → 12 (5–21) | 3.4/4.2 → 4 (1–7) | 0.8/2 → 1 (0–3) | 0.8/1.2 → 1 (0–3) | 18 (8–29) |
 | Craig Porter Jr. | – | 21.2 (8.6) → 17.8 (6.9) | 5.4/2.6 → 4 (0–9) | 4.6/2.7 → 3 (1–7) | 3.8/2.1 → 3 (0–6) | 0.8/0.2 → 0 (0–2) | 10 (2–21) |
 | Meleek Thomas | – | 19.8 (3.1) → 20 (12.3) | 7.8/11.2 → 8 (2–14) | 2.8/2.6 → 3 (1–6) | 1.2/1.7 → 1 (0–4) | 1.6/2.1 → 1 (0–3) | 12 (4–22) |
@@ -101,7 +101,7 @@ Line: CLE -9.5, total 228.5 (DraftKings).
 | Riley Minix | – | 13.8 (6.2) → 14 (5.5) | 3/3 → 6 (1–13) | 2/2 → 1 (0–3) | 0/0 → 1 (0–2) | 0.5/0.5 → 1 (0–2) | 8 (1–17) |
 
 ## CHA @ MIA, 18:00 ET
-Line: MIA -9.5, total 216.5 (DraftKings).
+Line: MIA -10.5, total 216.5 (DraftKings).
 **CHA** (back-to-back). Out: Naz Reid, Coby White, Moussa Diabate, Kon Knueppel. Freed minutes: 94.4.
 - Without Coby White: Dennis Schroder min +12.9, pts +5.5, reb +0.8, ast +2.9 (n=9 vs 10)
 - Without Moussa Diabate: Ryan Kalkbrenner min +11, pts +1.2, reb +3.1, ast +1.5 (n=5 vs 24)
@@ -111,7 +111,7 @@ Line: MIA -9.5, total 216.5 (DraftKings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Naz Reid | Out | 37.2 (3.3) | 22.6/17.7 | 10.2/8.7 | 3.8/2.6 | 3.2/2.4 | – |
-| Brandon Miller | – | 32.2 (5.9) → 33.1 (25.1) | 18.6/19.5 → 20 (11–31) | 4/4.6 → 5 (2–8) | 4.2/3.1 → 4 (1–7) | 2.2/2.6 → 2 (1–5) | 29 (17–43) |
+| Brandon Miller | – | 32.2 (5.9) → 31.6 (23.6) | 18.6/19.5 → 20 (10–30) | 4/4.6 → 4 (2–8) | 4.2/3.1 → 4 (1–7) | 2.2/2.6 → 2 (1–5) | 28 (16–42) |
 | Grayson Allen | – | 29.4 (8.4) → 28 (17.4) | 13/14 → 14 (5–23) | 3/3.2 → 3 (1–6) | 3.2/3 → 3 (1–6) | 2.2/2.9 → 2 (0–5) | 20 (9–32) |
 | Coby White | Out | 26.4 (6) | 19.4/18.1 | 2/2.5 | 3.8/4.2 | 2.4/2.4 | – |
 | Ryan Kalkbrenner | – | 25.2 (6.5) → 22.7 (14.2) | 8/5 → 7 (1–13) | 8/5.4 → 6 (2–11) | 2.6/1.6 → 1 (0–4) | 0.2/0 → 0 (0–1) | 14 (6–25) |
@@ -126,9 +126,9 @@ Line: MIA -9.5, total 216.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Bam Adebayo | – | 31.2 (5.3) → 31.1 (23.4) | 17.2/19.2 → 18 (9–28) | 9.2/8.5 → 9 (4–14) | 3/3.4 → 3 (1–6) | 0.8/1 → 1 (0–3) | 30 (17–44) |
-| Davion Mitchell | – | 30.8 (5.5) → 30.7 (23) | 11/14.9 → 10 (4–17) | 3.6/2.6 → 3 (1–5) | 7.8/8.7 → 7 (3–12) | 0.8/1.9 → 1 (0–3) | 21 (10–32) |
-| Giannis Antetokounmpo | – | 29.4 (3.1) → 29.8 (22.1) | 27.2/27.2 → 26 (15–39) | 9.8/12.4 → 10 (5–16) | 4/5.1 → 4 (2–8) | 1.2/0.6 → 1 (0–2) | 41 (25–59) |
+| Bam Adebayo | – | 31.2 (5.3) → 29.6 (21.9) | 17.2/19.2 → 17 (8–27) | 9.2/8.5 → 8 (4–13) | 3/3.4 → 3 (1–5) | 0.8/1 → 1 (0–3) | 28 (16–42) |
+| Davion Mitchell | – | 30.8 (5.5) → 29.2 (21.5) | 11/14.9 → 10 (4–17) | 3.6/2.6 → 3 (1–5) | 7.8/8.7 → 7 (3–11) | 0.8/1.9 → 1 (0–3) | 20 (10–31) |
+| Giannis Antetokounmpo | – | 29.4 (3.1) → 28.3 (20.6) | 27.2/27.2 → 25 (14–37) | 9.8/12.4 → 10 (5–15) | 4/5.1 → 4 (2–8) | 1.2/0.6 → 1 (0–2) | 39 (23–57) |
 | Pelle Larsson | – | 26.2 (5) → 25.8 (18.1) | 12.2/10.9 → 11 (4–18) | 3.6/3.1 → 3 (1–6) | 1.8/3 → 2 (1–5) | 1.2/1.2 → 1 (0–2) | 16 (7–27) |
 | Klay Thompson | – | 25.2 (3.6) → 24 (16.4) | 11.8/13.8 → 12 (5–20) | 2.4/2 → 2 (0–4) | 1.4/2.1 → 1 (0–4) | 2.8/3.5 → 3 (1–6) | 16 (7–26) |
 | Nikola Jovic | – | 21 (5.3) → 18.1 (10.4) | 7.8/5.7 → 7 (2–14) | 2.6/2.6 → 3 (1–5) | 3/2.2 → 2 (0–5) | 1.6/1.1 → 1 (0–3) | 12 (4–22) |
@@ -179,7 +179,7 @@ Line: NY -10.5, total 212.5 (DraftKings).
 | Mohamed Diawara | Out | 14 (6.1) | 4.6/3.1 | 2.2/1.9 | 0.8/1.1 | 1.4/0.7 | – |
 
 ## MIL @ ORL, 18:00 ET
-Line: ORL -8.5, total 222.5 (DraftKings).
+Line: ORL -8.5, total 221.5 (DraftKings).
 **MIL** (3 rest days). Out: Jaime Jaquez Jr., Kyle Kuzma, Myles Turner, Ousmane Dieng. Freed minutes: 99.6.
 - Without Jaime Jaquez Jr.: Caris LeVert min +13.3, pts +2.8, reb +1.2, ast +0.5 (n=3 vs 8)
 - Without Kyle Kuzma: Pete Nance min +12.2, pts +2.4, reb +0.8, ast +1.1 (n=6 vs 9)
@@ -305,7 +305,7 @@ Line: DET -1.5, total 218.5 (DraftKings).
 | Ronald Holland II | – | 16.8 (3.2) → 17.8 (10.1) | 10/7 → 8 (2–15) | 3.4/3.6 → 3 (1–7) | 1.4/1.6 → 1 (0–3) | 0.8/0.6 → 0 (0–2) | 13 (4–23) |
 
 ## ATL @ SA, 19:00 ET
-Line: SA -4.5, total 220.5 (DraftKings).
+Line: SA -4.5, total 219.5 (DraftKings).
 **ATL** (back-to-back). Out: Jalen Johnson, Aaron Wiggins, CJ McCollum, Corey Kispert, Asa Newell. Freed minutes: 113.2. Out all season so far (already in the lines): Mouhamed Gueye, Henri Veesaar.
 - Without CJ McCollum: Kingston Flemings min +8.6, pts +2.2, reb +0.9, ast +2.1 (n=14 vs 12)
 - Without Corey Kispert: Kingston Flemings min -8, pts -3.5, reb -0.8, ast -3.1 (n=7 vs 19)
@@ -473,7 +473,7 @@ Line: PHI -9.5, total 220.5 (DraftKings).
 | Jalen Pickett | – | 15.6 (8.2) → 14.9 (4.5) | 5.2/3.6 → 4 (0–10) | 0.8/0.8 → 1 (0–4) | 4/2.5 → 2 (0–6) | 1/0.7 → 1 (0–2) | 9 (0–19) |
 
 ## MEM @ LAL, 21:00 ET
-Line: LAL -2.5, total 220.5 (DraftKings).
+Line: LAL -2.5, total 221.5 (DraftKings).
 **MEM** (back-to-back). Out: Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 57.1. Out all season so far (already in the lines): Richie Saunders.
 - Without GG Jackson: Kris Murray min +11.8, pts +4.5, reb +2.2, ast +1 (n=21 vs 8)
 - Without GG Jackson: Jahmai Mashack min +10.3, pts +0.2, reb +1.9, ast +0.9 (n=16 vs 2)
