@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated_et": "2026-12-27 15:01",
+ "updated_et": "2026-12-27 17:51",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "HOU",
    "away_name": "Oklahoma City Thunder",
    "home_name": "Houston Rockets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "HOU -17.5",
    "spread": -17.5,
    "total": 218.5,
@@ -70,7 +70,7 @@
    "state": "pre",
    "spread_text": "ORL -8.5",
    "spread": -8.5,
-   "total": 221.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -82,8 +82,8 @@
    "away_name": "Utah Jazz",
    "home_name": "Sacramento Kings",
    "state": "pre",
-   "spread_text": "UTAH -2.5",
-   "spread": 2.5,
+   "spread_text": "UTAH -3.5",
+   "spread": 3.5,
    "total": 234.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -98,7 +98,7 @@
    "state": "pre",
    "spread_text": "DET -1.5",
    "spread": -1.5,
-   "total": 218.5,
+   "total": 219.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -110,9 +110,9 @@
    "away_name": "Atlanta Hawks",
    "home_name": "San Antonio Spurs",
    "state": "pre",
-   "spread_text": "SA -4.5",
-   "spread": -4.5,
-   "total": 219.5,
+   "spread_text": "SA -3.5",
+   "spread": -3.5,
+   "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -124,9 +124,9 @@
    "away_name": "Indiana Pacers",
    "home_name": "Denver Nuggets",
    "state": "pre",
-   "spread_text": "DEN -10.5",
-   "spread": -10.5,
-   "total": 233.5,
+   "spread_text": "DEN -12.5",
+   "spread": -12.5,
+   "total": 231.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -154,7 +154,7 @@
    "state": "pre",
    "spread_text": "PHI -9.5",
    "spread": 9.5,
-   "total": 220.5,
+   "total": 219.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -312,18 +312,18 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "Tolu Smith",
+    "status": "Out",
+    "detail": "Smith (knee) has been ruled out for Sunday's game against Portland.",
+    "type": "out",
+    "updated": "2026-12-27T22:20Z"
+   },
+   {
     "player": "Taurean Prince",
     "status": "Out",
     "detail": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
     "type": "out",
     "updated": "2026-12-27T18:43Z"
-   },
-   {
-    "player": "Tolu Smith",
-    "status": "Day-To-Day",
-    "detail": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
-    "type": "day-to-day",
-    "updated": "2026-12-27T18:39Z"
    },
    {
     "player": "John Collins",
@@ -386,6 +386,34 @@
   ],
   "Indiana Pacers": [
    {
+    "player": "T.J. McConnell",
+    "status": "Day-To-Day",
+    "detail": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
+    "type": "day-to-day",
+    "updated": "2026-12-27T20:24Z"
+   },
+   {
+    "player": "Johnny Furphy",
+    "status": "Day-To-Day",
+    "detail": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
+    "type": "day-to-day",
+    "updated": "2026-12-27T20:21Z"
+   },
+   {
+    "player": "Aaron Nesmith",
+    "status": "Out",
+    "detail": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.",
+    "type": "out",
+    "updated": "2026-12-27T20:17Z"
+   },
+   {
+    "player": "Pascal Siakam",
+    "status": "Out",
+    "detail": "Siakam (personal) has been ruled out for Sunday's game at Denver.",
+    "type": "out",
+    "updated": "2026-12-27T20:09Z"
+   },
+   {
     "player": "Tyrese Haliburton",
     "status": "Out",
     "detail": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
@@ -409,18 +437,32 @@
   ],
   "LA Clippers": [
    {
-    "player": "Darius Garland",
+    "player": "Baba Miller",
     "status": "Day-To-Day",
-    "detail": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+    "detail": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
     "type": "day-to-day",
-    "updated": "2026-12-27T06:01Z"
+    "updated": "2026-12-27T21:26Z"
    },
    {
     "player": "Isaiah Jackson",
     "status": "Out",
-    "detail": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+    "detail": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia.",
     "type": "out",
-    "updated": "2026-12-26T01:37Z"
+    "updated": "2026-12-27T21:23Z"
+   },
+   {
+    "player": "Brandon Ingram",
+    "status": "Out",
+    "detail": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.",
+    "type": "out",
+    "updated": "2026-12-27T21:20Z"
+   },
+   {
+    "player": "Darius Garland",
+    "status": "Out",
+    "detail": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia.",
+    "type": "out",
+    "updated": "2026-12-27T21:18Z"
    },
    {
     "player": "Bradley Beal",
@@ -455,11 +497,25 @@
   ],
   "Memphis Grizzlies": [
    {
+    "player": "Scotty Pippen Jr.",
+    "status": "Day-To-Day",
+    "detail": "Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
+    "type": "day-to-day",
+    "updated": "2026-12-27T21:10Z"
+   },
+   {
     "player": "Quinten Post",
     "status": "Out",
-    "detail": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+    "detail": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
     "type": "out",
-    "updated": "2026-12-26T01:09Z"
+    "updated": "2026-12-27T21:08Z"
+   },
+   {
+    "player": "Kris Murray",
+    "status": "Day-To-Day",
+    "detail": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
+    "type": "day-to-day",
+    "updated": "2026-12-27T21:06Z"
    },
    {
     "player": "Karim Lopez",
@@ -587,13 +643,6 @@
     "updated": "2026-12-26T21:39Z"
    },
    {
-    "player": "Landry Shamet",
-    "status": "Out",
-    "detail": "Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
-    "type": "out",
-    "updated": "2026-12-26T21:36Z"
-   },
-   {
     "player": "Miles McBride",
     "status": "Out",
     "detail": "McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
@@ -675,13 +724,6 @@
     "updated": "2026-12-27T16:57Z"
    },
    {
-    "player": "Kevin Porter Jr.",
-    "status": "Day-To-Day",
-    "detail": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
-    "type": "day-to-day",
-    "updated": "2026-12-27T16:53Z"
-   },
-   {
     "player": "Franz Wagner",
     "status": "Out",
     "detail": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
@@ -725,6 +767,13 @@
    }
   ],
   "Philadelphia 76ers": [
+   {
+    "player": "LeBron James",
+    "status": "Out",
+    "detail": "James (back) has been ruled out for Sunday's game against the Clippers.",
+    "type": "out",
+    "updated": "2026-12-27T21:05Z"
+   },
    {
     "player": "Joel Embiid",
     "status": "Out",
@@ -796,10 +845,17 @@
   "San Antonio Spurs": [
    {
     "player": "Jordan McLaughlin",
+    "status": "Out",
+    "detail": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.",
+    "type": "out",
+    "updated": "2026-12-27T20:52Z"
+   },
+   {
+    "player": "Stephon Castle",
     "status": "Day-To-Day",
-    "detail": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+    "detail": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks.",
     "type": "day-to-day",
-    "updated": "2026-12-27T18:23Z"
+    "updated": "2026-12-27T20:50Z"
    },
    {
     "player": "Victor Wembanyama",
@@ -867,13 +923,6 @@
     "detail": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
     "type": "out",
     "updated": "2026-12-27T17:43Z"
-   },
-   {
-    "player": "Will Riley",
-    "status": "Day-To-Day",
-    "detail": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
-    "type": "day-to-day",
-    "updated": "2026-12-27T17:41Z"
    },
    {
     "player": "Kyshawn George",
@@ -1022,6 +1071,118 @@
    "at_et": "2026-12-27 14:05",
    "team": "Washington Wizards",
    "player": "Anthony Davis",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Detroit Pistons",
+   "player": "Tolu Smith",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Indiana Pacers",
+   "player": "T.J. McConnell",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Indiana Pacers",
+   "player": "Johnny Furphy",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Indiana Pacers",
+   "player": "Aaron Nesmith",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Indiana Pacers",
+   "player": "Pascal Siakam",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "LA Clippers",
+   "player": "Baba Miller",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "LA Clippers",
+   "player": "Brandon Ingram",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "LA Clippers",
+   "player": "Darius Garland",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Memphis Grizzlies",
+   "player": "Scotty Pippen Jr.",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Memphis Grizzlies",
+   "player": "Kris Murray",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "New York Knicks",
+   "player": "Landry Shamet",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Orlando Magic",
+   "player": "Kevin Porter Jr.",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Philadelphia 76ers",
+   "player": "LeBron James",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "San Antonio Spurs",
+   "player": "Jordan McLaughlin",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "San Antonio Spurs",
+   "player": "Stephon Castle",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 17:51",
+   "team": "Washington Wizards",
+   "player": "Will Riley",
    "from": "Day-To-Day",
    "to": "removed from report"
   }
