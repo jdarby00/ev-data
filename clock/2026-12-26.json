@@ -30,6 +30,7 @@
   "fclose:2026-12-26T22:00:00Z": "2026-12-26T21:48:00Z",
   "fclose:2026-12-26T23:00:00Z": "2026-12-26T22:48:00Z",
   "fclose:2026-12-27T00:00:00Z": "2026-12-26T23:48:00Z",
+  "fclose:2026-12-27T01:00:00Z": "2026-12-27T00:48:00Z",
   "fclose@2026-12-26T12:18:00Z": "2026-12-26T12:18:00Z",
   "fclose@2026-12-26T14:48:00Z": "2026-12-26T14:48:01Z",
   "fclose@2026-12-26T17:18:00Z": "2026-12-26T17:18:00Z",
@@ -39,6 +40,7 @@
   "fclose@2026-12-26T21:48:00Z": "2026-12-26T21:48:00Z",
   "fclose@2026-12-26T22:48:00Z": "2026-12-26T22:48:00Z",
   "fclose@2026-12-26T23:48:00Z": "2026-12-26T23:48:00Z",
+  "fclose@2026-12-27T00:48:00Z": "2026-12-27T00:48:00Z",
   "lab_0610": "2026-12-26T11:10:00Z",
   "lab_1435": "2026-12-26T19:35:00Z",
   "lcheck@2026-12-26T11:50:00Z": "2026-12-26T11:50:03Z",
@@ -192,13 +194,15 @@
   "2026-12-26T23:48:00Z fclose@2026-12-26T23:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-26T23:52:00Z recheck_1852: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)",
   "2026-12-26T23:54:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-27T00:26:59Z hand-over to a fresh clock run"
+  "2026-12-27T00:26:59Z hand-over to a fresh clock run",
+  "2026-12-27T00:27:42Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-27T00:48:00Z fclose@2026-12-27T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-27T00:26:31Z",
-   "nfl": "2026-12-27T00:25:30Z",
-   "nhl": "2026-12-27T00:23:28Z",
+   "nba": "2026-12-27T00:47:01Z",
+   "nfl": "2026-12-27T00:46:00Z",
+   "nhl": "2026-12-27T00:43:58Z",
    "soccer": "2026-12-26T19:58:03Z"
   },
   "fired": "2026-12-26T23:40:20Z",
