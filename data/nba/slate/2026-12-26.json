@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated_et": "2026-12-26 17:46",
+ "updated_et": "2026-12-26 19:53",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -25,7 +25,7 @@
    "home": "ATL",
    "away_name": "Charlotte Hornets",
    "home_name": "Atlanta Hawks",
-   "state": "in",
+   "state": "post",
    "spread_text": "ATL -5.5",
    "spread": -5.5,
    "total": 211.5,
@@ -39,7 +39,7 @@
    "home": "UTAH",
    "away_name": "Indiana Pacers",
    "home_name": "Utah Jazz",
-   "state": "in",
+   "state": "post",
    "spread_text": "IND -2.5",
    "spread": 2.5,
    "total": 232.5,
@@ -53,7 +53,7 @@
    "home": "BKN",
    "away_name": "New Orleans Pelicans",
    "home_name": "Brooklyn Nets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BKN -2.5",
    "spread": -2.5,
    "total": 222.5,
@@ -67,7 +67,7 @@
    "home": "ORL",
    "away_name": "Toronto Raptors",
    "home_name": "Orlando Magic",
-   "state": "pre",
+   "state": "in",
    "spread_text": "ORL -3.5",
    "spread": -3.5,
    "total": 216.5,
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "MEM -9.5",
    "spread": 9.5,
-   "total": 222.5,
+   "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -173,25 +173,25 @@
   ],
   "Charlotte Hornets": [
    {
-    "player": "Coby White",
-    "status": "Out",
-    "detail": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-    "type": "out",
-    "updated": "2026-12-26T19:42Z"
+    "player": "Moussa Diabate",
+    "status": "Day-To-Day",
+    "detail": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
+    "type": "day-to-day",
+    "updated": "2026-12-26T23:10Z"
    },
    {
     "player": "Grayson Allen",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
-    "type": "out",
-    "updated": "2026-12-26T19:03Z"
+    "type": "day-to-day",
+    "updated": "2026-12-26T23:09Z"
    },
    {
-    "player": "Moussa Diabate",
-    "status": "Out",
-    "detail": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
-    "type": "out",
-    "updated": "2026-12-25T22:28Z"
+    "player": "Coby White",
+    "status": "Day-To-Day",
+    "detail": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-26T23:08Z"
    },
    {
     "player": "Kon Knueppel",
@@ -203,11 +203,11 @@
   ],
   "Chicago Bulls": [
    {
-    "player": "Noa Essengue",
-    "status": "Day-To-Day",
-    "detail": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit.",
-    "type": "day-to-day",
-    "updated": "2026-12-26T17:50Z"
+    "player": "Jalen Smith",
+    "status": "Out",
+    "detail": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+    "type": "out",
+    "updated": "2026-12-27T00:30Z"
    },
    {
     "player": "Patrick Williams",
@@ -215,43 +215,15 @@
     "detail": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
     "type": "out",
     "updated": "2026-12-26T17:46Z"
-   },
-   {
-    "player": "Caleb Wilson",
-    "status": "Out",
-    "detail": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
-    "type": "out",
-    "updated": "2026-12-26T17:38Z"
-   },
-   {
-    "player": "Jalen Smith",
-    "status": "Out",
-    "detail": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
-    "type": "out",
-    "updated": "2026-12-25T23:13Z"
    }
   ],
   "Dallas Mavericks": [
    {
-    "player": "Tarik Biberovic",
-    "status": "Out",
-    "detail": "Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns.",
-    "type": "out",
-    "updated": "2026-12-26T17:57Z"
-   },
-   {
     "player": "Tobi Lawal",
-    "status": "Day-To-Day",
-    "detail": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.",
-    "type": "day-to-day",
-    "updated": "2026-12-26T17:53Z"
-   },
-   {
-    "player": "Naji Marshall",
-    "status": "Day-To-Day",
-    "detail": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.",
-    "type": "day-to-day",
-    "updated": "2026-12-26T17:44Z"
+    "status": "Out",
+    "detail": "Lawal (ankle) is out for Saturday's game against the Suns.",
+    "type": "out",
+    "updated": "2026-12-27T00:20Z"
    },
    {
     "player": "Kyrie Irving",
@@ -455,13 +427,6 @@
   ],
   "Phoenix Suns": [
    {
-    "player": "Collin Gillespie",
-    "status": "Out",
-    "detail": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
-    "type": "out",
-    "updated": "2026-12-25T23:48Z"
-   },
-   {
     "player": "Dillon Brooks",
     "status": "Out",
     "detail": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
@@ -509,17 +474,10 @@
   "Toronto Raptors": [
    {
     "player": "Jamison Battle",
-    "status": "Day-To-Day",
-    "detail": "Battle (ankle) is considered questionable for Saturday's game against the Magic.",
-    "type": "day-to-day",
-    "updated": "2026-12-25T22:11Z"
-   },
-   {
-    "player": "Jakob Poeltl",
     "status": "Out",
-    "detail": "Poeltl (oblique) is questionable for Saturday's game against Orlando.",
+    "detail": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
     "type": "out",
-    "updated": "2026-12-25T21:55Z"
+    "updated": "2026-12-26T22:59Z"
    },
    {
     "player": "Trayce Jackson-Davis",
@@ -569,17 +527,17 @@
   "Washington Wizards": [
    {
     "player": "Kyshawn George",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "George (groin) has been ruled out for Saturday's game against Portland.",
-    "type": "out",
-    "updated": "2026-12-26T17:07Z"
+    "type": "day-to-day",
+    "updated": "2026-12-26T23:08Z"
    },
    {
     "player": "Anthony Davis",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
-    "type": "out",
-    "updated": "2026-12-26T17:07Z"
+    "type": "day-to-day",
+    "updated": "2026-12-26T23:08Z"
    },
    {
     "player": "Tristan Vukcevic",
@@ -653,6 +611,97 @@
    "player": "Lauri Markkanen",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Charlotte Hornets",
+   "player": "Moussa Diabate",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Charlotte Hornets",
+   "player": "Grayson Allen",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Charlotte Hornets",
+   "player": "Coby White",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Chicago Bulls",
+   "player": "Noa Essengue",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Chicago Bulls",
+   "player": "Caleb Wilson",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Dallas Mavericks",
+   "player": "Tobi Lawal",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Dallas Mavericks",
+   "player": "Tarik Biberovic",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Dallas Mavericks",
+   "player": "Naji Marshall",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Phoenix Suns",
+   "player": "Collin Gillespie",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Toronto Raptors",
+   "player": "Jamison Battle",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Toronto Raptors",
+   "player": "Jakob Poeltl",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Washington Wizards",
+   "player": "Kyshawn George",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-26 19:53",
+   "team": "Washington Wizards",
+   "player": "Anthony Davis",
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }
