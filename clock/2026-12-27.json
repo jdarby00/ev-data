@@ -5,6 +5,8 @@
   "boosts_1040": "2026-12-27T15:40:01Z",
   "box_0520": "2026-12-27T10:20:00Z",
   "cbbscreen_1005": "2026-12-27T15:05:00Z",
+  "close:2026-12-27T18:00:00Z": "2026-12-27T17:48:00Z",
+  "close@2026-12-27T17:48:00Z": "2026-12-27T17:48:00Z",
   "escreen_1040": "2026-12-27T15:40:04Z",
   "fclose:2026-12-27T14:00:00Z": "2026-12-27T13:48:01Z",
   "fclose:2026-12-27T16:30:00Z": "2026-12-27T16:18:00Z",
@@ -81,14 +83,15 @@
   "2026-12-27T17:15:00Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-27T17:23:06Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-27T17:23:06Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-27T17:23:06Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-27T17:23:06Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-27T17:48:00Z close@2026-12-27T17:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-27T17:22:05Z",
-   "nfl": "2026-12-27T17:22:05Z",
-   "nhl": "2026-12-27T17:22:05Z",
-   "soccer": "2026-12-27T17:22:05Z"
+   "nba": "2026-12-27T17:47:24Z",
+   "nfl": "2026-12-27T17:42:21Z",
+   "nhl": "2026-12-27T17:47:24Z",
+   "soccer": "2026-12-27T17:47:24Z"
   },
   "fired": "2026-12-27T16:51:04Z",
   "seen": {
@@ -111,6 +114,7 @@
    "2273adb375": "83dc7e8832",
    "22da5a4400": "22da5a4400",
    "237bf0e0b6": "237bf0e0b6",
+   "240f9e4754": "74bc66256c",
    "267252c434": "267252c434",
    "26bbb1fafb": "f37258b8e8",
    "275803c00f": "162a1c7f39",
@@ -129,6 +133,7 @@
    "4a62c15c1e": "6241876d77",
    "4b7bf131dc": "4b7bf131dc",
    "4e46168175": "4e46168175",
+   "5042c4802e": "5042c4802e",
    "50fc54a789": "830d2d94f0",
    "5316e8921a": "5316e8921a",
    "535ff40dc5": "16428233b6",
@@ -158,6 +163,7 @@
    "7ddf4330cb": "6f2bf91adb",
    "7e466b1347": "e359d797a5",
    "800f15527c": "800f15527c",
+   "8302ea9ddf": "11a017ee1b",
    "83607e5468": "23f32e765d",
    "844a297590": "464833d3ca",
    "844aeaebd9": "5721cb0f17",
@@ -212,6 +218,7 @@
    "d2d4d05d25": "b60c2c8b20",
    "d6952e8329": "a07a776a58",
    "d7d6eec927": "d7d6eec927",
+   "d9aafe0ace": "608bc5d727",
    "dae6a7d916": "ac5eba7556",
    "db607bc108": "b8e39dabfa",
    "dba729f202": "e96d560cbf",
@@ -241,5 +248,5 @@
    "ff773f07c7": "a9b1b49d03"
   }
  },
- "watch": "297d0f06e6fe7c451ca5778089061e94e579dde3"
+ "watch": "5e806ad1b052e6a45eee6aea2479202d905ee0cf"
 }
