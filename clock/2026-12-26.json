@@ -198,13 +198,14 @@
   "2026-12-27T00:26:59Z hand-over to a fresh clock run",
   "2026-12-27T00:27:42Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-27T00:48:00Z fclose@2026-12-27T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-27T02:20:00Z lcheck@2026-12-27T02:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
+  "2026-12-27T02:20:00Z lcheck@2026-12-27T02:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
+  "2026-12-27T02:22:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
    "nba": "2026-12-27T02:18:23Z",
    "nfl": "2026-12-27T00:56:11Z",
-   "nhl": "2026-12-27T02:15:21Z",
+   "nhl": "2026-12-27T02:20:04Z",
    "soccer": "2026-12-26T19:58:03Z"
   },
   "fired": "2026-12-26T23:40:20Z",
@@ -358,5 +359,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "315a404f20b914f2b666b562474ba9ec293d38a5"
+ "watch": "76d5063355e45920f3f7f2ae3bad6b384d2ce57c"
 }
