@@ -157,13 +157,17 @@
   "2026-12-27T22:49:05Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-27T22:50:03Z hand-over to a fresh clock run",
   "2026-12-27T22:51:09Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
-  "2026-12-27T23:10:00Z news_1810: dispatched jdarby00/dk-odds late-news.yml (HTTP 204)"
+  "2026-12-27T23:10:00Z news_1810: dispatched jdarby00/dk-odds late-news.yml (HTTP 204)",
+  "2026-12-27T23:18:11Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-27T23:18:11Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-27T23:18:11Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-27T23:18:11Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-27T23:06:25Z",
-   "nfl": "2026-12-27T23:05:23Z",
-   "nhl": "2026-12-27T23:05:23Z",
+   "nba": "2026-12-27T23:17:10Z",
+   "nfl": "2026-12-27T23:15:08Z",
+   "nhl": "2026-12-27T23:15:08Z",
    "soccer": "2026-12-27T18:58:09Z"
   },
   "fired": "2026-12-27T19:03:12Z",
@@ -454,5 +458,5 @@
    "ff773f07c7": "a9b1b49d03"
   }
  },
- "watch": "7f38792aa8fe5ea290c3d2593e96f0963b66b876"
+ "watch": "02b364e277dd56de13f824fd43e4067f471103f3"
 }
