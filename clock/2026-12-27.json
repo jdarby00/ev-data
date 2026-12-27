@@ -2,7 +2,8 @@
  "date": "2026-12-27",
  "done": {
   "box_0520": "2026-12-27T10:20:00Z",
-  "lab_0610": "2026-12-27T11:10:00Z"
+  "lab_0610": "2026-12-27T11:10:00Z",
+  "record_0640": "2026-12-27T11:40:02Z"
  },
  "log": [
   "2026-12-27T05:04:44Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
@@ -23,7 +24,9 @@
   "2026-12-27T11:25:12Z push market-screen (request): dispatched jdarby00/ev-data ops.yml market-screen (request) (HTTP 204)",
   "2026-12-27T11:28:17Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-27T11:28:17Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-27T11:38:30Z hand-over to a fresh clock run"
+  "2026-12-27T11:38:30Z hand-over to a fresh clock run",
+  "2026-12-27T11:39:14Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-27T11:40:02Z record_0640: dispatched jdarby00/ev-data ops.yml record (HTTP 204)"
  ],
  "news": {
   "at": {
