@@ -46,16 +46,17 @@
   "2026-12-27T13:48:01Z fclose@2026-12-27T13:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-27T15:05:00Z cbbscreen_1005: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)",
   "2026-12-27T15:30:01Z mscreen_1030: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)",
-  "2026-12-27T15:34:07Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-27T15:34:07Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-27T15:34:07Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "soccer": "2026-12-27T15:29:26Z"
+   "soccer": "2026-12-27T15:34:07Z"
   },
-  "fired": "2026-12-27T13:01:19Z",
+  "fired": "2026-12-27T15:34:07Z",
   "seen": {
    "5ad641a8f1": "bdb7990c33",
-   "62645aaf13": "62645aaf13"
+   "62645aaf13": "258b220337"
   }
  },
  "watch": "9dd6ef6eb200b9ad6a4713525013df609b7ce6d7"
