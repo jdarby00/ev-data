@@ -1,6 +1,6 @@
 # NBA board, 2026-12-27
 
-Slate updated 2026-12-27 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-27 15:01 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -59,7 +59,7 @@ Line: HOU -17.5, total 218.5 (DraftKings).
 | Steven Adams | – | 12.8 (3) → 14.2 (6.5) | 3.8/3.8 → 3 (0–8) | 6/5.2 → 5 (2–10) | 0.6/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 10 (2–19) |
 
 ## WSH @ CLE, 18:00 ET
-Line: CLE -10.5, total 228.5 (DraftKings).
+Line: CLE -10.5, total 227.5 (DraftKings).
 **WSH** (back-to-back). Out: Kyshawn George, Justin Champagnie. Freed minutes: 52.3. Out all season so far (already in the lines): Tristan Vukcevic, Jamir Watkins.
 - Without Justin Champagnie: Will Riley min +12.2, pts +4.6, reb +1.7, ast +0.8 (n=26 vs 3)
 - Without Justin Champagnie: Bub Carrington min -6.2, pts -3.2, reb +0.5, ast -0.6 (n=22 vs 4)
@@ -473,7 +473,7 @@ Line: PHI -9.5, total 220.5 (DraftKings).
 | Jalen Pickett | – | 15.6 (8.2) → 14.9 (4.5) | 5.2/3.6 → 4 (0–10) | 0.8/0.8 → 1 (0–4) | 4/2.5 → 2 (0–6) | 1/0.7 → 1 (0–2) | 9 (0–19) |
 
 ## MEM @ LAL, 21:00 ET
-Line: LAL -2.5, total 221.5 (DraftKings).
+Line: LAL -2.5, total 222.5 (DraftKings).
 **MEM** (back-to-back). Out: Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 57.1. Out all season so far (already in the lines): Richie Saunders.
 - Without GG Jackson: Kris Murray min +11.8, pts +4.5, reb +2.2, ast +1 (n=21 vs 8)
 - Without GG Jackson: Jahmai Mashack min +10.3, pts +0.2, reb +1.9, ast +0.9 (n=16 vs 2)
