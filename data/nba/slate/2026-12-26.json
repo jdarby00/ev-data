@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated_et": "2026-12-26 19:53",
+ "updated_et": "2026-12-26 20:53",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -53,7 +53,7 @@
    "home": "BKN",
    "away_name": "New Orleans Pelicans",
    "home_name": "Brooklyn Nets",
-   "state": "in",
+   "state": "post",
    "spread_text": "BKN -2.5",
    "spread": -2.5,
    "total": 222.5,
@@ -81,7 +81,7 @@
    "home": "CHI",
    "away_name": "Detroit Pistons",
    "home_name": "Chicago Bulls",
-   "state": "pre",
+   "state": "in",
    "spread_text": "DET -4.5",
    "spread": 4.5,
    "total": 225.5,
@@ -95,7 +95,7 @@
    "home": "DAL",
    "away_name": "Phoenix Suns",
    "home_name": "Dallas Mavericks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "DAL -2.5",
    "spread": -2.5,
    "total": 220.5,
@@ -112,8 +112,8 @@
    "state": "pre",
    "spread_text": "MEM -9.5",
    "spread": 9.5,
-   "total": 221.5,
-   "odds_source": "DraftKings",
+   "total": 222.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -256,6 +256,13 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "John Collins",
+    "status": "Out",
+    "detail": "Collins exited to the locker room during Saturday's game against the Bulls due to a lower body injury, Coty M. Davis of The Detroit News reports.",
+    "type": "out",
+    "updated": "2026-12-27T01:46Z"
+   },
+   {
     "player": "Cade Cunningham",
     "status": "Out",
     "detail": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
@@ -376,6 +383,13 @@
   ],
   "Orlando Magic": [
    {
+    "player": "Kevin Porter Jr.",
+    "status": "Out",
+    "detail": "Porter (hip) won't return to Saturday's game against Toronto.",
+    "type": "out",
+    "updated": "2026-12-27T01:39Z"
+   },
+   {
     "player": "Jase Richardson",
     "status": "Out",
     "detail": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
@@ -426,6 +440,13 @@
    }
   ],
   "Phoenix Suns": [
+   {
+    "player": "Ryan Dunn",
+    "status": "Day-To-Day",
+    "detail": "Dunn exited to the locker room during Saturday's game against the Mavericks after limping badly on his left ankle, Ron Harrod Jr. reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-27T01:40Z"
+   },
    {
     "player": "Dillon Brooks",
     "status": "Out",
@@ -701,6 +722,27 @@
    "team": "Washington Wizards",
    "player": "Anthony Davis",
    "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-26 20:53",
+   "team": "Detroit Pistons",
+   "player": "John Collins",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-26 20:53",
+   "team": "Orlando Magic",
+   "player": "Kevin Porter Jr.",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-26 20:53",
+   "team": "Phoenix Suns",
+   "player": "Ryan Dunn",
+   "from": "not listed",
    "to": "Day-To-Day"
   }
  ]
