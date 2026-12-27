@@ -1,6 +1,8 @@
 {
  "date": "2026-12-27",
- "done": {},
+ "done": {
+  "box_0520": "2026-12-27T10:20:00Z"
+ },
  "log": [
   "2026-12-27T05:04:44Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-27T05:08:50Z push autocard (boosts): dispatched jdarby00/ev-data ops.yml autocard (boosts) (HTTP 204)",
@@ -14,7 +16,8 @@
   "2026-12-27T06:03:28Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-27T06:44:58Z push market-screen (request): dispatched jdarby00/ev-data ops.yml market-screen (request) (HTTP 204)",
   "2026-12-27T06:44:58Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
-  "2026-12-27T06:48:03Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)"
+  "2026-12-27T06:48:03Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
+  "2026-12-27T10:20:00Z box_0520: dispatched jdarby00/ev-data nba.yml (HTTP 204)"
  ],
- "watch": "c4df5e1d038ea0ce505658ec6c91dde0d82f5a03"
+ "watch": "48d9bfb51ebb070d3be5f3eca099dec1f960daa6"
 }
