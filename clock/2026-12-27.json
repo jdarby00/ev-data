@@ -23,12 +23,14 @@
   "fclose:2026-12-27T20:30:00Z": "2026-12-27T20:18:00Z",
   "fclose:2026-12-27T21:25:00Z": "2026-12-27T21:13:00Z",
   "fclose:2026-12-27T23:00:00Z": "2026-12-27T22:48:02Z",
+  "fclose:2026-12-28T00:00:00Z": "2026-12-27T23:48:01Z",
   "fclose@2026-12-27T13:48:00Z": "2026-12-27T13:48:01Z",
   "fclose@2026-12-27T16:18:00Z": "2026-12-27T16:18:00Z",
   "fclose@2026-12-27T18:48:00Z": "2026-12-27T18:48:00Z",
   "fclose@2026-12-27T20:18:00Z": "2026-12-27T20:18:00Z",
   "fclose@2026-12-27T21:13:00Z": "2026-12-27T21:13:00Z",
   "fclose@2026-12-27T22:48:00Z": "2026-12-27T22:48:02Z",
+  "fclose@2026-12-27T23:48:00Z": "2026-12-27T23:48:01Z",
   "lab_0610": "2026-12-27T11:10:00Z",
   "lab_1435": "2026-12-27T19:35:00Z",
   "lcheck@2026-12-27T13:20:00Z": "2026-12-27T13:20:00Z",
@@ -164,13 +166,14 @@
   "2026-12-27T23:18:11Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-27T23:18:11Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-27T23:20:00Z recheck_1820: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)",
-  "2026-12-27T23:22:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-27T23:22:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-27T23:48:01Z fclose@2026-12-27T23:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-27T23:17:10Z",
-   "nfl": "2026-12-27T23:15:08Z",
-   "nhl": "2026-12-27T23:20:00Z",
+   "nba": "2026-12-27T23:47:30Z",
+   "nfl": "2026-12-27T23:45:28Z",
+   "nhl": "2026-12-27T23:45:28Z",
    "soccer": "2026-12-27T18:58:09Z"
   },
   "fired": "2026-12-27T19:03:12Z",
@@ -189,6 +192,7 @@
    "09cae14a9b": "094d2333a5",
    "0a6802344d": "0a6802344d",
    "0c1788ccdb": "0c1788ccdb",
+   "0c38b296ed": "0c38b296ed",
    "0d4000f37f": "0d4000f37f",
    "0ec9e6a1ce": "0ec9e6a1ce",
    "1011544587": "1011544587",
@@ -461,5 +465,5 @@
    "ff773f07c7": "a9b1b49d03"
   }
  },
- "watch": "3944512359e98e4423e976df4595c840f3573605"
+ "watch": "280cd4d3c0931ef321b6ed0d1c0e8d0438959c7f"
 }
