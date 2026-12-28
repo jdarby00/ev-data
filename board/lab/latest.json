@@ -1,129 +1,129 @@
 {
- "built_at": "2026-12-27T19:37:30Z",
- "candidates": 28048,
+ "built_at": "2026-12-28T11:12:50Z",
+ "candidates": 28296,
  "slices": {
   "all": {
-   "n": 28048,
-   "settled": 25467,
-   "win_rate": 0.6468,
+   "n": 28296,
+   "settled": 26335,
+   "win_rate": 0.6469,
    "avg_chance": 0.6454,
-   "roi": -0.0436,
+   "roi": -0.0435,
    "roi_90_iid": [
-    -0.0512,
+    -0.051,
     -0.0361
    ],
    "roi_90": [
-    -0.0533,
-    -0.034
+    -0.0528,
+    -0.0341
    ],
-   "roi_games": 331,
-   "clv_n": 8461,
-   "clv": -0.0472,
+   "roi_games": 343,
+   "clv_n": 8508,
+   "clv": -0.0468,
    "clv_90_iid": [
-    -0.0485,
-    -0.0459
+    -0.0481,
+    -0.0455
    ],
    "clv_90": [
-    -0.0495,
-    -0.045
+    -0.049,
+    -0.0446
    ],
-   "clv_games": 437,
-   "move_n": 6711,
+   "clv_games": 447,
+   "move_n": 6758,
    "move": -0.0017,
    "move_90": [
-    -0.0032,
+    -0.0033,
     -0.0003
    ],
-   "move_games": 437
+   "move_games": 447
   },
   "lane = likely": {
-   "n": 23290,
-   "settled": 21546,
+   "n": 23468,
+   "settled": 22283,
    "win_rate": 0.674,
    "avg_chance": 0.6721,
-   "roi": -0.0534,
+   "roi": -0.0535,
    "roi_90_iid": [
     -0.0608,
-    -0.046
+    -0.0462
    ],
    "roi_90": [
-    -0.0645,
-    -0.0421
+    -0.0647,
+    -0.0428
    ],
-   "roi_games": 331,
-   "clv_n": 4392,
-   "clv": -0.0891,
+   "roi_games": 343,
+   "clv_n": 4404,
+   "clv": -0.089,
    "clv_90_iid": [
-    -0.0905,
-    -0.0877
+    -0.0903,
+    -0.0876
    ],
    "clv_90": [
-    -0.0915,
-    -0.0868
+    -0.0913,
+    -0.0867
    ],
-   "clv_games": 399,
-   "move_n": 2642,
+   "clv_games": 408,
+   "move_n": 2654,
    "move": -0.0053,
    "move_90": [
     -0.0065,
-    -0.0042
+    -0.0041
    ],
-   "move_games": 398,
+   "move_games": 407,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = value": {
-   "n": 1344,
-   "settled": 678,
-   "win_rate": 0.4366,
-   "avg_chance": 0.4772,
-   "roi": -0.0504,
+   "n": 1364,
+   "settled": 706,
+   "win_rate": 0.4433,
+   "avg_chance": 0.4776,
+   "roi": -0.0348,
    "roi_90_iid": [
-    -0.1194,
-    0.0185
+    -0.1025,
+    0.033
    ],
    "roi_90": [
-    -0.1227,
-    0.0179
+    -0.1021,
+    0.0316
    ],
-   "roi_games": 255,
-   "clv_n": 1127,
-   "clv": 0.0383,
+   "roi_games": 263,
+   "clv_n": 1159,
+   "clv": 0.0387,
    "clv_90_iid": [
-    0.0339,
-    0.0428
+    0.0343,
+    0.0431
    ],
    "clv_90": [
-    0.0324,
-    0.0448
+    0.0332,
+    0.0449
    ],
-   "clv_games": 341,
-   "move_n": 1127,
-   "move": -0.0159,
+   "clv_games": 350,
+   "move_n": 1159,
+   "move": -0.0158,
    "move_90": [
-    -0.0232,
+    -0.0235,
     -0.0102
    ],
-   "move_games": 341,
+   "move_games": 350,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "lane = early": {
-   "n": 3414,
-   "settled": 3243,
-   "win_rate": 0.51,
-   "avg_chance": 0.5029,
-   "roi": 0.0228,
+   "n": 3464,
+   "settled": 3346,
+   "win_rate": 0.5093,
+   "avg_chance": 0.5032,
+   "roi": 0.0208,
    "roi_90_iid": [
-    -0.0064,
-    0.0519
+    -0.0079,
+    0.0495
    ],
    "roi_90": [
-    -0.016,
-    0.0588
+    -0.0178,
+    0.0573
    ],
-   "roi_games": 327,
-   "clv_n": 2942,
+   "roi_games": 339,
+   "clv_n": 2945,
    "clv": -0.0175,
    "clv_90_iid": [
     -0.0187,
@@ -133,57 +133,57 @@
     -0.019,
     -0.0158
    ],
-   "clv_games": 315,
-   "move_n": 2942,
+   "clv_games": 316,
+   "move_n": 2945,
    "move": 0.007,
    "move_90": [
     0.0056,
     0.0085
    ],
-   "move_games": 315,
+   "move_games": 316,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = soccer": {
    "n": 39,
    "settled": 0,
-   "clv_n": 37,
-   "clv": 0.0734,
+   "clv_n": 38,
+   "clv": 0.0709,
    "clv_90_iid": [
-    -0.0095,
-    0.1563
+    -0.0099,
+    0.1517
    ],
    "clv_90": [
-    -0.0224,
-    0.1998
+    -0.0219,
+    0.1988
    ],
-   "clv_games": 27,
-   "move_n": 37,
-   "move": -0.082,
+   "clv_games": 28,
+   "move_n": 38,
+   "move": -0.0795,
    "move_90": [
-    -0.2344,
-    0.0319
+    -0.2307,
+    0.0308
    ],
-   "move_games": 27,
+   "move_games": 28,
    "verdict": "hypothesis (range includes zero)",
    "iid_verdict": null
   },
   "sport = nba": {
-   "n": 27280,
-   "settled": 25467,
-   "win_rate": 0.6468,
+   "n": 27527,
+   "settled": 26335,
+   "win_rate": 0.6469,
    "avg_chance": 0.6454,
-   "roi": -0.0436,
+   "roi": -0.0435,
    "roi_90_iid": [
-    -0.0512,
+    -0.051,
     -0.0361
    ],
    "roi_90": [
-    -0.0533,
-    -0.034
+    -0.0528,
+    -0.0341
    ],
-   "roi_games": 331,
-   "clv_n": 7874,
+   "roi_games": 343,
+   "clv_n": 7880,
    "clv": -0.0543,
    "clv_90_iid": [
     -0.0555,
@@ -193,164 +193,164 @@
     -0.0561,
     -0.0525
    ],
-   "clv_games": 319,
-   "move_n": 6124,
+   "clv_games": 320,
+   "move_n": 6130,
    "move": -0.0002,
    "move_90": [
     -0.0012,
     0.0009
    ],
-   "move_games": 319,
+   "move_games": 320,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nfl": {
-   "n": 729,
+   "n": 730,
    "settled": 0,
-   "clv_n": 550,
-   "clv": 0.0462,
+   "clv_n": 590,
+   "clv": 0.0451,
    "clv_90_iid": [
-    0.0399,
-    0.0526
+    0.039,
+    0.0512
    ],
    "clv_90": [
-    0.0387,
-    0.0542
+    0.0382,
+    0.0531
    ],
-   "clv_games": 91,
-   "move_n": 550,
-   "move": -0.0132,
+   "clv_games": 99,
+   "move_n": 590,
+   "move": -0.0128,
    "move_90": [
-    -0.0185,
-    -0.0068
+    -0.0181,
+    -0.0067
    ],
-   "move_games": 91,
+   "move_games": 99,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "tier = Straight": {
-   "n": 9835,
-   "settled": 9035,
-   "win_rate": 0.6248,
+   "n": 9912,
+   "settled": 9330,
+   "win_rate": 0.6241,
    "avg_chance": 0.6243,
-   "roi": -0.0548,
+   "roi": -0.0559,
    "roi_90_iid": [
-    -0.0675,
-    -0.0421
+    -0.0683,
+    -0.0434
    ],
    "roi_90": [
-    -0.0709,
-    -0.0397
+    -0.0712,
+    -0.0414
    ],
-   "roi_games": 331,
-   "clv_n": 3692,
-   "clv": -0.0869,
+   "roi_games": 343,
+   "clv_n": 3704,
+   "clv": -0.0867,
    "clv_90_iid": [
-    -0.0885,
-    -0.0852
+    -0.0884,
+    -0.0851
    ],
    "clv_90": [
-    -0.0892,
-    -0.0841
+    -0.0891,
+    -0.084
    ],
-   "clv_games": 399,
-   "move_n": 2253,
-   "move": -0.0072,
+   "clv_games": 408,
+   "move_n": 2265,
+   "move": -0.0071,
    "move_90": [
     -0.0107,
     -0.0046
    ],
-   "move_games": 396,
+   "move_games": 405,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "tier = Lean": {
-   "n": 284,
-   "settled": 265,
-   "win_rate": 0.6,
-   "avg_chance": 0.5681,
-   "roi": 0.0666,
+   "n": 293,
+   "settled": 282,
+   "win_rate": 0.5957,
+   "avg_chance": 0.5678,
+   "roi": 0.06,
    "roi_90_iid": [
-    -0.0217,
-    0.1548
+    -0.0258,
+    0.1457
    ],
    "roi_90": [
-    -0.0285,
-    0.1567
+    -0.0338,
+    0.1515
    ],
-   "roi_games": 169,
-   "clv_n": 243,
-   "clv": -0.0212,
+   "roi_games": 177,
+   "clv_n": 244,
+   "clv": -0.021,
    "clv_90_iid": [
-    -0.0261,
-    -0.0162
+    -0.026,
+    -0.0161
    ],
    "clv_90": [
-    -0.0263,
-    -0.0158
+    -0.0259,
+    -0.016
    ],
-   "clv_games": 162,
-   "move_n": 243,
-   "move": -0.0077,
+   "clv_games": 163,
+   "move_n": 244,
+   "move": -0.0075,
    "move_90": [
-    -0.0121,
-    -0.0035
+    -0.0119,
+    -0.0034
    ],
-   "move_games": 162,
+   "move_games": 163,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "tier = Value": {
-   "n": 4467,
-   "settled": 3656,
-   "win_rate": 0.4899,
-   "avg_chance": 0.4934,
-   "roi": 0.006,
+   "n": 4528,
+   "settled": 3770,
+   "win_rate": 0.4905,
+   "avg_chance": 0.4936,
+   "roi": 0.0075,
    "roi_90_iid": [
-    -0.0221,
-    0.0342
+    -0.0203,
+    0.0352
    ],
    "roi_90": [
-    -0.0284,
-    0.039
+    -0.0264,
+    0.04
    ],
-   "roi_games": 327,
-   "clv_n": 3819,
-   "clv": -0.0015,
+   "roi_games": 339,
+   "clv_n": 3853,
+   "clv": -0.001,
    "clv_90_iid": [
-    -0.003,
-    0.0001
+    -0.0026,
+    0.0005
    ],
    "clv_90": [
-    -0.004,
-    0.0012
+    -0.0036,
+    0.0016
    ],
-   "clv_games": 409,
-   "move_n": 3819,
-   "move": 0.0022,
+   "clv_games": 418,
+   "move_n": 3853,
+   "move": 0.0021,
    "move_90": [
-    0.0006,
-    0.0038
+    0.0005,
+    0.0037
    ],
-   "move_games": 409,
+   "move_games": 418,
    "verdict": "hypothesis (range includes zero)",
    "iid_verdict": null
   },
   "tier = Best bet": {
-   "n": 13462,
-   "settled": 12511,
-   "win_rate": 0.7095,
-   "avg_chance": 0.7067,
-   "roi": -0.0524,
+   "n": 13563,
+   "settled": 12953,
+   "win_rate": 0.71,
+   "avg_chance": 0.7066,
+   "roi": -0.0518,
    "roi_90_iid": [
-    -0.0614,
-    -0.0435
+    -0.0606,
+    -0.043
    ],
    "roi_90": [
-    -0.0646,
-    -0.0394
+    -0.0639,
+    -0.0386
    ],
-   "roi_games": 318,
+   "roi_games": 330,
    "clv_n": 707,
    "clv": -0.096,
    "clv_90_iid": [
@@ -373,93 +373,93 @@
    "iid_verdict": "negative CLV"
   },
   "stat/market = moneyline": {
-   "n": 359,
-   "settled": 267,
-   "win_rate": 0.6217,
-   "avg_chance": 0.6754,
-   "roi": -0.1064,
+   "n": 361,
+   "settled": 274,
+   "win_rate": 0.6277,
+   "avg_chance": 0.6766,
+   "roi": -0.0996,
    "roi_90_iid": [
-    -0.1773,
-    -0.0356
+    -0.1691,
+    -0.03
    ],
    "roi_90": [
-    -0.1991,
-    -0.0117
+    -0.1897,
+    -0.0065
    ],
-   "roi_games": 173,
-   "clv_n": 326,
-   "clv": -0.034,
+   "roi_games": 178,
+   "clv_n": 330,
+   "clv": -0.0339,
    "clv_90_iid": [
-    -0.0376,
-    -0.0303
+    -0.0375,
+    -0.0302
    ],
    "clv_90": [
-    -0.0382,
+    -0.038,
     -0.0293
    ],
-   "clv_games": 227,
-   "move_n": 326,
-   "move": 0.0017,
+   "clv_games": 230,
+   "move_n": 330,
+   "move": 0.0018,
    "move_90": [
-    -0.0026,
-    0.0063
+    -0.0023,
+    0.0064
    ],
-   "move_games": 227,
+   "move_games": 230,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = ast": {
-   "n": 3056,
-   "settled": 2848,
-   "win_rate": 0.6303,
-   "avg_chance": 0.6172,
-   "roi": -0.018,
+   "n": 3084,
+   "settled": 2935,
+   "win_rate": 0.629,
+   "avg_chance": 0.6173,
+   "roi": -0.0199,
    "roi_90_iid": [
-    -0.0422,
-    0.0062
+    -0.0438,
+    0.0041
    ],
    "roi_90": [
-    -0.0421,
-    0.0058
+    -0.0435,
+    0.0041
    ],
-   "roi_games": 330,
-   "clv_n": 1394,
-   "clv": -0.0544,
+   "roi_games": 342,
+   "clv_n": 1396,
+   "clv": -0.0542,
    "clv_90_iid": [
-    -0.0573,
-    -0.0514
+    -0.0572,
+    -0.0513
    ],
    "clv_90": [
     -0.0574,
-    -0.0513
+    -0.0511
    ],
-   "clv_games": 310,
-   "move_n": 984,
-   "move": -0.0014,
+   "clv_games": 311,
+   "move_n": 986,
+   "move": -0.0013,
    "move_90": [
-    -0.004,
-    0.0014
+    -0.0039,
+    0.0015
    ],
-   "move_games": 296,
+   "move_games": 297,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = tpm": {
-   "n": 4119,
-   "settled": 3857,
-   "win_rate": 0.6217,
-   "avg_chance": 0.6268,
-   "roi": -0.0567,
+   "n": 4151,
+   "settled": 3974,
+   "win_rate": 0.6228,
+   "avg_chance": 0.627,
+   "roi": -0.0554,
    "roi_90_iid": [
-    -0.077,
-    -0.0364
+    -0.0754,
+    -0.0353
    ],
    "roi_90": [
-    -0.0748,
-    -0.037
+    -0.0732,
+    -0.0361
    ],
-   "roi_games": 331,
-   "clv_n": 2570,
+   "roi_games": 343,
+   "clv_n": 2571,
    "clv": -0.0586,
    "clv_90_iid": [
     -0.0602,
@@ -469,68 +469,68 @@
     -0.0601,
     -0.057
    ],
-   "clv_games": 315,
-   "move_n": 1910,
+   "clv_games": 316,
+   "move_n": 1911,
    "move": -0.0024,
    "move_90": [
-    -0.0037,
+    -0.0036,
     -0.0012
    ],
-   "move_games": 312,
+   "move_games": 313,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = pts": {
-   "n": 4942,
-   "settled": 4632,
-   "win_rate": 0.6479,
-   "avg_chance": 0.6406,
-   "roi": -0.0325,
+   "n": 4989,
+   "settled": 4786,
+   "win_rate": 0.6483,
+   "avg_chance": 0.6407,
+   "roi": -0.0323,
    "roi_90_iid": [
-    -0.0503,
-    -0.0147
+    -0.0498,
+    -0.0148
    ],
    "roi_90": [
-    -0.0497,
-    -0.0157
+    -0.0486,
+    -0.0155
    ],
-   "roi_games": 330,
-   "clv_n": 947,
+   "roi_games": 342,
+   "clv_n": 948,
    "clv": -0.0376,
    "clv_90_iid": [
-    -0.0409,
-    -0.0344
-   ],
-   "clv_90": [
-    -0.041,
+    -0.0408,
     -0.0343
    ],
-   "clv_games": 281,
-   "move_n": 871,
+   "clv_90": [
+    -0.0411,
+    -0.0342
+   ],
+   "clv_games": 282,
+   "move_n": 872,
    "move": 0.0026,
    "move_90": [
     0.0009,
-    0.0044
+    0.0043
    ],
-   "move_games": 272,
+   "move_games": 273,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = reb": {
-   "n": 4268,
-   "settled": 4001,
-   "win_rate": 0.6203,
-   "avg_chance": 0.6258,
-   "roi": -0.0474,
+   "n": 4311,
+   "settled": 4153,
+   "win_rate": 0.6212,
+   "avg_chance": 0.626,
+   "roi": -0.0456,
    "roi_90_iid": [
-    -0.0675,
-    -0.0272
+    -0.0654,
+    -0.0258
    ],
    "roi_90": [
-    -0.0687,
-    -0.0276
+    -0.0656,
+    -0.0259
    ],
-   "roi_games": 328,
+   "roi_games": 340,
    "clv_n": 1463,
    "clv": -0.0524,
    "clv_90_iid": [
@@ -553,56 +553,56 @@
    "iid_verdict": "negative CLV"
   },
   "stat/market = stl": {
-   "n": 461,
-   "settled": 421,
-   "win_rate": 0.6841,
-   "avg_chance": 0.6259,
-   "roi": 0.0377,
+   "n": 464,
+   "settled": 440,
+   "win_rate": 0.6818,
+   "avg_chance": 0.6256,
+   "roi": 0.0366,
    "roi_90_iid": [
-    -0.0201,
-    0.0955
+    -0.0203,
+    0.0934
    ],
    "roi_90": [
-    -0.0294,
-    0.1029
+    -0.0257,
+    0.0985
    ],
-   "roi_games": 202,
-   "clv_n": 401,
+   "roi_games": 212,
+   "clv_n": 402,
    "clv": -0.0569,
    "clv_90_iid": [
     -0.0593,
     -0.0545
    ],
    "clv_90": [
-    -0.0597,
+    -0.0598,
     -0.054
    ],
-   "clv_games": 194,
-   "move_n": 401,
-   "move": -0.0044,
+   "clv_games": 195,
+   "move_n": 402,
+   "move": -0.0045,
    "move_90": [
     -0.0068,
-    -0.002
+    -0.0022
    ],
-   "move_games": 194,
+   "move_games": 195,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = blk": {
    "n": 138,
-   "settled": 121,
-   "win_rate": 0.6942,
-   "avg_chance": 0.6177,
-   "roi": 0.0595,
+   "settled": 125,
+   "win_rate": 0.688,
+   "avg_chance": 0.6183,
+   "roi": 0.0483,
    "roi_90_iid": [
-    -0.0487,
-    0.1677
+    -0.0585,
+    0.155
    ],
    "roi_90": [
-    -0.0716,
-    0.1775
+    -0.0799,
+    0.1662
    ],
-   "roi_games": 83,
+   "roi_games": 86,
    "clv_n": 118,
    "clv": -0.0502,
    "clv_90_iid": [
@@ -625,56 +625,56 @@
    "iid_verdict": "negative CLV"
   },
   "stat/market = pra": {
-   "n": 3267,
-   "settled": 3047,
-   "win_rate": 0.6538,
-   "avg_chance": 0.6529,
-   "roi": -0.0398,
+   "n": 3296,
+   "settled": 3148,
+   "win_rate": 0.6512,
+   "avg_chance": 0.6526,
+   "roi": -0.0437,
    "roi_90_iid": [
-    -0.0613,
-    -0.0182
+    -0.0649,
+    -0.0224
    ],
    "roi_90": [
-    -0.0597,
-    -0.0201
+    -0.0638,
+    -0.0237
    ],
-   "roi_games": 325,
-   "clv_n": 536,
+   "roi_games": 337,
+   "clv_n": 537,
    "clv": -0.0445,
    "clv_90_iid": [
-    -0.0488,
+    -0.0487,
     -0.0403
    ],
    "clv_90": [
-    -0.049,
+    -0.0491,
     -0.0401
    ],
-   "clv_games": 228,
-   "move_n": 503,
+   "clv_games": 229,
+   "move_n": 504,
    "move": 0.0034,
    "move_90": [
     0.0016,
     0.0052
    ],
-   "move_games": 218,
+   "move_games": 219,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = ra": {
-   "n": 1960,
-   "settled": 1825,
-   "win_rate": 0.674,
-   "avg_chance": 0.6826,
-   "roi": -0.0669,
+   "n": 1981,
+   "settled": 1891,
+   "win_rate": 0.6737,
+   "avg_chance": 0.6822,
+   "roi": -0.0673,
    "roi_90_iid": [
-    -0.0923,
-    -0.0416
+    -0.0922,
+    -0.0424
    ],
    "roi_90": [
-    -0.0952,
-    -0.0388
+    -0.0949,
+    -0.0399
    ],
-   "roi_games": 311,
+   "roi_games": 322,
    "clv_n": 123,
    "clv": -0.1055,
    "clv_90_iid": [
@@ -697,140 +697,140 @@
    "iid_verdict": "negative CLV"
   },
   "stat/market = anytime_td": {
-   "n": 574,
+   "n": 575,
    "settled": 0,
-   "clv_n": 427,
-   "clv": 0.0687,
+   "clv_n": 454,
+   "clv": 0.068,
    "clv_90_iid": [
-    0.0617,
-    0.0757
+    0.0613,
+    0.0747
    ],
    "clv_90": [
-    0.0609,
-    0.0777
+    0.0607,
+    0.0767
    ],
-   "clv_games": 90,
-   "move_n": 427,
+   "clv_games": 98,
+   "move_n": 454,
    "move": -0.0128,
    "move_90": [
-    -0.0199,
-    -0.0044
+    -0.0193,
+    -0.0051
    ],
-   "move_games": 90,
+   "move_games": 98,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "stat/market = rush_att": {
    "n": 7,
    "settled": 0,
-   "clv_n": 5,
-   "clv": -0.0209,
+   "clv_n": 6,
+   "clv": -0.0158,
    "clv_90_iid": [
-    -0.0446,
-    0.0027
+    -0.0369,
+    0.0053
    ],
    "clv_90": [
-    -0.0421,
-    -0.0016
+    -0.0362,
+    0.0024
    ],
-   "clv_games": 5,
-   "move_n": 5,
-   "move": -0.0627,
+   "clv_games": 6,
+   "move_n": 6,
+   "move": -0.0563,
    "move_90": [
-    -0.0898,
-    -0.0376
+    -0.0819,
+    -0.0338
    ],
-   "move_games": 5,
+   "move_games": 6,
    "verdict": "hypothesis",
    "iid_verdict": null
   },
   "stat/market = ints": {
    "n": 15,
    "settled": 0,
-   "clv_n": 13,
-   "clv": 0.0133,
+   "clv_n": 14,
+   "clv": 0.0146,
    "clv_90_iid": [
-    -0.0019,
-    0.0286
+    0.0004,
+    0.0289
    ],
    "clv_90": [
-    -0.0027,
-    0.0259
+    -0.0005,
+    0.0262
    ],
-   "clv_games": 13,
-   "move_n": 13,
-   "move": -0.0203,
+   "clv_games": 14,
+   "move_n": 14,
+   "move": -0.021,
    "move_90": [
-    -0.0255,
-    -0.0149
+    -0.0259,
+    -0.016
    ],
-   "move_games": 13,
+   "move_games": 14,
    "verdict": "hypothesis",
    "iid_verdict": null
   },
   "stat/market = pass_tds": {
    "n": 34,
    "settled": 0,
-   "clv_n": 23,
-   "clv": -0.0449,
+   "clv_n": 30,
+   "clv": -0.0455,
    "clv_90_iid": [
-    -0.0587,
-    -0.0311
+    -0.0577,
+    -0.0332
    ],
    "clv_90": [
-    -0.0574,
-    -0.0312
+    -0.0559,
+    -0.0345
    ],
-   "clv_games": 23,
-   "move_n": 23,
-   "move": -0.0107,
+   "clv_games": 29,
+   "move_n": 30,
+   "move": -0.0075,
    "move_90": [
-    -0.0178,
-    -0.0047
+    -0.0137,
+    -0.0024
    ],
-   "move_games": 23,
-   "verdict": "hypothesis",
-   "iid_verdict": null
+   "move_games": 29,
+   "verdict": "IN-SAMPLE SIGNAL: negative CLV",
+   "iid_verdict": "negative CLV"
   },
   "stat/market = receptions": {
    "n": 43,
    "settled": 0,
-   "clv_n": 36,
-   "clv": -0.0364,
+   "clv_n": 37,
+   "clv": -0.0351,
    "clv_90_iid": [
-    -0.0542,
-    -0.0186
+    -0.0526,
+    -0.0177
    ],
    "clv_90": [
-    -0.054,
-    -0.0197
+    -0.0527,
+    -0.0193
    ],
-   "clv_games": 27,
-   "move_n": 36,
-   "move": -0.0205,
+   "clv_games": 28,
+   "move_n": 37,
+   "move": -0.0183,
    "move_90": [
-    -0.0314,
-    -0.0088
+    -0.0297,
+    -0.0064
    ],
-   "move_games": 27,
+   "move_games": 28,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "stat/market = pa": {
-   "n": 2156,
-   "settled": 1998,
-   "win_rate": 0.6952,
-   "avg_chance": 0.6845,
-   "roi": -0.0422,
+   "n": 2173,
+   "settled": 2066,
+   "win_rate": 0.6951,
+   "avg_chance": 0.6844,
+   "roi": -0.0419,
    "roi_90_iid": [
-    -0.0658,
-    -0.0186
+    -0.0651,
+    -0.0187
    ],
    "roi_90": [
-    -0.0672,
-    -0.0173
+    -0.0666,
+    -0.0185
    ],
-   "roi_games": 303,
+   "roi_games": 315,
    "clv_n": 20,
    "clv": -0.2101,
    "clv_90_iid": [
@@ -853,20 +853,20 @@
    "iid_verdict": "negative ROI"
   },
   "stat/market = pr": {
-   "n": 2635,
-   "settled": 2450,
-   "win_rate": 0.6722,
+   "n": 2660,
+   "settled": 2543,
+   "win_rate": 0.674,
    "avg_chance": 0.681,
-   "roi": -0.0685,
+   "roi": -0.0662,
    "roi_90_iid": [
-    -0.0903,
-    -0.0467
+    -0.0875,
+    -0.0448
    ],
    "roi_90": [
-    -0.0896,
-    -0.0453
+    -0.0872,
+    -0.0433
    ],
-   "roi_games": 303,
+   "roi_games": 315,
    "clv_n": 45,
    "clv": -0.2278,
    "clv_90_iid": [
@@ -967,57 +967,57 @@
    "iid_verdict": null
   },
   "side = home": {
-   "n": 190,
-   "settled": 143,
-   "win_rate": 0.5664,
-   "avg_chance": 0.6776,
-   "roi": -0.1925,
+   "n": 192,
+   "settled": 148,
+   "win_rate": 0.5743,
+   "avg_chance": 0.6787,
+   "roi": -0.182,
    "roi_90_iid": [
-    -0.2907,
-    -0.0944
+    -0.2782,
+    -0.0859
    ],
    "roi_90": [
-    -0.3172,
-    -0.0651
+    -0.3073,
+    -0.0577
    ],
-   "roi_games": 95,
-   "clv_n": 176,
+   "roi_games": 99,
+   "clv_n": 177,
    "clv": -0.0365,
    "clv_90_iid": [
-    -0.0413,
-    -0.0318
+    -0.0412,
+    -0.0317
    ],
    "clv_90": [
-    -0.0417,
-    -0.0311
+    -0.0415,
+    -0.0313
    ],
-   "clv_games": 125,
-   "move_n": 176,
-   "move": -0.0007,
+   "clv_games": 126,
+   "move_n": 177,
+   "move": -0.0005,
    "move_90": [
     -0.0059,
     0.0048
    ],
-   "move_games": 125,
+   "move_games": 126,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "side = under": {
-   "n": 5154,
-   "settled": 4792,
-   "win_rate": 0.5718,
-   "avg_chance": 0.5517,
-   "roi": 0.0229,
+   "n": 5213,
+   "settled": 4948,
+   "win_rate": 0.5711,
+   "avg_chance": 0.5516,
+   "roi": 0.0226,
    "roi_90_iid": [
     0.0013,
-    0.0446
+    0.0439
    ],
    "roi_90": [
-    -0.0048,
-    0.049
+    -0.0044,
+    0.0497
    ],
-   "roi_games": 330,
-   "clv_n": 4455,
+   "roi_games": 342,
+   "clv_n": 4468,
    "clv": -0.0345,
    "clv_90_iid": [
     -0.0358,
@@ -1025,311 +1025,311 @@
    ],
    "clv_90": [
     -0.0364,
-    -0.0326
+    -0.0325
    ],
-   "clv_games": 360,
-   "move_n": 4455,
-   "move": 0.0003,
+   "clv_games": 367,
+   "move_n": 4468,
+   "move": 0.0004,
    "move_90": [
-    -0.0016,
-    0.002
+    -0.0017,
+    0.0021
    ],
-   "move_games": 360,
+   "move_games": 367,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "side = over": {
-   "n": 21960,
-   "settled": 20408,
-   "win_rate": 0.6647,
+   "n": 22146,
+   "settled": 21113,
+   "win_rate": 0.6649,
    "avg_chance": 0.667,
-   "roi": -0.0584,
+   "roi": -0.0583,
    "roi_90_iid": [
-    -0.0663,
+    -0.066,
     -0.0506
    ],
    "roi_90": [
-    -0.0715,
-    -0.0459
+    -0.071,
+    -0.0463
    ],
-   "roi_games": 330,
-   "clv_n": 3252,
-   "clv": -0.0812,
+   "roi_games": 342,
+   "clv_n": 3255,
+   "clv": -0.0811,
    "clv_90_iid": [
-    -0.0834,
-    -0.0789
+    -0.0833,
+    -0.0788
    ],
    "clv_90": [
-    -0.0851,
+    -0.085,
     -0.0775
    ],
-   "clv_games": 346,
-   "move_n": 1502,
+   "clv_games": 349,
+   "move_n": 1505,
    "move": -0.0053,
    "move_90": [
     -0.0075,
-    -0.0032
+    -0.0033
    ],
-   "move_games": 333,
+   "move_games": 336,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "side = away": {
    "n": 170,
-   "settled": 124,
-   "win_rate": 0.6855,
-   "avg_chance": 0.6728,
-   "roi": -0.0071,
+   "settled": 126,
+   "win_rate": 0.6905,
+   "avg_chance": 0.6741,
+   "roi": -0.0027,
    "roi_90_iid": [
-    -0.1078,
-    0.0936
+    -0.1019,
+    0.0965
    ],
    "roi_90": [
-    -0.1426,
-    0.1233
+    -0.1291,
+    0.1283
    ],
-   "roi_games": 78,
-   "clv_n": 151,
-   "clv": -0.0308,
+   "roi_games": 79,
+   "clv_n": 154,
+   "clv": -0.0306,
    "clv_90_iid": [
-    -0.0364,
+    -0.0362,
     -0.0251
    ],
    "clv_90": [
-    -0.0379,
-    -0.0233
+    -0.0376,
+    -0.0236
    ],
-   "clv_games": 104,
-   "move_n": 151,
-   "move": 0.0042,
+   "clv_games": 106,
+   "move_n": 154,
+   "move": 0.0043,
    "move_90": [
-    -0.0026,
-    0.0116
+    -0.0025,
+    0.0113
    ],
-   "move_games": 104,
+   "move_games": 106,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "side = yes": {
-   "n": 574,
+   "n": 575,
    "settled": 0,
-   "clv_n": 427,
-   "clv": 0.0687,
+   "clv_n": 454,
+   "clv": 0.068,
    "clv_90_iid": [
-    0.0617,
-    0.0757
+    0.0613,
+    0.0747
    ],
    "clv_90": [
-    0.0609,
-    0.0777
+    0.0607,
+    0.0767
    ],
-   "clv_games": 90,
-   "move_n": 427,
+   "clv_games": 98,
+   "move_n": 454,
    "move": -0.0128,
    "move_90": [
-    -0.0199,
-    -0.0044
+    -0.0193,
+    -0.0051
    ],
-   "move_games": 90,
+   "move_games": 98,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "book = draftkings": {
-   "n": 24389,
-   "settled": 22658,
+   "n": 24593,
+   "settled": 23447,
    "win_rate": 0.6614,
-   "avg_chance": 0.6586,
+   "avg_chance": 0.6585,
    "roi": -0.0449,
    "roi_90_iid": [
-    -0.0526,
-    -0.0373
+    -0.0525,
+    -0.0374
    ],
    "roi_90": [
-    -0.0557,
-    -0.0339
+    -0.0556,
+    -0.0345
    ],
-   "roi_games": 331,
-   "clv_n": 5338,
-   "clv": -0.0651,
+   "roi_games": 343,
+   "clv_n": 5344,
+   "clv": -0.065,
    "clv_90_iid": [
     -0.0667,
     -0.0634
    ],
    "clv_90": [
     -0.0677,
-    -0.0626
+    -0.0624
    ],
-   "clv_games": 367,
-   "move_n": 3588,
-   "move": -0.0009,
+   "clv_games": 370,
+   "move_n": 3594,
+   "move": -0.0008,
    "move_90": [
-    -0.0032,
+    -0.0031,
     0.0011
    ],
-   "move_games": 367,
+   "move_games": 370,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "book = fanduel": {
-   "n": 3659,
-   "settled": 2809,
+   "n": 3703,
+   "settled": 2888,
    "win_rate": 0.5287,
    "avg_chance": 0.5391,
-   "roi": -0.033,
+   "roi": -0.0323,
    "roi_90_iid": [
-    -0.0622,
-    -0.0037
+    -0.0611,
+    -0.0034
    ],
    "roi_90": [
-    -0.0632,
+    -0.062,
     -0.0018
    ],
-   "roi_games": 316,
-   "clv_n": 3123,
-   "clv": -0.0166,
+   "roi_games": 328,
+   "clv_n": 3164,
+   "clv": -0.0161,
    "clv_90_iid": [
-    -0.0186,
-    -0.0147
+    -0.018,
+    -0.0141
    ],
    "clv_90": [
-    -0.0195,
-    -0.0135
+    -0.019,
+    -0.013
    ],
-   "clv_games": 399,
-   "move_n": 3123,
-   "move": -0.0027,
+   "clv_games": 408,
+   "move_n": 3164,
+   "move": -0.0028,
    "move_90": [
-    -0.0043,
+    -0.0044,
     -0.0012
    ],
-   "move_games": 399,
+   "move_games": 408,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "price = -200 or shorter": {
-   "n": 17441,
-   "settled": 16058,
-   "win_rate": 0.6934,
-   "avg_chance": 0.6916,
-   "roi": -0.0545,
+   "n": 17566,
+   "settled": 16622,
+   "win_rate": 0.6937,
+   "avg_chance": 0.6915,
+   "roi": -0.0541,
    "roi_90_iid": [
-    -0.0627,
-    -0.0463
+    -0.0621,
+    -0.046
    ],
    "roi_90": [
-    -0.0665,
-    -0.0425
+    -0.0663,
+    -0.0423
    ],
-   "roi_games": 327,
-   "clv_n": 1769,
-   "clv": -0.0944,
+   "roi_games": 339,
+   "clv_n": 1780,
+   "clv": -0.0941,
    "clv_90_iid": [
-    -0.0969,
-    -0.092
+    -0.0965,
+    -0.0916
    ],
    "clv_90": [
-    -0.0985,
-    -0.0905
+    -0.0983,
+    -0.0903
    ],
-   "clv_games": 388,
-   "move_n": 1112,
-   "move": -0.0054,
+   "clv_games": 396,
+   "move_n": 1123,
+   "move": -0.0053,
    "move_90": [
-    -0.007,
-    -0.0039
+    -0.0068,
+    -0.0037
    ],
-   "move_games": 368,
+   "move_games": 376,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "price = -129 to +100": {
-   "n": 2201,
-   "settled": 2077,
-   "win_rate": 0.5296,
-   "avg_chance": 0.5254,
-   "roi": 0.0198,
+   "n": 2233,
+   "settled": 2153,
+   "win_rate": 0.529,
+   "avg_chance": 0.5256,
+   "roi": 0.0185,
    "roi_90_iid": [
-    -0.015,
-    0.0545
+    -0.0156,
+    0.0526
    ],
    "roi_90": [
-    -0.0249,
-    0.0643
+    -0.0255,
+    0.0608
    ],
-   "roi_games": 315,
-   "clv_n": 1823,
+   "roi_games": 327,
+   "clv_n": 1827,
    "clv": -0.0235,
    "clv_90_iid": [
     -0.0249,
     -0.0221
    ],
    "clv_90": [
-    -0.0253,
-    -0.0216
+    -0.0252,
+    -0.0217
    ],
-   "clv_games": 310,
-   "move_n": 1823,
+   "clv_games": 311,
+   "move_n": 1827,
    "move": 0.0005,
    "move_90": [
-    -0.0014,
+    -0.0013,
     0.0023
    ],
-   "move_games": 310,
+   "move_games": 311,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "price = +101 or longer": {
-   "n": 2433,
-   "settled": 1729,
-   "win_rate": 0.4471,
-   "avg_chance": 0.4606,
-   "roi": -0.0116,
+   "n": 2470,
+   "settled": 1781,
+   "win_rate": 0.4492,
+   "avg_chance": 0.4608,
+   "roi": -0.0067,
    "roi_90_iid": [
-    -0.0553,
-    0.0322
+    -0.0499,
+    0.0364
    ],
    "roi_90": [
-    -0.0555,
-    0.0336
+    -0.0514,
+    0.0381
    ],
-   "roi_games": 321,
-   "clv_n": 2133,
-   "clv": 0.0169,
+   "roi_games": 332,
+   "clv_n": 2164,
+   "clv": 0.0174,
    "clv_90_iid": [
-    0.0143,
-    0.0195
+    0.0148,
+    0.02
    ],
    "clv_90": [
-    0.0135,
-    0.0207
+    0.0139,
+    0.021
    ],
-   "clv_games": 404,
-   "move_n": 2133,
-   "move": 0.0014,
+   "clv_games": 413,
+   "move_n": 2164,
+   "move": 0.0012,
    "move_90": [
-    -0.0015,
-    0.0042
+    -0.0018,
+    0.004
    ],
-   "move_games": 404,
+   "move_games": 413,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "price = -199 to -130": {
-   "n": 5973,
-   "settled": 5603,
-   "win_rate": 0.6184,
+   "n": 6027,
+   "settled": 5779,
+   "win_rate": 0.6172,
    "avg_chance": 0.6145,
-   "roi": -0.0458,
+   "roi": -0.0477,
    "roi_90_iid": [
-    -0.0623,
-    -0.0293
+    -0.064,
+    -0.0315
    ],
    "roi_90": [
-    -0.0645,
-    -0.0273
+    -0.066,
+    -0.0294
    ],
-   "roi_games": 331,
-   "clv_n": 2736,
+   "roi_games": 343,
+   "clv_n": 2737,
    "clv": -0.0824,
    "clv_90_iid": [
     -0.0842,
@@ -1339,206 +1339,206 @@
     -0.0846,
     -0.0803
    ],
-   "clv_games": 323,
-   "move_n": 1643,
-   "move": -0.0056,
+   "clv_games": 324,
+   "move_n": 1644,
+   "move": -0.0057,
    "move_90": [
-    -0.0072,
+    -0.0073,
     -0.0041
-   ],
-   "move_games": 317,
-   "verdict": "IN-SAMPLE SIGNAL: negative CLV",
-   "iid_verdict": "negative CLV"
-  },
-  "chance = 60-70%": {
-   "n": 14180,
-   "settled": 13112,
-   "win_rate": 0.6377,
-   "avg_chance": 0.6363,
-   "roi": -0.0536,
-   "roi_90_iid": [
-    -0.0639,
-    -0.0434
-   ],
-   "roi_90": [
-    -0.0668,
-    -0.0399
-   ],
-   "roi_games": 331,
-   "clv_n": 4218,
-   "clv": -0.0893,
-   "clv_90_iid": [
-    -0.0907,
-    -0.088
-   ],
-   "clv_90": [
-    -0.0913,
-    -0.0872
-   ],
-   "clv_games": 377,
-   "move_n": 2509,
-   "move": -0.0056,
-   "move_90": [
-    -0.0068,
-    -0.0044
-   ],
-   "move_games": 375,
-   "verdict": "IN-SAMPLE SIGNAL: negative CLV",
-   "iid_verdict": "negative CLV"
-  },
-  "chance = 50-60%": {
-   "n": 2516,
-   "settled": 2372,
-   "win_rate": 0.5325,
-   "avg_chance": 0.5267,
-   "roi": 0.0229,
-   "roi_90_iid": [
-    -0.0095,
-    0.0554
-   ],
-   "roi_90": [
-    -0.0208,
-    0.0625
-   ],
-   "roi_games": 315,
-   "clv_n": 2113,
-   "clv": -0.0207,
-   "clv_90_iid": [
-    -0.0221,
-    -0.0192
-   ],
-   "clv_90": [
-    -0.0225,
-    -0.0187
-   ],
-   "clv_games": 318,
-   "move_n": 2113,
-   "move": 0.0004,
-   "move_90": [
-    -0.0013,
-    0.0022
    ],
    "move_games": 318,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
-  "chance = 40-50%": {
-   "n": 1563,
-   "settled": 1444,
-   "win_rate": 0.4501,
-   "avg_chance": 0.4608,
-   "roi": -0.0071,
+  "chance = 60-70%": {
+   "n": 14291,
+   "settled": 13554,
+   "win_rate": 0.6372,
+   "avg_chance": 0.6363,
+   "roi": -0.0545,
    "roi_90_iid": [
-    -0.0548,
-    0.0406
+    -0.0646,
+    -0.0444
    ],
    "roi_90": [
-    -0.0563,
-    0.0428
+    -0.0671,
+    -0.0413
    ],
-   "roi_games": 314,
-   "clv_n": 1431,
-   "clv": 0.0011,
+   "roi_games": 343,
+   "clv_n": 4229,
+   "clv": -0.0892,
    "clv_90_iid": [
-    -0.0011,
-    0.0032
+    -0.0906,
+    -0.0878
    ],
    "clv_90": [
-    -0.0013,
-    0.0035
+    -0.0913,
+    -0.0871
    ],
-   "clv_games": 330,
-   "move_n": 1431,
+   "clv_games": 386,
+   "move_n": 2520,
+   "move": -0.0056,
+   "move_90": [
+    -0.0067,
+    -0.0044
+   ],
+   "move_games": 384,
+   "verdict": "IN-SAMPLE SIGNAL: negative CLV",
+   "iid_verdict": "negative CLV"
+  },
+  "chance = 50-60%": {
+   "n": 2556,
+   "settled": 2458,
+   "win_rate": 0.5309,
+   "avg_chance": 0.5269,
+   "roi": 0.0199,
+   "roi_90_iid": [
+    -0.012,
+    0.0517
+   ],
+   "roi_90": [
+    -0.0221,
+    0.0605
+   ],
+   "roi_games": 327,
+   "clv_n": 2117,
+   "clv": -0.0206,
+   "clv_90_iid": [
+    -0.0221,
+    -0.0192
+   ],
+   "clv_90": [
+    -0.0226,
+    -0.0188
+   ],
+   "clv_games": 319,
+   "move_n": 2117,
+   "move": 0.0005,
+   "move_90": [
+    -0.0012,
+    0.0021
+   ],
+   "move_games": 319,
+   "verdict": "IN-SAMPLE SIGNAL: negative CLV",
+   "iid_verdict": "negative CLV"
+  },
+  "chance = 40-50%": {
+   "n": 1588,
+   "settled": 1485,
+   "win_rate": 0.4532,
+   "avg_chance": 0.461,
+   "roi": -0.0006,
+   "roi_90_iid": [
+    -0.0476,
+    0.0465
+   ],
+   "roi_90": [
+    -0.0511,
+    0.0476
+   ],
+   "roi_games": 325,
+   "clv_n": 1435,
+   "clv": 0.0012,
+   "clv_90_iid": [
+    -0.001,
+    0.0033
+   ],
+   "clv_90": [
+    -0.0012,
+    0.0036
+   ],
+   "clv_games": 334,
+   "move_n": 1435,
    "move": 0.0069,
    "move_90": [
-    0.0045,
+    0.0046,
     0.0092
    ],
-   "move_games": 330,
+   "move_games": 334,
    "verdict": "hypothesis (range includes zero)",
    "iid_verdict": null
   },
   "chance = 30-40%": {
-   "n": 165,
-   "settled": 105,
-   "win_rate": 0.3524,
+   "n": 169,
+   "settled": 109,
+   "win_rate": 0.3578,
    "avg_chance": 0.3773,
-   "roi": -0.0433,
+   "roi": -0.0267,
    "roi_90_iid": [
-    -0.2529,
-    0.1662
+    -0.2335,
+    0.1801
    ],
    "roi_90": [
-    -0.2593,
-    0.1761
+    -0.2292,
+    0.1933
    ],
-   "roi_games": 85,
-   "clv_n": 145,
-   "clv": 0.0376,
+   "roi_games": 88,
+   "clv_n": 146,
+   "clv": 0.0374,
    "clv_90_iid": [
-    0.0296,
-    0.0457
+    0.0294,
+    0.0455
    ],
    "clv_90": [
-    0.0296,
-    0.0462
+    0.0297,
+    0.0457
    ],
-   "clv_games": 117,
-   "move_n": 145,
-   "move": 0.0047,
+   "clv_games": 118,
+   "move_n": 146,
+   "move": 0.0042,
    "move_90": [
-    -0.0027,
-    0.0126
+    -0.0032,
+    0.0117
    ],
-   "move_games": 117,
+   "move_games": 118,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "chance = 10-20%": {
    "n": 324,
    "settled": 0,
-   "clv_n": 229,
-   "clv": 0.0726,
+   "clv_n": 246,
+   "clv": 0.072,
    "clv_90_iid": [
-    0.0612,
-    0.084
+    0.0611,
+    0.0829
    ],
    "clv_90": [
-    0.06,
-    0.0878
+    0.0603,
+    0.0864
    ],
-   "clv_games": 85,
-   "move_n": 229,
-   "move": -0.0136,
+   "clv_games": 91,
+   "move_n": 246,
+   "move": -0.0134,
    "move_90": [
-    -0.0253,
-    0.0011
+    -0.0243,
+    0.0006
    ],
-   "move_games": 85,
+   "move_games": 91,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "chance = 20-30%": {
-   "n": 181,
+   "n": 182,
    "settled": 0,
-   "clv_n": 142,
-   "clv": 0.0632,
+   "clv_n": 151,
+   "clv": 0.0623,
    "clv_90_iid": [
-    0.0552,
-    0.0712
+    0.0547,
+    0.0699
    ],
    "clv_90": [
-    0.0542,
-    0.0726
+    0.0537,
+    0.0713
    ],
-   "clv_games": 70,
-   "move_n": 142,
-   "move": -0.0138,
+   "clv_games": 77,
+   "move_n": 151,
+   "move": -0.0136,
    "move_90": [
-    -0.0201,
-    -0.0077
+    -0.0193,
+    -0.0076
    ],
-   "move_games": 70,
+   "move_games": 77,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
@@ -1579,38 +1579,38 @@
    "iid_verdict": null
   },
   "chance = 70-80%": {
-   "n": 9057,
-   "settled": 8384,
-   "win_rate": 0.7301,
+   "n": 9124,
+   "settled": 8679,
+   "win_rate": 0.7308,
    "avg_chance": 0.7273,
-   "roi": -0.0529,
+   "roi": -0.0518,
    "roi_90_iid": [
-    -0.0633,
-    -0.0426
+    -0.062,
+    -0.0417
    ],
    "roi_90": [
-    -0.0659,
-    -0.0395
+    -0.0646,
+    -0.0387
    ],
-   "roi_games": 304,
-   "clv_n": 176,
-   "clv": -0.0805,
+   "roi_games": 316,
+   "clv_n": 177,
+   "clv": -0.0802,
    "clv_90_iid": [
-    -0.092,
-    -0.0691
+    -0.0917,
+    -0.0688
    ],
    "clv_90": [
-    -0.0959,
-    -0.0666
+    -0.0955,
+    -0.0661
    ],
-   "clv_games": 125,
-   "move_n": 135,
-   "move": -0.0001,
+   "clv_games": 126,
+   "move_n": 136,
+   "move": 0.0001,
    "move_90": [
-    -0.0049,
-    0.0045
+    -0.0047,
+    0.0046
    ],
-   "move_games": 100,
+   "move_games": 101,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
@@ -1639,93 +1639,93 @@
    "iid_verdict": null
   },
   "edge = under 0%": {
-   "n": 23278,
-   "settled": 21536,
+   "n": 23456,
+   "settled": 22273,
    "win_rate": 0.6738,
    "avg_chance": 0.6721,
    "roi": -0.0538,
    "roi_90_iid": [
-    -0.0612,
-    -0.0463
+    -0.0611,
+    -0.0465
    ],
    "roi_90": [
-    -0.0652,
-    -0.0425
+    -0.0648,
+    -0.0428
    ],
-   "roi_games": 331,
-   "clv_n": 4380,
-   "clv": -0.0892,
+   "roi_games": 343,
+   "clv_n": 4392,
+   "clv": -0.0891,
    "clv_90_iid": [
-    -0.0906,
-    -0.0878
+    -0.0905,
+    -0.0877
    ],
    "clv_90": [
-    -0.0915,
-    -0.0871
+    -0.0914,
+    -0.087
    ],
-   "clv_games": 398,
-   "move_n": 2630,
+   "clv_games": 407,
+   "move_n": 2642,
    "move": -0.0052,
    "move_90": [
-    -0.0065,
-    -0.004
+    -0.0063,
+    -0.0039
    ],
-   "move_games": 397,
+   "move_games": 406,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "edge = 3-6%": {
-   "n": 837,
-   "settled": 609,
-   "win_rate": 0.4384,
-   "avg_chance": 0.4772,
-   "roi": -0.0507,
+   "n": 853,
+   "settled": 634,
+   "win_rate": 0.4448,
+   "avg_chance": 0.4775,
+   "roi": -0.0356,
    "roi_90_iid": [
-    -0.1231,
-    0.0218
+    -0.1068,
+    0.0356
    ],
    "roi_90": [
-    -0.1219,
-    0.0222
+    -0.1037,
+    0.0307
    ],
-   "roi_games": 248,
-   "clv_n": 734,
-   "clv": 0.018,
+   "roi_games": 256,
+   "clv_n": 749,
+   "clv": 0.0184,
    "clv_90_iid": [
-    0.0149,
-    0.0211
+    0.0153,
+    0.0215
    ],
    "clv_90": [
-    0.0149,
-    0.0214
+    0.0152,
+    0.0218
    ],
-   "clv_games": 310,
-   "move_n": 734,
-   "move": -0.0104,
+   "clv_games": 319,
+   "move_n": 749,
+   "move": -0.0103,
    "move_90": [
-    -0.0133,
-    -0.0074
+    -0.0134,
+    -0.0073
    ],
-   "move_games": 310,
+   "move_games": 319,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "edge = 0-3%": {
-   "n": 3423,
-   "settled": 3250,
-   "win_rate": 0.5117,
-   "avg_chance": 0.5036,
-   "roi": 0.0246,
+   "n": 3473,
+   "settled": 3353,
+   "win_rate": 0.5109,
+   "avg_chance": 0.5038,
+   "roi": 0.0226,
    "roi_90_iid": [
-    -0.0045,
-    0.0537
+    -0.0061,
+    0.0512
    ],
    "roi_90": [
-    -0.0146,
-    0.0603
+    -0.0159,
+    0.0581
    ],
-   "roi_games": 327,
-   "clv_n": 2951,
+   "roi_games": 339,
+   "clv_n": 2954,
    "clv": -0.0175,
    "clv_90_iid": [
     -0.0188,
@@ -1735,68 +1735,68 @@
     -0.0191,
     -0.0159
    ],
-   "clv_games": 316,
-   "move_n": 2951,
+   "clv_games": 317,
+   "move_n": 2954,
    "move": 0.0068,
    "move_90": [
     0.0054,
     0.0083
    ],
-   "move_games": 316,
+   "move_games": 317,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "edge = 6%+": {
-   "n": 510,
-   "settled": 72,
-   "win_rate": 0.4306,
-   "avg_chance": 0.479,
-   "roi": -0.0316,
+   "n": 514,
+   "settled": 75,
+   "win_rate": 0.44,
+   "avg_chance": 0.48,
+   "roi": -0.0122,
    "roi_90_iid": [
-    -0.2515,
-    0.1883
+    -0.2277,
+    0.2032
    ],
    "roi_90": [
-    -0.2736,
-    0.209
+    -0.2368,
+    0.2308
    ],
-   "roi_games": 49,
-   "clv_n": 396,
-   "clv": 0.0757,
+   "roi_games": 51,
+   "clv_n": 413,
+   "clv": 0.0753,
    "clv_90_iid": [
     0.065,
-    0.0864
+    0.0856
    ],
    "clv_90": [
-    0.0625,
-    0.0914
+    0.0626,
+    0.0903
    ],
-   "clv_games": 142,
-   "move_n": 396,
-   "move": -0.026,
+   "clv_games": 150,
+   "move_n": 413,
+   "move": -0.0254,
    "move_90": [
-    -0.045,
-    -0.0103
+    -0.0444,
+    -0.0108
    ],
-   "move_games": 142,
+   "move_games": 150,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "flagged = under 2h before": {
-   "n": 2464,
-   "settled": 2379,
-   "win_rate": 0.6019,
-   "avg_chance": 0.6153,
-   "roi": -0.0578,
+   "n": 2551,
+   "settled": 2466,
+   "win_rate": 0.6034,
+   "avg_chance": 0.6161,
+   "roi": -0.0577,
    "roi_90_iid": [
-    -0.0848,
-    -0.0308
+    -0.0841,
+    -0.0312
    ],
    "roi_90": [
-    -0.0866,
-    -0.0295
+    -0.0855,
+    -0.0285
    ],
-   "roi_games": 205,
+   "roi_games": 210,
    "clv_n": 1174,
    "clv": -0.0354,
    "clv_90_iid": [
@@ -1820,129 +1820,129 @@
   },
   "flagged = 6h+ before": {
    "n": 17911,
-   "settled": 15909,
-   "win_rate": 0.6628,
+   "settled": 16504,
+   "win_rate": 0.6624,
    "avg_chance": 0.6563,
-   "roi": -0.0399,
+   "roi": -0.0406,
    "roi_90_iid": [
-    -0.049,
-    -0.0307
+    -0.0496,
+    -0.0316
    ],
    "roi_90": [
-    -0.0514,
-    -0.0278
+    -0.0522,
+    -0.029
    ],
-   "roi_games": 297,
-   "clv_n": 4287,
-   "clv": -0.054,
+   "roi_games": 308,
+   "clv_n": 4316,
+   "clv": -0.0534,
    "clv_90_iid": [
-    -0.056,
-    -0.0519
+    -0.0555,
+    -0.0514
    ],
    "clv_90": [
-    -0.0572,
-    -0.0507
+    -0.0566,
+    -0.0502
    ],
-   "clv_games": 371,
-   "move_n": 3161,
+   "clv_games": 380,
+   "move_n": 3190,
    "move": -0.0017,
    "move_90": [
-    -0.0045,
-    0.0006
+    -0.0044,
+    0.0005
    ],
-   "move_games": 371,
+   "move_games": 380,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "flagged = 2-6h before": {
-   "n": 7673,
-   "settled": 7179,
-   "win_rate": 0.6263,
-   "avg_chance": 0.6312,
-   "roi": -0.0473,
+   "n": 7834,
+   "settled": 7365,
+   "win_rate": 0.6267,
+   "avg_chance": 0.631,
+   "roi": -0.0455,
    "roi_90_iid": [
-    -0.0621,
-    -0.0324
+    -0.0602,
+    -0.0308
    ],
    "roi_90": [
-    -0.064,
-    -0.0307
+    -0.0619,
+    -0.029
    ],
-   "roi_games": 319,
-   "clv_n": 3000,
-   "clv": -0.0422,
+   "roi_games": 326,
+   "clv_n": 3018,
+   "clv": -0.0418,
    "clv_90_iid": [
-    -0.0442,
-    -0.0401
+    -0.0439,
+    -0.0397
    ],
    "clv_90": [
-    -0.0451,
-    -0.0391
+    -0.0448,
+    -0.0387
    ],
-   "clv_games": 387,
-   "move_n": 2520,
+   "clv_games": 395,
+   "move_n": 2538,
    "move": -0.0011,
    "move_90": [
     -0.0028,
-    0.0007
+    0.0006
    ],
-   "move_games": 384,
+   "move_games": 392,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "minutes moved = no": {
-   "n": 9489,
-   "settled": 8016,
-   "win_rate": 0.6401,
-   "avg_chance": 0.6508,
-   "roi": -0.0636,
+   "n": 9557,
+   "settled": 8248,
+   "win_rate": 0.6395,
+   "avg_chance": 0.6509,
+   "roi": -0.0647,
    "roi_90_iid": [
-    -0.0768,
-    -0.0503
+    -0.0778,
+    -0.0517
    ],
    "roi_90": [
-    -0.082,
-    -0.0449
+    -0.0832,
+    -0.0463
    ],
-   "roi_games": 325,
-   "clv_n": 3264,
-   "clv": -0.0385,
+   "roi_games": 337,
+   "clv_n": 3306,
+   "clv": -0.0377,
    "clv_90_iid": [
-    -0.041,
-    -0.036
+    -0.0402,
+    -0.0352
    ],
    "clv_90": [
-    -0.0428,
-    -0.034
+    -0.0422,
+    -0.0333
    ],
-   "clv_games": 432,
-   "move_n": 2708,
+   "clv_games": 442,
+   "move_n": 2750,
    "move": -0.0059,
    "move_90": [
-    -0.0093,
-    -0.0031
+    -0.0091,
+    -0.0033
    ],
-   "move_games": 430,
+   "move_games": 440,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "minutes moved = yes": {
-   "n": 18559,
-   "settled": 17451,
-   "win_rate": 0.6499,
-   "avg_chance": 0.6429,
-   "roi": -0.0345,
+   "n": 18739,
+   "settled": 18087,
+   "win_rate": 0.6502,
+   "avg_chance": 0.643,
+   "roi": -0.0339,
    "roi_90_iid": [
-    -0.0436,
-    -0.0253
+    -0.0429,
+    -0.0249
    ],
    "roi_90": [
-    -0.047,
-    -0.0227
+    -0.0459,
+    -0.0222
    ],
-   "roi_games": 331,
-   "clv_n": 5197,
-   "clv": -0.0527,
+   "roi_games": 343,
+   "clv_n": 5202,
+   "clv": -0.0526,
    "clv_90_iid": [
     -0.0541,
     -0.0512
@@ -1951,68 +1951,68 @@
     -0.0546,
     -0.0508
    ],
-   "clv_games": 319,
-   "move_n": 4003,
+   "clv_games": 320,
+   "move_n": 4008,
    "move": 0.0011,
    "move_90": [
-    -0.0002,
+    -0.0001,
     0.0024
    ],
-   "move_games": 318,
+   "move_games": 319,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "status change = no": {
-   "n": 26502,
-   "settled": 23987,
-   "win_rate": 0.6515,
+   "n": 26715,
+   "settled": 24820,
+   "win_rate": 0.6517,
    "avg_chance": 0.6522,
-   "roi": -0.0499,
+   "roi": -0.0496,
    "roi_90_iid": [
-    -0.0575,
-    -0.0423
+    -0.057,
+    -0.0421
    ],
    "roi_90": [
-    -0.0604,
-    -0.0394
+    -0.06,
+    -0.0392
    ],
-   "roi_games": 330,
-   "clv_n": 7112,
-   "clv": -0.0511,
+   "roi_games": 342,
+   "clv_n": 7159,
+   "clv": -0.0506,
    "clv_90_iid": [
-    -0.0526,
-    -0.0496
+    -0.0521,
+    -0.0491
    ],
    "clv_90": [
-    -0.0537,
-    -0.0484
+    -0.0533,
+    -0.048
    ],
-   "clv_games": 437,
-   "move_n": 5362,
-   "move": -0.0016,
+   "clv_games": 447,
+   "move_n": 5409,
+   "move": -0.0017,
    "move_90": [
-    -0.0035,
-    -0.0
+    -0.0036,
+    -0.0001
    ],
-   "move_games": 437,
+   "move_games": 447,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "status change = yes": {
-   "n": 1546,
-   "settled": 1480,
-   "win_rate": 0.5709,
-   "avg_chance": 0.5354,
-   "roi": 0.0577,
+   "n": 1581,
+   "settled": 1515,
+   "win_rate": 0.569,
+   "avg_chance": 0.5352,
+   "roi": 0.0551,
    "roi_90_iid": [
-    0.0175,
-    0.098
+    0.0153,
+    0.095
    ],
    "roi_90": [
-    0.016,
-    0.101
+    0.0137,
+    0.098
    ],
-   "roi_games": 188,
+   "roi_games": 194,
    "clv_n": 1349,
    "clv": -0.0269,
    "clv_90_iid": [
@@ -2037,79 +2037,79 @@
   "lane = likely, sport = soccer": {
    "n": 26,
    "settled": 0,
-   "clv_n": 24,
+   "clv_n": 25,
    "clv": -0.022,
    "clv_90_iid": [
-    -0.0301,
-    -0.0139
+    -0.0298,
+    -0.0142
    ],
    "clv_90": [
-    -0.0304,
-    -0.0143
+    -0.0296,
+    -0.0148
    ],
-   "clv_games": 24,
-   "move_n": 24,
-   "move": 0.0341,
+   "clv_games": 25,
+   "move_n": 25,
+   "move": 0.0332,
    "move_90": [
-    0.0267,
-    0.0412
+    0.0259,
+    0.04
    ],
-   "move_games": 24,
+   "move_games": 25,
    "verdict": "hypothesis",
    "iid_verdict": null
   },
   "lane = value, sport = nba": {
-   "n": 709,
-   "settled": 678,
-   "win_rate": 0.4366,
-   "avg_chance": 0.4772,
-   "roi": -0.0504,
+   "n": 728,
+   "settled": 706,
+   "win_rate": 0.4433,
+   "avg_chance": 0.4776,
+   "roi": -0.0348,
    "roi_90_iid": [
-    -0.1194,
-    0.0185
+    -0.1025,
+    0.033
    ],
    "roi_90": [
-    -0.1227,
-    0.0179
+    -0.1021,
+    0.0316
    ],
-   "roi_games": 255,
-   "clv_n": 646,
+   "roi_games": 263,
+   "clv_n": 648,
    "clv": 0.0155,
    "clv_90_iid": [
-    0.0119,
-    0.019
+    0.012,
+    0.0191
    ],
    "clv_90": [
-    0.0118,
+    0.0117,
     0.0192
    ],
-   "clv_games": 245,
-   "move_n": 646,
-   "move": -0.0112,
+   "clv_games": 246,
+   "move_n": 648,
+   "move": -0.0111,
    "move_90": [
     -0.0144,
-    -0.0079
+    -0.0076
    ],
-   "move_games": 245,
+   "move_games": 246,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "lane = early, sport = nba": {
-   "n": 3414,
-   "settled": 3243,
-   "win_rate": 0.51,
-   "avg_chance": 0.5029,
-   "roi": 0.0228,
+   "n": 3464,
+   "settled": 3346,
+   "win_rate": 0.5093,
+   "avg_chance": 0.5032,
+   "roi": 0.0208,
    "roi_90_iid": [
-    -0.0064,
-    0.0519
+    -0.0079,
+    0.0495
    ],
    "roi_90": [
-    -0.016,
-    0.0588
+    -0.0178,
+    0.0573
    ],
-   "roi_games": 327,
-   "clv_n": 2942,
+   "roi_games": 339,
+   "clv_n": 2945,
    "clv": -0.0175,
    "clv_90_iid": [
     -0.0187,
@@ -2119,98 +2119,98 @@
     -0.019,
     -0.0158
    ],
-   "clv_games": 315,
-   "move_n": 2942,
+   "clv_games": 316,
+   "move_n": 2945,
    "move": 0.007,
    "move_90": [
     0.0056,
     0.0085
    ],
-   "move_games": 315,
+   "move_games": 316,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = likely, sport = nba": {
-   "n": 23157,
-   "settled": 21546,
+   "n": 23335,
+   "settled": 22283,
    "win_rate": 0.674,
    "avg_chance": 0.6721,
-   "roi": -0.0534,
+   "roi": -0.0535,
    "roi_90_iid": [
     -0.0608,
-    -0.046
+    -0.0462
    ],
    "roi_90": [
-    -0.0645,
-    -0.0421
+    -0.0647,
+    -0.0428
    ],
-   "roi_games": 331,
-   "clv_n": 4286,
+   "roi_games": 343,
+   "clv_n": 4287,
    "clv": -0.0901,
    "clv_90_iid": [
     -0.0915,
     -0.0887
    ],
    "clv_90": [
-    -0.0925,
+    -0.0926,
     -0.0878
    ],
-   "clv_games": 319,
-   "move_n": 2536,
+   "clv_games": 320,
+   "move_n": 2537,
    "move": -0.0057,
    "move_90": [
     -0.007,
-    -0.0045
+    -0.0046
    ],
-   "move_games": 318,
+   "move_games": 319,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = value, sport = nfl": {
-   "n": 622,
+   "n": 623,
    "settled": 0,
-   "clv_n": 468,
-   "clv": 0.064,
+   "clv_n": 498,
+   "clv": 0.0634,
    "clv_90_iid": [
-    0.0575,
-    0.0705
+    0.0571,
+    0.0697
    ],
    "clv_90": [
-    0.0566,
-    0.0721
+    0.0565,
+    0.0712
    ],
-   "clv_games": 90,
-   "move_n": 468,
-   "move": -0.0147,
+   "clv_games": 98,
+   "move_n": 498,
+   "move": -0.0146,
    "move_90": [
-    -0.0211,
-    -0.007
+    -0.0204,
+    -0.0077
    ],
-   "move_games": 90,
+   "move_games": 98,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "lane = likely, sport = nfl": {
    "n": 107,
    "settled": 0,
-   "clv_n": 82,
-   "clv": -0.0553,
+   "clv_n": 92,
+   "clv": -0.054,
    "clv_90_iid": [
-    -0.061,
-    -0.0496
+    -0.0594,
+    -0.0487
    ],
    "clv_90": [
-    -0.0602,
-    -0.0503
+    -0.0587,
+    -0.0492
    ],
-   "clv_games": 56,
-   "move_n": 82,
-   "move": -0.0049,
+   "clv_games": 63,
+   "move_n": 92,
+   "move": -0.0031,
    "move_90": [
-    -0.0088,
-    -0.0007
+    -0.0069,
+    0.0009
    ],
-   "move_games": 56,
+   "move_games": 63,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
@@ -2239,164 +2239,164 @@
    "iid_verdict": null
   },
   "lane = likely, side = home": {
-   "n": 190,
-   "settled": 143,
-   "win_rate": 0.5664,
-   "avg_chance": 0.6776,
-   "roi": -0.1925,
+   "n": 192,
+   "settled": 148,
+   "win_rate": 0.5743,
+   "avg_chance": 0.6787,
+   "roi": -0.182,
    "roi_90_iid": [
-    -0.2907,
-    -0.0944
+    -0.2782,
+    -0.0859
    ],
    "roi_90": [
-    -0.3172,
-    -0.0651
+    -0.3073,
+    -0.0577
    ],
-   "roi_games": 95,
-   "clv_n": 176,
+   "roi_games": 99,
+   "clv_n": 177,
    "clv": -0.0365,
    "clv_90_iid": [
-    -0.0413,
-    -0.0318
+    -0.0412,
+    -0.0317
    ],
    "clv_90": [
-    -0.0417,
-    -0.0311
+    -0.0415,
+    -0.0313
    ],
-   "clv_games": 125,
-   "move_n": 176,
-   "move": -0.0007,
+   "clv_games": 126,
+   "move_n": 177,
+   "move": -0.0005,
    "move_90": [
     -0.0059,
     0.0048
    ],
-   "move_games": 125,
+   "move_games": 126,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = value, side = under": {
-   "n": 375,
-   "settled": 326,
-   "win_rate": 0.4693,
-   "avg_chance": 0.4999,
-   "roi": -0.019,
+   "n": 386,
+   "settled": 343,
+   "win_rate": 0.4781,
+   "avg_chance": 0.5003,
+   "roi": -0.0004,
    "roi_90_iid": [
-    -0.1149,
-    0.0768
+    -0.0939,
+    0.0931
    ],
    "roi_90": [
-    -0.1158,
-    0.0823
+    -0.0922,
+    0.0944
    ],
-   "roi_games": 171,
-   "clv_n": 328,
-   "clv": 0.0172,
+   "roi_games": 179,
+   "clv_n": 331,
+   "clv": 0.0173,
    "clv_90_iid": [
-    0.0072,
+    0.0073,
     0.0273
    ],
    "clv_90": [
-    0.0064,
-    0.031
+    0.0065,
+    0.0318
    ],
-   "clv_games": 186,
-   "move_n": 328,
-   "move": -0.0164,
+   "clv_games": 188,
+   "move_n": 331,
+   "move": -0.0161,
    "move_90": [
-    -0.0359,
-    -0.0028
+    -0.0352,
+    -0.0025
    ],
-   "move_games": 186,
+   "move_games": 188,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "lane = value, side = over": {
-   "n": 393,
-   "settled": 352,
-   "win_rate": 0.4062,
-   "avg_chance": 0.4563,
-   "roi": -0.0795,
+   "n": 401,
+   "settled": 363,
+   "win_rate": 0.4105,
+   "avg_chance": 0.4561,
+   "roi": -0.0672,
    "roi_90_iid": [
-    -0.1783,
-    0.0192
+    -0.165,
+    0.0305
    ],
    "roi_90": [
-    -0.182,
-    0.0311
+    -0.176,
+    0.0426
    ],
-   "roi_games": 183,
-   "clv_n": 370,
-   "clv": 0.022,
+   "roi_games": 189,
+   "clv_n": 372,
+   "clv": 0.0221,
    "clv_90_iid": [
-    0.0167,
+    0.0168,
     0.0273
    ],
    "clv_90": [
-    0.0167,
-    0.0278
+    0.0168,
+    0.0276
    ],
-   "clv_games": 196,
-   "move_n": 370,
-   "move": -0.0192,
+   "clv_games": 198,
+   "move_n": 372,
+   "move": -0.0191,
    "move_90": [
-    -0.0248,
-    -0.0138
+    -0.0246,
+    -0.0136
    ],
-   "move_games": 196,
+   "move_games": 198,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "lane = early, side = under": {
-   "n": 2759,
-   "settled": 2619,
-   "win_rate": 0.5239,
-   "avg_chance": 0.5065,
-   "roi": 0.045,
+   "n": 2797,
+   "settled": 2707,
+   "win_rate": 0.5235,
+   "avg_chance": 0.5068,
+   "roi": 0.0438,
    "roi_90_iid": [
-    0.0128,
-    0.0773
+    0.0121,
+    0.0755
    ],
    "roi_90": [
-    0.004,
-    0.0854
+    0.0035,
+    0.0838
    ],
-   "roi_games": 311,
-   "clv_n": 2352,
+   "roi_games": 323,
+   "clv_n": 2355,
    "clv": -0.0184,
    "clv_90_iid": [
     -0.0198,
     -0.0171
    ],
    "clv_90": [
-    -0.0204,
-    -0.0165
+    -0.0205,
+    -0.0164
    ],
-   "clv_games": 299,
-   "move_n": 2352,
+   "clv_games": 300,
+   "move_n": 2355,
    "move": 0.0077,
    "move_90": [
     0.0059,
     0.0095
    ],
-   "move_games": 299,
+   "move_games": 300,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = early, side = over": {
-   "n": 655,
-   "settled": 624,
-   "win_rate": 0.4519,
-   "avg_chance": 0.4879,
-   "roi": -0.0707,
+   "n": 667,
+   "settled": 639,
+   "win_rate": 0.4491,
+   "avg_chance": 0.4878,
+   "roi": -0.0767,
    "roi_90_iid": [
-    -0.1388,
-    -0.0027
+    -0.1439,
+    -0.0095
    ],
    "roi_90": [
-    -0.1548,
-    0.0069
+    -0.1596,
+    0.0006
    ],
-   "roi_games": 218,
+   "roi_games": 225,
    "clv_n": 590,
    "clv": -0.0135,
    "clv_90_iid": [
@@ -2419,134 +2419,134 @@
    "iid_verdict": "negative CLV"
   },
   "lane = likely, side = under": {
-   "n": 2020,
-   "settled": 1847,
-   "win_rate": 0.6578,
-   "avg_chance": 0.6248,
-   "roi": -0.001,
+   "n": 2030,
+   "settled": 1898,
+   "win_rate": 0.656,
+   "avg_chance": 0.6247,
+   "roi": -0.0036,
    "roi_90_iid": [
-    -0.0286,
-    0.0267
+    -0.0309,
+    0.0237
    ],
    "roi_90": [
-    -0.0351,
-    0.0307
+    -0.0374,
+    0.0269
    ],
-   "roi_games": 325,
-   "clv_n": 1775,
-   "clv": -0.0654,
+   "roi_games": 337,
+   "clv_n": 1782,
+   "clv": -0.0653,
    "clv_90_iid": [
-    -0.0666,
+    -0.0665,
     -0.0641
    ],
    "clv_90": [
     -0.0671,
     -0.0637
    ],
-   "clv_games": 336,
-   "move_n": 1775,
-   "move": -0.0064,
+   "clv_games": 343,
+   "move_n": 1782,
+   "move": -0.0063,
    "move_90": [
-    -0.0079,
-    -0.005
+    -0.0078,
+    -0.0049
    ],
-   "move_games": 336,
+   "move_games": 343,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = likely, side = away": {
    "n": 168,
-   "settled": 124,
-   "win_rate": 0.6855,
-   "avg_chance": 0.6728,
-   "roi": -0.0071,
+   "settled": 126,
+   "win_rate": 0.6905,
+   "avg_chance": 0.6741,
+   "roi": -0.0027,
    "roi_90_iid": [
-    -0.1078,
-    0.0936
+    -0.1019,
+    0.0965
    ],
    "roi_90": [
-    -0.1426,
-    0.1233
+    -0.1291,
+    0.1283
    ],
-   "roi_games": 78,
-   "clv_n": 149,
-   "clv": -0.0316,
+   "roi_games": 79,
+   "clv_n": 152,
+   "clv": -0.0314,
    "clv_90_iid": [
-    -0.0372,
-    -0.0259
+    -0.0369,
+    -0.0258
    ],
    "clv_90": [
-    -0.0387,
-    -0.0236
+    -0.0386,
+    -0.0238
    ],
-   "clv_games": 102,
-   "move_n": 149,
+   "clv_games": 104,
+   "move_n": 152,
    "move": 0.0045,
    "move_90": [
-    -0.0026,
-    0.0122
+    -0.0027,
+    0.0121
    ],
-   "move_games": 102,
+   "move_games": 104,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = likely, side = over": {
-   "n": 20912,
-   "settled": 19432,
+   "n": 21078,
+   "settled": 20111,
    "win_rate": 0.6763,
-   "avg_chance": 0.6766,
-   "roi": -0.0577,
+   "avg_chance": 0.6765,
+   "roi": -0.0576,
    "roi_90_iid": [
-    -0.0654,
+    -0.0652,
     -0.0499
    ],
    "roi_90": [
-    -0.0709,
-    -0.0447
+    -0.0701,
+    -0.0442
    ],
-   "roi_games": 324,
-   "clv_n": 2292,
+   "roi_games": 336,
+   "clv_n": 2293,
    "clv": -0.1152,
    "clv_90_iid": [
     -0.1172,
     -0.1132
    ],
    "clv_90": [
-    -0.1189,
-    -0.1117
+    -0.1188,
+    -0.1116
    ],
-   "clv_games": 320,
-   "move_n": 542,
-   "move": -0.0062,
+   "clv_games": 321,
+   "move_n": 543,
+   "move": -0.0061,
    "move_90": [
     -0.0077,
     -0.0048
    ],
-   "move_games": 252,
+   "move_games": 253,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "lane = value, side = yes": {
-   "n": 574,
+   "n": 575,
    "settled": 0,
-   "clv_n": 427,
-   "clv": 0.0687,
+   "clv_n": 454,
+   "clv": 0.068,
    "clv_90_iid": [
-    0.0617,
-    0.0757
+    0.0613,
+    0.0747
    ],
    "clv_90": [
-    0.0609,
-    0.0777
+    0.0607,
+    0.0767
    ],
-   "clv_games": 90,
-   "move_n": 427,
+   "clv_games": 98,
+   "move_n": 454,
    "move": -0.0128,
    "move_90": [
-    -0.0199,
-    -0.0044
+    -0.0193,
+    -0.0051
    ],
-   "move_games": 90,
+   "move_games": 98,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
@@ -2577,79 +2577,79 @@
   "sport = soccer, stat/market = moneyline": {
    "n": 26,
    "settled": 0,
-   "clv_n": 24,
+   "clv_n": 25,
    "clv": -0.022,
    "clv_90_iid": [
-    -0.0301,
-    -0.0139
+    -0.0298,
+    -0.0142
    ],
    "clv_90": [
-    -0.0304,
-    -0.0143
+    -0.0296,
+    -0.0148
    ],
-   "clv_games": 24,
-   "move_n": 24,
-   "move": 0.0341,
+   "clv_games": 25,
+   "move_n": 25,
+   "move": 0.0332,
    "move_90": [
-    0.0267,
-    0.0412
+    0.0259,
+    0.04
    ],
-   "move_games": 24,
+   "move_games": 25,
    "verdict": "hypothesis",
    "iid_verdict": null
   },
   "sport = nba, stat/market = ast": {
-   "n": 3056,
-   "settled": 2848,
-   "win_rate": 0.6303,
-   "avg_chance": 0.6172,
-   "roi": -0.018,
+   "n": 3084,
+   "settled": 2935,
+   "win_rate": 0.629,
+   "avg_chance": 0.6173,
+   "roi": -0.0199,
    "roi_90_iid": [
-    -0.0422,
-    0.0062
+    -0.0438,
+    0.0041
    ],
    "roi_90": [
-    -0.0421,
-    0.0058
+    -0.0435,
+    0.0041
    ],
-   "roi_games": 330,
-   "clv_n": 1394,
-   "clv": -0.0544,
+   "roi_games": 342,
+   "clv_n": 1396,
+   "clv": -0.0542,
    "clv_90_iid": [
-    -0.0573,
-    -0.0514
+    -0.0572,
+    -0.0513
    ],
    "clv_90": [
     -0.0574,
-    -0.0513
+    -0.0511
    ],
-   "clv_games": 310,
-   "move_n": 984,
-   "move": -0.0014,
+   "clv_games": 311,
+   "move_n": 986,
+   "move": -0.0013,
    "move_90": [
-    -0.004,
-    0.0014
+    -0.0039,
+    0.0015
    ],
-   "move_games": 296,
+   "move_games": 297,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = tpm": {
-   "n": 4119,
-   "settled": 3857,
-   "win_rate": 0.6217,
-   "avg_chance": 0.6268,
-   "roi": -0.0567,
+   "n": 4151,
+   "settled": 3974,
+   "win_rate": 0.6228,
+   "avg_chance": 0.627,
+   "roi": -0.0554,
    "roi_90_iid": [
-    -0.077,
-    -0.0364
+    -0.0754,
+    -0.0353
    ],
    "roi_90": [
-    -0.0748,
-    -0.037
+    -0.0732,
+    -0.0361
    ],
-   "roi_games": 331,
-   "clv_n": 2570,
+   "roi_games": 343,
+   "clv_n": 2571,
    "clv": -0.0586,
    "clv_90_iid": [
     -0.0602,
@@ -2659,68 +2659,68 @@
     -0.0601,
     -0.057
    ],
-   "clv_games": 315,
-   "move_n": 1910,
+   "clv_games": 316,
+   "move_n": 1911,
    "move": -0.0024,
    "move_90": [
-    -0.0037,
+    -0.0036,
     -0.0012
    ],
-   "move_games": 312,
+   "move_games": 313,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = pts": {
-   "n": 4942,
-   "settled": 4632,
-   "win_rate": 0.6479,
-   "avg_chance": 0.6406,
-   "roi": -0.0325,
+   "n": 4989,
+   "settled": 4786,
+   "win_rate": 0.6483,
+   "avg_chance": 0.6407,
+   "roi": -0.0323,
    "roi_90_iid": [
-    -0.0503,
-    -0.0147
+    -0.0498,
+    -0.0148
    ],
    "roi_90": [
-    -0.0497,
-    -0.0157
+    -0.0486,
+    -0.0155
    ],
-   "roi_games": 330,
-   "clv_n": 947,
+   "roi_games": 342,
+   "clv_n": 948,
    "clv": -0.0376,
    "clv_90_iid": [
-    -0.0409,
-    -0.0344
-   ],
-   "clv_90": [
-    -0.041,
+    -0.0408,
     -0.0343
    ],
-   "clv_games": 281,
-   "move_n": 871,
+   "clv_90": [
+    -0.0411,
+    -0.0342
+   ],
+   "clv_games": 282,
+   "move_n": 872,
    "move": 0.0026,
    "move_90": [
     0.0009,
-    0.0044
+    0.0043
    ],
-   "move_games": 272,
+   "move_games": 273,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = reb": {
-   "n": 4268,
-   "settled": 4001,
-   "win_rate": 0.6203,
-   "avg_chance": 0.6258,
-   "roi": -0.0474,
+   "n": 4311,
+   "settled": 4153,
+   "win_rate": 0.6212,
+   "avg_chance": 0.626,
+   "roi": -0.0456,
    "roi_90_iid": [
-    -0.0675,
-    -0.0272
+    -0.0654,
+    -0.0258
    ],
    "roi_90": [
-    -0.0687,
-    -0.0276
+    -0.0656,
+    -0.0259
    ],
-   "roi_games": 328,
+   "roi_games": 340,
    "clv_n": 1463,
    "clv": -0.0524,
    "clv_90_iid": [
@@ -2743,56 +2743,56 @@
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = stl": {
-   "n": 461,
-   "settled": 421,
-   "win_rate": 0.6841,
-   "avg_chance": 0.6259,
-   "roi": 0.0377,
+   "n": 464,
+   "settled": 440,
+   "win_rate": 0.6818,
+   "avg_chance": 0.6256,
+   "roi": 0.0366,
    "roi_90_iid": [
-    -0.0201,
-    0.0955
+    -0.0203,
+    0.0934
    ],
    "roi_90": [
-    -0.0294,
-    0.1029
+    -0.0257,
+    0.0985
    ],
-   "roi_games": 202,
-   "clv_n": 401,
+   "roi_games": 212,
+   "clv_n": 402,
    "clv": -0.0569,
    "clv_90_iid": [
     -0.0593,
     -0.0545
    ],
    "clv_90": [
-    -0.0597,
+    -0.0598,
     -0.054
    ],
-   "clv_games": 194,
-   "move_n": 401,
-   "move": -0.0044,
+   "clv_games": 195,
+   "move_n": 402,
+   "move": -0.0045,
    "move_90": [
     -0.0068,
-    -0.002
+    -0.0022
    ],
-   "move_games": 194,
+   "move_games": 195,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = moneyline": {
-   "n": 278,
-   "settled": 267,
-   "win_rate": 0.6217,
-   "avg_chance": 0.6754,
-   "roi": -0.1064,
+   "n": 280,
+   "settled": 274,
+   "win_rate": 0.6277,
+   "avg_chance": 0.6766,
+   "roi": -0.0996,
    "roi_90_iid": [
-    -0.1773,
-    -0.0356
+    -0.1691,
+    -0.03
    ],
    "roi_90": [
-    -0.1991,
-    -0.0117
+    -0.1897,
+    -0.0065
    ],
-   "roi_games": 173,
+   "roi_games": 178,
    "clv_n": 257,
    "clv": -0.0346,
    "clv_90_iid": [
@@ -2816,19 +2816,19 @@
   },
   "sport = nba, stat/market = blk": {
    "n": 138,
-   "settled": 121,
-   "win_rate": 0.6942,
-   "avg_chance": 0.6177,
-   "roi": 0.0595,
+   "settled": 125,
+   "win_rate": 0.688,
+   "avg_chance": 0.6183,
+   "roi": 0.0483,
    "roi_90_iid": [
-    -0.0487,
-    0.1677
+    -0.0585,
+    0.155
    ],
    "roi_90": [
-    -0.0716,
-    0.1775
+    -0.0799,
+    0.1662
    ],
-   "roi_games": 83,
+   "roi_games": 86,
    "clv_n": 118,
    "clv": -0.0502,
    "clv_90_iid": [
@@ -2851,56 +2851,56 @@
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = pra": {
-   "n": 3267,
-   "settled": 3047,
-   "win_rate": 0.6538,
-   "avg_chance": 0.6529,
-   "roi": -0.0398,
+   "n": 3296,
+   "settled": 3148,
+   "win_rate": 0.6512,
+   "avg_chance": 0.6526,
+   "roi": -0.0437,
    "roi_90_iid": [
-    -0.0613,
-    -0.0182
+    -0.0649,
+    -0.0224
    ],
    "roi_90": [
-    -0.0597,
-    -0.0201
+    -0.0638,
+    -0.0237
    ],
-   "roi_games": 325,
-   "clv_n": 536,
+   "roi_games": 337,
+   "clv_n": 537,
    "clv": -0.0445,
    "clv_90_iid": [
-    -0.0488,
+    -0.0487,
     -0.0403
    ],
    "clv_90": [
-    -0.049,
+    -0.0491,
     -0.0401
    ],
-   "clv_games": 228,
-   "move_n": 503,
+   "clv_games": 229,
+   "move_n": 504,
    "move": 0.0034,
    "move_90": [
     0.0016,
     0.0052
    ],
-   "move_games": 218,
+   "move_games": 219,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = ra": {
-   "n": 1960,
-   "settled": 1825,
-   "win_rate": 0.674,
-   "avg_chance": 0.6826,
-   "roi": -0.0669,
+   "n": 1981,
+   "settled": 1891,
+   "win_rate": 0.6737,
+   "avg_chance": 0.6822,
+   "roi": -0.0673,
    "roi_90_iid": [
-    -0.0923,
-    -0.0416
+    -0.0922,
+    -0.0424
    ],
    "roi_90": [
-    -0.0952,
-    -0.0388
+    -0.0949,
+    -0.0399
    ],
-   "roi_games": 311,
+   "roi_games": 322,
    "clv_n": 123,
    "clv": -0.1055,
    "clv_90_iid": [
@@ -2923,164 +2923,164 @@
    "iid_verdict": "negative CLV"
   },
   "sport = nfl, stat/market = anytime_td": {
-   "n": 574,
+   "n": 575,
    "settled": 0,
-   "clv_n": 427,
-   "clv": 0.0687,
+   "clv_n": 454,
+   "clv": 0.068,
    "clv_90_iid": [
-    0.0617,
-    0.0757
+    0.0613,
+    0.0747
    ],
    "clv_90": [
-    0.0609,
-    0.0777
+    0.0607,
+    0.0767
    ],
-   "clv_games": 90,
-   "move_n": 427,
+   "clv_games": 98,
+   "move_n": 454,
    "move": -0.0128,
    "move_90": [
-    -0.0199,
-    -0.0044
+    -0.0193,
+    -0.0051
    ],
-   "move_games": 90,
+   "move_games": 98,
    "verdict": "IN-SAMPLE SIGNAL: positive CLV",
    "iid_verdict": "positive CLV"
   },
   "sport = nfl, stat/market = rush_att": {
    "n": 7,
    "settled": 0,
-   "clv_n": 5,
-   "clv": -0.0209,
+   "clv_n": 6,
+   "clv": -0.0158,
    "clv_90_iid": [
-    -0.0446,
-    0.0027
+    -0.0369,
+    0.0053
    ],
    "clv_90": [
-    -0.0421,
-    -0.0016
+    -0.0362,
+    0.0024
    ],
-   "clv_games": 5,
-   "move_n": 5,
-   "move": -0.0627,
+   "clv_games": 6,
+   "move_n": 6,
+   "move": -0.0563,
    "move_90": [
-    -0.0898,
-    -0.0376
+    -0.0819,
+    -0.0338
    ],
-   "move_games": 5,
+   "move_games": 6,
    "verdict": "hypothesis",
    "iid_verdict": null
   },
   "sport = nfl, stat/market = ints": {
    "n": 15,
    "settled": 0,
-   "clv_n": 13,
-   "clv": 0.0133,
+   "clv_n": 14,
+   "clv": 0.0146,
    "clv_90_iid": [
-    -0.0019,
-    0.0286
+    0.0004,
+    0.0289
    ],
    "clv_90": [
-    -0.0027,
-    0.0259
+    -0.0005,
+    0.0262
    ],
-   "clv_games": 13,
-   "move_n": 13,
-   "move": -0.0203,
+   "clv_games": 14,
+   "move_n": 14,
+   "move": -0.021,
    "move_90": [
-    -0.0255,
-    -0.0149
+    -0.0259,
+    -0.016
    ],
-   "move_games": 13,
+   "move_games": 14,
    "verdict": "hypothesis",
    "iid_verdict": null
   },
   "sport = nfl, stat/market = moneyline": {
    "n": 55,
    "settled": 0,
-   "clv_n": 45,
-   "clv": -0.0369,
+   "clv_n": 48,
+   "clv": -0.0361,
    "clv_90_iid": [
-    -0.0424,
-    -0.0314
+    -0.0413,
+    -0.0309
    ],
    "clv_90": [
-    -0.0423,
-    -0.0311
+    -0.0415,
+    -0.0306
    ],
-   "clv_games": 36,
-   "move_n": 45,
-   "move": -0.0039,
+   "clv_games": 38,
+   "move_n": 48,
+   "move": -0.0029,
    "move_90": [
-    -0.0079,
-    0.0001
+    -0.0069,
+    0.001
    ],
-   "move_games": 36,
+   "move_games": 38,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nfl, stat/market = pass_tds": {
    "n": 34,
    "settled": 0,
-   "clv_n": 23,
-   "clv": -0.0449,
+   "clv_n": 30,
+   "clv": -0.0455,
    "clv_90_iid": [
-    -0.0587,
-    -0.0311
+    -0.0577,
+    -0.0332
    ],
    "clv_90": [
-    -0.0574,
-    -0.0312
+    -0.0559,
+    -0.0345
    ],
-   "clv_games": 23,
-   "move_n": 23,
-   "move": -0.0107,
+   "clv_games": 29,
+   "move_n": 30,
+   "move": -0.0075,
    "move_90": [
-    -0.0178,
-    -0.0047
+    -0.0137,
+    -0.0024
    ],
-   "move_games": 23,
-   "verdict": "hypothesis",
-   "iid_verdict": null
+   "move_games": 29,
+   "verdict": "IN-SAMPLE SIGNAL: negative CLV",
+   "iid_verdict": "negative CLV"
   },
   "sport = nfl, stat/market = receptions": {
    "n": 43,
    "settled": 0,
-   "clv_n": 36,
-   "clv": -0.0364,
+   "clv_n": 37,
+   "clv": -0.0351,
    "clv_90_iid": [
-    -0.0542,
-    -0.0186
+    -0.0526,
+    -0.0177
    ],
    "clv_90": [
-    -0.054,
-    -0.0197
+    -0.0527,
+    -0.0193
    ],
-   "clv_games": 27,
-   "move_n": 36,
-   "move": -0.0205,
+   "clv_games": 28,
+   "move_n": 37,
+   "move": -0.0183,
    "move_90": [
-    -0.0314,
-    -0.0088
+    -0.0297,
+    -0.0064
    ],
-   "move_games": 27,
+   "move_games": 28,
    "verdict": "IN-SAMPLE SIGNAL: negative CLV",
    "iid_verdict": "negative CLV"
   },
   "sport = nba, stat/market = pa": {
-   "n": 2156,
-   "settled": 1998,
-   "win_rate": 0.6952,
-   "avg_chance": 0.6845,
-   "roi": -0.0422,
+   "n": 2173,
+   "settled": 2066,
+   "win_rate": 0.6951,
+   "avg_chance": 0.6844,
+   "roi": -0.0419,
    "roi_90_iid": [
-    -0.0658,
-    -0.0186
+    -0.0651,
+    -0.0187
    ],
    "roi_90": [
-    -0.0672,
-    -0.0173
+    -0.0666,
+    -0.0185
    ],
-   "roi_games": 303,
+   "roi_games": 315,
    "clv_n": 20,
    "clv": -0.2101,
    "clv_90_iid": [
@@ -3103,20 +3103,20 @@
    "iid_verdict": "negative ROI"
   },
   "sport = nba, stat/market = pr": {
-   "n": 2635,
-   "settled": 2450,
-   "win_rate": 0.6722,
+   "n": 2660,
+   "settled": 2543,
+   "win_rate": 0.674,
    "avg_chance": 0.681,
-   "roi": -0.0685,
+   "roi": -0.0662,
    "roi_90_iid": [
-    -0.0903,
-    -0.0467
+    -0.0875,
+    -0.0448
    ],
    "roi_90": [
-    -0.0896,
-    -0.0453
+    -0.0872,
+    -0.0433
    ],
-   "roi_games": 303,
+   "roi_games": 315,
    "clv_n": 45,
    "clv": -0.2278,
    "clv_90_iid": [
