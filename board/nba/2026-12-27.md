@@ -1,15 +1,11 @@
 # NBA board, 2026-12-27
 
-Slate updated 2026-12-27 20:16 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-27 21:21 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 20:16 Golden State Warriors: Stephen Curry Day-To-Day → removed from report
-- 20:16 Indiana Pacers: Johnny Furphy Day-To-Day → Out
-- 20:16 Indiana Pacers: T.J. McConnell Day-To-Day → removed from report
-- 20:16 LA Clippers: Baba Miller Day-To-Day → Out
 - 20:16 Los Angeles Lakers: Cameron Carr Day-To-Day → Out
 - 20:16 Los Angeles Lakers: Luka Doncic Day-To-Day → Out
 - 20:16 Los Angeles Lakers: Austin Reaves not listed → Day-To-Day
@@ -21,6 +17,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 20:16 San Antonio Spurs: Stephon Castle Day-To-Day → removed from report
 - 20:16 Utah Jazz: Josh Okogie not listed → Day-To-Day
 - 20:16 Washington Wizards: Will Riley not listed → Day-To-Day
+- 21:21 Los Angeles Lakers: Austin Reaves Day-To-Day → removed from report
+- 21:21 Memphis Grizzlies: Kris Murray Day-To-Day → Out
+- 21:21 Philadelphia 76ers: Joel Embiid Out → removed from report
+- 21:21 Portland Trail Blazers: Donovan Clingan not listed → Day-To-Day
 
 ## OKC @ HOU, 15:30 ET
 Line: HOU -17.5, total 218.5 (DraftKings).
@@ -278,7 +278,7 @@ Line: DET -1.5, total 219.5 (DraftKings).
 | Ja Morant | – | 32.4 (6.4) → 31.4 (23) | 23.8/19.3 → 22 (12–33) | 4.8/3.3 → 4 (1–7) | 7.6/5.7 → 7 (3–12) | 2/1.8 → 1 (0–4) | 33 (19–48) |
 | Jrue Holiday | – | 30.8 (3) → 30.8 (23.1) | 12.6/13.7 → 15 (7–23) | 4.6/3.9 → 4 (2–8) | 4.8/4.7 → 5 (2–9) | 2/2.3 → 2 (0–5) | 24 (13–37) |
 | Scoot Henderson | – | 29 (5.1) → 28.5 (20.8) | 10.2/11.6 → 13 (6–21) | 2.8/2.7 → 3 (1–6) | 2.2/2 → 3 (1–6) | 2/1.6 → 2 (0–4) | 19 (9–30) |
-| Donovan Clingan | – | 27.4 (3.3) → 27.6 (19.9) | 11.4/11.4 → 12 (5–20) | 9.4/10.8 → 10 (6–17) | 1.2/2 → 2 (0–4) | 0.2/0.7 → 0 (0–2) | 24 (13–37) |
+| Donovan Clingan | Day-To-Day | 27.4 (3.3) → 27.6 (19.9) | 11.4/11.4 → 12 (5–20) | 9.4/10.8 → 10 (6–17) | 1.2/2 → 2 (0–4) | 0.2/0.7 → 0 (0–2) | 24 (13–37) |
 | Sidy Cissoko | – | 20.8 (5.6) → 21.9 (14.2) | 4.4/7.4 → 5 (1–10) | 2/3.6 → 2 (0–5) | 1.2/1.8 → 1 (0–3) | 1/1.3 → 1 (0–2) | 9 (3–17) |
 | Jayson Kent | – | 20.6 (8.8) → 16.6 (5.6) | 5.4/4.7 → 5 (0–12) | 2.8/2 → 3 (0–6) | 0.4/0.3 → 0 (0–1) | 1.4/1.2 → 1 (0–2) | 8 (1–18) |
 | Gary Trent Jr. | – | 19 (8.2) → 17.2 (6.8) | 12.6/6.9 → 7 (1–15) | 1/0.9 → 1 (0–2) | 1/0.5 → 1 (0–2) | 2.6/1.5 → 1 (0–4) | 9 (1–18) |
@@ -432,18 +432,18 @@ Line: GS -1.5, total 229.5 (DraftKings).
 
 ## PHI @ LAC, 21:00 ET
 Line: PHI -10.5, total 220.5 (DraftKings).
-**PHI** (1 rest day). Out: LeBron James, Joel Embiid. Freed minutes: 64.6. Out all season so far (already in the lines): Ariel Hukporti.
-- Without Joel Embiid: Adem Bona min +8.8, pts +4.1, reb +3.7, ast +0.7 (n=9 vs 14)
+**PHI** (1 rest day). Out: LeBron James. Freed minutes: 32.8. Out all season so far (already in the lines): Ariel Hukporti.
 - Without LeBron James: Adem Bona min +8.1, pts +4.2, reb +3.1, ast +1.5 (n=5 vs 18)
 - Without LeBron James: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
-- Without Joel Embiid: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
+- Without LeBron James: Jabari Walker min +6.2, pts +4.3, reb +1.4, ast -0.2 (n=7 vs 19)
+- Without LeBron James: Dean Wade min +4.9, pts +2, reb +1.8, ast +1.6 (n=5 vs 14)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | VJ Edgecombe | – | 34.2 (3.4) → 32.3 (24.6) | 11.6/13.3 → 13 (6–21) | 4.4/5.6 → 4 (2–8) | 4/4.5 → 4 (1–7) | 1.2/1.5 → 1 (0–3) | 22 (11–33) |
 | Tyrese Maxey | – | 33.6 (2.9) → 32.9 (25.2) | 22/24.2 → 23 (12–34) | 3.2/3.3 → 3 (1–6) | 3/5 → 4 (2–7) | 1.8/2 → 2 (0–4) | 30 (17–44) |
 | LeBron James | Out | 33.2 (3.4) | 19.2/18.1 | 5.8/6.6 | 6.4/6.5 | 3/1.8 | – |
-| Joel Embiid | Out | 31.4 (3.1) | 21.6/20.1 | 7.6/8.8 | 4.2/4.3 | 0.6/0.5 | – |
+| Joel Embiid | – | 31.4 (3.1) → 29.9 (22.3) | 21.6/20.1 → 22 (12–34) | 7.6/8.8 → 7 (4–12) | 4.2/4.3 → 4 (1–7) | 0.6/0.5 → 1 (0–2) | 34 (20–49) |
 | Jaylen Brown | – | 26.2 (5.1) → 27.7 (20.1) | 13.8/20.2 → 19 (10–30) | 3/5.5 → 4 (2–8) | 2.8/3.4 → 3 (1–6) | 0.6/1.6 → 1 (0–3) | 27 (15–41) |
 | Dean Wade | – | 23 (5) → 24.3 (16.6) | 5/4.7 → 6 (1–11) | 3.8/4.3 → 4 (2–8) | 2/1.8 → 2 (0–4) | 1.4/1.1 → 1 (0–3) | 12 (4–20) |
 | Kentavious Caldwell-Pope | – | 20 (5.3) → 21.7 (14) | 4/5.9 → 7 (1–12) | 2.6/2.5 → 2 (0–5) | 1/1.5 → 2 (0–4) | 0.8/1.4 → 1 (0–3) | 11 (4–19) |
@@ -474,18 +474,18 @@ Line: PHI -10.5, total 220.5 (DraftKings).
 
 ## MEM @ LAL, 21:00 ET
 Line: MEM -1.5, total 220.5 (DraftKings).
-**MEM** (back-to-back). Out: Ty Jerome, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 57.1. Out all season so far (already in the lines): Richie Saunders.
-- Without GG Jackson: Kris Murray min +11.8, pts +4.5, reb +2.2, ast +1 (n=21 vs 8)
+**MEM** (back-to-back). Out: Ty Jerome, Kris Murray, GG Jackson, Quinten Post, Karim Lopez. Freed minutes: 77.2. Out all season so far (already in the lines): Richie Saunders.
 - Without GG Jackson: Jahmai Mashack min +10.3, pts +0.2, reb +1.9, ast +0.9 (n=16 vs 2)
+- Without Kris Murray: Cam Spencer min -10.1, pts -5, reb -0.1, ast -3.9 (n=4 vs 29)
+- Without Kris Murray: Taylor Hendricks min -9.1, pts -5.4, reb -2.1, ast -0.3 (n=2 vs 26)
 - Without Ty Jerome: Cam Spencer min +8.8, pts +4.7, reb +0.3, ast +3.8 (n=14 vs 19)
-- Without GG Jackson: Cam Spencer min +8.2, pts +5.8, reb +0.2, ast +1.2 (n=21 vs 12)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Cam Spencer | – | 32 (2.9) → 31 (23.3) | 18.2/14.2 → 16 (8–25) | 4/3.3 → 3 (1–6) | 7.8/6.2 → 7 (4–12) | 2.6/2.2 → 2 (1–5) | 27 (15–40) |
 | Cedric Coward | – | 28.8 (4.1) → 29.3 (21.6) | 19.8/17.8 → 18 (9–28) | 5.8/7.8 → 6 (3–11) | 3.4/3.5 → 3 (1–6) | 3.8/2.7 → 2 (1–5) | 28 (16–42) |
 | Ty Jerome | Out | 27.2 (1.8) | 14.6/21.9 | 3/3.4 | 3.6/4.8 | 1/2.3 | – |
-| Kris Murray | Day-To-Day | 25.6 (3.1) → 25.5 (17.8) | 5/4.5 → 6 (1–11) | 3.8/3.2 → 4 (1–7) | 2.4/1.6 → 2 (0–4) | 1/0.6 → 1 (0–2) | 12 (4–20) |
+| Kris Murray | Out | 25.6 (3.1) | 5/4.5 | 3.8/3.2 | 2.4/1.6 | 1/0.6 | – |
 | Cameron Boozer | – | 23.2 (4.7) → 24.8 (17.1) | 13/15.6 → 12 (4–20) | 6.2/8.6 → 6 (2–10) | 3.8/4.9 → 3 (1–6) | 0.4/1.6 → 1 (0–3) | 21 (10–33) |
 | Jaylen Wells | – | 22 (4.4) → 23.3 (15.6) | 6.2/9.9 → 9 (3–16) | 3.6/3.4 → 3 (1–6) | 0.8/1.2 → 1 (0–3) | 0.6/1.7 → 1 (0–3) | 13 (5–23) |
 | Jerami Grant | – | 21.2 (5.4) → 21.5 (13.8) | 11.2/10.9 → 12 (5–21) | 3/2 → 2 (1–5) | 1.4/1.8 → 1 (0–3) | 1.8/1.8 → 2 (0–4) | 16 (7–27) |
@@ -502,7 +502,7 @@ Line: MEM -1.5, total 220.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Austin Reaves | Day-To-Day | 34.4 (3.4) → 34.7 (27.1) | 24.2/25.1 → 24 (14–35) | 4.6/4.2 → 5 (2–8) | 6.4/5.2 → 5 (2–9) | 2.4/2.4 → 2 (0–4) | 34 (21–49) |
+| Austin Reaves | – | 34.4 (3.4) → 34.7 (27.1) | 24.2/25.1 → 24 (14–35) | 4.6/4.2 → 5 (2–8) | 6.4/5.2 → 5 (2–9) | 2.4/2.4 → 2 (0–4) | 34 (21–49) |
 | Luka Doncic | Out | 33.8 (4) | 34.8/36 | 5.8/6.4 | 7.6/7.8 | 5.2/4.8 | – |
 | Walker Kessler | – | 30.4 (3.2) → 31 (23.3) | 10.6/12.3 → 11 (5–19) | 12/11.3 → 11 (6–17) | 1.4/2 → 2 (0–4) | 0/0 → 0 (0–1) | 25 (14–38) |
 | Jake LaRavia | – | 30 (6.2) → 27.6 (19.4) | 8.4/6.9 → 8 (2–14) | 3.4/4.3 → 4 (1–7) | 1.2/1.9 → 1 (0–4) | 1.4/1 → 1 (0–3) | 14 (5–23) |

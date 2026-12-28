@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated_et": "2026-12-27 20:16",
+ "updated_et": "2026-12-27 21:21",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -25,7 +25,7 @@
    "home": "CLE",
    "away_name": "Washington Wizards",
    "home_name": "Cleveland Cavaliers",
-   "state": "in",
+   "state": "post",
    "spread_text": "CLE -10.5",
    "spread": -10.5,
    "total": 227.5,
@@ -39,7 +39,7 @@
    "home": "MIA",
    "away_name": "Charlotte Hornets",
    "home_name": "Miami Heat",
-   "state": "in",
+   "state": "post",
    "spread_text": "MIA -10.5",
    "spread": -10.5,
    "total": 216.5,
@@ -53,7 +53,7 @@
    "home": "NY",
    "away_name": "Brooklyn Nets",
    "home_name": "New York Knicks",
-   "state": "in",
+   "state": "post",
    "spread_text": "NY -10.5",
    "spread": -10.5,
    "total": 212.5,
@@ -67,7 +67,7 @@
    "home": "ORL",
    "away_name": "Milwaukee Bucks",
    "home_name": "Orlando Magic",
-   "state": "in",
+   "state": "post",
    "spread_text": "ORL -8.5",
    "spread": -8.5,
    "total": 222.5,
@@ -81,7 +81,7 @@
    "home": "SAC",
    "away_name": "Utah Jazz",
    "home_name": "Sacramento Kings",
-   "state": "in",
+   "state": "post",
    "spread_text": "UTAH -3.5",
    "spread": 3.5,
    "total": 234.5,
@@ -109,7 +109,7 @@
    "home": "SA",
    "away_name": "Atlanta Hawks",
    "home_name": "San Antonio Spurs",
-   "state": "in",
+   "state": "post",
    "spread_text": "SA -3.5",
    "spread": -3.5,
    "total": 217.5,
@@ -137,7 +137,7 @@
    "home": "GS",
    "away_name": "Minnesota Timberwolves",
    "home_name": "Golden State Warriors",
-   "state": "pre",
+   "state": "in",
    "spread_text": "GS -1.5",
    "spread": -1.5,
    "total": 229.5,
@@ -151,7 +151,7 @@
    "home": "LAC",
    "away_name": "Philadelphia 76ers",
    "home_name": "LA Clippers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "PHI -10.5",
    "spread": 10.5,
    "total": 220.5,
@@ -165,7 +165,7 @@
    "home": "LAL",
    "away_name": "Memphis Grizzlies",
    "home_name": "Los Angeles Lakers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MEM -1.5",
    "spread": 1.5,
    "total": 220.5,
@@ -479,29 +479,22 @@
     "detail": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
     "type": "out",
     "updated": "2026-12-28T00:10Z"
-   },
-   {
-    "player": "Austin Reaves",
-    "status": "Day-To-Day",
-    "detail": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T00:07Z"
    }
   ],
   "Memphis Grizzlies": [
+   {
+    "player": "Kris Murray",
+    "status": "Out",
+    "detail": "Murray (back) is out for Sunday's game against the Lakers.",
+    "type": "out",
+    "updated": "2026-12-28T01:14Z"
+   },
    {
     "player": "Quinten Post",
     "status": "Out",
     "detail": "Post (ankle) has been ruled out for Sunday's game against the Lakers.",
     "type": "out",
     "updated": "2026-12-27T21:08Z"
-   },
-   {
-    "player": "Kris Murray",
-    "status": "Day-To-Day",
-    "detail": "Murray (back) is listed as questionable for Sunday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-27T21:06Z"
    },
    {
     "player": "Karim Lopez",
@@ -747,13 +740,6 @@
   ],
   "Philadelphia 76ers": [
    {
-    "player": "Joel Embiid",
-    "status": "Out",
-    "detail": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers.",
-    "type": "out",
-    "updated": "2026-12-28T00:37Z"
-   },
-   {
     "player": "LeBron James",
     "status": "Out",
     "detail": "James (back) has been ruled out for Sunday's game against the Clippers.",
@@ -769,6 +755,13 @@
    }
   ],
   "Portland Trail Blazers": [
+   {
+    "player": "Donovan Clingan",
+    "status": "Day-To-Day",
+    "detail": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.",
+    "type": "day-to-day",
+    "updated": "2026-12-28T02:15Z"
+   },
    {
     "player": "Robert Williams III",
     "status": "Out",
@@ -1281,6 +1274,34 @@
    "at_et": "2026-12-27 20:16",
    "team": "Washington Wizards",
    "player": "Will Riley",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-27 21:21",
+   "team": "Los Angeles Lakers",
+   "player": "Austin Reaves",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-27 21:21",
+   "team": "Memphis Grizzlies",
+   "player": "Kris Murray",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-27 21:21",
+   "team": "Philadelphia 76ers",
+   "player": "Joel Embiid",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-27 21:21",
+   "team": "Portland Trail Blazers",
+   "player": "Donovan Clingan",
    "from": "not listed",
    "to": "Day-To-Day"
   }
