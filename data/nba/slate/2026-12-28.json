@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_et": "2026-12-28 14:45",
+ "updated_et": "2026-12-28 15:50",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "DEN -5.5",
    "spread": -5.5,
-   "total": 231.5,
+   "total": 230.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -80,25 +80,25 @@
   ],
   "Denver Nuggets": [
    {
-    "player": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "detail": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T15:22Z"
+    "player": "Trevon Brazile",
+    "status": "Out",
+    "detail": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
+    "type": "out",
+    "updated": "2026-12-28T20:16Z"
    },
    {
     "player": "Spencer Jones",
     "status": "Out",
-    "detail": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+    "detail": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
     "type": "out",
-    "updated": "2026-12-27T15:05Z"
+    "updated": "2026-12-28T20:11Z"
    },
    {
-    "player": "Trevon Brazile",
-    "status": "Out",
-    "detail": "Brazile (thumb) is out for Sunday's game against the Pacers.",
-    "type": "out",
-    "updated": "2026-12-27T00:11Z"
+    "player": "Rui Hachimura",
+    "status": "Day-To-Day",
+    "detail": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
+    "type": "day-to-day",
+    "updated": "2026-12-28T20:06Z"
    }
   ],
   "Golden State Warriors": [
@@ -154,46 +154,39 @@
   ],
   "Minnesota Timberwolves": [
    {
-    "player": "Donte DiVincenzo",
-    "status": "Day-To-Day",
-    "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T15:24Z"
-   },
-   {
-    "player": "Bones Hyland",
-    "status": "Day-To-Day",
-    "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T15:23Z"
+    "player": "Joan Beringer",
+    "status": "Out",
+    "detail": "Beringer (knee) has been ruled out for Monday's game at Denver.",
+    "type": "out",
+    "updated": "2026-12-28T20:14Z"
    },
    {
     "player": "Jaylen Clark",
-    "status": "Day-To-Day",
-    "detail": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T15:23Z"
-   },
-   {
-    "player": "Jonathan Kuminga",
-    "status": "Day-To-Day",
-    "detail": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T03:12Z"
+    "status": "Out",
+    "detail": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+    "type": "out",
+    "updated": "2026-12-28T20:11Z"
    },
    {
     "player": "Terrence Shannon Jr.",
     "status": "Out",
-    "detail": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
+    "detail": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
     "type": "out",
-    "updated": "2026-12-27T01:54Z"
+    "updated": "2026-12-28T20:11Z"
    },
    {
-    "player": "Joan Beringer",
+    "player": "Jonathan Kuminga",
     "status": "Out",
-    "detail": "Beringer (knee) has been ruled out for Sunday's game against the Warriors.",
+    "detail": "Kuminga (shoulder) has been ruled out for Monday's game at Denver.",
     "type": "out",
-    "updated": "2026-12-27T01:18Z"
+    "updated": "2026-12-28T20:09Z"
+   },
+   {
+    "player": "Bones Hyland",
+    "status": "Out",
+    "detail": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
+    "type": "out",
+    "updated": "2026-12-28T20:04Z"
    },
    {
     "player": "Anthony Edwards",
@@ -305,6 +298,34 @@
    "team": "Denver Nuggets",
    "player": "DeMar DeRozan",
    "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-28 15:50",
+   "team": "Minnesota Timberwolves",
+   "player": "Jaylen Clark",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-28 15:50",
+   "team": "Minnesota Timberwolves",
+   "player": "Jonathan Kuminga",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-28 15:50",
+   "team": "Minnesota Timberwolves",
+   "player": "Bones Hyland",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-28 15:50",
+   "team": "Minnesota Timberwolves",
+   "player": "Donte DiVincenzo",
+   "from": "Day-To-Day",
    "to": "removed from report"
   }
  ]

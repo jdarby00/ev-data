@@ -1,6 +1,6 @@
 # NBA board, 2026-12-28
 
-Slate updated 2026-12-28 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-28 15:50 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -12,6 +12,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Minnesota Timberwolves: Jaylen Clark Out → Day-To-Day
 - 14:05 Toronto Raptors: Nate Bittle not listed → Day-To-Day
 - 14:45 Denver Nuggets: DeMar DeRozan Out → removed from report
+- 15:50 Minnesota Timberwolves: Jaylen Clark Day-To-Day → Out
+- 15:50 Minnesota Timberwolves: Jonathan Kuminga Day-To-Day → Out
+- 15:50 Minnesota Timberwolves: Bones Hyland Day-To-Day → Out
+- 15:50 Minnesota Timberwolves: Donte DiVincenzo Day-To-Day → removed from report
 
 ## NO @ TOR, 19:30 ET
 Line: TOR -4.5, total 222.5 (DraftKings).
@@ -132,10 +136,10 @@ Line: PHX -9.5, total 219.5 (DraftKings).
 | Luke Kennard | – | 14.8 (4.1) → 16.5 (8.8) | 3.2/6.8 → 5 (1–11) | 1.6/1.7 → 2 (0–4) | 0.6/1.4 → 1 (0–3) | 0.4/1.4 → 1 (0–2) | 8 (2–16) |
 
 ## MIN @ DEN, 22:30 ET
-Line: DEN -5.5, total 231.5 (DraftKings).
-**MIN** (back-to-back). Out: Anthony Edwards, Terrence Shannon Jr., Joan Beringer. Freed minutes: 76.1.
-- Without Anthony Edwards: Jaylen Clark min +12.5, pts +3.5, reb +1, ast +0.3 (n=14 vs 3)
-- Without Anthony Edwards: Bones Hyland min +11.6, pts +12.4, reb +0.8, ast +2.8 (n=25 vs 4)
+Line: DEN -5.5, total 230.5 (DraftKings).
+**MIN** (back-to-back). Out: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland, Joan Beringer, Jaylen Clark. Freed minutes: 139.7.
+- Without Bones Hyland: Zyon Pullin min +9.8, pts +0.4, reb +0.1, ast +1.3 (n=4 vs 14)
+- Without Jonathan Kuminga: Trey Lyles min +8.6, pts +1.1, reb +1.6, ast +2.4 (n=2 vs 31)
 - Without Anthony Edwards: Ayo Dosunmu min +8, pts +6.4, reb +0.2, ast -0.3 (n=29 vs 4)
 - Without Anthony Edwards: Trey Lyles min +7.9, pts +3.9, reb +1.7, ast +0.1 (n=29 vs 4)
 
@@ -146,10 +150,10 @@ Line: DEN -5.5, total 231.5 (DraftKings).
 | Anthony Edwards | Out | 33.8 (4.7) | 33.2/33.2 | 4.8/4.8 | 3.5/3.5 | 4.5/4.5 | – |
 | Ayo Dosunmu | – | 33.6 (4.4) → 33.9 (26.2) | 12.6/17.7 → 16 (8–25) | 3.4/4.2 → 4 (1–7) | 4.2/3.7 → 4 (1–7) | 1.4/2.1 → 2 (0–4) | 24 (13–36) |
 | LaMelo Ball | – | 33 (2.9) → 32.2 (24.5) | 22.8/19 → 21 (11–32) | 4.6/4.4 → 5 (2–9) | 6.6/6.4 → 7 (3–12) | 2.8/3.4 → 3 (1–6) | 33 (20–48) |
-| Jonathan Kuminga | Day-To-Day | 30.8 (6) → 29.6 (21.6) | 15.8/14.3 → 15 (7–24) | 6/5.5 → 6 (3–10) | 2.2/2.6 → 2 (1–5) | 1.6/1.6 → 1 (0–3) | 24 (12–36) |
+| Jonathan Kuminga | Out | 30.8 (6) | 15.8/14.3 | 6/5.5 | 2.2/2.6 | 1.6/1.6 | – |
 | Terrence Shannon Jr. | Out | 28.6 (4.3) | 17/13.7 | 1.2/3 | 2.4/3 | 2.4/1.5 | – |
-| Bones Hyland | Day-To-Day | 24.4 (4.3) → 22.4 (14.7) | 18.6/12.9 → 14 (6–23) | 3.8/2.2 → 3 (1–5) | 4/3.4 → 3 (1–7) | 4.4/2.7 → 3 (1–6) | 20 (10–33) |
-| Donte DiVincenzo | Day-To-Day | 24 (–) → 26.2 (18.5) | 13/13 → 11 (4–19) | 0/0 → 3 (1–5) | 3/3 → 3 (1–6) | 4/4 → 3 (1–5) | 17 (8–27) |
+| Bones Hyland | Out | 24.4 (4.3) | 18.6/12.9 | 3.8/2.2 | 4/3.4 | 4.4/2.7 | – |
+| Donte DiVincenzo | – | 24 (–) → 26.2 (18.5) | 13/13 → 11 (4–19) | 0/0 → 3 (1–5) | 3/3 → 3 (1–6) | 4/4 → 3 (1–5) | 17 (8–27) |
 | Trey Lyles | – | 21.8 (5.4) → 23 (15.3) | 6.2/7.4 → 8 (2–15) | 5.8/5 → 5 (2–9) | 2/1.3 → 2 (0–4) | 1/1.3 → 1 (0–3) | 15 (6–25) |
 | Joan Beringer | Out | 20.8 (8.1) | 8.2/5.3 | 7.2/6.2 | 1.4/0.6 | 0/0 | – |
 
