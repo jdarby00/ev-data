@@ -1,11 +1,19 @@
 # NBA board, 2026-12-28
 
-Slate updated 2026-12-28 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-28 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 14:05 Denver Nuggets: Rui Hachimura Out → Day-To-Day
+- 14:05 Minnesota Timberwolves: Donte DiVincenzo Out → Day-To-Day
+- 14:05 Minnesota Timberwolves: Bones Hyland Out → Day-To-Day
+- 14:05 Minnesota Timberwolves: Jaylen Clark Out → Day-To-Day
+- 14:05 Toronto Raptors: Nate Bittle not listed → Day-To-Day
+
 ## NO @ TOR, 19:30 ET
-Line: TOR -4.5, total 223.5 (DraftKings).
+Line: TOR -3.5, total 222.5 (DraftKings).
 **NO** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -43,7 +51,7 @@ Line: TOR -4.5, total 223.5 (DraftKings).
 | Tyreke Key | – | 18 (–) → 18 (10.3) | 3/3 → 6 (1–12) | 2/2 → 3 (1–6) | 1/1 → 1 (0–3) | 0/0 → 0 (0–2) | 10 (3–19) |
 
 ## CLE @ BOS, 20:00 ET
-Line: BOS -10.5, total 222.5 (DraftKings).
+Line: BOS -10.5, total 221.5 (DraftKings).
 **CLE** (back-to-back). Out: Jaylon Tyson. Freed minutes: 22.6. Out all season so far (already in the lines): Nae'Qwan Tomlin.
 - Without Jaylon Tyson: Mario Hezonja min +7.5, pts +4.1, reb +3.8, ast +1.1 (n=9 vs 15)
 - Without Jaylon Tyson: Craig Porter Jr. min +6.8, pts +0.2, reb +0.4, ast +1.1 (n=13 vs 9)
@@ -81,7 +89,7 @@ Line: BOS -10.5, total 222.5 (DraftKings).
 | Ron Harper Jr. | – | 13.8 (5.2) → 11.1 (3.4) | 4.6/3.1 → 4 (0–9) | 1.2/0.7 → 1 (0–3) | 0.8/0.4 → 0 (0–2) | 1.4/0.7 → 1 (0–2) | 6 (0–13) |
 
 ## GS @ PHX, 21:00 ET
-Line: PHX -9.5, total 218.5 (DraftKings).
+Line: PHX -9.5, total 219.5 (DraftKings).
 **GS** (back-to-back). Out: Stephen Curry, Draymond Green, De'Anthony Melton, Al Horford. Freed minutes: 94.4. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without Al Horford: Will Richard min +11.7, pts +8.6, reb -0.6, ast +0.1 (n=4 vs 25)
 - Without Al Horford: Graham Ike min +10, pts +1, reb +1.9, ast +1.1 (n=4 vs 13)
@@ -123,12 +131,12 @@ Line: PHX -9.5, total 218.5 (DraftKings).
 | Luke Kennard | – | 14.8 (4.1) → 16.5 (8.8) | 3.2/6.8 → 5 (1–11) | 1.6/1.7 → 2 (0–4) | 0.6/1.4 → 1 (0–3) | 0.4/1.4 → 1 (0–2) | 8 (2–16) |
 
 ## MIN @ DEN, 22:30 ET
-Line: DEN -5.5, total 229.5 (DraftKings).
-**MIN** (back-to-back). Out: Anthony Edwards, Terrence Shannon Jr., Bones Hyland, Donte DiVincenzo, Joan Beringer, Jaylen Clark. Freed minutes: 132.1.
-- Without Bones Hyland: Zyon Pullin min +9.8, pts +0.4, reb +0.1, ast +1.3 (n=4 vs 14)
+Line: DEN -5.5, total 231.5 (DraftKings).
+**MIN** (back-to-back). Out: Anthony Edwards, Terrence Shannon Jr., Joan Beringer. Freed minutes: 76.1.
+- Without Anthony Edwards: Jaylen Clark min +12.5, pts +3.5, reb +1, ast +0.3 (n=14 vs 3)
+- Without Anthony Edwards: Bones Hyland min +11.6, pts +12.4, reb +0.8, ast +2.8 (n=25 vs 4)
 - Without Anthony Edwards: Ayo Dosunmu min +8, pts +6.4, reb +0.2, ast -0.3 (n=29 vs 4)
 - Without Anthony Edwards: Trey Lyles min +7.9, pts +3.9, reb +1.7, ast +0.1 (n=29 vs 4)
-- Without Joan Beringer: Zyon Pullin min +7.1, pts +3.9, reb +0.2, ast +1.3 (n=8 vs 10)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -139,22 +147,22 @@ Line: DEN -5.5, total 229.5 (DraftKings).
 | LaMelo Ball | – | 33 (2.9) → 32.2 (24.5) | 22.8/19 → 21 (11–32) | 4.6/4.4 → 5 (2–9) | 6.6/6.4 → 7 (3–12) | 2.8/3.4 → 3 (1–6) | 33 (20–48) |
 | Jonathan Kuminga | Day-To-Day | 30.8 (6) → 29.6 (21.6) | 15.8/14.3 → 15 (7–24) | 6/5.5 → 6 (3–10) | 2.2/2.6 → 2 (1–5) | 1.6/1.6 → 1 (0–3) | 24 (12–36) |
 | Terrence Shannon Jr. | Out | 28.6 (4.3) | 17/13.7 | 1.2/3 | 2.4/3 | 2.4/1.5 | – |
-| Bones Hyland | Out | 24.4 (4.3) | 18.6/12.9 | 3.8/2.2 | 4/3.4 | 4.4/2.7 | – |
-| Donte DiVincenzo | Out | 24 (–) | 13/13 | 0/0 | 3/3 | 4/4 | – |
+| Bones Hyland | Day-To-Day | 24.4 (4.3) → 22.4 (14.7) | 18.6/12.9 → 14 (6–23) | 3.8/2.2 → 3 (1–5) | 4/3.4 → 3 (1–7) | 4.4/2.7 → 3 (1–6) | 20 (10–33) |
+| Donte DiVincenzo | Day-To-Day | 24 (–) → 26.2 (18.5) | 13/13 → 11 (4–19) | 0/0 → 3 (1–5) | 3/3 → 3 (1–6) | 4/4 → 3 (1–5) | 17 (8–27) |
 | Trey Lyles | – | 21.8 (5.4) → 23 (15.3) | 6.2/7.4 → 8 (2–15) | 5.8/5 → 5 (2–9) | 2/1.3 → 2 (0–4) | 1/1.3 → 1 (0–3) | 15 (6–25) |
 | Joan Beringer | Out | 20.8 (8.1) | 8.2/5.3 | 7.2/6.2 | 1.4/0.6 | 0/0 | – |
 
-**DEN** (back-to-back). Out: Rui Hachimura, Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 84.8.
+**DEN** (back-to-back). Out: Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 55.3.
 - Without Spencer Jones: Bryce Hopkins min +13.5, pts +3.7, reb +2.8, ast +0.4 (n=8 vs 3)
-- Without Rui Hachimura: Derrick Jones Jr. min +10.3, pts -2.5, reb +0, ast -0.7 (n=2 vs 3)
 - Without DeMar DeRozan: Derrick Jones Jr. min +10.3, pts -2.5, reb +0, ast -0.7 (n=2 vs 3)
-- Without Rui Hachimura: Christian Braun min +9.1, pts +5.5, reb +0.7, ast +0.2 (n=26 vs 3)
+- Without Trevon Brazile: Christian Braun min -9, pts -4.1, reb -0.9, ast -0.8 (n=5 vs 24)
+- Without DeMar DeRozan: Julian Strawther min +9, pts +7.7, reb -1.1, ast +1.2 (n=3 vs 11)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Jamal Murray | – | 33.8 (4.1) → 34.6 (26.9) | 29.6/26.6 → 27 (16–40) | 4.8/4.4 → 4 (2–7) | 6.4/5.5 → 6 (3–10) | 4.2/3.3 → 3 (1–7) | 38 (23–54) |
 | Nikola Jokic | – | 32.4 (3.3) → 33.3 (25.6) | 18.2/23.3 → 23 (13–34) | 7.8/10 → 10 (5–15) | 11/9.2 → 10 (5–16) | 1/1.3 → 1 (0–3) | 43 (27–61) |
-| Rui Hachimura | Out | 27.4 (5.6) | 12.8/14.1 | 6/6.2 | 0.6/1.5 | 2.2/2.3 | – |
+| Rui Hachimura | Day-To-Day | 27.4 (5.6) → 28.3 (20.7) | 12.8/14.1 → 13 (5–21) | 6/6.2 → 5 (2–8) | 0.6/1.5 → 1 (0–2) | 2.2/2.3 → 2 (0–4) | 18 (9–29) |
 | Cameron Johnson | – | 25.8 (4.4) → 26.7 (19) | 11.6/12 → 11 (4–18) | 4.2/3.5 → 3 (1–6) | 1.8/2.3 → 2 (0–4) | 1.4/1.9 → 1 (0–3) | 16 (7–27) |
 | Derrick Jones Jr. | – | 24.8 (5.4) → 26.4 (18.7) | 10/10.7 → 10 (3–17) | 6/4.7 → 4 (2–8) | 0.4/1 → 1 (0–2) | 1.2/1.4 → 1 (0–3) | 15 (6–25) |
 | Christian Braun | – | 24 (6) → 26.7 (18.8) | 8.8/12.2 → 10 (3–17) | 3.6/4.3 → 4 (1–7) | 1.8/2.4 → 2 (0–4) | 1/1.5 → 1 (0–2) | 16 (7–26) |

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_et": "2026-12-28 05:20",
+ "updated_et": "2026-12-28 14:05",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "New Orleans Pelicans",
    "home_name": "Toronto Raptors",
    "state": "pre",
-   "spread_text": "TOR -4.5",
-   "spread": -4.5,
-   "total": 223.5,
+   "spread_text": "TOR -3.5",
+   "spread": -3.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -28,7 +28,7 @@
    "state": "pre",
    "spread_text": "BOS -10.5",
    "spread": -10.5,
-   "total": 222.5,
+   "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -42,7 +42,7 @@
    "state": "pre",
    "spread_text": "PHX -9.5",
    "spread": -9.5,
-   "total": 218.5,
+   "total": 219.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "DEN -5.5",
    "spread": -5.5,
-   "total": 229.5,
+   "total": 231.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -81,10 +81,10 @@
   "Denver Nuggets": [
    {
     "player": "Rui Hachimura",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
-    "type": "out",
-    "updated": "2026-12-27T23:24Z"
+    "type": "day-to-day",
+    "updated": "2026-12-28T15:22Z"
    },
    {
     "player": "Spencer Jones",
@@ -161,6 +161,27 @@
   ],
   "Minnesota Timberwolves": [
    {
+    "player": "Donte DiVincenzo",
+    "status": "Day-To-Day",
+    "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
+    "type": "day-to-day",
+    "updated": "2026-12-28T15:24Z"
+   },
+   {
+    "player": "Bones Hyland",
+    "status": "Day-To-Day",
+    "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+    "type": "day-to-day",
+    "updated": "2026-12-28T15:23Z"
+   },
+   {
+    "player": "Jaylen Clark",
+    "status": "Day-To-Day",
+    "detail": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
+    "type": "day-to-day",
+    "updated": "2026-12-28T15:23Z"
+   },
+   {
     "player": "Jonathan Kuminga",
     "status": "Day-To-Day",
     "detail": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
@@ -173,27 +194,6 @@
     "detail": "Shannon (wrist) is listed as out for Sunday's game against the Warriors.",
     "type": "out",
     "updated": "2026-12-27T01:54Z"
-   },
-   {
-    "player": "Bones Hyland",
-    "status": "Out",
-    "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
-    "type": "out",
-    "updated": "2026-12-27T01:44Z"
-   },
-   {
-    "player": "Donte DiVincenzo",
-    "status": "Out",
-    "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors.",
-    "type": "out",
-    "updated": "2026-12-27T01:34Z"
-   },
-   {
-    "player": "Jaylen Clark",
-    "status": "Out",
-    "detail": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors.",
-    "type": "out",
-    "updated": "2026-12-27T01:23Z"
    },
    {
     "player": "Joan Beringer",
@@ -235,6 +235,13 @@
   ],
   "Toronto Raptors": [
    {
+    "player": "Nate Bittle",
+    "status": "Day-To-Day",
+    "detail": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
+    "type": "day-to-day",
+    "updated": "2026-12-28T17:03Z"
+   },
+   {
     "player": "Jamison Battle",
     "status": "Day-To-Day",
     "detail": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
@@ -264,5 +271,41 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-28 14:05",
+   "team": "Denver Nuggets",
+   "player": "Rui Hachimura",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-28 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Donte DiVincenzo",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-28 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Bones Hyland",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-28 14:05",
+   "team": "Minnesota Timberwolves",
+   "player": "Jaylen Clark",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-28 14:05",
+   "team": "Toronto Raptors",
+   "player": "Nate Bittle",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  }
+ ]
 }
