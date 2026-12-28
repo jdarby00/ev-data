@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_et": "2026-12-28 14:05",
+ "updated_et": "2026-12-28 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,8 +12,8 @@
    "away_name": "New Orleans Pelicans",
    "home_name": "Toronto Raptors",
    "state": "pre",
-   "spread_text": "TOR -3.5",
-   "spread": -3.5,
+   "spread_text": "TOR -4.5",
+   "spread": -4.5,
    "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -99,13 +99,6 @@
     "detail": "Brazile (thumb) is out for Sunday's game against the Pacers.",
     "type": "out",
     "updated": "2026-12-27T00:11Z"
-   },
-   {
-    "player": "DeMar DeRozan",
-    "status": "Out",
-    "detail": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.",
-    "type": "out",
-    "updated": "2026-12-24T23:30Z"
    }
   ],
   "Golden State Warriors": [
@@ -235,6 +228,13 @@
   ],
   "Toronto Raptors": [
    {
+    "player": "Scottie Barnes",
+    "status": "Out",
+    "detail": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
+    "type": "out",
+    "updated": "2026-12-28T19:09Z"
+   },
+   {
     "player": "Nate Bittle",
     "status": "Day-To-Day",
     "detail": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
@@ -254,13 +254,6 @@
     "detail": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
     "type": "out",
     "updated": "2026-12-27T21:19Z"
-   },
-   {
-    "player": "Scottie Barnes",
-    "status": "Out",
-    "detail": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-    "type": "out",
-    "updated": "2026-12-27T21:16Z"
    },
    {
     "player": "Kawhi Leonard",
@@ -306,6 +299,13 @@
    "player": "Nate Bittle",
    "from": "not listed",
    "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-28 14:45",
+   "team": "Denver Nuggets",
+   "player": "DeMar DeRozan",
+   "from": "Out",
+   "to": "removed from report"
   }
  ]
 }

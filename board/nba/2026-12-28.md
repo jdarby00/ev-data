@@ -1,6 +1,6 @@
 # NBA board, 2026-12-28
 
-Slate updated 2026-12-28 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-28 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,9 +11,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Minnesota Timberwolves: Bones Hyland Out → Day-To-Day
 - 14:05 Minnesota Timberwolves: Jaylen Clark Out → Day-To-Day
 - 14:05 Toronto Raptors: Nate Bittle not listed → Day-To-Day
+- 14:45 Denver Nuggets: DeMar DeRozan Out → removed from report
 
 ## NO @ TOR, 19:30 ET
-Line: TOR -3.5, total 222.5 (DraftKings).
+Line: TOR -4.5, total 222.5 (DraftKings).
 **NO** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -152,11 +153,11 @@ Line: DEN -5.5, total 231.5 (DraftKings).
 | Trey Lyles | – | 21.8 (5.4) → 23 (15.3) | 6.2/7.4 → 8 (2–15) | 5.8/5 → 5 (2–9) | 2/1.3 → 2 (0–4) | 1/1.3 → 1 (0–3) | 15 (6–25) |
 | Joan Beringer | Out | 20.8 (8.1) | 8.2/5.3 | 7.2/6.2 | 1.4/0.6 | 0/0 | – |
 
-**DEN** (back-to-back). Out: Trevon Brazile, DeMar DeRozan, Spencer Jones. Freed minutes: 55.3.
+**DEN** (back-to-back). Out: Trevon Brazile, Spencer Jones. Freed minutes: 34.6.
 - Without Spencer Jones: Bryce Hopkins min +13.5, pts +3.7, reb +2.8, ast +0.4 (n=8 vs 3)
-- Without DeMar DeRozan: Derrick Jones Jr. min +10.3, pts -2.5, reb +0, ast -0.7 (n=2 vs 3)
+- Without Trevon Brazile: DeMar DeRozan min -9.8, pts -6.2, reb +0.8, ast -1 (n=3 vs 23)
 - Without Trevon Brazile: Christian Braun min -9, pts -4.1, reb -0.9, ast -0.8 (n=5 vs 24)
-- Without DeMar DeRozan: Julian Strawther min +9, pts +7.7, reb -1.1, ast +1.2 (n=3 vs 11)
+- Without Spencer Jones: Derrick Jones Jr. min +7.2, pts -0.8, reb -2.5, ast -0.2 (n=3 vs 2)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -169,6 +170,6 @@ Line: DEN -5.5, total 231.5 (DraftKings).
 | Trevon Brazile | Out | 22 (7.8) | 8.4/6.1 | 4.2/4.6 | 0.4/0.3 | 1/0.7 | – |
 | Kris Dunn | – | 21.6 (4.8) → 22.1 (14.4) | 4.8/5.9 → 5 (1–10) | 3/3.7 → 3 (1–6) | 4.2/3.8 → 3 (1–6) | 1/0.6 → 0 (0–2) | 11 (4–20) |
 | Julian Strawther | – | 19.4 (5) → 19.9 (12.2) | 13/11.6 → 11 (4–20) | 3.4/3.1 → 3 (1–6) | 1.8/2.1 → 1 (0–4) | 1.4/1.6 → 1 (0–3) | 16 (6–27) |
-| DeMar DeRozan | Out | 15.8 (6.7) | 8.4/9.8 | 3.4/2.3 | 1.8/2.2 | 0.2/0.2 | – |
+| DeMar DeRozan | – | 15.8 (6.7) → 17.8 (9.1) | 8.4/9.8 → 9 (2–18) | 3.4/2.3 → 2 (0–5) | 1.8/2.2 → 2 (0–5) | 0.2/0.2 → 0 (0–1) | 14 (4–25) |
 | Marvin Bagley III | – | 14.2 (2.8) → 14.9 (7.2) | 6.6/6.2 → 7 (1–14) | 3.8/3.6 → 4 (1–8) | 0.6/0.5 → 1 (0–2) | 0/0.3 → 0 (0–1) | 12 (3–22) |
 
