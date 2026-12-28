@@ -1,0 +1,2318 @@
+{
+ "credits_remaining": 96,
+ "date": "2026-12-28",
+ "groups": {
+  "basketball_ncaab|slate|h2h": {
+   "away": "*",
+   "close": false,
+   "commence_time": "2026-12-29T03:00:00Z",
+   "event_id": "slate",
+   "games": 11,
+   "home": "*",
+   "issues": [],
+   "market": "h2h",
+   "players": [],
+   "requested_rev": 1,
+   "slate": true,
+   "snapshots": [
+    {
+     "books": {
+      "slate": {
+       "events": 11
+      }
+     },
+     "events": {
+      "05df94b23600bcb58539bac252393ba0": {
+       "away": "Cornell Big Red",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028906789",
+         "event_sid": "1028906789",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 800,
+           "sid": "4471609394",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1430,
+           "sid": "4471609393",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/cornell-at-washington-u-20213836",
+         "event_sid": "20213836",
+         "last_update": "2026-12-28T16:39:51Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213836-1589365512-2379787065&type=Single",
+           "player": "",
+           "price": 850,
+           "sid": "2379787065",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213836-1589365512-2379787066&type=Single",
+           "player": "",
+           "price": -1600,
+           "sid": "2379787066",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491212748",
+         "event_sid": "491212748",
+         "last_update": "2026-12-28T16:40:13Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 874,
+           "sid": null,
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1500,
+           "sid": null,
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028906789",
+         "event_sid": "1028906789",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 800,
+           "sid": "4471609394",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1430,
+           "sid": "4471609393",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028906789",
+         "event_sid": "1028906789",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028906789?coupon={pickType}|4471609394|{wagerAmount}",
+           "player": "",
+           "price": 800,
+           "sid": "4471609394",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028906789?coupon={pickType}|4471609393|{wagerAmount}",
+           "player": "",
+           "price": -1667,
+           "sid": "4471609393",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/cornell-washington-202612282200",
+         "event_sid": "35254424",
+         "last_update": "2026-12-28T16:39:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 900,
+           "sid": "2517262530",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1900,
+           "sid": "2517262711",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247063",
+         "event_sid": "35247063",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806835_3",
+           "player": "",
+           "price": 880,
+           "sid": "0ML87806835_3",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806835_1",
+           "player": "",
+           "price": -1320,
+           "sid": "0ML87806835_1",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/012332b5-68ff-4a87-a4c2-b51fc7dfa422",
+         "event_sid": "012332b5-68ff-4a87-a4c2-b51fc7dfa422",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/012332b5-68ff-4a87-a4c2-b51fc7dfa422/section/lines",
+         "market_sid": "d553a13a-0d40-4fce-80d9-71bfddf63c7e",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d1841b9c-e1d1-4ef1-84a4-401a48fd7158&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 1000,
+           "sid": "d1841b9c-e1d1-4ef1-84a4-401a48fd7158",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6576c24e-3e04-4624-80d8-1c817fba153b&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -2000,
+           "sid": "6576c24e-3e04-4624-80d8-1c817fba153b",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/cornell-%40-washington-36475969",
+         "event_sid": "36475969",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637150243&selectionId=707379",
+           "player": "",
+           "price": 920,
+           "sid": "707379",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637150243&selectionId=13105",
+           "player": "",
+           "price": -1700,
+           "sid": "13105",
+           "side": "Washington Huskies"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/4047308450192032166",
+         "event_sid": "4047308450192032166",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "928618348112118194",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/4224549587905544626",
+           "player": "",
+           "price": 800,
+           "sid": "4224549587905544626",
+           "side": "Cornell Big Red"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/3912253101245071794",
+           "player": "",
+           "price": -1400,
+           "sid": "3912253101245071794",
+           "side": "Washington Huskies"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T03:00:00Z",
+       "home": "Washington Huskies"
+      },
+      "187caecaf091f8458d10647c13cb7c38": {
+       "away": "West Florida Argonauts",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029701148",
+         "event_sid": "1029701148",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -435,
+           "sid": "4471673981",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 320,
+           "sid": "4471673982",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/west-florida-at-tarleton-state-20213834",
+         "event_sid": "20213834",
+         "last_update": "2026-12-28T16:39:51Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213834-1589365506-2379787062&type=Single",
+           "player": "",
+           "price": -400,
+           "sid": "2379787062",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213834-1589365506-2379787061&type=Single",
+           "player": "",
+           "price": 310,
+           "sid": "2379787061",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491212757",
+         "event_sid": "491212757",
+         "last_update": "2026-12-28T16:40:13Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -415,
+           "sid": null,
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 327,
+           "sid": null,
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029701148",
+         "event_sid": "1029701148",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -435,
+           "sid": "4471673981",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 320,
+           "sid": "4471673982",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029701148",
+         "event_sid": "1029701148",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029701148?coupon={pickType}|4471673981|{wagerAmount}",
+           "player": "",
+           "price": -435,
+           "sid": "4471673981",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029701148?coupon={pickType}|4471673982|{wagerAmount}",
+           "player": "",
+           "price": 320,
+           "sid": "4471673982",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/west-florida-tarleton-state-202612282000",
+         "event_sid": "35254423",
+         "last_update": "2026-12-28T16:39:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -410,
+           "sid": "2517262439",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 305,
+           "sid": "2517262677",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247061",
+         "event_sid": "35247061",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806833_1",
+           "player": "",
+           "price": -384,
+           "sid": "0ML87806833_1",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806833_3",
+           "player": "",
+           "price": 304,
+           "sid": "0ML87806833_3",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/6604ffa0-8986-4606-af88-6e3f2a0cb3fc",
+         "event_sid": "6604ffa0-8986-4606-af88-6e3f2a0cb3fc",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/6604ffa0-8986-4606-af88-6e3f2a0cb3fc/section/lines",
+         "market_sid": "fce0bf96-ca15-4a6d-8898-3b337e914288",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=4024f04a-2720-4034-b9ca-f2f19906727e&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -400,
+           "sid": "4024f04a-2720-4034-b9ca-f2f19906727e",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9e25bced-90c8-4781-a66a-c85baa0b574a&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 300,
+           "sid": "9e25bced-90c8-4781-a66a-c85baa0b574a",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/west-florida-%40-tarleton-state-36475955",
+         "event_sid": "36475955",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149561&selectionId=37225957",
+           "player": "",
+           "price": -385,
+           "sid": "37225957",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149561&selectionId=63320010",
+           "player": "",
+           "price": 290,
+           "sid": "63320010",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/4969097432225939890",
+         "event_sid": "4969097432225939890",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "2909442777028886917",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/7082027831787651461",
+           "player": "",
+           "price": -425,
+           "sid": "7082027831787651461",
+           "side": "Tarleton State Texans"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/1204830318069154181",
+           "player": "",
+           "price": 325,
+           "sid": "1204830318069154181",
+           "side": "West Florida Argonauts"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T01:00:00Z",
+       "home": "Tarleton State Texans"
+      },
+      "234bc707ac290092cf9301880e952769": {
+       "away": "NC State Wolfpack",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029081152",
+         "event_sid": "1029081152",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -590,
+           "sid": "4469551164",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 425,
+           "sid": "4469551165",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029081152",
+         "event_sid": "1029081152",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -590,
+           "sid": "4469551164",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 425,
+           "sid": "4469551165",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081152",
+         "event_sid": "1029081152",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081152?coupon={pickType}|4469551164|{wagerAmount}",
+           "player": "",
+           "price": -625,
+           "sid": "4469551164",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081152?coupon={pickType}|4469551165|{wagerAmount}",
+           "player": "",
+           "price": 425,
+           "sid": "4469551165",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247097",
+         "event_sid": "35247097",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806869_1",
+           "player": "",
+           "price": -560,
+           "sid": "0ML87806869_1",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806869_3",
+           "player": "",
+           "price": 428,
+           "sid": "0ML87806869_3",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/decf34f5-b530-403e-a21d-31b27863b56d",
+         "event_sid": "decf34f5-b530-403e-a21d-31b27863b56d",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/decf34f5-b530-403e-a21d-31b27863b56d/section/lines",
+         "market_sid": "9613f025-062d-42ce-8705-0251ca65d6c5",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=39b487f2-86d0-4a02-a5c2-e5332bdca6d8&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -650,
+           "sid": "39b487f2-86d0-4a02-a5c2-e5332bdca6d8",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d807838c-7e7a-4c4e-b0d0-a5d84f0425fb&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 425,
+           "sid": "d807838c-7e7a-4c4e-b0d0-a5d84f0425fb",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/nc-state-%40-miami-36475983",
+         "event_sid": "36475983",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637151723&selectionId=13109",
+           "player": "",
+           "price": -580,
+           "sid": "13109",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637151723&selectionId=332650",
+           "player": "",
+           "price": 440,
+           "sid": "332650",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/3700828156150808965",
+         "event_sid": "3700828156150808965",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "4655929354379985294",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/586364141097320846",
+           "player": "",
+           "price": -600,
+           "sid": "586364141097320846",
+           "side": "Miami Hurricanes"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/288000665784025486",
+           "player": "",
+           "price": 425,
+           "sid": "288000665784025486",
+           "side": "NC State Wolfpack"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-30T01:00:00Z",
+       "home": "Miami Hurricanes"
+      },
+      "32b9775f096e2a7e0f7c41d7e35d20de": {
+       "away": "Syracuse Orange",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029081150",
+         "event_sid": "1029081150",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -108,
+           "sid": "4469534437",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -114,
+           "sid": "4469534438",
+           "side": "Syracuse Orange"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029081150",
+         "event_sid": "1029081150",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -108,
+           "sid": "4469534437",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -114,
+           "sid": "4469534438",
+           "side": "Syracuse Orange"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081150",
+         "event_sid": "1029081150",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081150?coupon={pickType}|4469534437|{wagerAmount}",
+           "player": "",
+           "price": -108,
+           "sid": "4469534437",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081150?coupon={pickType}|4469534438|{wagerAmount}",
+           "player": "",
+           "price": -114,
+           "sid": "4469534438",
+           "side": "Syracuse Orange"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247075",
+         "event_sid": "35247075",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806847_1",
+           "player": "",
+           "price": -101,
+           "sid": "0ML87806847_1",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806847_3",
+           "player": "",
+           "price": -120,
+           "sid": "0ML87806847_3",
+           "side": "Syracuse Orange"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/746010bb-d58d-438c-90f3-97a989af7f9d",
+         "event_sid": "746010bb-d58d-438c-90f3-97a989af7f9d",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/746010bb-d58d-438c-90f3-97a989af7f9d/section/lines",
+         "market_sid": "79b373ec-f46d-4513-9ded-62ff1f111cf9",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=af4edc28-602b-461a-b40e-781bd3b4653a&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 100,
+           "sid": "af4edc28-602b-461a-b40e-781bd3b4653a",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=03b11b29-60b5-469c-b020-c4735e14e161&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -120,
+           "sid": "03b11b29-60b5-469c-b020-c4735e14e161",
+           "side": "Syracuse Orange"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/syracuse-%40-florida-state-36475997",
+         "event_sid": "36475997",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637154057&selectionId=697689",
+           "player": "",
+           "price": 102,
+           "sid": "697689",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637154057&selectionId=332213",
+           "player": "",
+           "price": -122,
+           "sid": "332213",
+           "side": "Syracuse Orange"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/5045685396959265162",
+         "event_sid": "5045685396959265162",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "3470556657432527247",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2808527512209064335",
+           "player": "",
+           "price": -110,
+           "sid": "2808527512209064335",
+           "side": "Florida St Seminoles"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/1843631292044935567",
+           "player": "",
+           "price": -115,
+           "sid": "1843631292044935567",
+           "side": "Syracuse Orange"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T23:00:00Z",
+       "home": "Florida St Seminoles"
+      },
+      "5842eba937740ae02ed257b67881dc26": {
+       "away": "Washington St Cougars",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028541857",
+         "event_sid": "1028541857",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -5000,
+           "sid": "4471612064",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1400,
+           "sid": "4471612065",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/washington-state-at-lsu-20213832",
+         "event_sid": "20213832",
+         "last_update": "2026-12-28T16:39:51Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213832-1589365500-2379787058&type=Single",
+           "player": "",
+           "price": -3000,
+           "sid": "2379787058",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213832-1589365500-2379787057&type=Single",
+           "player": "",
+           "price": 1300,
+           "sid": "2379787057",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491212750",
+         "event_sid": "491212750",
+         "last_update": "2026-12-28T16:40:13Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -6250,
+           "sid": null,
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1614,
+           "sid": null,
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028541857",
+         "event_sid": "1028541857",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -5000,
+           "sid": "4471612064",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1400,
+           "sid": "4471612065",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028541857",
+         "event_sid": "1028541857",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028541857?coupon={pickType}|4471612064|{wagerAmount}",
+           "player": "",
+           "price": -10000,
+           "sid": "4471612064",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028541857?coupon={pickType}|4471612065|{wagerAmount}",
+           "player": "",
+           "price": 1400,
+           "sid": "4471612065",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247060",
+         "event_sid": "35247060",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806832_1",
+           "player": "",
+           "price": -3900,
+           "sid": "0ML87806832_1",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806832_3",
+           "player": "",
+           "price": 1900,
+           "sid": "0ML87806832_3",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/473b44b6-a78c-4084-a1ce-5832537c0b34",
+         "event_sid": "473b44b6-a78c-4084-a1ce-5832537c0b34",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/473b44b6-a78c-4084-a1ce-5832537c0b34/section/lines",
+         "market_sid": "dffd0a40-190d-41bd-9c22-6ebebb0a433e",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ae3b89b9-d1a9-4a9d-ae5d-e6c44dd78276&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -7500,
+           "sid": "ae3b89b9-d1a9-4a9d-ae5d-e6c44dd78276",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5d7ac26d-0ca8-4083-a49d-654acd067e81&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 2000,
+           "sid": "5d7ac26d-0ca8-4083-a49d-654acd067e81",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/washington-state-%40-lsu-36475951",
+         "event_sid": "36475951",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149282&selectionId=352409",
+           "player": "",
+           "price": -4000,
+           "sid": "352409",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149282&selectionId=675922",
+           "player": "",
+           "price": 1400,
+           "sid": "675922",
+           "side": "Washington St Cougars"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/5280408756467925390",
+         "event_sid": "5280408756467925390",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "2748686949691818377",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/753592314766688649",
+           "player": "",
+           "price": -5000,
+           "sid": "753592314766688649",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/7105919589172773257",
+           "player": "",
+           "price": 1400,
+           "sid": "7105919589172773257",
+           "side": "Washington St Cougars"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T01:00:00Z",
+       "home": "LSU Tigers"
+      },
+      "6e25088f50cd8557f2fbf145a870ad55": {
+       "away": "Campbell Fighting Camels",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028580251",
+         "event_sid": "1028580251",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1400,
+           "sid": "4471559136",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -5000,
+           "sid": "4471559135",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/campbell-at-mississippi-state-20213830",
+         "event_sid": "20213830",
+         "last_update": "2026-12-28T16:39:51Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213830-1589365494-2379787053&type=Single",
+           "player": "",
+           "price": 1150,
+           "sid": "2379787053",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213830-1589365494-2379787054&type=Single",
+           "player": "",
+           "price": -3000,
+           "sid": "2379787054",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491212749",
+         "event_sid": "491212749",
+         "last_update": "2026-12-28T16:40:13Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1256,
+           "sid": null,
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -3000,
+           "sid": null,
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028580251",
+         "event_sid": "1028580251",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1400,
+           "sid": "4471559136",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -5000,
+           "sid": "4471559135",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028580251",
+         "event_sid": "1028580251",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028580251?coupon={pickType}|4471559136|{wagerAmount}",
+           "player": "",
+           "price": 1400,
+           "sid": "4471559136",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028580251?coupon={pickType}|4471559135|{wagerAmount}",
+           "player": "",
+           "price": -10000,
+           "sid": "4471559135",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/campbell-mississippi-state-202612281930",
+         "event_sid": "35253235",
+         "last_update": "2026-12-28T16:39:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1300,
+           "sid": "2517264454",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -6000,
+           "sid": "2517264455",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247056",
+         "event_sid": "35247056",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806828_3",
+           "player": "",
+           "price": 1400,
+           "sid": "0ML87806828_3",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806828_1",
+           "player": "",
+           "price": -2500,
+           "sid": "0ML87806828_1",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/56222df9-247d-4e68-8234-0cf4c02b08ea",
+         "event_sid": "56222df9-247d-4e68-8234-0cf4c02b08ea",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/56222df9-247d-4e68-8234-0cf4c02b08ea/section/lines",
+         "market_sid": "a9187f70-bf32-448a-92d7-de0d88ad6f20",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=49256276-5f65-4168-8dae-501ba8fc2c08&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 1500,
+           "sid": "49256276-5f65-4168-8dae-501ba8fc2c08",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b13653bb-e32c-4162-882a-ae8cf958aff2&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -5000,
+           "sid": "b13653bb-e32c-4162-882a-ae8cf958aff2",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/campbell-%40-mississippi-state-36475972",
+         "event_sid": "36475972",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637150586&selectionId=727694",
+           "player": "",
+           "price": 1280,
+           "sid": "727694",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637150586&selectionId=332211",
+           "player": "",
+           "price": -3000,
+           "sid": "332211",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/7331568266682433962",
+         "event_sid": "7331568266682433962",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "981562719207555470",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/4794282016241746318",
+           "player": "",
+           "price": 1400,
+           "sid": "4794282016241746318",
+           "side": "Campbell Fighting Camels"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/4703812533223822",
+           "player": "",
+           "price": -5000,
+           "sid": "4703812533223822",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T00:30:00Z",
+       "home": "Mississippi St Bulldogs"
+      },
+      "7fefbb55e86ca0d1c686e91830da7017": {
+       "away": "UL Monroe Warhawks",
+       "books": {
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247059",
+         "event_sid": "35247059",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806831_1",
+           "player": "",
+           "price": -10000,
+           "sid": "0ML87806831_1",
+           "side": "Oklahoma Sooners"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806831_3",
+           "player": "",
+           "price": 4300,
+           "sid": "0ML87806831_3",
+           "side": "UL Monroe Warhawks"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/f7a68468-f8d5-4655-ac10-54b464081f30",
+         "event_sid": "f7a68468-f8d5-4655-ac10-54b464081f30",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/f7a68468-f8d5-4655-ac10-54b464081f30/section/lines",
+         "market_sid": "43a8a176-534a-4c2e-a004-6273bbe0dd87",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6e06ef05-2c2a-429c-8d08-8667985610eb&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -100000,
+           "sid": "6e06ef05-2c2a-429c-8d08-8667985610eb",
+           "side": "Oklahoma Sooners"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=abbee4a9-6d49-41ad-924d-512bb4b84225&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 4000,
+           "sid": "abbee4a9-6d49-41ad-924d-512bb4b84225",
+           "side": "UL Monroe Warhawks"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/ul-monroe-%40-oklahoma-36475961",
+         "event_sid": "36475961",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149861&selectionId=332191",
+           "player": "",
+           "price": -20000,
+           "sid": "332191",
+           "side": "Oklahoma Sooners"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149861&selectionId=6861819",
+           "player": "",
+           "price": 3500,
+           "sid": "6861819",
+           "side": "UL Monroe Warhawks"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T01:00:00Z",
+       "home": "Oklahoma Sooners"
+      },
+      "a356d27c94681d440ff9b7d7b815acdf": {
+       "away": "Stetson Hatters",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028685491",
+         "event_sid": "1028685491",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1430,
+           "sid": "4472311912",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 750,
+           "sid": "4472311913",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/stetson-at-central-arkansas-20213829",
+         "event_sid": "20213829",
+         "last_update": "2026-12-28T16:39:51Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213829-1589365491-2379787052&type=Single",
+           "player": "",
+           "price": -1200,
+           "sid": "2379787052",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213829-1589365491-2379787051&type=Single",
+           "player": "",
+           "price": 725,
+           "sid": "2379787051",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491212756",
+         "event_sid": "491212756",
+         "last_update": "2026-12-28T16:40:13Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1100,
+           "sid": null,
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 709,
+           "sid": null,
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028685491",
+         "event_sid": "1028685491",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1430,
+           "sid": "4472311912",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 750,
+           "sid": "4472311913",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028685491",
+         "event_sid": "1028685491",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028685491?coupon={pickType}|4472311912|{wagerAmount}",
+           "player": "",
+           "price": -1430,
+           "sid": "4472311912",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028685491?coupon={pickType}|4472311913|{wagerAmount}",
+           "player": "",
+           "price": 750,
+           "sid": "4472311913",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/stetson-central-arkansas-202612281930",
+         "event_sid": "35254414",
+         "last_update": "2026-12-28T16:39:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1300,
+           "sid": "2517262614",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 725,
+           "sid": "2517262612",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247058",
+         "event_sid": "35247058",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806830_1",
+           "player": "",
+           "price": -1120,
+           "sid": "0ML87806830_1",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806830_3",
+           "player": "",
+           "price": 770,
+           "sid": "0ML87806830_3",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ef0f6df3-cde2-479f-b9a5-2a42b79fc9d1",
+         "event_sid": "ef0f6df3-cde2-479f-b9a5-2a42b79fc9d1",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ef0f6df3-cde2-479f-b9a5-2a42b79fc9d1/section/lines",
+         "market_sid": "e701c83f-6add-495b-974e-9d5376d29af7",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=22f131cc-63cb-4fc4-8c4a-2c410003e04e&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -1400,
+           "sid": "22f131cc-63cb-4fc4-8c4a-2c410003e04e",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ea84e072-5122-4b9a-9827-f4ad94876b96&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 750,
+           "sid": "ea84e072-5122-4b9a-9827-f4ad94876b96",
+           "side": "Stetson Hatters"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/stetson-%40-central-arkansas-36475975",
+         "event_sid": "36475975",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637150712&selectionId=2634118",
+           "player": "",
+           "price": -1200,
+           "sid": "2634118",
+           "side": "Central Arkansas Bears"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637150712&selectionId=3482837",
+           "player": "",
+           "price": 760,
+           "sid": "3482837",
+           "side": "Stetson Hatters"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T00:30:00Z",
+       "home": "Central Arkansas Bears"
+      },
+      "a510424cdc0771e98b35466d95527fb2": {
+       "away": "Virginia Cavaliers",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029081151",
+         "event_sid": "1029081151",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 500,
+           "sid": "4469553516",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -715,
+           "sid": "4469553517",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029081151",
+         "event_sid": "1029081151",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 500,
+           "sid": "4469553516",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -715,
+           "sid": "4469553517",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081151",
+         "event_sid": "1029081151",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081151?coupon={pickType}|4469553516|{wagerAmount}",
+           "player": "",
+           "price": 500,
+           "sid": "4469553516",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029081151?coupon={pickType}|4469553517|{wagerAmount}",
+           "player": "",
+           "price": -835,
+           "sid": "4469553517",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247064",
+         "event_sid": "35247064",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806836_1",
+           "player": "",
+           "price": 485,
+           "sid": "0ML87806836_1",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806836_3",
+           "player": "",
+           "price": -650,
+           "sid": "0ML87806836_3",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/18a0c2b4-3d1b-4e66-8842-2da6cbed75bc",
+         "event_sid": "18a0c2b4-3d1b-4e66-8842-2da6cbed75bc",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/18a0c2b4-3d1b-4e66-8842-2da6cbed75bc/section/lines",
+         "market_sid": "4200fcf0-dbf3-432d-a36b-8689a1a34d9d",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b16d21e2-c9b9-4357-85f2-7e0d85939dc2&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 475,
+           "sid": "b16d21e2-c9b9-4357-85f2-7e0d85939dc2",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=01681c53-2aa5-403d-9357-8b56beb8ed82&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -750,
+           "sid": "01681c53-2aa5-403d-9357-8b56beb8ed82",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/virginia-%40-clemson-36475980",
+         "event_sid": "36475980",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637151334&selectionId=671869",
+           "player": "",
+           "price": 440,
+           "sid": "671869",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637151334&selectionId=332651",
+           "player": "",
+           "price": -580,
+           "sid": "332651",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/2669658361521373596",
+         "event_sid": "2669658361521373596",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "2039050397047456151",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/7999001553918886295",
+           "player": "",
+           "price": 500,
+           "sid": "7999001553918886295",
+           "side": "Clemson Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/4274524662083486103",
+           "player": "",
+           "price": -700,
+           "sid": "4274524662083486103",
+           "side": "Virginia Cavaliers"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-29T17:00:00Z",
+       "home": "Clemson Tigers"
+      },
+      "acfeda6cc1ee0242b2126833f73262d5": {
+       "away": "San Diego St Aztecs",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029163617",
+         "event_sid": "1029163617",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 400,
+           "sid": "4469548728",
+           "side": "San Diego St Aztecs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -560,
+           "sid": "4469548727",
+           "side": "UCLA Bruins"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029163617",
+         "event_sid": "1029163617",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 400,
+           "sid": "4469548728",
+           "side": "San Diego St Aztecs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -560,
+           "sid": "4469548727",
+           "side": "UCLA Bruins"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163617",
+         "event_sid": "1029163617",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163617?coupon={pickType}|4469548728|{wagerAmount}",
+           "player": "",
+           "price": 400,
+           "sid": "4469548728",
+           "side": "San Diego St Aztecs"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163617?coupon={pickType}|4469548727|{wagerAmount}",
+           "player": "",
+           "price": -590,
+           "sid": "4469548727",
+           "side": "UCLA Bruins"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247117",
+         "event_sid": "35247117",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806889_3",
+           "player": "",
+           "price": 349,
+           "sid": "0ML87806889_3",
+           "side": "San Diego St Aztecs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806889_1",
+           "player": "",
+           "price": -447,
+           "sid": "0ML87806889_1",
+           "side": "UCLA Bruins"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/san-diego-state-%40-ucla-36476004",
+         "event_sid": "36476004",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637155296&selectionId=711057",
+           "player": "",
+           "price": 340,
+           "sid": "711057",
+           "side": "San Diego St Aztecs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637155296&selectionId=697690",
+           "player": "",
+           "price": -450,
+           "sid": "697690",
+           "side": "UCLA Bruins"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/7147263150304395669",
+         "event_sid": "7147263150304395669",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "4702365853589569923",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/6402474712921932163",
+           "player": "",
+           "price": 400,
+           "sid": "6402474712921932163",
+           "side": "San Diego St Aztecs"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/3274724771713122691",
+           "player": "",
+           "price": -550,
+           "sid": "3274724771713122691",
+           "side": "UCLA Bruins"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-30T03:00:00Z",
+       "home": "UCLA Bruins"
+      },
+      "b0d271e9ede8a6cbda8abe843811259f": {
+       "away": "Charleston Southern Buccaneers",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028541750",
+         "event_sid": "1028541750",
+         "last_update": "2026-12-28T16:39:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 550,
+           "sid": "4471657087",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -835,
+           "sid": "4471657086",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/charleston-southern-at-old-dominion-20213826",
+         "event_sid": "20213826",
+         "last_update": "2026-12-28T16:39:51Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213826-1589365482-2379787045&type=Single",
+           "player": "",
+           "price": 600,
+           "sid": "2379787045",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20213826-1589365482-2379787046&type=Single",
+           "player": "",
+           "price": -900,
+           "sid": "2379787046",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491212752",
+         "event_sid": "491212752",
+         "last_update": "2026-12-28T16:40:13Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 613,
+           "sid": null,
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -900,
+           "sid": null,
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028541750",
+         "event_sid": "1028541750",
+         "last_update": "2026-12-28T16:38:44Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 550,
+           "sid": "4471657087",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -835,
+           "sid": "4471657086",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028541750",
+         "event_sid": "1028541750",
+         "last_update": "2026-12-28T16:39:52Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028541750?coupon={pickType}|4471657087|{wagerAmount}",
+           "player": "",
+           "price": 550,
+           "sid": "4471657087",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028541750?coupon={pickType}|4471657086|{wagerAmount}",
+           "player": "",
+           "price": -910,
+           "sid": "4471657086",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/charleston-southern-old-dominion-202612281700",
+         "event_sid": "35249795",
+         "last_update": "2026-12-28T16:39:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 575,
+           "sid": "2517140365",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -900,
+           "sid": "2517139673",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35247053",
+         "event_sid": "35247053",
+         "last_update": "2026-12-28T16:40:00Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806825_3",
+           "player": "",
+           "price": 610,
+           "sid": "0ML87806825_3",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87806825_1",
+           "player": "",
+           "price": -850,
+           "sid": "0ML87806825_1",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/7b49655b-a538-4201-8468-cd2f7d6d2c71",
+         "event_sid": "7b49655b-a538-4201-8468-cd2f7d6d2c71",
+         "last_update": "2026-12-28T16:39:47Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/7b49655b-a538-4201-8468-cd2f7d6d2c71/section/lines",
+         "market_sid": "ca1c705f-8925-48f9-bbe5-f4d28f3f2e73",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0600d39f-7fff-45fc-b24e-5a8e25ac05a8&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 600,
+           "sid": "0600d39f-7fff-45fc-b24e-5a8e25ac05a8",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=730c9354-d140-4109-8d45-0828979c1a7e&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -1000,
+           "sid": "730c9354-d140-4109-8d45-0828979c1a7e",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/charleston-southern-%40-old-dominion-36475947",
+         "event_sid": "36475947",
+         "last_update": "2026-12-28T16:39:23Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149015&selectionId=5145584",
+           "player": "",
+           "price": 570,
+           "sid": "5145584",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637149015&selectionId=1096367",
+           "player": "",
+           "price": -800,
+           "sid": "1096367",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/726703280413082017",
+         "event_sid": "726703280413082017",
+         "last_update": "2026-12-28T16:39:24Z",
+         "market_link": null,
+         "market_sid": "4442996137516990887",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/8598692693673116071",
+           "player": "",
+           "price": 550,
+           "sid": "8598692693673116071",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/6414446874398425511",
+           "player": "",
+           "price": -850,
+           "sid": "6414446874398425511",
+           "side": "Old Dominion Monarchs"
+          }
+         ]
+        }
+       },
+       "commence_time": "2026-12-28T22:00:00Z",
+       "home": "Old Dominion Monarchs"
+      }
+     },
+     "fetched_at": "2026-12-28T16:40:23Z",
+     "kind": "lock",
+     "minutes_to_tip": 619.6,
+     "raw": "raw/2026-12-28/slate-h2h-lock-20261228T164023775505Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_ncaab"
+  }
+ },
+ "issues": [],
+ "spent_month": 404,
+ "spent_today": 1,
+ "stop": null,
+ "updated": "2026-12-28T16:40:23Z"
+}
