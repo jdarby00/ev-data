@@ -5,7 +5,8 @@
   "box_0520": "2026-12-28T10:20:00Z",
   "escreen_1040": "2026-12-28T15:40:03Z",
   "lab_0610": "2026-12-28T11:10:00Z",
-  "record_0640": "2026-12-28T11:40:01Z"
+  "record_0640": "2026-12-28T11:40:01Z",
+  "sgo_1045": "2026-12-28T15:45:00Z"
  },
  "log": [
   "2026-12-28T10:01:58Z hand-over to a fresh clock run",
@@ -21,7 +22,8 @@
   "2026-12-28T15:38:00Z hand-over to a fresh clock run",
   "2026-12-28T15:38:50Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2026-12-28T15:40:00Z boosts_1040: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
-  "2026-12-28T15:40:03Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)"
+  "2026-12-28T15:40:03Z escreen_1040: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)",
+  "2026-12-28T15:45:00Z sgo_1045: dispatched jdarby00/ev-data ops.yml sgo-links (HTTP 204)"
  ],
- "watch": "2814a44718be5bc3c76aa8adec695dd7fa1fe34d"
+ "watch": "a4f01d71a8ec9c65bfdfff76c452bd6af0c35117"
 }
