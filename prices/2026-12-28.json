@@ -1,5 +1,5 @@
 {
- "credits_remaining": 95,
+ "credits_remaining": 94,
  "date": "2026-12-28",
  "groups": {
   "americanfootball_nfl|new york giants@detroit lions|player_rush_longest_alternate": {
@@ -164,6 +164,1658 @@
     }
    ],
    "sport": "americanfootball_nfl"
+  },
+  "basketball_nba|new orleans pelicans@toronto raptors|player_threes": {
+   "api_away": "New Orleans Pelicans",
+   "api_home": "Toronto Raptors",
+   "away": "New Orleans Pelicans",
+   "close": false,
+   "commence_time": "2026-12-29T00:40:00Z",
+   "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+   "home": "Toronto Raptors",
+   "issues": [],
+   "market": "player_threes",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754260",
+       "event_sid": "1028754260",
+       "last_update": "2026-12-28T22:51:51Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": -143,
+         "sid": "4473029881",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": -167,
+         "sid": "4473029965",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": -132,
+         "sid": "4473029983",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": 132,
+         "sid": "4473041372",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": 163,
+         "sid": "4473041416",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": -240,
+         "sid": "4473056392",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -121,
+         "sid": "4473056419",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -124,
+         "sid": "4473056492",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": -121,
+         "sid": "4473056514",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Collin Murray-Boyles",
+         "price": -127,
+         "sid": "4473056528",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/new-orleans-pelicans-@-toronto-raptors-6%3A53792",
+       "event_sid": "6:53792",
+       "last_update": "2026-12-28T22:51:02Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5288914-9040638&type=Single",
+         "player": "Michael Porter Jr.",
+         "price": -125,
+         "sid": "9040638",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5288914-9040639&type=Single",
+         "player": "Michael Porter Jr.",
+         "price": -105,
+         "sid": "9040639",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5288847-9040496&type=Single",
+         "player": "Immanuel Quickley",
+         "price": -150,
+         "sid": "9040496",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5288847-9040497&type=Single",
+         "player": "Immanuel Quickley",
+         "price": 110,
+         "sid": "9040497",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5288969-9040740&type=Single",
+         "player": "R.J. Barrett",
+         "price": -115,
+         "sid": "9040740",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5288969-9040741&type=Single",
+         "player": "R.J. Barrett",
+         "price": -115,
+         "sid": "9040741",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5289078-9040954&type=Single",
+         "player": "Jeremiah Fears",
+         "price": 160,
+         "sid": "9040954",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5289078-9040955&type=Single",
+         "player": "Jeremiah Fears",
+         "price": -220,
+         "sid": "9040955",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5289093-9040980&type=Single",
+         "player": "Collin Murray-Boyles",
+         "price": -105,
+         "sid": "9040980",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5289093-9040981&type=Single",
+         "player": "Collin Murray-Boyles",
+         "price": -125,
+         "sid": "9040981",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5289227-9041256&type=Single",
+         "player": "Jalen Green",
+         "price": -105,
+         "sid": "9041256",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5289227-9041257&type=Single",
+         "player": "Jalen Green",
+         "price": -125,
+         "sid": "9041257",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295718-9059578&type=Single",
+         "player": "Saddiq Bey",
+         "price": 105,
+         "sid": "9059578",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295718-9059579&type=Single",
+         "player": "Saddiq Bey",
+         "price": -140,
+         "sid": "9059579",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295735-9059610&type=Single",
+         "player": "Jamal Shead",
+         "price": -150,
+         "sid": "9059610",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295735-9059611&type=Single",
+         "player": "Jamal Shead",
+         "price": 110,
+         "sid": "9059611",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295796-9059734&type=Single",
+         "player": "Allen Graves",
+         "price": -225,
+         "sid": "9059734",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295796-9059735&type=Single",
+         "player": "Allen Graves",
+         "price": 165,
+         "sid": "9059735",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295843-9059825&type=Single",
+         "player": "Ja'Kobe Walter",
+         "price": 130,
+         "sid": "9059825",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53792-5295843-9059826&type=Single",
+         "player": "Ja'Kobe Walter",
+         "price": -175,
+         "sid": "9059826",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491214413",
+       "event_sid": "491214413",
+       "last_update": "2026-12-28T22:50:11Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": 178,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": -238,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": -130,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": 101,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": 141,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": -185,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -109,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -119,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": 102,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": -132,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": 182,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": -244,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -112,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -115,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": -137,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": 106,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": -169,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": 129,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Collin Murray-Boyles",
+         "price": -114,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Collin Murray-Boyles",
+         "price": -114,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754260",
+       "event_sid": "1028754260",
+       "last_update": "2026-12-28T22:51:16Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": -143,
+         "sid": "4473029881",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": 107,
+         "sid": "4473029882",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": -167,
+         "sid": "4473029965",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": 123,
+         "sid": "4473029966",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": -132,
+         "sid": "4473029983",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": -103,
+         "sid": "4473029984",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": 132,
+         "sid": "4473041372",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": -180,
+         "sid": "4473041373",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": 163,
+         "sid": "4473041416",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": -230,
+         "sid": "4473041417",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": -240,
+         "sid": "4473056392",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": 170,
+         "sid": "4473056393",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -121,
+         "sid": "4473056419",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -112,
+         "sid": "4473056420",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -124,
+         "sid": "4473056492",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -109,
+         "sid": "4473056493",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": -121,
+         "sid": "4473056514",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": -112,
+         "sid": "4473056515",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Collin Murray-Boyles",
+         "price": -127,
+         "sid": "4473056528",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Collin Murray-Boyles",
+         "price": -106,
+         "sid": "4473056529",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260",
+       "event_sid": "1028754260",
+       "last_update": "2026-12-28T22:51:20Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 0.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056392|{wagerAmount}",
+         "player": "Allen Graves",
+         "price": -240,
+         "sid": "4473056392",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056393|{wagerAmount}",
+         "player": "Allen Graves",
+         "price": 170,
+         "sid": "4473056393",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056419|{wagerAmount}",
+         "player": "Michael Porter Jr.",
+         "price": -121,
+         "sid": "4473056419",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056420|{wagerAmount}",
+         "player": "Michael Porter Jr.",
+         "price": -112,
+         "sid": "4473056420",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056492|{wagerAmount}",
+         "player": "Jalen Green",
+         "price": -124,
+         "sid": "4473056492",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056493|{wagerAmount}",
+         "player": "Jalen Green",
+         "price": -109,
+         "sid": "4473056493",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056528|{wagerAmount}",
+         "player": "Collin Murray-Boyles",
+         "price": -127,
+         "sid": "4473056528",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056529|{wagerAmount}",
+         "player": "Collin Murray-Boyles",
+         "price": -106,
+         "sid": "4473056529",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056514|{wagerAmount}",
+         "player": "Saddiq Bey",
+         "price": -121,
+         "sid": "4473056514",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473056515|{wagerAmount}",
+         "player": "Saddiq Bey",
+         "price": -112,
+         "sid": "4473056515",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473029881|{wagerAmount}",
+         "player": "Immanuel Quickley",
+         "price": -143,
+         "sid": "4473029881",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473029882|{wagerAmount}",
+         "player": "Immanuel Quickley",
+         "price": 107,
+         "sid": "4473029882",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473029965|{wagerAmount}",
+         "player": "Jamal Shead",
+         "price": -167,
+         "sid": "4473029965",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473029966|{wagerAmount}",
+         "player": "Jamal Shead",
+         "price": 123,
+         "sid": "4473029966",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473029983|{wagerAmount}",
+         "player": "R.J. Barrett",
+         "price": -132,
+         "sid": "4473029983",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473029984|{wagerAmount}",
+         "player": "R.J. Barrett",
+         "price": -103,
+         "sid": "4473029984",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473041416|{wagerAmount}",
+         "player": "Jeremiah Fears",
+         "price": 163,
+         "sid": "4473041416",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473041417|{wagerAmount}",
+         "player": "Jeremiah Fears",
+         "price": -230,
+         "sid": "4473041417",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473041372|{wagerAmount}",
+         "player": "Ja'Kobe Walter",
+         "price": 132,
+         "sid": "4473041372",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754260?coupon={pickType}|4473041373|{wagerAmount}",
+         "player": "Ja'Kobe Walter",
+         "price": -180,
+         "sid": "4473041373",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/new-orleans-pelicans-toronto-raptors-202612281930",
+       "event_sid": "35253218",
+       "last_update": "2026-12-28T22:49:53Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": -275,
+         "sid": "2522691001",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": 200,
+         "sid": "2522691000",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": 170,
+         "sid": "2522687945",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Allen Graves",
+         "price": -230,
+         "sid": "2522687946",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": -145,
+         "sid": "2522690423",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": 110,
+         "sid": "2522690424",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": 170,
+         "sid": "2522690492",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Immanuel Quickley",
+         "price": -230,
+         "sid": "2522690491",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": -240,
+         "sid": "2522691283",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": 175,
+         "sid": "2522691282",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": 130,
+         "sid": "2522687940",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Ja'Kobe Walter",
+         "price": -170,
+         "sid": "2522687941",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -110,
+         "sid": "2522703178",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jalen Green",
+         "price": -120,
+         "sid": "2522703179",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": -185,
+         "sid": "2522687948",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jamal Shead",
+         "price": 140,
+         "sid": "2522690549",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": -275,
+         "sid": "2522703267",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": 200,
+         "sid": "2522703266",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": 175,
+         "sid": "2522703182",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Jeremiah Fears",
+         "price": -240,
+         "sid": "2522703183",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -110,
+         "sid": "2522703176",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Michael Porter Jr.",
+         "price": -120,
+         "sid": "2522703177",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": -145,
+         "sid": "2522690141",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": 110,
+         "sid": "2522690142",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": 210,
+         "sid": "2522692053",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "R.J. Barrett",
+         "price": -290,
+         "sid": "2522692052",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": 100,
+         "sid": "2522703180",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": null,
+         "player": "Saddiq Bey",
+         "price": -130,
+         "sid": "2522703181",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35253447",
+       "event_sid": "35253447",
+       "last_update": "2026-12-28T22:51:34Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393432%232418674270_13L42648Q1-717019713Q20",
+         "player": "Immanuel Quickley",
+         "price": -145,
+         "sid": "0QA400393432#2418674270_13L42648Q1-717019713Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393432%232418674311_13L42648Q1-278668562Q20",
+         "player": "Immanuel Quickley",
+         "price": 110,
+         "sid": "0QA400393432#2418674311_13L42648Q1-278668562Q20",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400394046%232418748455_13L42648Q1-717019713Q20",
+         "player": "Michael Porter Jr.",
+         "price": -112,
+         "sid": "0QA400394046#2418748455_13L42648Q1-717019713Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400394046%232418748456_13L42648Q1-278668562Q20",
+         "player": "Michael Porter Jr.",
+         "price": -117,
+         "sid": "0QA400394046#2418748456_13L42648Q1-278668562Q20",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393982%232418675768_13L42648Q1-717019713Q20",
+         "player": "Ja'Kobe Walter",
+         "price": 131,
+         "sid": "0QA400393982#2418675768_13L42648Q1-717019713Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393982%232418675810_13L42648Q1-278668562Q20",
+         "player": "Ja'Kobe Walter",
+         "price": -174,
+         "sid": "0QA400393982#2418675810_13L42648Q1-278668562Q20",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393525%232418673835_13L42648Q11799469575Q20",
+         "player": "R.J. Barrett",
+         "price": -141,
+         "sid": "0QA400393525#2418673835_13L42648Q11799469575Q20",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393525%232418673854_13L42648Q1-1691304831Q20",
+         "player": "R.J. Barrett",
+         "price": 107,
+         "sid": "0QA400393525#2418673854_13L42648Q1-1691304831Q20",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393850%232418674792_13L42648Q11799469575Q20",
+         "player": "Jalen Green",
+         "price": -112,
+         "sid": "0QA400393850#2418674792_13L42648Q11799469575Q20",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393850%232418674867_13L42648Q1-1691304831Q20",
+         "player": "Jalen Green",
+         "price": -118,
+         "sid": "0QA400393850#2418674867_13L42648Q1-1691304831Q20",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400394012%232418675717_13L42648Q11799469575Q20",
+         "player": "Saddiq Bey",
+         "price": 101,
+         "sid": "0QA400394012#2418675717_13L42648Q11799469575Q20",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400394012%232418675760_13L42648Q1-1691304831Q20",
+         "player": "Saddiq Bey",
+         "price": -133,
+         "sid": "0QA400394012#2418675760_13L42648Q1-1691304831Q20",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400394170%232418847555_13L42648Q11799469575Q20",
+         "player": "Allen Graves",
+         "price": 173,
+         "sid": "0QA400394170#2418847555_13L42648Q11799469575Q20",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400394170%232418847556_13L42648Q1-1691304831Q20",
+         "player": "Allen Graves",
+         "price": -231,
+         "sid": "0QA400394170#2418847556_13L42648Q1-1691304831Q20",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393857%232418851480_13L42648Q11799469575Q20",
+         "player": "Jeremiah Fears",
+         "price": 175,
+         "sid": "0QA400393857#2418851480_13L42648Q11799469575Q20",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393857%232418851481_13L42648Q1-1691304831Q20",
+         "player": "Jeremiah Fears",
+         "price": -234,
+         "sid": "0QA400393857#2418851481_13L42648Q1-1691304831Q20",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393337%232418673682_13L42648Q11449290012Q20",
+         "player": "Jamal Shead",
+         "price": -182,
+         "sid": "0QA400393337#2418673682_13L42648Q11449290012Q20",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400393337%232418673688_13L42648Q1-503844112Q20",
+         "player": "Jamal Shead",
+         "price": 137,
+         "sid": "0QA400393337#2418673688_13L42648Q1-503844112Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/e031ca2a-2d60-43f8-85f9-2fbec397e771",
+       "event_sid": "e031ca2a-2d60-43f8-85f9-2fbec397e771",
+       "last_update": "2026-12-28T22:51:56Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d4c7f66e-ee86-4d82-9d98-d6188e1782aa&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "R.J. Barrett",
+         "price": -130,
+         "sid": "d4c7f66e-ee86-4d82-9d98-d6188e1782aa",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=31d175b6-f910-4d64-a9bf-388e4baeba6b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "R.J. Barrett",
+         "price": 100,
+         "sid": "31d175b6-f910-4d64-a9bf-388e4baeba6b",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=a5627a7d-36bb-4f61-a26e-20a2c0744e74&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Immanuel Quickley",
+         "price": -145,
+         "sid": "a5627a7d-36bb-4f61-a26e-20a2c0744e74",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=70dd5d2f-1b1f-4624-a401-0d663af968cf&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Immanuel Quickley",
+         "price": 110,
+         "sid": "70dd5d2f-1b1f-4624-a401-0d663af968cf",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5c9b090d-bfc4-4b36-900e-3d455e1c7502&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Michael Porter Jr.",
+         "price": -115,
+         "sid": "5c9b090d-bfc4-4b36-900e-3d455e1c7502",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=99f10d25-2c84-4320-82f4-c882ca27d841&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Michael Porter Jr.",
+         "price": -115,
+         "sid": "99f10d25-2c84-4320-82f4-c882ca27d841",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b182af01-8171-45ee-aef1-cc1ed5bbc82b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Kobe Walter",
+         "price": 135,
+         "sid": "b182af01-8171-45ee-aef1-cc1ed5bbc82b",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7b9756c1-8288-4f1d-a02f-ef891d2887cf&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ja'Kobe Walter",
+         "price": -180,
+         "sid": "7b9756c1-8288-4f1d-a02f-ef891d2887cf",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=018fa0ae-a1cf-4f85-acc2-87e6b6d3dfd6&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Saddiq Bey",
+         "price": 100,
+         "sid": "018fa0ae-a1cf-4f85-acc2-87e6b6d3dfd6",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8d5f91a6-6d06-4b8c-9a4c-062b7097189c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Saddiq Bey",
+         "price": -130,
+         "sid": "8d5f91a6-6d06-4b8c-9a4c-062b7097189c",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b409d96b-26f3-4937-b001-3266f19965b4&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jalen Green",
+         "price": -115,
+         "sid": "b409d96b-26f3-4937-b001-3266f19965b4",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=09030bad-e4e5-4a33-9b98-5324f9452610&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jalen Green",
+         "price": -115,
+         "sid": "09030bad-e4e5-4a33-9b98-5324f9452610",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9db0747c-ccfa-4b09-a062-38cc171aa218&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jeremiah Fears",
+         "price": 175,
+         "sid": "9db0747c-ccfa-4b09-a062-38cc171aa218",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=1c564f2e-03b3-479a-b18a-fba2173fa583&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jeremiah Fears",
+         "price": -240,
+         "sid": "1c564f2e-03b3-479a-b18a-fba2173fa583",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=77131968-6326-4fc4-b825-7fe1ebecab4b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Allen Graves",
+         "price": 175,
+         "sid": "77131968-6326-4fc4-b825-7fe1ebecab4b",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ccae6d7e-83f6-49e5-85da-40ab7c1690a4&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Allen Graves",
+         "price": -240,
+         "sid": "ccae6d7e-83f6-49e5-85da-40ab7c1690a4",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=79b79c1e-0e9c-4eaf-92e7-24bc9c7cbdc9&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jamal Shead",
+         "price": -180,
+         "sid": "79b79c1e-0e9c-4eaf-92e7-24bc9c7cbdc9",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8490fe14-dd9a-4949-9b6b-ad4ac62253cc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jamal Shead",
+         "price": 135,
+         "sid": "8490fe14-dd9a-4949-9b6b-ad4ac62253cc",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f414b300-d06f-4ee1-8210-361910192780&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Collin Murray-Boyles",
+         "price": -120,
+         "sid": "f414b300-d06f-4ee1-8210-361910192780",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=ef72c0ef-d63f-4c7a-951e-f6ea90d71e82&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Collin Murray-Boyles",
+         "price": -110,
+         "sid": "ef72c0ef-d63f-4c7a-951e-f6ea90d71e82",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-%40-toronto-raptors-36472951",
+       "event_sid": "36472951",
+       "last_update": "2026-12-28T22:51:59Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637255423&selectionId=95104805",
+         "player": "Allen Graves",
+         "price": 186,
+         "sid": "95104805",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637255423&selectionId=95104804",
+         "player": "Allen Graves",
+         "price": -245,
+         "sid": "95104804",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637254230&selectionId=38389172",
+         "player": "Immanuel Quickley",
+         "price": -130,
+         "sid": "38389172",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637254230&selectionId=38389173",
+         "player": "Immanuel Quickley",
+         "price": 102,
+         "sid": "38389173",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637257218&selectionId=27559094",
+         "player": "Michael Porter Jr.",
+         "price": -111,
+         "sid": "27559094",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637257218&selectionId=27559095",
+         "player": "Michael Porter Jr.",
+         "price": -115,
+         "sid": "27559095",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637253944&selectionId=24729449",
+         "player": "R.J. Barrett",
+         "price": -130,
+         "sid": "24729449",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637253944&selectionId=24729450",
+         "player": "R.J. Barrett",
+         "price": 102,
+         "sid": "24729450",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637257408&selectionId=38090839",
+         "player": "Saddiq Bey",
+         "price": 102,
+         "sid": "38090839",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637257408&selectionId=38090838",
+         "player": "Saddiq Bey",
+         "price": -130,
+         "sid": "38090838",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637254449&selectionId=62606687",
+         "player": "Ja'Kobe Walter",
+         "price": 154,
+         "sid": "62606687",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637254449&selectionId=62606690",
+         "player": "Ja'Kobe Walter",
+         "price": -200,
+         "sid": "62606690",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637257079&selectionId=77055416",
+         "player": "Jeremiah Fears",
+         "price": 200,
+         "sid": "77055416",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637257079&selectionId=77055417",
+         "player": "Jeremiah Fears",
+         "price": -265,
+         "sid": "77055417",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637256927&selectionId=41386184",
+         "player": "Jalen Green",
+         "price": -113,
+         "sid": "41386184",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637256927&selectionId=41386185",
+         "player": "Jalen Green",
+         "price": -113,
+         "sid": "41386185",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/4556277035598741930",
+       "event_sid": "4556277035598741930",
+       "last_update": "2026-12-28T22:51:12Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3153687005156737451",
+         "player": "Collin Murray-Boyles",
+         "price": -110,
+         "sid": "3153687005156737451",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4928668208294134187",
+         "player": "Collin Murray-Boyles",
+         "price": -120,
+         "sid": "4928668208294134187",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6661222693689491877",
+         "player": "Michael Porter Jr.",
+         "price": -115,
+         "sid": "6661222693689491877",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8554141912068653477",
+         "player": "Michael Porter Jr.",
+         "price": -115,
+         "sid": "8554141912068653477",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7836234039733387686",
+         "player": "Immanuel Quickley",
+         "price": -140,
+         "sid": "7836234039733387686",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5520310707916243366",
+         "player": "Immanuel Quickley",
+         "price": 105,
+         "sid": "5520310707916243366",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1244421313047691688",
+         "player": "R.J. Barrett",
+         "price": -135,
+         "sid": "1244421313047691688",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8520971673483215272",
+         "player": "R.J. Barrett",
+         "price": 105,
+         "sid": "8520971673483215272",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7672475217433854383",
+         "player": "Allen Graves",
+         "price": -225,
+         "sid": "7672475217433854383",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/812930034995167663",
+         "player": "Allen Graves",
+         "price": 170,
+         "sid": "812930034995167663",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8818903178165748143",
+         "player": "Ja'Kobe Walter",
+         "price": 145,
+         "sid": "8818903178165748143",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3984007503206810031",
+         "player": "Ja'Kobe Walter",
+         "price": -190,
+         "sid": "3984007503206810031",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/55954968336794021",
+         "player": "Jeremiah Fears",
+         "price": -220,
+         "sid": "55954968336794021",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3254073653723267493",
+         "player": "Jeremiah Fears",
+         "price": 170,
+         "sid": "3254073653723267493",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4306951832269357486",
+         "player": "Jalen Green",
+         "price": -115,
+         "sid": "4306951832269357486",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8471937062656934318",
+         "player": "Jalen Green",
+         "price": -115,
+         "sid": "8471937062656934318",
+         "side": "Under"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7266746699410964904",
+         "player": "Jamal Shead",
+         "price": -175,
+         "sid": "7266746699410964904",
+         "side": "Over"
+        },
+        {
+         "line": 0.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4653110803164168616",
+         "player": "Jamal Shead",
+         "price": 135,
+         "sid": "4653110803164168616",
+         "side": "Under"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7098451470376370599",
+         "player": "Saddiq Bey",
+         "price": -105,
+         "sid": "7098451470376370599",
+         "side": "Over"
+        },
+        {
+         "line": 1.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/642259929564053927",
+         "player": "Saddiq Bey",
+         "price": -125,
+         "sid": "642259929564053927",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-28T22:52:03Z",
+     "kind": "lock",
+     "minutes_to_tip": 107.9,
+     "raw": "raw/2026-12-28/ceaad85f17bd8cb38c3d891b53f18dc7-player_threes-lock-20261228T225203745105Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
   },
   "basketball_ncaab|slate|h2h": {
    "away": "*",
@@ -2474,8 +4126,8 @@
   }
  },
  "issues": [],
- "spent_month": 405,
- "spent_today": 2,
+ "spent_month": 406,
+ "spent_today": 3,
  "stop": null,
- "updated": "2026-12-28T22:29:12Z"
+ "updated": "2026-12-28T22:52:03Z"
 }
