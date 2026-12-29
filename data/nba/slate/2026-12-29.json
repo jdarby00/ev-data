@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_et": "2026-12-29 16:15",
+ "updated_et": "2026-12-29 16:55",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "ATL -5.5",
    "spread": -5.5,
    "total": 233.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -29,7 +29,7 @@
    "spread_text": "CHA -1.5",
    "spread": -1.5,
    "total": 204.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "IND -8.5",
    "spread": -8.5,
    "total": 221.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -57,7 +57,7 @@
    "spread_text": "MIA -1.5",
    "spread": 1.5,
    "total": 230.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "SA -3.5",
    "spread": 3.5,
    "total": 218.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -85,7 +85,7 @@
    "spread_text": "OKC -12.5",
    "spread": -12.5,
    "total": 226.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -99,7 +99,7 @@
    "spread_text": "POR -9.5",
    "spread": -9.5,
    "total": 223.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -113,7 +113,7 @@
    "spread_text": "PHI -8.5",
    "spread": 8.5,
    "total": 227.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -127,7 +127,7 @@
    "spread_text": "HOU -1.5",
    "spread": 1.5,
    "total": 224.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -582,13 +582,6 @@
   ],
   "Portland Trail Blazers": [
    {
-    "player": "Damian Lillard",
-    "status": "Out",
-    "detail": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
-    "type": "out",
-    "updated": "2026-12-29T17:46Z"
-   },
-   {
     "player": "Donovan Clingan",
     "status": "Day-To-Day",
     "detail": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
@@ -720,6 +713,13 @@
    "player": "Jaylen Brown",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-29 16:55",
+   "team": "Portland Trail Blazers",
+   "player": "Damian Lillard",
+   "from": "Out",
+   "to": "removed from report"
   }
  ]
 }
