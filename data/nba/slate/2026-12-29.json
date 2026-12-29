@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_et": "2026-12-29 14:05",
+ "updated_et": "2026-12-29 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "ATL -5.5",
    "spread": -5.5,
    "total": 233.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -29,7 +29,7 @@
    "spread_text": "CHA -1.5",
    "spread": -1.5,
    "total": 203.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "IND -9.5",
    "spread": -9.5,
    "total": 221.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -57,7 +57,7 @@
    "spread_text": "MIA -1.5",
    "spread": 1.5,
    "total": 230.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "SA -3.5",
    "spread": 3.5,
    "total": 218.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -85,7 +85,7 @@
    "spread_text": "OKC -12.5",
    "spread": -12.5,
    "total": 226.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -99,7 +99,7 @@
    "spread_text": "POR -9.5",
    "spread": -9.5,
    "total": 223.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -113,7 +113,7 @@
    "spread_text": "PHI -9.5",
    "spread": 9.5,
    "total": 228.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -126,8 +126,8 @@
    "state": "pre",
    "spread_text": "HOU -1.5",
    "spread": 1.5,
-   "total": 225.5,
-   "odds_source": "Draft Kings",
+   "total": 224.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -194,18 +194,18 @@
   ],
   "Charlotte Hornets": [
    {
+    "player": "Coby White",
+    "status": "Out",
+    "detail": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
+    "type": "out",
+    "updated": "2026-12-29T19:29Z"
+   },
+   {
     "player": "Moussa Diabate",
     "status": "Out",
     "detail": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
     "type": "out",
     "updated": "2026-12-28T22:34Z"
-   },
-   {
-    "player": "Coby White",
-    "status": "Out",
-    "detail": "White (groin) won't play Tuesday against the Magic.",
-    "type": "out",
-    "updated": "2026-12-28T22:18Z"
    },
    {
     "player": "Naz Reid",
@@ -513,13 +513,6 @@
     "updated": "2026-12-28T19:21Z"
    },
    {
-    "player": "Jase Richardson",
-    "status": "Out",
-    "detail": "Richardson (concussion) is questionable for Tuesday's game against the Hornets.",
-    "type": "out",
-    "updated": "2026-12-28T19:19Z"
-   },
-   {
     "player": "Franz Wagner",
     "status": "Out",
     "detail": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
@@ -697,6 +690,13 @@
    "player": "Jaylen Brown",
    "from": "not listed",
    "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-29 14:45",
+   "team": "Orlando Magic",
+   "player": "Jase Richardson",
+   "from": "Out",
+   "to": "removed from report"
   }
  ]
 }
