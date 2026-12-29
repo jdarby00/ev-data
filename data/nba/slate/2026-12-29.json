@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_et": "2026-12-29 05:20",
+ "updated_et": "2026-12-29 13:04",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,8 +14,8 @@
    "state": "pre",
    "spread_text": "ATL -5.5",
    "spread": -5.5,
-   "total": 232.5,
-   "odds_source": "DraftKings",
+   "total": 233.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -28,8 +28,8 @@
    "state": "pre",
    "spread_text": "CHA -1.5",
    "spread": -1.5,
-   "total": 204.5,
-   "odds_source": "DraftKings",
+   "total": 202.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -40,10 +40,10 @@
    "away_name": "LA Clippers",
    "home_name": "Indiana Pacers",
    "state": "pre",
-   "spread_text": "IND -6.5",
-   "spread": -6.5,
-   "total": 224.5,
-   "odds_source": "DraftKings",
+   "spread_text": "IND -9.5",
+   "spread": -9.5,
+   "total": 223.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -56,8 +56,8 @@
    "state": "pre",
    "spread_text": "MIA -1.5",
    "spread": 1.5,
-   "total": 232.5,
-   "odds_source": "DraftKings",
+   "total": 230.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -68,10 +68,10 @@
    "away_name": "San Antonio Spurs",
    "home_name": "Memphis Grizzlies",
    "state": "pre",
-   "spread_text": "SA -4.5",
-   "spread": 4.5,
-   "total": 217.5,
-   "odds_source": "DraftKings",
+   "spread_text": "SA -3.5",
+   "spread": 3.5,
+   "total": 218.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -84,8 +84,8 @@
    "state": "pre",
    "spread_text": "OKC -12.5",
    "spread": -12.5,
-   "total": 224.5,
-   "odds_source": "DraftKings",
+   "total": 226.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -96,10 +96,10 @@
    "away_name": "Brooklyn Nets",
    "home_name": "Portland Trail Blazers",
    "state": "pre",
-   "spread_text": "POR -6.5",
-   "spread": -6.5,
-   "total": 221.5,
-   "odds_source": "DraftKings",
+   "spread_text": "POR -9.5",
+   "spread": -9.5,
+   "total": 223.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -112,8 +112,8 @@
    "state": "pre",
    "spread_text": "PHI -8.5",
    "spread": 8.5,
-   "total": 227.5,
-   "odds_source": "DraftKings",
+   "total": 230.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -126,13 +126,20 @@
    "state": "pre",
    "spread_text": "HOU -3.5",
    "spread": 3.5,
-   "total": 225.5,
-   "odds_source": "DraftKings",
+   "total": 224.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Atlanta Hawks": [
+   {
+    "player": "CJ McCollum",
+    "status": "Out",
+    "detail": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
+    "type": "out",
+    "updated": "2026-12-29T17:06Z"
+   },
    {
     "player": "Mouhamed Gueye",
     "status": "Out",
@@ -160,13 +167,6 @@
     "detail": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
     "type": "day-to-day",
     "updated": "2026-12-28T22:20Z"
-   },
-   {
-    "player": "CJ McCollum",
-    "status": "Out",
-    "detail": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls.",
-    "type": "out",
-    "updated": "2026-12-28T22:17Z"
    },
    {
     "player": "Asa Newell",
@@ -224,11 +224,18 @@
   ],
   "Chicago Bulls": [
    {
+    "player": "Zach Collins",
+    "status": "Day-To-Day",
+    "detail": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+    "type": "day-to-day",
+    "updated": "2026-12-29T16:21Z"
+   },
+   {
     "player": "Nic Claxton",
     "status": "Day-To-Day",
-    "detail": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
+    "detail": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
     "type": "day-to-day",
-    "updated": "2026-12-28T20:13Z"
+    "updated": "2026-12-29T16:19Z"
    },
    {
     "player": "Jalen Smith",
@@ -314,25 +321,25 @@
   ],
   "LA Clippers": [
    {
-    "player": "Isaiah Jackson",
-    "status": "Out",
-    "detail": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com.",
-    "type": "out",
-    "updated": "2026-12-28T22:09Z"
-   },
-   {
     "player": "Baba Miller",
     "status": "Day-To-Day",
-    "detail": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+    "detail": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
     "type": "day-to-day",
-    "updated": "2026-12-28T22:07Z"
+    "updated": "2026-12-29T17:51Z"
+   },
+   {
+    "player": "Isaiah Jackson",
+    "status": "Out",
+    "detail": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
+    "type": "out",
+    "updated": "2026-12-29T17:47Z"
    },
    {
     "player": "Darius Garland",
     "status": "Day-To-Day",
-    "detail": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+    "detail": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
     "type": "day-to-day",
-    "updated": "2026-12-28T22:06Z"
+    "updated": "2026-12-29T17:43Z"
    },
    {
     "player": "Bradley Beal",
@@ -559,18 +566,18 @@
   ],
   "Portland Trail Blazers": [
    {
+    "player": "Damian Lillard",
+    "status": "Out",
+    "detail": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports.",
+    "type": "out",
+    "updated": "2026-12-29T17:46Z"
+   },
+   {
     "player": "Donovan Clingan",
     "status": "Day-To-Day",
     "detail": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
     "type": "day-to-day",
     "updated": "2026-12-29T01:29Z"
-   },
-   {
-    "player": "Damian Lillard",
-    "status": "Out",
-    "detail": "Lillard (calf) is questionable to play in Tuesday's game against the Nets.",
-    "type": "out",
-    "updated": "2026-12-29T01:24Z"
    },
    {
     "player": "Vit Krejci",
@@ -655,5 +662,13 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-29 13:04",
+   "team": "Chicago Bulls",
+   "player": "Zach Collins",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  }
+ ]
 }

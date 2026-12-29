@@ -1,11 +1,15 @@
 # NBA board, 2026-12-29
 
-Slate updated 2026-12-29 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-29 13:04 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 13:04 Chicago Bulls: Zach Collins not listed → Day-To-Day
+
 ## CHI @ ATL, 19:00 ET
-Line: ATL -5.5, total 232.5 (DraftKings).
+Line: ATL -5.5, total 233.5 (Draft Kings).
 **CHI** (2 rest days). Out: Jalen Smith. Freed minutes: 25.5.
 - Without Jalen Smith: Nic Claxton min +7.9, pts +4, reb +3.2, ast +0.2 (n=6 vs 15)
 - Without Jalen Smith: Zach Collins min +7.9, pts +2.8, reb +0.8, ast +1.8 (n=7 vs 12)
@@ -47,7 +51,7 @@ Line: ATL -5.5, total 232.5 (DraftKings).
 | Jock Landale | – | 17.8 (5.6) → 17.3 (9.6) | 7.2/7.2 → 8 (2–15) | 4.6/4.6 → 4 (1–8) | 2.2/1.6 → 1 (0–3) | 0.2/0.7 → 0 (0–2) | 14 (5–24) |
 
 ## ORL @ CHA, 19:00 ET
-Line: CHA -1.5, total 204.5 (DraftKings).
+Line: CHA -1.5, total 202.5 (Draft Kings).
 **ORL** (1 rest day). Out: Paolo Banchero, Franz Wagner, Goga Bitadze, Jase Richardson. Freed minutes: 102.5. Out all season so far (already in the lines): Jonathan Isaac, Noah Penda, Izaiyah Nelson.
 - Without Paolo Banchero: Nikola Vucevic min +12.2, pts +5.6, reb +3.6, ast +1.2 (n=26 vs 2)
 - Without Franz Wagner: Nikola Vucevic min +11.8, pts +4.8, reb +4.6, ast +1.9 (n=8 vs 20)
@@ -89,7 +93,7 @@ Line: CHA -1.5, total 204.5 (DraftKings).
 | Tidjane Salaun | – | 14 (3.4) → 14 (6.3) | 6.6/5.6 → 6 (1–12) | 3/3.1 → 3 (1–7) | 0.6/0.4 → 0 (0–2) | 1.8/1.3 → 1 (0–3) | 10 (2–19) |
 
 ## LAC @ IND, 19:00 ET
-Line: IND -6.5, total 224.5 (DraftKings).
+Line: IND -9.5, total 223.5 (Draft Kings).
 **LAC** (1 rest day). Out: Isaiah Jackson. Freed minutes: 16.1. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Isaiah Jackson: Baba Miller min +14.6, pts +5.5, reb +4.2, ast +2 (n=4 vs 20)
 - Without Isaiah Jackson: Darius Garland min -12.2, pts -6.3, reb -2.2, ast -0.8 (n=2 vs 26)
@@ -131,7 +135,7 @@ Line: IND -6.5, total 224.5 (DraftKings).
 | Braden Smith | – | 13.2 (7.3) → 14.8 (5.3) | 2.8/4.2 → 4 (0–10) | 2/1.6 → 2 (0–5) | 3.2/3.2 → 2 (0–4) | 0.4/0.5 → 0 (0–2) | 8 (1–18) |
 
 ## MIA @ DAL, 20:00 ET
-Line: MIA -1.5, total 232.5 (DraftKings).
+Line: MIA -1.5, total 230.5 (Draft Kings).
 **MIA** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -169,7 +173,7 @@ Line: MIA -1.5, total 232.5 (DraftKings).
 | Walter Clayton Jr. | – | 13.8 (5.5) → 13.6 (6) | 5.6/6.9 → 5 (0–11) | 0.4/1.9 → 1 (0–3) | 3/2.9 → 2 (0–5) | 1.2/1.2 → 1 (0–2) | 8 (1–17) |
 
 ## SA @ MEM, 20:00 ET
-Line: SA -4.5, total 217.5 (DraftKings).
+Line: SA -3.5, total 218.5 (Draft Kings).
 **SA** (1 rest day). Out: De'Aaron Fox, Keldon Johnson. Freed minutes: 52.6. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +10.8, pts +5.1, reb +1.6, ast +0.4 (n=10 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +9.7, pts +1.8, reb +1, ast +1.4 (n=11 vs 3)
@@ -211,7 +215,7 @@ Line: SA -4.5, total 217.5 (DraftKings).
 | Javon Small | – | 14.8 (3.2) → 16 (8.3) | 5.4/8.3 → 7 (1–14) | 2/2.7 → 2 (0–5) | 2.6/4.2 → 3 (1–6) | 0.6/1.2 → 1 (0–3) | 12 (4–23) |
 
 ## MIL @ OKC, 20:00 ET
-Line: OKC -12.5, total 224.5 (DraftKings).
+Line: OKC -12.5, total 226.5 (Draft Kings).
 **MIL** (1 rest day). Out: Jaime Jaquez Jr., Kyle Kuzma, Myles Turner. Freed minutes: 81.7.
 - Without Jaime Jaquez Jr.: Caris LeVert min +13.3, pts +2.8, reb +1.2, ast +0.5 (n=3 vs 8)
 - Without Kyle Kuzma: Pete Nance min +10.4, pts +1.8, reb +0.5, ast +0.8 (n=7 vs 9)
@@ -253,7 +257,7 @@ Line: OKC -12.5, total 224.5 (DraftKings).
 | Nique Clifford | – | 18.4 (7.5) → 16.5 (6.9) | 5.8/3.7 → 5 (0–11) | 2.2/2.1 → 2 (0–5) | 0.8/0.6 → 1 (0–3) | 0.6/0.3 → 0 (0–2) | 8 (1–17) |
 
 ## BKN @ POR, 22:00 ET
-Line: POR -6.5, total 221.5 (DraftKings).
+Line: POR -9.5, total 223.5 (Draft Kings).
 **BKN** (1 rest day). Out: Nolan Traore. Freed minutes: 22.3.
 - Without Nolan Traore: Moritz Wagner min -7.4, pts -3.6, reb -1.5, ast +0.4 (n=9 vs 14)
 - Without Nolan Traore: Chaney Johnson min -7, pts -0.4, reb -1, ast +0 (n=4 vs 13)
@@ -295,7 +299,7 @@ Line: POR -6.5, total 221.5 (DraftKings).
 | Jayson Kent | – | 15.4 (8.6) → 14.8 (4) | 2.6/4.5 → 5 (0–11) | 2.6/2.1 → 2 (0–6) | 0.2/0.3 → 0 (0–1) | 0.6/1.1 → 0 (0–2) | 8 (0–17) |
 
 ## PHI @ SAC, 22:00 ET
-Line: PHI -8.5, total 227.5 (DraftKings).
+Line: PHI -8.5, total 230.5 (Draft Kings).
 **PHI** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Ariel Hukporti.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -333,7 +337,7 @@ Line: PHI -8.5, total 227.5 (DraftKings).
 | Leaky Black | Out | 13.8 (5.4) | 2.2/3.7 | 2.6/2.9 | 1.2/1.3 | 0/0.8 | – |
 
 ## HOU @ LAL, 22:30 ET
-Line: HOU -3.5, total 225.5 (DraftKings).
+Line: HOU -3.5, total 224.5 (Draft Kings).
 **HOU** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
