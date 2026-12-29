@@ -1,6 +1,6 @@
 # NBA board, 2026-12-28
 
-Slate updated 2026-12-28 21:23 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-28 22:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -139,7 +139,7 @@ Line: PHX -9.5, total 220.5 (DraftKings).
 | Luke Kennard | – | 14.8 (4.1) → 16.5 (8.8) | 3.2/6.8 → 5 (1–11) | 1.6/1.7 → 2 (0–4) | 0.6/1.4 → 1 (0–3) | 0.4/1.4 → 1 (0–2) | 8 (2–16) |
 
 ## MIN @ DEN, 22:30 ET
-Line: DEN -6.5, total 230.5 (Draft Kings).
+Line: DEN -6.5, total 229.5 (DraftKings).
 **MIN** (back-to-back). Out: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland, Joan Beringer, Jaylen Clark. Freed minutes: 139.7.
 - Without Bones Hyland: Zyon Pullin min +9.8, pts +0.4, reb +0.1, ast +1.3 (n=4 vs 14)
 - Without Jonathan Kuminga: Trey Lyles min +8.6, pts +1.1, reb +1.6, ast +2.4 (n=2 vs 31)
