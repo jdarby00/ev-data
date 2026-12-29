@@ -14,9 +14,11 @@
   "close:2026-12-29T00:40:00Z": "2026-12-29T00:28:00Z",
   "close:2026-12-29T01:15:00Z": "2026-12-29T01:03:00Z",
   "close:2026-12-29T03:00:00Z": "2026-12-29T02:48:00Z",
+  "close:2026-12-29T03:40:00Z": "2026-12-29T03:28:01Z",
   "close@2026-12-29T00:28:00Z": "2026-12-29T00:28:00Z",
   "close@2026-12-29T01:03:00Z": "2026-12-29T01:03:00Z",
   "close@2026-12-29T02:48:00Z": "2026-12-29T02:48:00Z",
+  "close@2026-12-29T03:28:00Z": "2026-12-29T03:28:01Z",
   "escreen_1040": "2026-12-28T15:40:03Z",
   "escreen_1620": "2026-12-28T21:20:00Z",
   "fclose:2026-12-29T00:30:00Z": "2026-12-29T00:18:01Z",
@@ -156,11 +158,12 @@
   "2026-12-29T03:03:46Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-29T03:03:46Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-29T03:03:46Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
-  "2026-12-29T03:18:01Z fclose@2026-12-29T03:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
+  "2026-12-29T03:18:01Z fclose@2026-12-29T03:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
+  "2026-12-29T03:28:01Z close@2026-12-29T03:28:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-29T03:17:02Z",
+   "nba": "2026-12-29T03:27:12Z",
    "nfl": "2026-12-29T01:08:07Z",
    "nhl": "2026-12-29T02:26:15Z"
   },
@@ -237,5 +240,5 @@
    "f9845658e2": "f9845658e2"
   }
  },
- "watch": "ce1a870ccdde3017556cd81ceb66acb8e689c948"
+ "watch": "a43219da34faeb7160f2abd3df67bf395e75e11e"
 }
