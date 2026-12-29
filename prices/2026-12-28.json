@@ -1,5 +1,5 @@
 {
- "credits_remaining": 94,
+ "credits_remaining": 93,
  "date": "2026-12-28",
  "groups": {
   "americanfootball_nfl|new york giants@detroit lions|player_rush_longest_alternate": {
@@ -7,7 +7,7 @@
    "api_home": "Detroit Lions",
    "away": "New York Giants",
    "close": false,
-   "commence_time": "2026-12-29T01:15:00Z",
+   "commence_time": "2026-12-29T01:15:55Z",
    "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "home": "Detroit Lions",
    "issues": [],
@@ -165,12 +165,2352 @@
    ],
    "sport": "americanfootball_nfl"
   },
+  "basketball_nba|minnesota timberwolves@denver nuggets|player_rebounds": {
+   "api_away": "Minnesota Timberwolves",
+   "api_home": "Denver Nuggets",
+   "away": "Minnesota Timberwolves",
+   "close": false,
+   "commence_time": "2026-12-29T03:40:00Z",
+   "event_id": "0089ab0a60332be8537d525b8b1f2d65",
+   "home": "Denver Nuggets",
+   "issues": [],
+   "market": "player_rebounds",
+   "players": [],
+   "requested_rev": 1,
+   "slate": false,
+   "snapshots": [
+    {
+     "books": {
+      "ballybet": {
+       "event_link": "https://play.ballybet.com/sports#event/1028754267",
+       "event_sid": "1028754267",
+       "last_update": "2026-12-29T01:17:41Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": 102,
+         "sid": "4473117855",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": -148,
+         "sid": "4473117919",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": -103,
+         "sid": "4473117921",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": 123,
+         "sid": "4473117933",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -132,
+         "sid": "4473130511",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": 117,
+         "sid": "4473130577",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": 110,
+         "sid": "4473142424",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -130,
+         "sid": "4473142428",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -122,
+         "sid": "4473142456",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -122,
+         "sid": "4473789467",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": -177,
+         "sid": "4473709786",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "4473759553",
+         "side": "Over"
+        }
+       ]
+      },
+      "betmgm": {
+       "event_link": "https://sports.{state}.betmgm.com/en/sports/events/minnesota-timberwolves-@-denver-nuggets-6%3A53794",
+       "event_sid": "6:53794",
+       "last_update": "2026-12-29T01:17:32Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293849-9054863&type=Single",
+         "player": "Ayo Dosunmu",
+         "price": 100,
+         "sid": "9054863",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293849-9054864&type=Single",
+         "player": "Ayo Dosunmu",
+         "price": -135,
+         "sid": "9054864",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293862-9054885&type=Single",
+         "player": "Cameron Johnson",
+         "price": -115,
+         "sid": "9054885",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293862-9054886&type=Single",
+         "player": "Cameron Johnson",
+         "price": -115,
+         "sid": "9054886",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293895-9054953&type=Single",
+         "player": "Jamal Murray",
+         "price": 110,
+         "sid": "9054953",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293895-9054954&type=Single",
+         "player": "Jamal Murray",
+         "price": -150,
+         "sid": "9054954",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293903-9054971&type=Single",
+         "player": "Jaden McDaniels",
+         "price": -140,
+         "sid": "9054971",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293903-9054972&type=Single",
+         "player": "Jaden McDaniels",
+         "price": 105,
+         "sid": "9054972",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293994-9055157&type=Single",
+         "player": "Christian Braun",
+         "price": 110,
+         "sid": "9055157",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293994-9055158&type=Single",
+         "player": "Christian Braun",
+         "price": -150,
+         "sid": "9055158",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5294001-9055165&type=Single",
+         "player": "Rudy Gobert",
+         "price": -140,
+         "sid": "9055165",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5294001-9055166&type=Single",
+         "player": "Rudy Gobert",
+         "price": 105,
+         "sid": "9055166",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293999-9055169&type=Single",
+         "player": "LaMelo Ball",
+         "price": -150,
+         "sid": "9055169",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5293999-9055170&type=Single",
+         "player": "LaMelo Ball",
+         "price": 110,
+         "sid": "9055170",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297208-9062591&type=Single",
+         "player": "Nikola Jokic",
+         "price": 105,
+         "sid": "9062591",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297208-9062592&type=Single",
+         "player": "Nikola Jokic",
+         "price": -140,
+         "sid": "9062592",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297123-9062423&type=Single",
+         "player": "Julian Strawther",
+         "price": -155,
+         "sid": "9062423",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297123-9062424&type=Single",
+         "player": "Julian Strawther",
+         "price": 115,
+         "sid": "9062424",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297167-9062509&type=Single",
+         "player": "Trey Lyles",
+         "price": 105,
+         "sid": "9062509",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297167-9062510&type=Single",
+         "player": "Trey Lyles",
+         "price": -145,
+         "sid": "9062510",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297213-9062603&type=Single",
+         "player": "Kris Dunn",
+         "price": 110,
+         "sid": "9062603",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sports.{state}.betmgm.com/en/sports?options=6:53794-5297213-9062604&type=Single",
+         "player": "Kris Dunn",
+         "price": -150,
+         "sid": "9062604",
+         "side": "Under"
+        }
+       ]
+      },
+      "betonlineag": {
+       "event_link": "https://sports.betonline.ag/sportsbook/basketball/nba/game/491214414",
+       "event_sid": "491214414",
+       "last_update": "2026-12-29T01:17:18Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": -141,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": 108,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": 115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": -149,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": 122,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": -159,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": -135,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": 104,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -106,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -122,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": 115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": -149,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": 104,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -135,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": -149,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": 115,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": 102,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -132,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": 107,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -139,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": 115,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": -149,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": 113,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": -147,
+         "sid": null,
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Donte DiVincenzo",
+         "price": -156,
+         "sid": null,
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Donte DiVincenzo",
+         "price": 120,
+         "sid": null,
+         "side": "Under"
+        }
+       ]
+      },
+      "betparx": {
+       "event_link": "https://{state}.betparx.com/kambi#event/1028754267",
+       "event_sid": "1028754267",
+       "last_update": "2026-12-29T01:16:46Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": 102,
+         "sid": "4473117855",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": -139,
+         "sid": "4473117856",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": -148,
+         "sid": "4473117919",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": 110,
+         "sid": "4473117920",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": -103,
+         "sid": "4473117921",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": -132,
+         "sid": "4473117922",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": 123,
+         "sid": "4473117933",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": -167,
+         "sid": "4473117934",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -132,
+         "sid": "4473130511",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -103,
+         "sid": "4473130512",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": 117,
+         "sid": "4473130577",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": -159,
+         "sid": "4473130578",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": 110,
+         "sid": "4473142424",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": -148,
+         "sid": "4473142425",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -130,
+         "sid": "4473142428",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -104,
+         "sid": "4473142429",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -122,
+         "sid": "4473142456",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -112,
+         "sid": "4473142457",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -122,
+         "sid": "4473789467",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -109,
+         "sid": "4473789468",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": -177,
+         "sid": "4473709786",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": 130,
+         "sid": "4473709787",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "4473759553",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": -157,
+         "sid": "4473759554",
+         "side": "Under"
+        }
+       ]
+      },
+      "betrivers": {
+       "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267",
+       "event_sid": "1028754267",
+       "last_update": "2026-12-29T01:17:13Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473759553|{wagerAmount}",
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "4473759553",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473759554|{wagerAmount}",
+         "player": "Trey Lyles",
+         "price": -157,
+         "sid": "4473759554",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473789467|{wagerAmount}",
+         "player": "Derrick Jones Jr.",
+         "price": -124,
+         "sid": "4473789467",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473789468|{wagerAmount}",
+         "player": "Derrick Jones Jr.",
+         "price": -110,
+         "sid": "4473789468",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473709786|{wagerAmount}",
+         "player": "Julian Strawther",
+         "price": -180,
+         "sid": "4473709786",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473709787|{wagerAmount}",
+         "player": "Julian Strawther",
+         "price": 130,
+         "sid": "4473709787",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473142424|{wagerAmount}",
+         "player": "Jaden McDaniels",
+         "price": 110,
+         "sid": "4473142424",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473142425|{wagerAmount}",
+         "player": "Jaden McDaniels",
+         "price": -150,
+         "sid": "4473142425",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473142428|{wagerAmount}",
+         "player": "Nikola Jokic",
+         "price": -130,
+         "sid": "4473142428",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473142429|{wagerAmount}",
+         "player": "Nikola Jokic",
+         "price": -104,
+         "sid": "4473142429",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473142456|{wagerAmount}",
+         "player": "Cameron Johnson",
+         "price": -122,
+         "sid": "4473142456",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473142457|{wagerAmount}",
+         "player": "Cameron Johnson",
+         "price": -112,
+         "sid": "4473142457",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117855|{wagerAmount}",
+         "player": "Jamal Murray",
+         "price": 102,
+         "sid": "4473117855",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117856|{wagerAmount}",
+         "player": "Jamal Murray",
+         "price": -139,
+         "sid": "4473117856",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117921|{wagerAmount}",
+         "player": "Ayo Dosunmu",
+         "price": -103,
+         "sid": "4473117921",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117922|{wagerAmount}",
+         "player": "Ayo Dosunmu",
+         "price": -132,
+         "sid": "4473117922",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117919|{wagerAmount}",
+         "player": "LaMelo Ball",
+         "price": -150,
+         "sid": "4473117919",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117920|{wagerAmount}",
+         "player": "LaMelo Ball",
+         "price": 110,
+         "sid": "4473117920",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117933|{wagerAmount}",
+         "player": "Kris Dunn",
+         "price": 123,
+         "sid": "4473117933",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473117934|{wagerAmount}",
+         "player": "Kris Dunn",
+         "price": -167,
+         "sid": "4473117934",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473130511|{wagerAmount}",
+         "player": "Rudy Gobert",
+         "price": -132,
+         "sid": "4473130511",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473130512|{wagerAmount}",
+         "player": "Rudy Gobert",
+         "price": -103,
+         "sid": "4473130512",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473130577|{wagerAmount}",
+         "player": "Christian Braun",
+         "price": 117,
+         "sid": "4473130577",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028754267?coupon={pickType}|4473130578|{wagerAmount}",
+         "player": "Christian Braun",
+         "price": -159,
+         "sid": "4473130578",
+         "side": "Under"
+        }
+       ]
+      },
+      "bovada": {
+       "event_link": "https://www.bovada.lv/sports/basketball/nba/minnesota-timberwolves-denver-nuggets-202612282230",
+       "event_sid": "35253225",
+       "last_update": "2026-12-29T01:16:25Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": -180,
+         "sid": "2522843548",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": 135,
+         "sid": "2522843547",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": 115,
+         "sid": "2522842609",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Ayo Dosunmu",
+         "price": -150,
+         "sid": "2522842610",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -245,
+         "sid": "2522847376",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": 180,
+         "sid": "2522847375",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -105,
+         "sid": "2522847146",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -125,
+         "sid": "2522847147",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": 200,
+         "sid": "2522847378",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Cameron Johnson",
+         "price": -275,
+         "sid": "2522847377",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": -165,
+         "sid": "2522847144",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": 125,
+         "sid": "2522847145",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": 125,
+         "sid": "2522847374",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Christian Braun",
+         "price": -165,
+         "sid": "2522847373",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -200,
+         "sid": "2523302639",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": 150,
+         "sid": "2523302638",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": 105,
+         "sid": "2523301690",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -135,
+         "sid": "2523301691",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": 200,
+         "sid": "2523302400",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Derrick Jones Jr.",
+         "price": -275,
+         "sid": "2523302399",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Donte DiVincenzo",
+         "price": -160,
+         "sid": "2523364555",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Donte DiVincenzo",
+         "price": 120,
+         "sid": "2523364556",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Donte DiVincenzo",
+         "price": 145,
+         "sid": "2523364440",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Donte DiVincenzo",
+         "price": -190,
+         "sid": "2523364439",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": -295,
+         "sid": "2522843544",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": 215,
+         "sid": "2522843543",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": -145,
+         "sid": "2522842817",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": 110,
+         "sid": "2522842818",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": 120,
+         "sid": "2522843546",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Jaden McDaniels",
+         "price": -160,
+         "sid": "2522843545",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": -185,
+         "sid": "2522847394",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": 140,
+         "sid": "2522847393",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": 110,
+         "sid": "2522847350",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": -145,
+         "sid": "2522847351",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": 210,
+         "sid": "2523304691",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Jamal Murray",
+         "price": -290,
+         "sid": "2523304690",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": -160,
+         "sid": "2523305514",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": 120,
+         "sid": "2523305515",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": 145,
+         "sid": "2523305564",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Julian Strawther",
+         "price": -190,
+         "sid": "2523305563",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": -200,
+         "sid": "2523305103",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": 150,
+         "sid": "2523305102",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": 115,
+         "sid": "2523305512",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "Kris Dunn",
+         "price": -150,
+         "sid": "2523305513",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": -295,
+         "sid": "2523147620",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": 215,
+         "sid": "2523147619",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": -135,
+         "sid": "2522842611",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": 105,
+         "sid": "2522842612",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": 140,
+         "sid": "2522843557",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "LaMelo Ball",
+         "price": -185,
+         "sid": "2522843556",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -240,
+         "sid": "2522847365",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": 175,
+         "sid": "2522847364",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -150,
+         "sid": "2522847367",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": 115,
+         "sid": "2522847366",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": 105,
+         "sid": "2522847352",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Nikola Jokic",
+         "price": -135,
+         "sid": "2522847353",
+         "side": "Under"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -240,
+         "sid": "2522843534",
+         "side": "Over"
+        },
+        {
+         "line": 9.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": 175,
+         "sid": "2522843533",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -150,
+         "sid": "2522843536",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": 115,
+         "sid": "2522843535",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": 105,
+         "sid": "2522842815",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": null,
+         "player": "Rudy Gobert",
+         "price": -135,
+         "sid": "2522842816",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": -160,
+         "sid": "2523309781",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": 120,
+         "sid": "2523309780",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "2523309770",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": -150,
+         "sid": "2523309771",
+         "side": "Under"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": 200,
+         "sid": "2523309779",
+         "side": "Over"
+        },
+        {
+         "line": 7.5,
+         "link": null,
+         "player": "Trey Lyles",
+         "price": -275,
+         "sid": "2523309778",
+         "side": "Under"
+        }
+       ]
+      },
+      "draftkings": {
+       "event_link": "https://sportsbook.draftkings.com/event/35253450",
+       "event_sid": "35253450",
+       "last_update": "2026-12-29T01:17:17Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423012%232418844610_13L42648Q1-1455563980Q20",
+         "player": "Rudy Gobert",
+         "price": 105,
+         "sid": "0QA400423012#2418844610_13L42648Q1-1455563980Q20",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423012%232418844611_13L42648Q11950259446Q20",
+         "player": "Rudy Gobert",
+         "price": -139,
+         "sid": "0QA400423012#2418844611_13L42648Q11950259446Q20",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423265%232418840662_13L42648Q1-1455563980Q20",
+         "player": "Nikola Jokic",
+         "price": 106,
+         "sid": "0QA400423265#2418840662_13L42648Q1-1455563980Q20",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423265%232418840707_13L42648Q11950259446Q20",
+         "player": "Nikola Jokic",
+         "price": -139,
+         "sid": "0QA400423265#2418840707_13L42648Q11950259446Q20",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423318%232418843150_13L42648Q1210220610Q20",
+         "player": "Trey Lyles",
+         "price": -152,
+         "sid": "0QA400423318#2418843150_13L42648Q1210220610Q20",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423318%232418843152_13L42648Q1-459759634Q20",
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "0QA400423318#2418843152_13L42648Q1-459759634Q20",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423215%232418839631_13L42648Q1210220610Q20",
+         "player": "Jaden McDaniels",
+         "price": -136,
+         "sid": "0QA400423215#2418839631_13L42648Q1210220610Q20",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423215%232418839732_13L42648Q1-459759634Q20",
+         "player": "Jaden McDaniels",
+         "price": 103,
+         "sid": "0QA400423215#2418839732_13L42648Q1-459759634Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400422826%232418839259_13L42648Q1-150170292Q20",
+         "player": "LaMelo Ball",
+         "price": -134,
+         "sid": "0QA400422826#2418839259_13L42648Q1-150170292Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400422826%232418839308_13L42648Q1-1659398539Q20",
+         "player": "LaMelo Ball",
+         "price": 102,
+         "sid": "0QA400422826#2418839308_13L42648Q1-1659398539Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423045%232418838840_13L42648Q1-150170292Q20",
+         "player": "Derrick Jones Jr.",
+         "price": 104,
+         "sid": "0QA400423045#2418838840_13L42648Q1-150170292Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423045%232418838860_13L42648Q1-1659398539Q20",
+         "player": "Derrick Jones Jr.",
+         "price": -136,
+         "sid": "0QA400423045#2418838860_13L42648Q1-1659398539Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423044%232418839767_13L42648Q1-150170292Q20",
+         "player": "Jamal Murray",
+         "price": 109,
+         "sid": "0QA400423044#2418839767_13L42648Q1-150170292Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423044%232418839773_13L42648Q1-1659398539Q20",
+         "player": "Jamal Murray",
+         "price": -144,
+         "sid": "0QA400423044#2418839773_13L42648Q1-1659398539Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423352%232418839681_13L42648Q1-150170292Q20",
+         "player": "Ayo Dosunmu",
+         "price": 115,
+         "sid": "0QA400423352#2418839681_13L42648Q1-150170292Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423352%232418839758_13L42648Q1-1659398539Q20",
+         "player": "Ayo Dosunmu",
+         "price": -151,
+         "sid": "0QA400423352#2418839758_13L42648Q1-1659398539Q20",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423228%232418841267_13L42648Q1-150170292Q20",
+         "player": "Christian Braun",
+         "price": 123,
+         "sid": "0QA400423228#2418841267_13L42648Q1-150170292Q20",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423228%232418841268_13L42648Q1-1659398539Q20",
+         "player": "Christian Braun",
+         "price": -163,
+         "sid": "0QA400423228#2418841268_13L42648Q1-1659398539Q20",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400422823%232418838929_13L42648Q11299195355Q20",
+         "player": "Cameron Johnson",
+         "price": -103,
+         "sid": "0QA400422823#2418838929_13L42648Q11299195355Q20",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400422823%232418838945_13L42648Q1647990913Q20",
+         "player": "Cameron Johnson",
+         "price": -128,
+         "sid": "0QA400422823#2418838945_13L42648Q1647990913Q20",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423222%232418845174_13L42648Q11299195355Q20",
+         "player": "Kris Dunn",
+         "price": 116,
+         "sid": "0QA400423222#2418845174_13L42648Q11299195355Q20",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423222%232418845175_13L42648Q1647990913Q20",
+         "player": "Kris Dunn",
+         "price": -152,
+         "sid": "0QA400423222#2418845175_13L42648Q1647990913Q20",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423432%232418843261_13L42648Q12005697320Q20",
+         "player": "Donte DiVincenzo",
+         "price": -157,
+         "sid": "0QA400423432#2418843261_13L42648Q12005697320Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423432%232418843263_13L42648Q1-9439206Q20",
+         "player": "Donte DiVincenzo",
+         "price": 119,
+         "sid": "0QA400423432#2418843263_13L42648Q1-9439206Q20",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423153%232418839875_13L42648Q12005697320Q20",
+         "player": "Julian Strawther",
+         "price": -157,
+         "sid": "0QA400423153#2418839875_13L42648Q12005697320Q20",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.draftkings.com/?outcomes=0QA400423153%232418839882_13L42648Q1-9439206Q20",
+         "player": "Julian Strawther",
+         "price": 119,
+         "sid": "0QA400423153#2418839882_13L42648Q1-9439206Q20",
+         "side": "Under"
+        }
+       ]
+      },
+      "espnbet": {
+       "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/nba/event/07284b9f-c6cd-43c7-a149-378d62346b75",
+       "event_sid": "07284b9f-c6cd-43c7-a149-378d62346b75",
+       "last_update": "2026-12-29T01:17:56Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7b320597-33f4-4f2c-a5d4-cd6833fbc847&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Rudy Gobert",
+         "price": 105,
+         "sid": "7b320597-33f4-4f2c-a5d4-cd6833fbc847",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7974b509-ab2b-4854-ae55-19662693e1cf&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Rudy Gobert",
+         "price": -140,
+         "sid": "7974b509-ab2b-4854-ae55-19662693e1cf",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=835557ae-7281-4172-905c-5ad5a7625f4f&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Nikola Jokic",
+         "price": -130,
+         "sid": "835557ae-7281-4172-905c-5ad5a7625f4f",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=208a16cd-8a25-42ef-bd87-ca565b82bcce&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Nikola Jokic",
+         "price": 100,
+         "sid": "208a16cd-8a25-42ef-bd87-ca565b82bcce",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fd08339f-4bb6-4925-90fc-deadc5e15acb&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "fd08339f-4bb6-4925-90fc-deadc5e15acb",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=07f62c5d-04c5-43eb-affe-8908620c6d58&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Trey Lyles",
+         "price": -150,
+         "sid": "07f62c5d-04c5-43eb-affe-8908620c6d58",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c6fe3121-246a-4c53-90f2-5d9ee50f63b7&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaden McDaniels",
+         "price": -130,
+         "sid": "c6fe3121-246a-4c53-90f2-5d9ee50f63b7",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=fa3fa1cc-3693-41ad-97cd-e5873324eca5&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jaden McDaniels",
+         "price": 100,
+         "sid": "fa3fa1cc-3693-41ad-97cd-e5873324eca5",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=6d0c5647-967e-4e49-ba90-0ae69814990c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Christian Braun",
+         "price": 125,
+         "sid": "6d0c5647-967e-4e49-ba90-0ae69814990c",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=3dac73bd-14ae-4a11-bb28-620c48b25f8b&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Christian Braun",
+         "price": -165,
+         "sid": "3dac73bd-14ae-4a11-bb28-620c48b25f8b",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=bae5df9e-cca0-4ca4-a50a-00a1713e6b5e&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "LaMelo Ball",
+         "price": -140,
+         "sid": "bae5df9e-cca0-4ca4-a50a-00a1713e6b5e",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b6cf9967-1e12-4efa-bf9d-d042aeba0792&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "LaMelo Ball",
+         "price": 100,
+         "sid": "b6cf9967-1e12-4efa-bf9d-d042aeba0792",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c6a29ca4-5a28-4b90-b5c0-74aef8526dcd&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jamal Murray",
+         "price": 110,
+         "sid": "c6a29ca4-5a28-4b90-b5c0-74aef8526dcd",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9a0ec7d4-125a-4edb-92ae-68d4241a5815&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Jamal Murray",
+         "price": -145,
+         "sid": "9a0ec7d4-125a-4edb-92ae-68d4241a5815",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=45ee24df-5203-43d1-9b21-de077448ac7c&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ayo Dosunmu",
+         "price": 115,
+         "sid": "45ee24df-5203-43d1-9b21-de077448ac7c",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b03c47d4-8721-4cc6-b00d-b827a4517cbf&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Ayo Dosunmu",
+         "price": -150,
+         "sid": "b03c47d4-8721-4cc6-b00d-b827a4517cbf",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8aaca87b-448b-4fd5-addb-2837c39b45f6&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Derrick Jones Jr.",
+         "price": 100,
+         "sid": "8aaca87b-448b-4fd5-addb-2837c39b45f6",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=75be7bc8-5796-4855-bffc-e3ed37f2e100&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Derrick Jones Jr.",
+         "price": -130,
+         "sid": "75be7bc8-5796-4855-bffc-e3ed37f2e100",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b9e044e7-b50c-4588-8884-d4139e905ba6&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cameron Johnson",
+         "price": -105,
+         "sid": "b9e044e7-b50c-4588-8884-d4139e905ba6",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=44a8e597-a3a0-4cd1-87e0-c6a4f1d724ea&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Cameron Johnson",
+         "price": -125,
+         "sid": "44a8e597-a3a0-4cd1-87e0-c6a4f1d724ea",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=d3296776-b912-4e7c-b8d9-9eb07ab666fc&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kris Dunn",
+         "price": 125,
+         "sid": "d3296776-b912-4e7c-b8d9-9eb07ab666fc",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=5b5d3806-773d-4818-a468-f7c9c1501eff&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Kris Dunn",
+         "price": -165,
+         "sid": "5b5d3806-773d-4818-a468-f7c9c1501eff",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=764d16aa-7623-4830-bce6-3a1184a078f6&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Julian Strawther",
+         "price": -150,
+         "sid": "764d16aa-7623-4830-bce6-3a1184a078f6",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8e64d7af-11a1-40bd-b52c-81bf2f1411b8&odds_numerator[0]=2&odds_denominator[0]=1",
+         "player": "Julian Strawther",
+         "price": 115,
+         "sid": "8e64d7af-11a1-40bd-b52c-81bf2f1411b8",
+         "side": "Under"
+        }
+       ]
+      },
+      "fanduel": {
+       "event_link": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-%40-denver-nuggets-36472954",
+       "event_sid": "36472954",
+       "last_update": "2026-12-29T01:17:18Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261815&selectionId=12260609",
+         "player": "Rudy Gobert",
+         "price": 102,
+         "sid": "12260609",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261815&selectionId=12260610",
+         "player": "Rudy Gobert",
+         "price": -130,
+         "sid": "12260610",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261999&selectionId=51835103",
+         "player": "Cameron Johnson",
+         "price": -106,
+         "sid": "51835103",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261999&selectionId=51835094",
+         "player": "Cameron Johnson",
+         "price": -120,
+         "sid": "51835094",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261695&selectionId=38988768",
+         "player": "Jaden McDaniels",
+         "price": -130,
+         "sid": "38988768",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261695&selectionId=38988773",
+         "player": "Jaden McDaniels",
+         "price": 102,
+         "sid": "38988773",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261670&selectionId=26324737",
+         "player": "LaMelo Ball",
+         "price": -142,
+         "sid": "26324737",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261670&selectionId=26324736",
+         "player": "LaMelo Ball",
+         "price": 112,
+         "sid": "26324736",
+         "side": "Under"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637369570&selectionId=17022405",
+         "player": "Trey Lyles",
+         "price": 116,
+         "sid": "17022405",
+         "side": "Over"
+        },
+        {
+         "line": 6.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637369570&selectionId=17022406",
+         "player": "Trey Lyles",
+         "price": -148,
+         "sid": "17022406",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261814&selectionId=41652478",
+         "player": "Ayo Dosunmu",
+         "price": 126,
+         "sid": "41652478",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261814&selectionId=41652484",
+         "player": "Ayo Dosunmu",
+         "price": -162,
+         "sid": "41652484",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637369921&selectionId=16115331",
+         "player": "Kris Dunn",
+         "price": -174,
+         "sid": "16115331",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637369921&selectionId=16115332",
+         "player": "Kris Dunn",
+         "price": 136,
+         "sid": "16115332",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261660&selectionId=12257278",
+         "player": "Nikola Jokic",
+         "price": -130,
+         "sid": "12257278",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261660&selectionId=12257279",
+         "player": "Nikola Jokic",
+         "price": 102,
+         "sid": "12257279",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637371382&selectionId=41652479",
+         "player": "Derrick Jones Jr.",
+         "price": -108,
+         "sid": "41652479",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637371382&selectionId=41652481",
+         "player": "Derrick Jones Jr.",
+         "price": -118,
+         "sid": "41652481",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637369989&selectionId=43310090",
+         "player": "Julian Strawther",
+         "price": -146,
+         "sid": "43310090",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637369989&selectionId=43310091",
+         "player": "Julian Strawther",
+         "price": 114,
+         "sid": "43310091",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637262030&selectionId=43026473",
+         "player": "Christian Braun",
+         "price": 126,
+         "sid": "43026473",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637262030&selectionId=43026472",
+         "player": "Christian Braun",
+         "price": -162,
+         "sid": "43026472",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261503&selectionId=16127791",
+         "player": "Jamal Murray",
+         "price": 114,
+         "sid": "16127791",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637261503&selectionId=16127792",
+         "player": "Jamal Murray",
+         "price": -146,
+         "sid": "16127792",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637381923&selectionId=26982208",
+         "player": "Donte DiVincenzo",
+         "price": -156,
+         "sid": "26982208",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637381923&selectionId=26982209",
+         "player": "Donte DiVincenzo",
+         "price": 122,
+         "sid": "26982209",
+         "side": "Under"
+        }
+       ]
+      },
+      "hardrockbet": {
+       "event_link": "https://app.hardrock.bet/home/competition/nba/2272952024521900452",
+       "event_sid": "2272952024521900452",
+       "last_update": "2026-12-29T01:17:56Z",
+       "market_link": null,
+       "market_sid": null,
+       "outcomes": [
+        {
+         "line": 5.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4382324408767873450",
+         "player": "Jaden McDaniels",
+         "price": -135,
+         "sid": "4382324408767873450",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6653440442729890218",
+         "player": "Jaden McDaniels",
+         "price": 110,
+         "sid": "6653440442729890218",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8293260880488038819",
+         "player": "LaMelo Ball",
+         "price": -140,
+         "sid": "8293260880488038819",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5905508653051543971",
+         "player": "LaMelo Ball",
+         "price": 110,
+         "sid": "5905508653051543971",
+         "side": "Under"
+        },
+        {
+         "line": 10.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1343067492689510832",
+         "player": "Nikola Jokic",
+         "price": -140,
+         "sid": "1343067492689510832",
+         "side": "Over"
+        },
+        {
+         "line": 10.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2443353176651465136",
+         "player": "Nikola Jokic",
+         "price": 110,
+         "sid": "2443353176651465136",
+         "side": "Under"
+        },
+        {
+         "line": 11.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/225866853126373803",
+         "player": "Rudy Gobert",
+         "price": 100,
+         "sid": "225866853126373803",
+         "side": "Over"
+        },
+        {
+         "line": 11.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/806971942545523115",
+         "player": "Rudy Gobert",
+         "price": -130,
+         "sid": "806971942545523115",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4054729729635385767",
+         "player": "Cameron Johnson",
+         "price": -110,
+         "sid": "4054729729635385767",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/8035067375300772263",
+         "player": "Cameron Johnson",
+         "price": -120,
+         "sid": "8035067375300772263",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2781055460019667374",
+         "player": "Ayo Dosunmu",
+         "price": 115,
+         "sid": "2781055460019667374",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7458958466718237102",
+         "player": "Ayo Dosunmu",
+         "price": -150,
+         "sid": "7458958466718237102",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5847274256636969385",
+         "player": "Christian Braun",
+         "price": 125,
+         "sid": "5847274256636969385",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/9044478148349133225",
+         "player": "Christian Braun",
+         "price": -160,
+         "sid": "9044478148349133225",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7161487863566172586",
+         "player": "Jamal Murray",
+         "price": 115,
+         "sid": "7161487863566172586",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/285757869966623146",
+         "player": "Jamal Murray",
+         "price": -150,
+         "sid": "285757869966623146",
+         "side": "Under"
+        },
+        {
+         "line": 5.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/5516036250699694503",
+         "player": "Trey Lyles",
+         "price": -145,
+         "sid": "5516036250699694503",
+         "side": "Over"
+        },
+        {
+         "line": 5.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7125791642507936167",
+         "player": "Trey Lyles",
+         "price": 115,
+         "sid": "7125791642507936167",
+         "side": "Under"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/4285997474421801377",
+         "player": "Kris Dunn",
+         "price": 120,
+         "sid": "4285997474421801377",
+         "side": "Over"
+        },
+        {
+         "line": 3.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1135166585122718113",
+         "player": "Kris Dunn",
+         "price": -160,
+         "sid": "1135166585122718113",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6700067612180742576",
+         "player": "Julian Strawther",
+         "price": -150,
+         "sid": "6700067612180742576",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/1892475009962738096",
+         "player": "Julian Strawther",
+         "price": 120,
+         "sid": "1892475009962738096",
+         "side": "Under"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/3857222724529291683",
+         "player": "Derrick Jones Jr.",
+         "price": -105,
+         "sid": "3857222724529291683",
+         "side": "Over"
+        },
+        {
+         "line": 4.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/7080955632796434851",
+         "player": "Derrick Jones Jr.",
+         "price": -125,
+         "sid": "7080955632796434851",
+         "side": "Under"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/6749754357956346274",
+         "player": "Donte DiVincenzo",
+         "price": -155,
+         "sid": "6749754357956346274",
+         "side": "Over"
+        },
+        {
+         "line": 2.5,
+         "link": "https://app.hardrock.bet/?deep_link_value=betslip/2740451177968828834",
+         "player": "Donte DiVincenzo",
+         "price": 120,
+         "sid": "2740451177968828834",
+         "side": "Under"
+        }
+       ]
+      }
+     },
+     "fetched_at": "2026-12-29T01:18:05Z",
+     "kind": "lock",
+     "minutes_to_tip": 141.9,
+     "raw": "raw/2026-12-28/0089ab0a60332be8537d525b8b1f2d65-player_rebounds-lock-20261229T011805854717Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_nba"
+  },
   "basketball_nba|new orleans pelicans@toronto raptors|player_threes": {
    "api_away": "New Orleans Pelicans",
    "api_home": "Toronto Raptors",
    "away": "New Orleans Pelicans",
    "close": false,
-   "commence_time": "2026-12-29T00:40:00Z",
+   "commence_time": "2026-12-29T00:42:00Z",
    "event_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
    "home": "Toronto Raptors",
    "issues": [],
@@ -1822,7 +4162,7 @@
    "close": false,
    "commence_time": "2026-12-29T03:00:00Z",
    "event_id": "slate",
-   "games": 11,
+   "games": 10,
    "home": "*",
    "issues": [],
    "market": "h2h",
@@ -4126,8 +6466,8 @@
   }
  },
  "issues": [],
- "spent_month": 406,
- "spent_today": 3,
+ "spent_month": 407,
+ "spent_today": 4,
  "stop": null,
- "updated": "2026-12-28T23:59:54Z"
+ "updated": "2026-12-29T01:18:05Z"
 }
