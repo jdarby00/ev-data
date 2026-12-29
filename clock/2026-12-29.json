@@ -1,6 +1,7 @@
 {
  "date": "2026-12-29",
  "done": {
+  "autocard_1150": "2026-12-29T16:50:00Z",
   "boosts_1040": "2026-12-29T15:40:00Z",
   "box_0520": "2026-12-29T10:20:00Z",
   "escreen_1040": "2026-12-29T15:40:03Z",
@@ -34,7 +35,14 @@
   "2026-12-29T16:36:38Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-29T16:36:38Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-29T16:36:38Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-29T16:38:46Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-29T16:38:46Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-29T16:50:00Z autocard_1150: dispatched jdarby00/ev-data ops.yml autocard (early) (HTTP 204)"
  ],
- "watch": "6972b9f0c53b5cfcf6a28228aec12ef32128b4f0"
+ "news": {
+  "at": {
+   "soccer": "2026-12-29T16:49:55Z"
+  },
+  "seen": {}
+ },
+ "watch": "61c5586ff97870f683c15ea799c431fa6daa35a0"
 }
