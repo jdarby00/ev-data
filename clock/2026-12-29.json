@@ -23,6 +23,7 @@
   "lcheck@2026-12-29T19:20:00Z": "2026-12-29T19:20:00Z",
   "lcheck@2026-12-29T21:20:00Z": "2026-12-29T21:20:04Z",
   "mscreen_1040": "2026-12-29T15:40:06Z",
+  "recheck_1740": "2026-12-29T22:40:00Z",
   "record_0640": "2026-12-29T11:40:00Z",
   "sgo_1045": "2026-12-29T15:45:00Z",
   "sgo_1620": "2026-12-29T21:20:06Z"
@@ -103,12 +104,13 @@
   "2026-12-29T22:34:32Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-29T22:35:35Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-29T22:36:38Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
-  "2026-12-29T22:37:41Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)"
+  "2026-12-29T22:37:41Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-29T22:40:00Z recheck_1740: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-29T22:32:29Z",
-   "nhl": "2026-12-29T22:32:29Z",
+   "nba": "2026-12-29T22:37:41Z",
+   "nhl": "2026-12-29T22:37:41Z",
    "soccer": "2026-12-29T20:12:08Z"
   },
   "fired": "2026-12-29T22:27:19Z",
@@ -239,5 +241,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "958eca61c6c4db26087c369cb38b3e1484c7c805"
+ "watch": "792f915b22697ddaed5814d012f566edf4b1b335"
 }
