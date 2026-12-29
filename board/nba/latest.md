@@ -1,6 +1,6 @@
 # NBA board, 2026-12-28
 
-Slate updated 2026-12-28 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-28 19:18 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -16,9 +16,11 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 15:50 Minnesota Timberwolves: Jonathan Kuminga Day-To-Day → Out
 - 15:50 Minnesota Timberwolves: Bones Hyland Day-To-Day → Out
 - 15:50 Minnesota Timberwolves: Donte DiVincenzo Day-To-Day → removed from report
+- 19:18 Toronto Raptors: Nate Bittle Day-To-Day → removed from report
+- 19:18 Toronto Raptors: Jamison Battle Day-To-Day → removed from report
 
 ## NO @ TOR, 19:30 ET
-Line: TOR -4.5, total 222.5 (DraftKings).
+Line: TOR -4.5, total 223.5 (DraftKings).
 **NO** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -52,11 +54,11 @@ Line: TOR -4.5, total 222.5 (DraftKings).
 | Jakob Poeltl | – | 26.2 (5.3) → 25.8 (18.2) | 12.2/10.3 → 11 (4–19) | 6.4/7.3 → 7 (3–12) | 0.4/1.7 → 1 (0–3) | 0/0 → 0 (0–0) | 20 (9–31) |
 | Jamal Shead | – | 26.2 (5.2) → 23.6 (15.9) | 7.4/7.7 → 7 (2–13) | 2/1.8 → 2 (0–4) | 5/5.8 → 5 (2–9) | 0.4/0.9 → 1 (0–2) | 14 (5–23) |
 | Kawhi Leonard | Out | 26 (2) | 19.5/19.5 | 7.5/7.5 | 1.5/1.5 | 2/2 | – |
-| Jamison Battle | Day-To-Day | 23 (3.9) → 22 (14.3) | 13.2/9.8 → 9 (3–17) | 5.2/3.1 → 4 (1–7) | 0.8/0.5 → 1 (0–2) | 3/2.1 → 2 (0–4) | 14 (6–24) |
+| Jamison Battle | – | 23 (3.9) → 22 (14.3) | 13.2/9.8 → 9 (3–17) | 5.2/3.1 → 4 (1–7) | 0.8/0.5 → 1 (0–2) | 3/2.1 → 2 (0–4) | 14 (6–24) |
 | Tyreke Key | – | 18 (–) → 18 (10.3) | 3/3 → 6 (1–12) | 2/2 → 3 (1–6) | 1/1 → 1 (0–3) | 0/0 → 0 (0–2) | 10 (3–19) |
 
 ## CLE @ BOS, 20:00 ET
-Line: BOS -10.5, total 221.5 (DraftKings).
+Line: BOS -9.5, total 221.5 (DraftKings).
 **CLE** (back-to-back). Out: Jaylon Tyson. Freed minutes: 22.6. Out all season so far (already in the lines): Nae'Qwan Tomlin.
 - Without Jaylon Tyson: Mario Hezonja min +7.5, pts +4.1, reb +3.8, ast +1.1 (n=9 vs 15)
 - Without Jaylon Tyson: Craig Porter Jr. min +6.8, pts +0.2, reb +0.4, ast +1.1 (n=13 vs 9)
@@ -65,11 +67,11 @@ Line: BOS -10.5, total 221.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Donovan Mitchell | – | 35.6 (2.3) → 33.6 (25.9) | 25.4/25.3 → 25 (15–37) | 3/4.2 → 3 (1–7) | 5/5.2 → 5 (2–9) | 3.2/2.7 → 3 (1–6) | 34 (21–49) |
-| James Harden | – | 35.4 (3) → 33.5 (25.8) | 21.4/19.6 → 22 (12–32) | 4/4.5 → 4 (1–7) | 8/6.7 → 7 (4–12) | 3/2.9 → 3 (1–5) | 33 (20–48) |
-| Evan Mobley | – | 33.4 (3.4) → 31.6 (23.9) | 15.6/16.4 → 16 (8–25) | 8.6/8 → 8 (4–13) | 3.2/3.3 → 3 (1–6) | 1.2/1.7 → 1 (0–3) | 28 (15–41) |
-| Sam Merrill | – | 29.4 (4.5) → 26.7 (19) | 11.2/8.9 → 11 (4–19) | 3.4/2.8 → 3 (1–5) | 3.2/2.2 → 2 (0–5) | 3.2/2.1 → 3 (1–5) | 16 (7–26) |
-| Jarrett Allen | – | 28.8 (3) → 27.3 (19.6) | 13.8/13 → 14 (6–22) | 8.8/8.4 → 8 (4–13) | 2.2/1.9 → 2 (0–4) | 0/0.1 → 0 (0–0) | 24 (13–37) |
+| Donovan Mitchell | – | 35.6 (2.3) → 35.1 (27.4) | 25.4/25.3 → 27 (16–39) | 3/4.2 → 4 (1–7) | 5/5.2 → 5 (2–9) | 3.2/2.7 → 3 (1–6) | 36 (22–51) |
+| James Harden | – | 35.4 (3) → 35 (27.3) | 21.4/19.6 → 23 (13–34) | 4/4.5 → 4 (2–7) | 8/6.7 → 8 (4–12) | 3/2.9 → 3 (1–6) | 35 (21–50) |
+| Evan Mobley | – | 33.4 (3.4) → 33.1 (25.4) | 15.6/16.4 → 17 (8–26) | 8.6/8 → 8 (4–14) | 3.2/3.3 → 3 (1–6) | 1.2/1.7 → 1 (0–3) | 29 (17–42) |
+| Sam Merrill | – | 29.4 (4.5) → 28.2 (20.5) | 11.2/8.9 → 12 (5–19) | 3.4/2.8 → 3 (1–6) | 3.2/2.2 → 2 (1–5) | 3.2/2.1 → 3 (1–6) | 17 (8–28) |
+| Jarrett Allen | – | 28.8 (3) → 28.8 (21.1) | 13.8/13 → 15 (7–23) | 8.8/8.4 → 9 (4–14) | 2.2/1.9 → 2 (0–4) | 0/0.1 → 0 (0–0) | 25 (14–38) |
 | Peyton Watson | – | 24.4 (4.3) → 25.5 (17.8) | 11.2/11 → 11 (4–19) | 3.6/4.2 → 4 (1–7) | 0.8/2 → 1 (0–3) | 1/1.1 → 1 (0–3) | 16 (7–27) |
 | Craig Porter Jr. | – | 21.8 (8.8) → 18.2 (7.1) | 4.2/2.7 → 4 (0–9) | 4.6/2.7 → 3 (1–7) | 3.4/2 → 3 (0–6) | 0.8/0.3 → 0 (0–2) | 10 (2–21) |
 | Meleek Thomas | – | 19.6 (2.9) → 19.4 (11.7) | 8/11.1 → 7 (2–14) | 2.6/2.6 → 3 (1–6) | 2.2/1.8 → 2 (0–4) | 1.4/2 → 1 (0–3) | 12 (4–22) |
@@ -81,10 +83,10 @@ Line: BOS -10.5, total 221.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Jayson Tatum | – | 35.4 (3.8) → 33.9 (26.2) | 32.4/27.3 → 26 (15–38) | 6.4/7.4 → 8 (4–13) | 6.8/6.9 → 6 (3–10) | 4.4/3.1 → 3 (1–6) | 40 (25–57) |
-| Derrick White | – | 31 (4.6) → 30 (22.3) | 17/14 → 15 (7–24) | 6/3.6 → 4 (2–8) | 5.8/5 → 4 (2–8) | 2.4/2.1 → 2 (0–5) | 24 (13–37) |
-| Paul George | – | 29.4 (6.2) → 29.5 (21.3) | 18/18.6 → 16 (8–26) | 2.8/4.8 → 4 (1–7) | 2.4/3.7 → 3 (1–5) | 3.6/3.1 → 3 (1–5) | 23 (12–36) |
-| Payton Pritchard | – | 29.2 (2.6) → 28.2 (20.5) | 13/13.6 → 14 (6–23) | 2.2/2.8 → 2 (1–5) | 4/4.2 → 4 (1–7) | 1.8/2.2 → 2 (0–4) | 21 (11–33) |
+| Jayson Tatum | – | 35.4 (3.8) → 35.4 (27.7) | 32.4/27.3 → 27 (16–39) | 6.4/7.4 → 8 (4–13) | 6.8/6.9 → 6 (3–10) | 4.4/3.1 → 3 (1–7) | 42 (26–59) |
+| Derrick White | – | 31 (4.6) → 31.5 (23.8) | 17/14 → 16 (8–25) | 6/3.6 → 4 (2–8) | 5.8/5 → 5 (2–8) | 2.4/2.1 → 2 (0–5) | 26 (14–38) |
+| Paul George | – | 29.4 (6.2) → 31 (22.8) | 18/18.6 → 17 (8–27) | 2.8/4.8 → 4 (2–7) | 2.4/3.7 → 3 (1–6) | 3.6/3.1 → 3 (1–6) | 24 (13–37) |
+| Payton Pritchard | – | 29.2 (2.6) → 29.7 (22) | 13/13.6 → 15 (7–24) | 2.2/2.8 → 3 (1–5) | 4/4.2 → 4 (2–8) | 1.8/2.2 → 2 (0–4) | 22 (11–34) |
 | Neemias Queta | – | 24.4 (4.9) → 24.4 (16.7) | 13.8/11 → 11 (4–19) | 9.6/7.7 → 8 (4–14) | 3.6/2.2 → 2 (0–5) | 1/0.4 → 0 (0–2) | 22 (11–34) |
 | Baylor Scheierman | – | 23.6 (5.9) → 21.9 (14.1) | 12/7.3 → 8 (2–15) | 7.6/4.5 → 5 (2–9) | 2/1.6 → 2 (0–4) | 2.4/1.5 → 2 (0–4) | 15 (6–25) |
 | Mitchell Robinson | – | 20.4 (4.1) → 20.5 (12.8) | 5.8/5.3 → 5 (1–11) | 8/6.4 → 8 (4–14) | 1.4/0.8 → 1 (0–2) | 0/0 → 0 (0–0) | 15 (6–25) |
@@ -94,7 +96,7 @@ Line: BOS -10.5, total 221.5 (DraftKings).
 | Ron Harper Jr. | – | 13.8 (5.2) → 11.1 (3.4) | 4.6/3.1 → 4 (0–9) | 1.2/0.7 → 1 (0–3) | 0.8/0.4 → 0 (0–2) | 1.4/0.7 → 1 (0–2) | 6 (0–13) |
 
 ## GS @ PHX, 21:00 ET
-Line: PHX -9.5, total 219.5 (DraftKings).
+Line: PHX -9.5, total 220.5 (DraftKings).
 **GS** (back-to-back). Out: Stephen Curry, Draymond Green, De'Anthony Melton, Al Horford. Freed minutes: 94.4. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without Al Horford: Will Richard min +11.7, pts +8.6, reb -0.6, ast +0.1 (n=4 vs 25)
 - Without Al Horford: Graham Ike min +10, pts +1, reb +1.9, ast +1.1 (n=4 vs 13)
@@ -136,7 +138,7 @@ Line: PHX -9.5, total 219.5 (DraftKings).
 | Luke Kennard | – | 14.8 (4.1) → 16.5 (8.8) | 3.2/6.8 → 5 (1–11) | 1.6/1.7 → 2 (0–4) | 0.6/1.4 → 1 (0–3) | 0.4/1.4 → 1 (0–2) | 8 (2–16) |
 
 ## MIN @ DEN, 22:30 ET
-Line: DEN -5.5, total 230.5 (DraftKings).
+Line: DEN -6.5, total 230.5 (DraftKings).
 **MIN** (back-to-back). Out: Anthony Edwards, Jonathan Kuminga, Terrence Shannon Jr., Bones Hyland, Joan Beringer, Jaylen Clark. Freed minutes: 139.7.
 - Without Bones Hyland: Zyon Pullin min +9.8, pts +0.4, reb +0.1, ast +1.3 (n=4 vs 14)
 - Without Jonathan Kuminga: Trey Lyles min +8.6, pts +1.1, reb +1.6, ast +2.4 (n=2 vs 31)

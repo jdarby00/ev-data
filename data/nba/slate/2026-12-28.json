@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_et": "2026-12-28 16:15",
+ "updated_et": "2026-12-28 19:18",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,7 +14,7 @@
    "state": "pre",
    "spread_text": "TOR -4.5",
    "spread": -4.5,
-   "total": 222.5,
+   "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,8 +26,8 @@
    "away_name": "Cleveland Cavaliers",
    "home_name": "Boston Celtics",
    "state": "pre",
-   "spread_text": "BOS -10.5",
-   "spread": -10.5,
+   "spread_text": "BOS -9.5",
+   "spread": -9.5,
    "total": 221.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -42,7 +42,7 @@
    "state": "pre",
    "spread_text": "PHX -9.5",
    "spread": -9.5,
-   "total": 219.5,
+   "total": 220.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -54,8 +54,8 @@
    "away_name": "Minnesota Timberwolves",
    "home_name": "Denver Nuggets",
    "state": "pre",
-   "spread_text": "DEN -5.5",
-   "spread": -5.5,
+   "spread_text": "DEN -6.5",
+   "spread": -6.5,
    "total": 230.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -154,6 +154,13 @@
   ],
   "Minnesota Timberwolves": [
    {
+    "player": "Jonathan Kuminga",
+    "status": "Out",
+    "detail": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",
+    "type": "out",
+    "updated": "2026-12-28T21:23Z"
+   },
+   {
     "player": "Joan Beringer",
     "status": "Out",
     "detail": "Beringer (knee) has been ruled out for Monday's game at Denver.",
@@ -173,13 +180,6 @@
     "detail": "Shannon (wrist) remains out for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
     "type": "out",
     "updated": "2026-12-28T20:11Z"
-   },
-   {
-    "player": "Jonathan Kuminga",
-    "status": "Out",
-    "detail": "Kuminga (shoulder) has been ruled out for Monday's game at Denver.",
-    "type": "out",
-    "updated": "2026-12-28T20:09Z"
    },
    {
     "player": "Bones Hyland",
@@ -226,20 +226,6 @@
     "detail": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com.",
     "type": "out",
     "updated": "2026-12-28T19:09Z"
-   },
-   {
-    "player": "Nate Bittle",
-    "status": "Day-To-Day",
-    "detail": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T17:03Z"
-   },
-   {
-    "player": "Jamison Battle",
-    "status": "Day-To-Day",
-    "detail": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-27T21:21Z"
    },
    {
     "player": "Trayce Jackson-Davis",
@@ -325,6 +311,20 @@
    "at_et": "2026-12-28 15:50",
    "team": "Minnesota Timberwolves",
    "player": "Donte DiVincenzo",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-28 19:18",
+   "team": "Toronto Raptors",
+   "player": "Nate Bittle",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-28 19:18",
+   "team": "Toronto Raptors",
+   "player": "Jamison Battle",
    "from": "Day-To-Day",
    "to": "removed from report"
   }
