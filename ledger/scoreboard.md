@@ -1,12 +1,12 @@
 # Scoreboard
 
-Built Mon 28 Dec 2026, 11:24 PM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
+Built Tue 29 Dec 2026, 5:20 AM ET by `pipeline/grade.py` from `ledger/bets.jsonl`. Derived file: don't edit it; it's rebuilt every pipeline run.
 
 ## Jake's real money
 
 | Contestant | Bets | W–L–P–V | Profit | ROI | Bankroll | Max drawdown | CLV (n, avg, beat close) | Pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| jake | 127 | 34–93–0–0 | $+8.12 | +1.1% | $+8.12 | $202.61 | – | 1 |
+| jake | 128 | 34–94–0–0 | $+5.62 | +0.8% | $+5.62 | $202.61 | – | 0 |
 
 ## Paper contestants at real prices (start $500, logged stake)
 
@@ -15,8 +15,8 @@ CLV is the expected value of the bet price against the de-vigged closing price (
 | Contestant | Bets | W–L–P–V | Profit | ROI | Bankroll | Max drawdown | CLV (n, avg, beat close) | Pending |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | always_under | 98 | 53–40–0–5 | $+38.82 | +8.3% | $538.82 | $28.18 | 43, -5.6%, 45% | 1 |
-| screener | 8 | 7–1–0–0 | $+38.07 | +95.2% | $538.07 | $5.00 | 1, -0.6%, 100% | 1 |
-| screener_wide | 19 | 12–7–0–0 | $+34.82 | +36.7% | $534.82 | $15.10 | 4, -3.4%, 50% | 1 |
+| screener | 9 | 7–2–0–0 | $+33.07 | +73.5% | $533.07 | $5.00 | 1, -0.6%, 100% | 0 |
+| screener_wide | 20 | 12–8–0–0 | $+29.82 | +29.8% | $529.82 | $15.10 | 4, -3.4%, 50% | 0 |
 | boosted_20 | 3 | 3–0–0–0 | $+13.55 | +90.3% | $513.55 | $0.00 | 2, -11.7%, 0% | 0 |
 | boosted_50 | 4 | 3–1–0–0 | $+11.94 | +59.7% | $511.94 | $5.00 | 2, -11.7%, 0% | 0 |
 | boost_leans | 1 | 1–0–0–0 | $+4.41 | +88.2% | $504.41 | $0.00 | 1, -6.1%, 0% | 0 |
@@ -51,7 +51,7 @@ CLV is the expected value of the bet price against the de-vigged closing price (
 | boost_parlay_50 | 4 | 0–4–0–0 | $-20.00 | -100.0% | $480.00 | $20.00 | – | 0 |
 | always_over | 31 | 14–17–0–0 | $-24.28 | -15.7% | $475.72 | $54.49 | – | 6 |
 | r15_pra_under | 2064 | 1027–988–0–49 | $-402.05 | -4.0% | $97.95 | $443.51 | 337, -5.4%, 45% | 0 |
-| card | 713 | 241–472–0–0 | $-448.82 | -12.6% | $51.18 | $542.97 | 4, -5.8%, 50% | 13 |
+| card | 721 | 243–478–0–0 | $-460.27 | -12.8% | $39.73 | $542.97 | 4, -5.8%, 50% | 5 |
 | r16_avg_under | 7657 | 4033–3443–0–181 | $-515.52 | -1.4% | $-15.52 | $938.38 | 540, -4.7%, 49% | 0 |
 | r15_ast_under | 1961 | 948–963–0–50 | $-685.80 | -7.2% | $-185.80 | $731.84 | 64, -4.9%, 48% | 0 |
 | r15_combo_under | 4258 | 2117–2040–0–101 | $-815.74 | -3.9% | $-315.74 | $905.55 | 24, -3.4%, 53% | 0 |
@@ -65,9 +65,9 @@ CLV is the expected value of the bet price against the de-vigged closing price (
 | 60–65% | 76 | 62.4% | 30.3% |
 | 65–70% | 16 | 67.1% | 87.5% |
 
-Brier score 0.258 (a coin flip is 0.250).
+Brier score 0.257 (a coin flip is 0.250).
 
 ## Open items
 
 - a6ac9837fa5c: withdrawal after the start ignored
-- 41 pending (waiting for box scores or a manual settle).
+- 30 pending (waiting for box scores or a manual settle).
