@@ -1,6 +1,6 @@
 # NBA board, 2026-12-28
 
-Slate updated 2026-12-28 22:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-28 23:24 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -19,6 +19,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:18 Toronto Raptors: Nate Bittle Day-To-Day → removed from report
 - 19:18 Toronto Raptors: Jamison Battle Day-To-Day → removed from report
 - 21:23 Denver Nuggets: Rui Hachimura Day-To-Day → Out
+- 23:24 Golden State Warriors: Will Richard not listed → Out
 
 ## NO @ TOR, 19:30 ET
 Line: TOR -4.5, total 223.5 (DraftKings).
@@ -98,11 +99,11 @@ Line: BOS -9.5, total 221.5 (DraftKings).
 
 ## GS @ PHX, 21:00 ET
 Line: PHX -9.5, total 220.5 (DraftKings).
-**GS** (back-to-back). Out: Stephen Curry, Draymond Green, De'Anthony Melton, Al Horford. Freed minutes: 94.4. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
-- Without Al Horford: Will Richard min +11.7, pts +8.6, reb -0.6, ast +0.1 (n=4 vs 25)
+**GS** (back-to-back). Out: Stephen Curry, Draymond Green, De'Anthony Melton, Al Horford, Will Richard. Freed minutes: 112.1. Out all season so far (already in the lines): Moses Moody, Jimmy Butler III, Kristaps Porzingis.
 - Without Al Horford: Graham Ike min +10, pts +1, reb +1.9, ast +1.1 (n=4 vs 13)
 - Without Draymond Green: Charles Bassey min +7.5, pts +3.2, reb +4, ast +1.1 (n=8 vs 22)
-- Without Stephen Curry: Will Richard min +7.4, pts +3.7, reb -0.1, ast +0.5 (n=13 vs 16)
+- Without Will Richard: Brandon Williams min -7, pts -1.6, reb -2, ast -2.5 (n=3 vs 22)
+- Without Stephen Curry: Charles Bassey min +6.9, pts +1.8, reb +2.2, ast +0.5 (n=13 vs 17)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -116,7 +117,7 @@ Line: PHX -9.5, total 220.5 (DraftKings).
 | Brandon Williams | – | 17.4 (1.9) → 17.4 (9.7) | 9.6/10.7 → 10 (3–18) | 2.4/2.1 → 2 (0–5) | 2.6/2.2 → 2 (0–5) | 0.4/0.7 → 0 (0–1) | 15 (5–26) |
 | Charles Bassey | – | 17.2 (8.2) → 15.9 (5.5) | 8.4/9.2 → 7 (1–15) | 7/6.5 → 5 (1–11) | 1/1.1 → 1 (0–2) | 0/0 → 0 (0–0) | 14 (2–27) |
 | Gary Payton II | – | 16 (4.1) → 16.3 (8.6) | 5.4/5.1 → 6 (1–13) | 5/2.7 → 4 (1–7) | 2.4/1.1 → 2 (0–4) | 0.2/0.4 → 0 (0–1) | 12 (4–22) |
-| Will Richard | – | 15.6 (4.7) → 15.7 (8) | 3.6/5.6 → 4 (0–9) | 2.4/2.3 → 2 (0–4) | 1.2/1.1 → 1 (0–3) | 0.4/0.9 → 0 (0–2) | 7 (1–15) |
+| Will Richard | Out | 15.6 (4.7) | 3.6/5.6 | 2.4/2.3 | 1.2/1.1 | 0.4/0.9 | – |
 
 **PHX** (1 rest day). Out: Dillon Brooks, Koa Peat. Freed minutes: 33.5. Out all season so far (already in the lines): Mark Williams.
 - Without Dillon Brooks: Jamaree Bouyea min +13.4, pts +4.3, reb +0.9, ast +0.4 (n=3 vs 14)

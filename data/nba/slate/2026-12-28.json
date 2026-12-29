@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_et": "2026-12-28 22:44",
+ "updated_et": "2026-12-28 23:24",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -53,7 +53,7 @@
    "home": "DEN",
    "away_name": "Minnesota Timberwolves",
    "home_name": "Denver Nuggets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "DEN -6.5",
    "spread": -6.5,
    "total": 229.5,
@@ -102,6 +102,13 @@
    }
   ],
   "Golden State Warriors": [
+   {
+    "player": "Will Richard",
+    "status": "Out",
+    "detail": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+    "type": "out",
+    "updated": "2026-12-29T03:54Z"
+   },
    {
     "player": "Stephen Curry",
     "status": "Out",
@@ -333,6 +340,13 @@
    "team": "Denver Nuggets",
    "player": "Rui Hachimura",
    "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-28 23:24",
+   "team": "Golden State Warriors",
+   "player": "Will Richard",
+   "from": "not listed",
    "to": "Out"
   }
  ]
