@@ -4,6 +4,7 @@
   "auto_1425": "2026-12-29T19:25:00Z",
   "autocard_1150": "2026-12-29T16:50:00Z",
   "board_1405": "2026-12-29T19:05:00Z",
+  "board_1445": "2026-12-29T19:45:00Z",
   "boosts_1040": "2026-12-29T15:40:00Z",
   "box_0520": "2026-12-29T10:20:00Z",
   "escreen_1040": "2026-12-29T15:40:03Z",
@@ -56,11 +57,13 @@
   "2026-12-29T19:23:08Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-29T19:25:00Z auto_1425: dispatched jdarby00/dk-odds auto.yml (HTTP 204)",
   "2026-12-29T19:35:00Z lab_1435: dispatched jdarby00/ev-data ops.yml lab (HTTP 204)",
-  "2026-12-29T19:37:12Z hand-over to a fresh clock run"
+  "2026-12-29T19:37:12Z hand-over to a fresh clock run",
+  "2026-12-29T19:37:58Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-29T19:45:00Z board_1445: dispatched jdarby00/ev-data nba.yml (HTTP 204)"
  ],
  "news": {
   "at": {
-   "soccer": "2026-12-29T19:37:03Z"
+   "soccer": "2026-12-29T19:42:01Z"
   },
   "fired": "2026-12-29T19:17:10Z",
   "seen": {
@@ -69,5 +72,5 @@
    "4b29dec797": "e22d5ac3ed"
   }
  },
- "watch": "41162e0234554cddc09e3efde51b0f3252341abf"
+ "watch": "6836393f264f40d3024bd1b9637f59d8df2e90c3"
 }
