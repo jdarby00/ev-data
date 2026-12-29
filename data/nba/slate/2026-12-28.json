@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_et": "2026-12-28 19:18",
+ "updated_et": "2026-12-28 21:23",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "TOR",
    "away_name": "New Orleans Pelicans",
    "home_name": "Toronto Raptors",
-   "state": "pre",
+   "state": "in",
    "spread_text": "TOR -4.5",
    "spread": -4.5,
    "total": 223.5,
@@ -25,7 +25,7 @@
    "home": "BOS",
    "away_name": "Cleveland Cavaliers",
    "home_name": "Boston Celtics",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BOS -9.5",
    "spread": -9.5,
    "total": 221.5,
@@ -39,7 +39,7 @@
    "home": "PHX",
    "away_name": "Golden State Warriors",
    "home_name": "Phoenix Suns",
-   "state": "pre",
+   "state": "in",
    "spread_text": "PHX -9.5",
    "spread": -9.5,
    "total": 220.5,
@@ -57,7 +57,7 @@
    "spread_text": "DEN -6.5",
    "spread": -6.5,
    "total": 230.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -80,6 +80,13 @@
   ],
   "Denver Nuggets": [
    {
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "detail": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
+    "type": "out",
+    "updated": "2026-12-29T02:05Z"
+   },
+   {
     "player": "Trevon Brazile",
     "status": "Out",
     "detail": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
@@ -92,16 +99,16 @@
     "detail": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
     "type": "out",
     "updated": "2026-12-28T20:11Z"
-   },
-   {
-    "player": "Rui Hachimura",
-    "status": "Day-To-Day",
-    "detail": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T20:06Z"
    }
   ],
   "Golden State Warriors": [
+   {
+    "player": "Stephen Curry",
+    "status": "Out",
+    "detail": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
+    "type": "out",
+    "updated": "2026-12-29T00:40Z"
+   },
    {
     "player": "Draymond Green",
     "status": "Out",
@@ -122,13 +129,6 @@
     "detail": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
     "type": "out",
     "updated": "2026-12-28T04:38Z"
-   },
-   {
-    "player": "Stephen Curry",
-    "status": "Out",
-    "detail": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
-    "type": "out",
-    "updated": "2026-12-28T04:31Z"
    },
    {
     "player": "Moses Moody",
@@ -327,6 +327,13 @@
    "player": "Jamison Battle",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-28 21:23",
+   "team": "Denver Nuggets",
+   "player": "Rui Hachimura",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
