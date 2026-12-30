@@ -1,12 +1,11 @@
 # NBA board, 2026-12-29
 
-Slate updated 2026-12-29 19:35 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-29 20:54 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 16:55 Portland Trail Blazers: Damian Lillard Out → removed from report
 - 19:35 Atlanta Hawks: CJ McCollum Out → removed from report
 - 19:35 Atlanta Hawks: Corey Kispert Day-To-Day → removed from report
 - 19:35 Charlotte Hornets: Moussa Diabate Out → removed from report
@@ -21,6 +20,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:35 Memphis Grizzlies: Kris Murray Day-To-Day → Out
 - 19:35 San Antonio Spurs: Jordan McLaughlin Day-To-Day → removed from report
 - 19:35 San Antonio Spurs: Victor Wembanyama Day-To-Day → removed from report
+- 20:54 Portland Trail Blazers: Donovan Clingan Day-To-Day → removed from report
 
 ## CHI @ ATL, 19:00 ET
 Line: ATL -5.5, total 233.5 (DraftKings).
@@ -271,7 +271,7 @@ Line: OKC -12.5, total 226.5 (DraftKings).
 | Nique Clifford | – | 18.4 (7.5) → 16.5 (6.9) | 5.8/3.7 → 5 (0–11) | 2.2/2.1 → 2 (0–5) | 0.8/0.6 → 1 (0–3) | 0.6/0.3 → 0 (0–2) | 8 (1–17) |
 
 ## BKN @ POR, 22:00 ET
-Line: POR -9.5, total 223.5 (DraftKings).
+Line: POR -9.5, total 223.5 (Draft Kings).
 **BKN** (1 rest day). Out: Nolan Traore. Freed minutes: 22.3.
 - Without Nolan Traore: Moritz Wagner min -7.4, pts -3.6, reb -1.5, ast +0.4 (n=9 vs 14)
 - Without Nolan Traore: Chaney Johnson min -7, pts -0.4, reb -1, ast +0 (n=4 vs 13)
@@ -306,14 +306,14 @@ Line: POR -9.5, total 223.5 (DraftKings).
 | Damian Lillard | – | 32.4 (4.8) → 31.2 (23.5) | 24/20.9 → 18 (9–28) | 3.6/3.2 → 4 (1–7) | 4/4.2 → 4 (1–7) | 3.4/3.1 → 2 (0–5) | 26 (14–39) |
 | Jrue Holiday | – | 31.2 (2.9) → 30.4 (22.7) | 13.2/13.7 → 15 (7–23) | 4/3.9 → 4 (1–7) | 5/4.6 → 5 (2–9) | 2.2/2.3 → 2 (0–5) | 24 (13–36) |
 | Scoot Henderson | – | 28.2 (5.8) → 26.5 (18.8) | 11.8/11.7 → 13 (5–21) | 2.8/2.7 → 3 (1–5) | 1.6/2 → 3 (1–5) | 2/1.6 → 2 (0–4) | 18 (9–29) |
-| Donovan Clingan | Day-To-Day | 25 (4.3) → 25.8 (18.1) | 11.6/11.3 → 12 (4–19) | 9.6/10.8 → 10 (5–16) | 0.6/2 → 1 (0–3) | 0.4/0.8 → 0 (0–2) | 23 (12–36) |
+| Donovan Clingan | – | 25 (4.3) → 25.8 (18.1) | 11.6/11.3 → 12 (4–19) | 9.6/10.8 → 10 (5–16) | 0.6/2 → 1 (0–3) | 0.4/0.8 → 0 (0–2) | 23 (12–36) |
 | Gary Trent Jr. | – | 19.8 (7) → 17.1 (7.9) | 10.8/6.7 → 7 (1–14) | 1.2/0.9 → 1 (0–2) | 0.8/0.6 → 1 (0–2) | 2.2/1.4 → 1 (0–4) | 8 (2–17) |
 | Sidy Cissoko | – | 19.8 (5.4) → 21.9 (14.2) | 3.2/7.2 → 5 (1–10) | 1.6/3.5 → 2 (0–5) | 1.6/1.8 → 1 (0–4) | 0.6/1.2 → 1 (0–2) | 9 (2–17) |
 | Robert Williams III | – | 16.2 (3.2) → 16.4 (8.7) | 6.6/5.6 → 6 (1–11) | 7.6/6.6 → 7 (2–12) | 0.8/0.9 → 1 (0–2) | 0/0 → 0 (0–0) | 13 (4–24) |
 | Jayson Kent | – | 15.4 (8.6) → 14.8 (4) | 2.6/4.5 → 5 (0–11) | 2.6/2.1 → 2 (0–6) | 0.2/0.3 → 0 (0–1) | 0.6/1.1 → 0 (0–2) | 8 (0–17) |
 
 ## PHI @ SAC, 22:00 ET
-Line: PHI -8.5, total 226.5 (DraftKings).
+Line: PHI -8.5, total 227.5 (Draft Kings).
 **PHI** (1 rest day). Out: Jaylen Brown. Freed minutes: 32.2. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Jaylen Brown: Rayan Rupert min +11.2, pts +3.7, reb +3.7, ast +0.3 (n=2 vs 3)
 - Without Jaylen Brown: Justin Edwards min +9.3, pts +2.6, reb +0.4, ast +0.2 (n=7 vs 9)
@@ -355,7 +355,7 @@ Line: PHI -8.5, total 226.5 (DraftKings).
 | Leaky Black | Out | 13.8 (5.4) | 2.2/3.7 | 2.6/2.9 | 1.2/1.3 | 0/0.8 | – |
 
 ## HOU @ LAL, 22:30 ET
-Line: HOU -3.5, total 223.5 (DraftKings).
+Line: HOU -2.5, total 225.5 (Draft Kings).
 **HOU** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |

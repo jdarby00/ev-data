@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_et": "2026-12-29 19:35",
+ "updated_et": "2026-12-29 20:54",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -53,7 +53,7 @@
    "home": "DAL",
    "away_name": "Miami Heat",
    "home_name": "Dallas Mavericks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "MIA -2.5",
    "spread": 2.5,
    "total": 230.5,
@@ -67,7 +67,7 @@
    "home": "MEM",
    "away_name": "San Antonio Spurs",
    "home_name": "Memphis Grizzlies",
-   "state": "pre",
+   "state": "in",
    "spread_text": "SA -5.5",
    "spread": 5.5,
    "total": 218.5,
@@ -81,7 +81,7 @@
    "home": "OKC",
    "away_name": "Milwaukee Bucks",
    "home_name": "Oklahoma City Thunder",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -12.5",
    "spread": -12.5,
    "total": 226.5,
@@ -99,7 +99,7 @@
    "spread_text": "POR -9.5",
    "spread": -9.5,
    "total": 223.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -112,8 +112,8 @@
    "state": "pre",
    "spread_text": "PHI -8.5",
    "spread": 8.5,
-   "total": 226.5,
-   "odds_source": "DraftKings",
+   "total": 227.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -124,10 +124,10 @@
    "away_name": "Houston Rockets",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "HOU -3.5",
-   "spread": 3.5,
-   "total": 223.5,
-   "odds_source": "DraftKings",
+   "spread_text": "HOU -2.5",
+   "spread": 2.5,
+   "total": 225.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -512,13 +512,6 @@
   ],
   "Portland Trail Blazers": [
    {
-    "player": "Donovan Clingan",
-    "status": "Day-To-Day",
-    "detail": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T01:29Z"
-   },
-   {
     "player": "Vit Krejci",
     "status": "Out",
     "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",
@@ -732,6 +725,13 @@
    "at_et": "2026-12-29 19:35",
    "team": "San Antonio Spurs",
    "player": "Victor Wembanyama",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 20:54",
+   "team": "Portland Trail Blazers",
+   "player": "Donovan Clingan",
    "from": "Day-To-Day",
    "to": "removed from report"
   }
