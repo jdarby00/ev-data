@@ -7,6 +7,7 @@
   "escreen_1040": "2026-12-30T15:40:04Z",
   "lab_0610": "2026-12-30T11:10:00Z",
   "lcheck@2026-12-30T16:20:00Z": "2026-12-30T16:20:01Z",
+  "lcheck@2026-12-30T18:20:00Z": "2026-12-30T18:20:00Z",
   "mscreen_1040": "2026-12-30T15:40:08Z",
   "record_0640": "2026-12-30T11:40:00Z",
   "sgo_1045": "2026-12-30T15:45:00Z"
@@ -39,15 +40,21 @@
   "2026-12-30T16:34:18Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-30T16:35:23Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-30T16:50:00Z autocard_1150: dispatched jdarby00/ev-data ops.yml autocard (early) (HTTP 204)",
-  "2026-12-30T18:00:21Z hand-over to a fresh clock run"
+  "2026-12-30T18:01:11Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-30T18:20:00Z lcheck@2026-12-30T18:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nhl": "2026-12-30T17:56:55Z",
-   "soccer": "2026-12-30T17:56:55Z"
+   "nhl": "2026-12-30T18:16:24Z",
+   "soccer": "2026-12-30T18:16:24Z"
   },
   "seen": {
-   "600ba7b7ee": "364c5b9937"
+   "5be572f846": "5be572f846",
+   "600ba7b7ee": "364c5b9937",
+   "bce2f342e4": "bce2f342e4",
+   "beffe173be": "beffe173be",
+   "d18980eba1": "d18980eba1",
+   "eb823ea20b": "eb823ea20b"
   }
  },
  "watch": "3e7d738790d38c1b61a4b81d24f9bb42d8d8e23b"
