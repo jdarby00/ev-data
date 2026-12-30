@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_et": "2026-12-30 14:45",
+ "updated_et": "2026-12-30 16:15",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "DET -9.5",
    "spread": -9.5,
    "total": 217.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -28,8 +28,8 @@
    "state": "pre",
    "spread_text": "TOR -8.5",
    "spread": -8.5,
-   "total": 217.5,
-   "odds_source": "DraftKings",
+   "total": 218.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "BOS -12.5",
    "spread": 12.5,
    "total": 225.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -54,10 +54,10 @@
    "away_name": "Philadelphia 76ers",
    "home_name": "Phoenix Suns",
    "state": "pre",
-   "spread_text": "PHX -3.5",
-   "spread": -3.5,
-   "total": 222.5,
-   "odds_source": "DraftKings",
+   "spread_text": "PHX -4.5",
+   "spread": -4.5,
+   "total": 221.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -70,8 +70,8 @@
    "state": "pre",
    "spread_text": "NY -5.5",
    "spread": 5.5,
-   "total": 225.5,
-   "odds_source": "DraftKings",
+   "total": 224.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -82,10 +82,10 @@
    "away_name": "Houston Rockets",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "HOU -8.5",
-   "spread": 8.5,
+   "spread_text": "HOU -7.5",
+   "spread": 7.5,
    "total": 222.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -167,6 +167,13 @@
    }
   ],
   "Golden State Warriors": [
+   {
+    "player": "Gary Payton II",
+    "status": "Day-To-Day",
+    "detail": "Payton (knee) is questionable for Wednesday's game against Houston.",
+    "type": "day-to-day",
+    "updated": "2026-12-30T20:34Z"
+   },
    {
     "player": "Will Richard",
     "status": "Day-To-Day",
@@ -260,11 +267,18 @@
   ],
   "Philadelphia 76ers": [
    {
-    "player": "Jaylen Brown",
-    "status": "Day-To-Day",
-    "detail": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T05:58Z"
+    "player": "Joel Embiid",
+    "status": "Out",
+    "detail": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+    "type": "out",
+    "updated": "2026-12-30T20:06Z"
+   },
+   {
+    "player": "LeBron James",
+    "status": "Out",
+    "detail": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+    "type": "out",
+    "updated": "2026-12-30T20:04Z"
    },
    {
     "player": "Ariel Hukporti",
@@ -521,6 +535,34 @@
    "player": "Draymond Green",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 16:15",
+   "team": "Golden State Warriors",
+   "player": "Gary Payton II",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-30 16:15",
+   "team": "Philadelphia 76ers",
+   "player": "Joel Embiid",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 16:15",
+   "team": "Philadelphia 76ers",
+   "player": "LeBron James",
+   "from": "not listed",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 16:15",
+   "team": "Philadelphia 76ers",
+   "player": "Jaylen Brown",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }

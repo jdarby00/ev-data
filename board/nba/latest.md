@@ -1,13 +1,11 @@
 # NBA board, 2026-12-30
 
-Slate updated 2026-12-30 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-30 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 12:41 Detroit Pistons: Ugonna Onyenso not listed → Day-To-Day
-- 12:41 Houston Rockets: Julian Phillips not listed → Day-To-Day
 - 12:41 New Orleans Pelicans: Saddiq Bey Day-To-Day → Out
 - 12:41 New Orleans Pelicans: Michael Porter Jr. not listed → Day-To-Day
 - 12:41 New York Knicks: Landry Shamet Day-To-Day → removed from report
@@ -19,9 +17,13 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Washington Wizards: Will Riley Day-To-Day → Out
 - 14:05 Washington Wizards: Kyshawn George Day-To-Day → Out
 - 14:45 Washington Wizards: Draymond Green Day-To-Day → Out
+- 16:15 Golden State Warriors: Gary Payton II not listed → Day-To-Day
+- 16:15 Philadelphia 76ers: Joel Embiid not listed → Out
+- 16:15 Philadelphia 76ers: LeBron James not listed → Out
+- 16:15 Philadelphia 76ers: Jaylen Brown Day-To-Day → removed from report
 
 ## NO @ DET, 19:00 ET
-Line: DET -9.5, total 217.5 (DraftKings).
+Line: DET -9.5, total 217.5 (Draft Kings).
 **NO** (1 rest day). Out: Saddiq Bey. Freed minutes: 28.4.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -59,7 +61,7 @@ Line: DET -9.5, total 217.5 (DraftKings).
 | Ronald Holland II | – | 17 (3) → 17.7 (10) | 10.8/7.2 → 9 (2–16) | 3.4/3.5 → 3 (1–7) | 0.8/1.6 → 1 (0–3) | 0.6/0.6 → 0 (0–2) | 13 (4–23) |
 
 ## WSH @ TOR, 19:30 ET
-Line: TOR -8.5, total 217.5 (DraftKings).
+Line: TOR -8.5, total 218.5 (Draft Kings).
 **WSH** (2 rest days). Out: Anthony Davis, Kyshawn George, Will Riley, Justin Champagnie. Freed minutes: 101.4. Out all season so far (already in the lines): Draymond Green, Kristaps Porzingis, Moses Moody, Tristan Vukcevic, Jamir Watkins.
 - Without Kyshawn George: Bub Carrington min +10.3, pts +7.4, reb +1.6, ast +2.1 (n=2 vs 25)
 - Without Anthony Davis: Tre Mann min +10.1, pts +0.8, reb +0.8, ast +0.6 (n=2 vs 12)
@@ -101,7 +103,7 @@ Line: TOR -8.5, total 217.5 (DraftKings).
 | Tyreke Key | – | 18 (–) → 18 (10.3) | 3/3 → 6 (1–12) | 2/2 → 3 (1–6) | 1/1 → 1 (0–3) | 0/0 → 0 (0–2) | 10 (3–19) |
 
 ## BOS @ CHI, 20:00 ET
-Line: BOS -12.5, total 225.5 (DraftKings).
+Line: BOS -12.5, total 225.5 (Draft Kings).
 **BOS** (1 rest day). Out: Devin Carter. Freed minutes: 6.5.
 - Without Devin Carter: Mike Conley min -9.4, pts -6.5, reb -2.1, ast -3.1 (n=10 vs 3)
 - Without Devin Carter: Ron Harper Jr. min -8.1, pts -3.7, reb -0.4, ast -0.7 (n=15 vs 4)
@@ -143,16 +145,20 @@ Line: BOS -12.5, total 225.5 (DraftKings).
 | Jaylin Sellers | – | 17 (8.6) → 15.9 (5.1) | 10/6.6 → 6 (0–14) | 1.4/0.9 → 2 (0–5) | 2.8/2 → 2 (0–4) | 2.2/1.4 → 1 (0–3) | 10 (1–22) |
 
 ## PHI @ PHX, 21:00 ET
-Line: PHX -3.5, total 222.5 (DraftKings).
-**PHI** (back-to-back). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Ariel Hukporti.
+Line: PHX -4.5, total 221.5 (Draft Kings).
+**PHI** (back-to-back). Out: LeBron James, Joel Embiid. Freed minutes: 64. Out all season so far (already in the lines): Ariel Hukporti.
+- Without Joel Embiid: Adem Bona min +8.2, pts +3.8, reb +2.9, ast +0.8 (n=9 vs 16)
+- Without LeBron James: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
+- Without Joel Embiid: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
+- Without LeBron James: Adem Bona min +6.6, pts +3.4, reb +2.3, ast +1.2 (n=6 vs 19)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Tyrese Maxey | – | 33.2 (4.6) → 33.1 (25.4) | 24.2/24.5 → 24 (14–36) | 3.6/3.3 → 3 (1–6) | 5.2/5.2 → 5 (2–9) | 2.6/2.2 → 2 (1–5) | 33 (20–48) |
 | VJ Edgecombe | – | 32.8 (3.7) → 33.6 (25.9) | 13.8/13.5 → 14 (7–23) | 4.6/5.5 → 5 (2–8) | 4/4.5 → 4 (1–7) | 1.6/1.6 → 2 (0–4) | 23 (12–35) |
-| LeBron James | – | 31.2 (4.6) → 31.3 (23.6) | 19.2/18 → 19 (10–29) | 7/6.8 → 6 (3–11) | 7.6/6.7 → 7 (3–11) | 3/1.9 → 2 (0–4) | 33 (19–48) |
-| Joel Embiid | – | 30.8 (3.1) → 30.7 (23.1) | 20.8/19.8 → 22 (12–34) | 8.8/9 → 8 (4–13) | 3/4.2 → 3 (1–6) | 0.4/0.5 → 1 (0–2) | 34 (20–50) |
-| Jaylen Brown | Day-To-Day | 29 (5.1) → 29.6 (22) | 15/19.9 → 20 (10–30) | 4.4/5.6 → 5 (2–9) | 2.8/3.3 → 3 (1–6) | 0.6/1.5 → 1 (0–3) | 28 (16–42) |
+| LeBron James | Out | 31.2 (4.6) | 19.2/18 | 7/6.8 | 7.6/6.7 | 3/1.9 | – |
+| Joel Embiid | Out | 30.8 (3.1) | 20.8/19.8 | 8.8/9 | 3/4.2 | 0.4/0.5 | – |
+| Jaylen Brown | – | 29 (5.1) → 29.6 (22) | 15/19.9 → 20 (10–30) | 4.4/5.6 → 5 (2–9) | 2.8/3.3 → 3 (1–6) | 0.6/1.5 → 1 (0–3) | 28 (16–42) |
 | Dominick Barlow | – | 21 (5.7) → 21.7 (14) | 9.2/9 → 8 (2–15) | 2.8/4.2 → 4 (1–7) | 0.6/0.6 → 1 (0–2) | 0.4/0.3 → 0 (0–1) | 13 (5–22) |
 | Anfernee Simons | – | 20.8 (5) → 21.5 (13.8) | 9.6/9.5 → 10 (3–18) | 1.8/1.6 → 2 (0–4) | 2/1.2 → 2 (0–4) | 2.4/2.2 → 2 (0–4) | 14 (5–24) |
 | Dean Wade | – | 20.4 (5.5) → 22 (14.3) | 5.6/4.8 → 5 (1–11) | 3/4.1 → 4 (1–7) | 1.2/1.7 → 1 (0–3) | 1.6/1.1 → 1 (0–3) | 10 (3–19) |
@@ -181,7 +187,7 @@ Line: PHX -3.5, total 222.5 (DraftKings).
 | Luke Kennard | – | 15 (4.1) → 16.3 (8.6) | 3.6/6.6 → 5 (0–10) | 1.6/1.7 → 1 (0–4) | 1/1.4 → 1 (0–3) | 0.4/1.3 → 1 (0–2) | 8 (2–16) |
 
 ## NY @ UTAH, 21:00 ET
-Line: NY -5.5, total 225.5 (DraftKings).
+Line: NY -5.5, total 224.5 (Draft Kings).
 **NY** (2 rest days). Out: Miles McBride, Mohamed Diawara. Freed minutes: 29.1.
 - Without Miles McBride: Mikal Bridges min +8.4, pts +6.9, reb +0.9, ast +0.3 (n=11 vs 21)
 - Without Miles McBride: Jose Alvarado min +6.1, pts +5.3, reb +0.3, ast +0.2 (n=10 vs 14)
@@ -222,7 +228,7 @@ Line: NY -5.5, total 225.5 (DraftKings).
 | Brice Sensabaugh | – | 19 (6.1) → 20.8 (12.7) | 8.8/11.6 → 11 (4–20) | 1.6/3.7 → 3 (1–6) | 1.2/1.6 → 1 (0–3) | 1.4/2 → 1 (0–4) | 15 (6–26) |
 
 ## HOU @ GS, 22:00 ET
-Line: HOU -8.5, total 222.5 (DraftKings).
+Line: HOU -7.5, total 222.5 (Draft Kings).
 **HOU** (back-to-back). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -255,5 +261,5 @@ Line: HOU -8.5, total 222.5 (DraftKings).
 | Brandon Williams | – | 18 (2.5) → 18.3 (10.6) | 14.2/11.6 → 12 (4–22) | 2.8/2.2 → 2 (0–5) | 3.2/2.3 → 3 (1–6) | 1/0.8 → 0 (0–2) | 18 (7–31) |
 | Charles Bassey | – | 17.4 (8.8) → 18.4 (7.3) | 7/9.1 → 8 (1–16) | 6.8/6.7 → 6 (2–12) | 1/1.2 → 1 (0–3) | 0/0 → 0 (0–0) | 15 (4–29) |
 | Georges Niang | – | 15.6 (3.4) → 16.5 (8.8) | 8.8/6.5 → 6 (1–13) | 2.4/2.5 → 2 (0–5) | 1.4/1.4 → 1 (0–3) | 1.2/1.1 → 1 (0–2) | 10 (3–20) |
-| Gary Payton II | – | 15.4 (4) → 16.2 (8.5) | 4.4/5.2 → 6 (1–13) | 4/2.6 → 3 (1–7) | 1.6/1.1 → 2 (0–4) | 0/0.4 → 0 (0–1) | 12 (4–22) |
+| Gary Payton II | Day-To-Day | 15.4 (4) → 16.2 (8.5) | 4.4/5.2 → 6 (1–13) | 4/2.6 → 3 (1–7) | 1.6/1.1 → 2 (0–4) | 0/0.4 → 0 (0–1) | 12 (4–22) |
 
