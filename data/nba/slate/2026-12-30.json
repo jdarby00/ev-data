@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_et": "2026-12-30 14:05",
+ "updated_et": "2026-12-30 14:45",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -15,7 +15,7 @@
    "spread_text": "DET -9.5",
    "spread": -9.5,
    "total": 217.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -29,7 +29,7 @@
    "spread_text": "TOR -8.5",
    "spread": -8.5,
    "total": 217.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "BOS -12.5",
    "spread": 12.5,
    "total": 225.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -57,7 +57,7 @@
    "spread_text": "PHX -3.5",
    "spread": -3.5,
    "total": 222.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -68,10 +68,10 @@
    "away_name": "New York Knicks",
    "home_name": "Utah Jazz",
    "state": "pre",
-   "spread_text": "NY -4.5",
-   "spread": 4.5,
+   "spread_text": "NY -5.5",
+   "spread": 5.5,
    "total": 225.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -84,8 +84,8 @@
    "state": "pre",
    "spread_text": "HOU -8.5",
    "spread": 8.5,
-   "total": 223.5,
-   "odds_source": "Draft Kings",
+   "total": 222.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -103,9 +103,9 @@
    {
     "player": "Zach Collins",
     "status": "Day-To-Day",
-    "detail": "Collins (illness) is available for Tuesday's game against the Hawks.",
+    "detail": "Collins (illness) is probable for Wednesday's game against the Celtics.",
     "type": "day-to-day",
-    "updated": "2026-12-30T18:46Z"
+    "updated": "2026-12-30T18:47Z"
    },
    {
     "player": "Nic Claxton",
@@ -366,6 +366,13 @@
   ],
   "Washington Wizards": [
    {
+    "player": "Draymond Green",
+    "status": "Out",
+    "detail": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+    "type": "out",
+    "updated": "2026-12-30T19:12Z"
+   },
+   {
     "player": "Will Riley",
     "status": "Out",
     "detail": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
@@ -399,13 +406,6 @@
     "detail": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
     "type": "out",
     "updated": "2026-12-29T18:35Z"
-   },
-   {
-    "player": "Draymond Green",
-    "status": "Day-To-Day",
-    "detail": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T18:30Z"
    },
    {
     "player": "Tristan Vukcevic",
@@ -512,6 +512,13 @@
    "at_et": "2026-12-30 14:05",
    "team": "Washington Wizards",
    "player": "Kyshawn George",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 14:45",
+   "team": "Washington Wizards",
+   "player": "Draymond Green",
    "from": "Day-To-Day",
    "to": "Out"
   }

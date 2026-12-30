@@ -1,6 +1,6 @@
 # NBA board, 2026-12-30
 
-Slate updated 2026-12-30 14:05 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-30 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -18,9 +18,10 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:05 Utah Jazz: Jaxson Hayes not listed → Day-To-Day
 - 14:05 Washington Wizards: Will Riley Day-To-Day → Out
 - 14:05 Washington Wizards: Kyshawn George Day-To-Day → Out
+- 14:45 Washington Wizards: Draymond Green Day-To-Day → Out
 
 ## NO @ DET, 19:00 ET
-Line: DET -9.5, total 217.5 (Draft Kings).
+Line: DET -9.5, total 217.5 (DraftKings).
 **NO** (1 rest day). Out: Saddiq Bey. Freed minutes: 28.4.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -58,8 +59,8 @@ Line: DET -9.5, total 217.5 (Draft Kings).
 | Ronald Holland II | – | 17 (3) → 17.7 (10) | 10.8/7.2 → 9 (2–16) | 3.4/3.5 → 3 (1–7) | 0.8/1.6 → 1 (0–3) | 0.6/0.6 → 0 (0–2) | 13 (4–23) |
 
 ## WSH @ TOR, 19:30 ET
-Line: TOR -8.5, total 217.5 (Draft Kings).
-**WSH** (2 rest days). Out: Anthony Davis, Kyshawn George, Will Riley, Justin Champagnie. Freed minutes: 101.4. Out all season so far (already in the lines): Kristaps Porzingis, Moses Moody, Tristan Vukcevic, Jamir Watkins.
+Line: TOR -8.5, total 217.5 (DraftKings).
+**WSH** (2 rest days). Out: Anthony Davis, Kyshawn George, Will Riley, Justin Champagnie. Freed minutes: 101.4. Out all season so far (already in the lines): Draymond Green, Kristaps Porzingis, Moses Moody, Tristan Vukcevic, Jamir Watkins.
 - Without Kyshawn George: Bub Carrington min +10.3, pts +7.4, reb +1.6, ast +2.1 (n=2 vs 25)
 - Without Anthony Davis: Tre Mann min +10.1, pts +0.8, reb +0.8, ast +0.6 (n=2 vs 12)
 - Without Justin Champagnie: Bub Carrington min -5.7, pts -2.8, reb +0.6, ast -0.6 (n=23 vs 4)
@@ -100,7 +101,7 @@ Line: TOR -8.5, total 217.5 (Draft Kings).
 | Tyreke Key | – | 18 (–) → 18 (10.3) | 3/3 → 6 (1–12) | 2/2 → 3 (1–6) | 1/1 → 1 (0–3) | 0/0 → 0 (0–2) | 10 (3–19) |
 
 ## BOS @ CHI, 20:00 ET
-Line: BOS -12.5, total 225.5 (Draft Kings).
+Line: BOS -12.5, total 225.5 (DraftKings).
 **BOS** (1 rest day). Out: Devin Carter. Freed minutes: 6.5.
 - Without Devin Carter: Mike Conley min -9.4, pts -6.5, reb -2.1, ast -3.1 (n=10 vs 3)
 - Without Devin Carter: Ron Harper Jr. min -8.1, pts -3.7, reb -0.4, ast -0.7 (n=15 vs 4)
@@ -142,7 +143,7 @@ Line: BOS -12.5, total 225.5 (Draft Kings).
 | Jaylin Sellers | – | 17 (8.6) → 15.9 (5.1) | 10/6.6 → 6 (0–14) | 1.4/0.9 → 2 (0–5) | 2.8/2 → 2 (0–4) | 2.2/1.4 → 1 (0–3) | 10 (1–22) |
 
 ## PHI @ PHX, 21:00 ET
-Line: PHX -3.5, total 222.5 (Draft Kings).
+Line: PHX -3.5, total 222.5 (DraftKings).
 **PHI** (back-to-back). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Ariel Hukporti.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -180,7 +181,7 @@ Line: PHX -3.5, total 222.5 (Draft Kings).
 | Luke Kennard | – | 15 (4.1) → 16.3 (8.6) | 3.6/6.6 → 5 (0–10) | 1.6/1.7 → 1 (0–4) | 1/1.4 → 1 (0–3) | 0.4/1.3 → 1 (0–2) | 8 (2–16) |
 
 ## NY @ UTAH, 21:00 ET
-Line: NY -4.5, total 225.5 (Draft Kings).
+Line: NY -5.5, total 225.5 (DraftKings).
 **NY** (2 rest days). Out: Miles McBride, Mohamed Diawara. Freed minutes: 29.1.
 - Without Miles McBride: Mikal Bridges min +8.4, pts +6.9, reb +0.9, ast +0.3 (n=11 vs 21)
 - Without Miles McBride: Jose Alvarado min +6.1, pts +5.3, reb +0.3, ast +0.2 (n=10 vs 14)
@@ -221,7 +222,7 @@ Line: NY -4.5, total 225.5 (Draft Kings).
 | Brice Sensabaugh | – | 19 (6.1) → 20.8 (12.7) | 8.8/11.6 → 11 (4–20) | 1.6/3.7 → 3 (1–6) | 1.2/1.6 → 1 (0–3) | 1.4/2 → 1 (0–4) | 15 (6–26) |
 
 ## HOU @ GS, 22:00 ET
-Line: HOU -8.5, total 223.5 (Draft Kings).
+Line: HOU -8.5, total 222.5 (DraftKings).
 **HOU** (back-to-back). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -236,11 +237,11 @@ Line: HOU -8.5, total 223.5 (Draft Kings).
 | Reed Sheppard | – | 19.4 (3.2) → 19.9 (12.2) | 9.6/9.2 → 10 (3–18) | 1.4/1.7 → 2 (0–4) | 1.6/2.3 → 2 (0–4) | 2.2/2.1 → 2 (0–5) | 14 (5–24) |
 | Julian Phillips | Day-To-Day | 3 (–) → 5 (0) | 3/3 → 1 (0–6) | 0/0 → 0 (0–2) | 0/0 → 0 (0–1) | 1/1 → 0 (0–1) | 2 (0–8) |
 
-**GS** (1 rest day). Out: Stephen Curry, De'Anthony Melton. Freed minutes: 51.8. Out all season so far (already in the lines): Anthony Davis, Jimmy Butler III.
+**GS** (1 rest day). Out: Stephen Curry, Draymond Green, De'Anthony Melton. Freed minutes: 77.7. Out all season so far (already in the lines): Anthony Davis, Jimmy Butler III.
+- Without Draymond Green: Charles Bassey min +8.3, pts +2.6, reb +4.3, ast +1.2 (n=9 vs 22)
 - Without Stephen Curry: Charles Bassey min +7.5, pts +1.5, reb +2.5, ast +0.6 (n=14 vs 17)
 - Without Stephen Curry: Will Richard min +6.9, pts +3.5, reb -0.1, ast +0.5 (n=14 vs 16)
 - Without De'Anthony Melton: Gui Santos min +6.8, pts +3.7, reb +0, ast +1.5 (n=9 vs 21)
-- Without Stephen Curry: Graham Ike min +6.3, pts +1, reb +2, ast +1.2 (n=9 vs 9)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -248,7 +249,7 @@ Line: HOU -8.5, total 223.5 (Draft Kings).
 | Yaxel Lendeborg | – | 33.8 (2.3) → 33.1 (25.4) | 16.2/18.4 → 15 (7–24) | 7.2/7.2 → 6 (3–11) | 6/4.3 → 4 (2–8) | 1.6/1.7 → 1 (0–3) | 26 (15–39) |
 | Stephen Curry | Out | 31.6 (7.7) | 25.6/28.4 | 6/4.1 | 4.4/3.9 | 4.4/4.8 | – |
 | Gui Santos | – | 27.6 (2.6) → 25.9 (18.2) | 11.2/8.7 → 10 (4–18) | 4.6/3.9 → 4 (2–8) | 3.6/2.3 → 3 (1–6) | 1.8/1 → 1 (0–3) | 18 (8–29) |
-| Draymond Green | Day-To-Day | 26.6 (3.2) → 25.8 (18.1) | 5/4.2 → 6 (1–12) | 3.2/4.5 → 4 (2–8) | 4.8/5.7 → 4 (2–8) | 0.4/0.6 → 1 (0–2) | 15 (6–25) |
+| Draymond Green | Out | 26.6 (3.2) | 5/4.2 | 3.2/4.5 | 4.8/5.7 | 0.4/0.6 | – |
 | De'Anthony Melton | Out | 25 (2.9) | 10.2/10 | 3.4/3.8 | 4/3.2 | 1.8/2.2 | – |
 | Al Horford | – | 18.8 (6.1) → 17.7 (9.6) | 5.2/4.3 → 6 (1–12) | 3.8/3.7 → 3 (1–7) | 1.6/1.8 → 2 (0–4) | 1.2/1 → 1 (0–3) | 11 (3–20) |
 | Brandon Williams | – | 18 (2.5) → 18.3 (10.6) | 14.2/11.6 → 12 (4–22) | 2.8/2.2 → 2 (0–5) | 3.2/2.3 → 3 (1–6) | 1/0.8 → 0 (0–2) | 18 (7–31) |
