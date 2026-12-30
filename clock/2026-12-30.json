@@ -5,6 +5,7 @@
   "box_0520": "2026-12-30T10:20:00Z",
   "escreen_1040": "2026-12-30T15:40:04Z",
   "lab_0610": "2026-12-30T11:10:00Z",
+  "lcheck@2026-12-30T16:20:00Z": "2026-12-30T16:20:01Z",
   "mscreen_1040": "2026-12-30T15:40:08Z",
   "record_0640": "2026-12-30T11:40:00Z",
   "sgo_1045": "2026-12-30T15:45:00Z"
@@ -30,7 +31,17 @@
   "2026-12-30T15:51:08Z push boosts: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
   "2026-12-30T15:51:08Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-30T15:51:08Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-30T15:51:08Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-30T15:51:08Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-30T16:20:01Z lcheck@2026-12-30T16:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
- "watch": "8de601ce4a1238fa0f81cb5a6ec936c28a5950a2"
+ "news": {
+  "at": {
+   "nhl": "2026-12-30T16:19:38Z",
+   "soccer": "2026-12-30T16:19:38Z"
+  },
+  "seen": {
+   "600ba7b7ee": "364c5b9937"
+  }
+ },
+ "watch": "8673b217634757f75b460e9e4d7c2d7df6977c2f"
 }
