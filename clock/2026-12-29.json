@@ -27,6 +27,7 @@
   "lcheck@2026-12-29T19:20:00Z": "2026-12-29T19:20:00Z",
   "lcheck@2026-12-29T21:20:00Z": "2026-12-29T21:20:04Z",
   "lcheck@2026-12-30T00:50:00Z": "2026-12-30T00:50:00Z",
+  "lcheck@2026-12-30T02:00:00Z": "2026-12-30T02:00:00Z",
   "mscreen_1040": "2026-12-29T15:40:06Z",
   "news_1810": "2026-12-29T23:10:00Z",
   "recheck_1740": "2026-12-29T22:40:00Z",
@@ -145,12 +146,14 @@
   "2026-12-30T00:53:04Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-30T00:53:04Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-30T00:53:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-30T01:12:59Z hand-over to a fresh clock run"
+  "2026-12-30T01:12:59Z hand-over to a fresh clock run",
+  "2026-12-30T01:13:51Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-30T02:00:00Z lcheck@2026-12-30T02:00:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-30T01:10:20Z",
-   "nhl": "2026-12-30T01:10:20Z",
+   "nba": "2026-12-30T01:56:34Z",
+   "nhl": "2026-12-30T01:56:34Z",
    "soccer": "2026-12-29T20:12:08Z"
   },
   "fired": "2026-12-29T23:12:03Z",
