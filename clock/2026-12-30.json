@@ -15,8 +15,10 @@
   "escreen_1620": "2026-12-30T21:20:00Z",
   "fclose:2026-12-30T19:30:00Z": "2026-12-30T19:18:03Z",
   "fclose:2026-12-30T20:15:00Z": "2026-12-30T20:03:01Z",
+  "fclose:2026-12-31T00:00:00Z": "2026-12-30T23:48:00Z",
   "fclose@2026-12-30T19:18:00Z": "2026-12-30T19:18:03Z",
   "fclose@2026-12-30T20:03:00Z": "2026-12-30T20:03:01Z",
+  "fclose@2026-12-30T23:48:00Z": "2026-12-30T23:48:00Z",
   "lab_0610": "2026-12-30T11:10:00Z",
   "lab_1435": "2026-12-30T19:35:01Z",
   "lcheck@2026-12-30T16:20:00Z": "2026-12-30T16:20:01Z",
@@ -130,12 +132,13 @@
   "2026-12-30T23:41:13Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-30T23:41:13Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-30T23:43:18Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
-  "2026-12-30T23:45:23Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)"
+  "2026-12-30T23:45:23Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-30T23:48:00Z fclose@2026-12-30T23:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-30T23:43:18Z",
-   "nhl": "2026-12-30T23:43:18Z",
+   "nba": "2026-12-30T23:48:00Z",
+   "nhl": "2026-12-30T23:48:00Z",
    "soccer": "2026-12-30T20:12:09Z"
   },
   "fired": "2026-12-30T23:17:07Z",
@@ -232,5 +235,5 @@
    "ff2963ed6b": "38889b5425"
   }
  },
- "watch": "3c2472ec0949bde4ca29ce5be4bd5e5794053e0d"
+ "watch": "fad5f9fb8d8b82ec57badec7f7d388dd28b6bffd"
 }
