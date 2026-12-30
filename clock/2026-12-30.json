@@ -29,6 +29,7 @@
   "news_1810": "2026-12-30T23:10:00Z",
   "recheck_1740": "2026-12-30T22:40:00Z",
   "recheck_1820": "2026-12-30T23:20:05Z",
+  "recheck_1852": "2026-12-30T23:52:00Z",
   "record_0640": "2026-12-30T11:40:00Z",
   "sgo_1045": "2026-12-30T15:45:00Z",
   "sgo_1620": "2026-12-30T21:20:03Z"
@@ -134,7 +135,8 @@
   "2026-12-30T23:43:18Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-30T23:45:23Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-30T23:48:00Z fclose@2026-12-30T23:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-30T23:49:04Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)"
+  "2026-12-30T23:49:04Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2026-12-30T23:52:00Z recheck_1852: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -236,5 +238,5 @@
    "ff2963ed6b": "38889b5425"
   }
  },
- "watch": "abbb015f09873aeb14a676eff2059393b9fb1273"
+ "watch": "1e72feb5fe2678091020d876401ab93b7bd53d45"
 }
