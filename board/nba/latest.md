@@ -1,16 +1,11 @@
 # NBA board, 2026-12-29
 
-Slate updated 2026-12-29 20:54 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-29 21:59 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 19:35 Atlanta Hawks: CJ McCollum Out → removed from report
-- 19:35 Atlanta Hawks: Corey Kispert Day-To-Day → removed from report
-- 19:35 Charlotte Hornets: Moussa Diabate Out → removed from report
-- 19:35 Charlotte Hornets: Naz Reid Day-To-Day → removed from report
-- 19:35 Chicago Bulls: Zach Collins Day-To-Day → removed from report
 - 19:35 Chicago Bulls: Nic Claxton Day-To-Day → removed from report
 - 19:35 Indiana Pacers: Jarace Walker Day-To-Day → removed from report
 - 19:35 Indiana Pacers: Pascal Siakam Day-To-Day → removed from report
@@ -21,6 +16,11 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:35 San Antonio Spurs: Jordan McLaughlin Day-To-Day → removed from report
 - 19:35 San Antonio Spurs: Victor Wembanyama Day-To-Day → removed from report
 - 20:54 Portland Trail Blazers: Donovan Clingan Day-To-Day → removed from report
+- 21:59 Houston Rockets: Tari Eason Day-To-Day → Out
+- 21:59 Los Angeles Lakers: Luka Doncic Day-To-Day → removed from report
+- 21:59 Oklahoma City Thunder: Alex Caruso not listed → Day-To-Day
+- 21:59 Philadelphia 76ers: Joel Embiid Day-To-Day → removed from report
+- 21:59 Philadelphia 76ers: LeBron James Day-To-Day → removed from report
 
 ## CHI @ ATL, 19:00 ET
 Line: ATL -5.5, total 233.5 (DraftKings).
@@ -267,7 +267,7 @@ Line: OKC -12.5, total 226.5 (DraftKings).
 | Aday Mara | – | 28 (2.9) → 27.8 (20.1) | 15.8/11.8 → 13 (5–21) | 7.4/7.7 → 6 (3–11) | 3.4/2.2 → 2 (1–5) | 0.2/0.1 → 0 (0–2) | 22 (11–34) |
 | Kenrich Williams | – | 27.6 (2.5) → 25.9 (18.2) | 10/8.7 → 10 (3–17) | 4.2/4.1 → 5 (2–8) | 2.4/1.7 → 2 (0–5) | 1.4/1.5 → 1 (0–3) | 17 (7–27) |
 | Bennett Stirtz | – | 26.4 (6.4) → 25.4 (17) | 9.8/8.8 → 10 (3–17) | 3/2 → 4 (1–7) | 4.2/1.9 → 3 (1–6) | 1.8/1.9 → 1 (0–3) | 16 (7–27) |
-| Alex Caruso | – | 25.2 (7.9) → 23.4 (13.4) | 7.2/8.8 → 8 (2–15) | 3.6/3.5 → 3 (1–6) | 3.4/2.9 → 3 (1–5) | 0.6/1.5 → 1 (0–3) | 14 (5–25) |
+| Alex Caruso | Day-To-Day | 25.2 (7.9) → 23.4 (13.4) | 7.2/8.8 → 8 (2–15) | 3.6/3.5 → 3 (1–6) | 3.4/2.9 → 3 (1–5) | 0.6/1.5 → 1 (0–3) | 14 (5–25) |
 | Nique Clifford | – | 18.4 (7.5) → 16.5 (6.9) | 5.8/3.7 → 5 (0–11) | 2.2/2.1 → 2 (0–5) | 0.8/0.6 → 1 (0–3) | 0.6/0.3 → 0 (0–2) | 8 (1–17) |
 
 ## BKN @ POR, 22:00 ET
@@ -313,7 +313,7 @@ Line: POR -9.5, total 223.5 (Draft Kings).
 | Jayson Kent | – | 15.4 (8.6) → 14.8 (4) | 2.6/4.5 → 5 (0–11) | 2.6/2.1 → 2 (0–6) | 0.2/0.3 → 0 (0–1) | 0.6/1.1 → 0 (0–2) | 8 (0–17) |
 
 ## PHI @ SAC, 22:00 ET
-Line: PHI -8.5, total 227.5 (Draft Kings).
+Line: PHI -10.5, total 227.5 (Draft Kings).
 **PHI** (1 rest day). Out: Jaylen Brown. Freed minutes: 32.2. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Jaylen Brown: Rayan Rupert min +11.2, pts +3.7, reb +3.7, ast +0.3 (n=2 vs 3)
 - Without Jaylen Brown: Justin Edwards min +9.3, pts +2.6, reb +0.4, ast +0.2 (n=7 vs 9)
@@ -322,10 +322,10 @@ Line: PHI -8.5, total 227.5 (Draft Kings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Tyrese Maxey | – | 35.2 (3) → 35.3 (27.6) | 26.8/24.7 → 26 (15–38) | 3.6/3.4 → 4 (1–7) | 4.2/5.1 → 5 (2–8) | 3/2.2 → 2 (1–5) | 35 (21–50) |
-| VJ Edgecombe | – | 34.8 (3.6) → 34.4 (26.7) | 13.8/13.4 → 14 (6–22) | 4.8/5.6 → 5 (2–8) | 4/4.5 → 4 (1–7) | 1.8/1.6 → 2 (0–4) | 23 (13–35) |
-| LeBron James | Day-To-Day | 33.2 (3.4) → 33.1 (25.4) | 19.2/18.1 → 20 (11–30) | 5.8/6.6 → 6 (3–10) | 6.4/6.5 → 6 (3–11) | 3/1.8 → 2 (0–4) | 33 (20–48) |
-| Joel Embiid | Day-To-Day | 30.6 (3.1) → 31.4 (23.7) | 20/19.9 → 23 (12–34) | 8.2/8.9 → 8 (4–13) | 3.2/4.3 → 4 (1–7) | 0.4/0.5 → 1 (0–2) | 35 (21–50) |
+| Tyrese Maxey | – | 35.2 (3) → 33.8 (26.1) | 26.8/24.7 → 25 (14–36) | 3.6/3.4 → 3 (1–6) | 4.2/5.1 → 5 (2–8) | 3/2.2 → 2 (1–5) | 33 (20–48) |
+| VJ Edgecombe | – | 34.8 (3.6) → 32.9 (25.2) | 13.8/13.4 → 13 (6–22) | 4.8/5.6 → 5 (2–8) | 4/4.5 → 4 (1–7) | 1.8/1.6 → 2 (0–4) | 22 (12–34) |
+| LeBron James | – | 33.2 (3.4) → 31.6 (23.9) | 19.2/18.1 → 19 (10–29) | 5.8/6.6 → 6 (3–10) | 6.4/6.5 → 6 (3–10) | 3/1.8 → 2 (0–4) | 32 (18–46) |
+| Joel Embiid | – | 30.6 (3.1) → 29.9 (22.2) | 20/19.9 → 22 (12–33) | 8.2/8.9 → 7 (4–12) | 3.2/4.3 → 4 (1–7) | 0.4/0.5 → 1 (0–2) | 33 (19–48) |
 | Jaylen Brown | Out | 29 (5.1) | 15/19.9 | 4.4/5.6 | 2.8/3.3 | 0.6/1.5 | – |
 | Dean Wade | – | 22 (5.2) → 23.6 (15.9) | 5/4.8 → 5 (1–11) | 3.6/4.2 → 4 (1–7) | 2/1.8 → 1 (0–3) | 1.4/1.1 → 1 (0–3) | 11 (4–19) |
 | Kentavious Caldwell-Pope | – | 19.2 (5.3) → 21.6 (13.9) | 4/5.9 → 7 (1–13) | 2.4/2.5 → 2 (0–5) | 1/1.4 → 2 (0–4) | 1/1.3 → 1 (0–3) | 11 (3–19) |
@@ -342,12 +342,12 @@ Line: PHI -8.5, total 227.5 (Draft Kings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Darius Acuff Jr. | – | 35.4 (3.6) → 36.1 (28.5) | 25.4/25 → 21 (12–32) | 2/3.4 → 4 (1–7) | 9.2/7.2 → 6 (3–10) | 3/3 → 2 (1–5) | 32 (19–45) |
-| Precious Achiuwa | – | 34 (9.9) → 29.2 (16.9) | 12.4/10.1 → 11 (4–20) | 6/5.7 → 6 (2–11) | 1.6/1.2 → 1 (0–3) | 0.4/0.3 → 0 (0–1) | 19 (8–32) |
-| De'Andre Hunter | – | 32.4 (4.2) → 32.4 (24.7) | 12.4/14.5 → 14 (6–22) | 5/4.7 → 5 (2–8) | 2.4/2.1 → 2 (0–5) | 1.8/2.1 → 2 (0–4) | 21 (11–33) |
-| Domantas Sabonis | – | 32 (6.3) → 29.7 (21.4) | 18/14.5 → 16 (7–25) | 12.4/12.7 → 11 (6–17) | 3.4/4.5 → 3 (1–7) | 0.4/0.2 → 0 (0–1) | 31 (17–46) |
+| Darius Acuff Jr. | – | 35.4 (3.6) → 34.6 (27) | 25.4/25 → 20 (11–31) | 2/3.4 → 4 (1–7) | 9.2/7.2 → 6 (3–10) | 3/3 → 2 (1–5) | 30 (18–44) |
+| Precious Achiuwa | – | 34 (9.9) → 27.7 (15.4) | 12.4/10.1 → 10 (3–19) | 6/5.7 → 6 (2–11) | 1.6/1.2 → 1 (0–3) | 0.4/0.3 → 0 (0–1) | 18 (7–31) |
+| De'Andre Hunter | – | 32.4 (4.2) → 30.9 (23.2) | 12.4/14.5 → 13 (6–22) | 5/4.7 → 4 (2–8) | 2.4/2.1 → 2 (0–4) | 1.8/2.1 → 2 (0–4) | 20 (10–31) |
+| Domantas Sabonis | – | 32 (6.3) → 28.2 (19.9) | 18/14.5 → 15 (7–24) | 12.4/12.7 → 10 (5–17) | 3.4/4.5 → 3 (1–6) | 0.4/0.2 → 0 (0–1) | 29 (16–44) |
 | Keegan Murray | Out | 30 (9.6) | 10.4/10.8 | 5.4/4.6 | 1.6/1.5 | 1.6/1.2 | – |
-| Zach LaVine | – | 29.6 (5.4) → 30.9 (23.2) | 18.8/19.7 → 18 (9–28) | 2.8/3.7 → 3 (1–6) | 2.4/2.6 → 2 (0–5) | 2.6/2.7 → 2 (0–5) | 24 (13–36) |
+| Zach LaVine | – | 29.6 (5.4) → 29.4 (21.7) | 18.8/19.7 → 17 (9–27) | 2.8/3.7 → 3 (1–6) | 2.4/2.6 → 2 (0–5) | 2.6/2.7 → 2 (0–5) | 23 (12–35) |
 | Emanuel Sharp | – | 15.8 (6.2) → 16.2 (8) | 2.6/4.9 → 5 (0–10) | 1.8/1.3 → 2 (0–5) | 0.6/0.8 → 1 (0–3) | 0.2/1 → 0 (0–2) | 8 (1–16) |
 | Maxime Raynaud | – | 14.8 (4.8) → 17.5 (9.8) | 5.8/7.6 → 7 (2–14) | 4.2/4.3 → 4 (1–9) | 2.4/2.6 → 1 (0–4) | 0/0.2 → 0 (0–1) | 14 (5–25) |
 | Jonathan Mogbo | – | 14.2 (8.2) → 12.7 (2.4) | 3/3 → 3 (0–7) | 2.2/2.2 → 3 (0–6) | 0.8/0.8 → 1 (0–3) | 0.2/0.2 → 0 (0–0) | 6 (0–15) |
@@ -355,8 +355,8 @@ Line: PHI -8.5, total 227.5 (Draft Kings).
 | Leaky Black | Out | 13.8 (5.4) | 2.2/3.7 | 2.6/2.9 | 1.2/1.3 | 0/0.8 | – |
 
 ## HOU @ LAL, 22:30 ET
-Line: HOU -2.5, total 225.5 (Draft Kings).
-**HOU** (1 rest day). Out: none listed. Freed minutes: 0.
+Line: HOU -1.5, total 225.5 (Draft Kings).
+**HOU** (1 rest day). Out: Tari Eason. Freed minutes: 24.3.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -365,7 +365,7 @@ Line: HOU -2.5, total 225.5 (Draft Kings).
 | Amen Thompson | – | 29.2 (5.5) → 32.1 (24.4) | 12.2/16.6 → 15 (7–24) | 6.2/7 → 7 (3–11) | 3/3.1 → 3 (1–6) | 1/0.6 → 0 (0–2) | 26 (14–39) |
 | Fred VanVleet | – | 28 (4.1) → 28.9 (21.2) | 10.4/12.1 → 10 (4–17) | 2.4/2.6 → 3 (1–6) | 4.4/5.6 → 4 (1–7) | 2.4/2.5 → 2 (0–4) | 17 (8–28) |
 | Jabari Smith Jr. | – | 26.4 (7.4) → 28 (18.5) | 12.6/15 → 13 (5–21) | 6.2/6.3 → 5 (2–10) | 1.8/1.9 → 1 (0–3) | 0.8/2.1 → 1 (0–3) | 20 (9–32) |
-| Tari Eason | Day-To-Day | 25.4 (4.8) → 25.6 (17.9) | 13.2/10.8 → 11 (4–19) | 5.8/5.8 → 6 (2–10) | 1.8/1.6 → 1 (0–3) | 2/1.3 → 1 (0–3) | 19 (9–30) |
+| Tari Eason | Out | 25.4 (4.8) | 13.2/10.8 | 5.8/5.8 | 1.8/1.6 | 2/1.3 | – |
 | Marcus Smart | – | 21.6 (5) → 23.1 (15.4) | 9.8/7.3 → 8 (2–14) | 2.6/2.7 → 2 (1–5) | 3/2.9 → 2 (1–5) | 2/1.3 → 1 (0–3) | 13 (5–22) |
 | Reed Sheppard | – | 19 (3) → 19 (11.4) | 7.6/8.7 → 8 (2–15) | 1.8/1.7 → 2 (0–4) | 2.2/2.4 → 2 (0–4) | 1.2/1.9 → 1 (0–4) | 12 (4–22) |
 | Steven Adams | – | 12.2 (3.7) → 12.8 (5.1) | 3.4/3.6 → 3 (0–7) | 6/4.9 → 5 (1–9) | 0.6/0.8 → 1 (0–2) | 0/0 → 0 (0–0) | 8 (1–18) |
@@ -379,7 +379,7 @@ Line: HOU -2.5, total 225.5 (Draft Kings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Austin Reaves | – | 34 (3.3) → 35 (27.3) | 25.2/25.7 → 26 (15–38) | 3.8/4.1 → 4 (2–8) | 6.6/5.3 → 6 (3–10) | 2/2.5 → 2 (0–5) | 37 (22–52) |
-| Luka Doncic | Day-To-Day | 33.8 (4) → 34.1 (26.4) | 34.8/36 → 33 (20–47) | 5.8/6.4 → 6 (3–10) | 7.6/7.8 → 8 (4–13) | 5.2/4.8 → 4 (2–8) | 47 (30–66) |
+| Luka Doncic | – | 33.8 (4) → 34.1 (26.4) | 34.8/36 → 33 (20–47) | 5.8/6.4 → 6 (3–10) | 7.6/7.8 → 8 (4–13) | 5.2/4.8 → 4 (2–8) | 47 (30–66) |
 | Walker Kessler | – | 31.2 (3.2) → 31.5 (23.8) | 9.2/12 → 11 (4–18) | 12.6/11.3 → 11 (6–17) | 1.4/2 → 2 (0–5) | 0/0 → 0 (0–1) | 25 (13–37) |
 | Quentin Grimes | – | 29.4 (7.1) → 30.5 (21.2) | 14.6/12.9 → 14 (6–23) | 3/3 → 3 (1–6) | 3.8/3.1 → 3 (1–6) | 1.6/1.9 → 2 (0–4) | 21 (10–33) |
 | Jake LaRavia | – | 28 (5.7) → 26.9 (19.2) | 7.8/6.9 → 8 (2–14) | 3.8/4.3 → 4 (1–7) | 1.2/1.9 → 2 (0–4) | 1.2/1 → 1 (0–3) | 14 (6–23) |

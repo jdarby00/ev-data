@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_et": "2026-12-29 20:54",
+ "updated_et": "2026-12-29 21:59",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "ATL",
    "away_name": "Chicago Bulls",
    "home_name": "Atlanta Hawks",
-   "state": "in",
+   "state": "post",
    "spread_text": "ATL -5.5",
    "spread": -5.5,
    "total": 233.5,
@@ -25,7 +25,7 @@
    "home": "CHA",
    "away_name": "Orlando Magic",
    "home_name": "Charlotte Hornets",
-   "state": "in",
+   "state": "post",
    "spread_text": "CHA -1.5",
    "spread": -1.5,
    "total": 204.5,
@@ -39,7 +39,7 @@
    "home": "IND",
    "away_name": "LA Clippers",
    "home_name": "Indiana Pacers",
-   "state": "in",
+   "state": "post",
    "spread_text": "IND -8.5",
    "spread": -8.5,
    "total": 221.5,
@@ -110,8 +110,8 @@
    "away_name": "Philadelphia 76ers",
    "home_name": "Sacramento Kings",
    "state": "pre",
-   "spread_text": "PHI -8.5",
-   "spread": 8.5,
+   "spread_text": "PHI -10.5",
+   "spread": 10.5,
    "total": 227.5,
    "odds_source": "Draft Kings",
    "season_type": 2
@@ -124,8 +124,8 @@
    "away_name": "Houston Rockets",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "HOU -2.5",
-   "spread": 2.5,
+   "spread_text": "HOU -1.5",
+   "spread": 1.5,
    "total": 225.5,
    "odds_source": "Draft Kings",
    "season_type": 2
@@ -243,10 +243,10 @@
   "Houston Rockets": [
    {
     "player": "Tari Eason",
-    "status": "Day-To-Day",
-    "detail": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T20:34Z"
+    "status": "Out",
+    "detail": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+    "type": "out",
+    "updated": "2026-12-30T02:10Z"
    }
   ],
   "Indiana Pacers": [
@@ -296,13 +296,6 @@
    }
   ],
   "Los Angeles Lakers": [
-   {
-    "player": "Luka Doncic",
-    "status": "Day-To-Day",
-    "detail": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T01:19Z"
-   },
    {
     "player": "Cameron Carr",
     "status": "Out",
@@ -393,6 +386,13 @@
    }
   ],
   "Oklahoma City Thunder": [
+   {
+    "player": "Alex Caruso",
+    "status": "Day-To-Day",
+    "detail": "Caruso (undisclosed) exited to the locker room in the third quarter of Tuesday's game against the Bucks, Steve McGehee of News 9 Oklahoma City reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-30T02:43Z"
+   },
    {
     "player": "Jaylin Williams",
     "status": "Out",
@@ -487,20 +487,6 @@
     "detail": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
     "type": "out",
     "updated": "2026-12-29T21:04Z"
-   },
-   {
-    "player": "Joel Embiid",
-    "status": "Day-To-Day",
-    "detail": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T01:14Z"
-   },
-   {
-    "player": "LeBron James",
-    "status": "Day-To-Day",
-    "detail": "James (back) is listed as questionable for Tuesday's game against the Kings.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T01:08Z"
    },
    {
     "player": "Ariel Hukporti",
@@ -732,6 +718,41 @@
    "at_et": "2026-12-29 20:54",
    "team": "Portland Trail Blazers",
    "player": "Donovan Clingan",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 21:59",
+   "team": "Houston Rockets",
+   "player": "Tari Eason",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-29 21:59",
+   "team": "Los Angeles Lakers",
+   "player": "Luka Doncic",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 21:59",
+   "team": "Oklahoma City Thunder",
+   "player": "Alex Caruso",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-29 21:59",
+   "team": "Philadelphia 76ers",
+   "player": "Joel Embiid",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 21:59",
+   "team": "Philadelphia 76ers",
+   "player": "LeBron James",
    "from": "Day-To-Day",
    "to": "removed from report"
   }
