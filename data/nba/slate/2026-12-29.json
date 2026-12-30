@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_et": "2026-12-29 16:55",
+ "updated_et": "2026-12-29 19:35",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "ATL",
    "away_name": "Chicago Bulls",
    "home_name": "Atlanta Hawks",
-   "state": "pre",
+   "state": "in",
    "spread_text": "ATL -5.5",
    "spread": -5.5,
    "total": 233.5,
@@ -25,7 +25,7 @@
    "home": "CHA",
    "away_name": "Orlando Magic",
    "home_name": "Charlotte Hornets",
-   "state": "pre",
+   "state": "in",
    "spread_text": "CHA -1.5",
    "spread": -1.5,
    "total": 204.5,
@@ -39,7 +39,7 @@
    "home": "IND",
    "away_name": "LA Clippers",
    "home_name": "Indiana Pacers",
-   "state": "pre",
+   "state": "in",
    "spread_text": "IND -8.5",
    "spread": -8.5,
    "total": 221.5,
@@ -54,8 +54,8 @@
    "away_name": "Miami Heat",
    "home_name": "Dallas Mavericks",
    "state": "pre",
-   "spread_text": "MIA -1.5",
-   "spread": 1.5,
+   "spread_text": "MIA -2.5",
+   "spread": 2.5,
    "total": 230.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -68,8 +68,8 @@
    "away_name": "San Antonio Spurs",
    "home_name": "Memphis Grizzlies",
    "state": "pre",
-   "spread_text": "SA -3.5",
-   "spread": 3.5,
+   "spread_text": "SA -5.5",
+   "spread": 5.5,
    "total": 218.5,
    "odds_source": "DraftKings",
    "season_type": 2
@@ -112,7 +112,7 @@
    "state": "pre",
    "spread_text": "PHI -8.5",
    "spread": 8.5,
-   "total": 227.5,
+   "total": 226.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -124,22 +124,15 @@
    "away_name": "Houston Rockets",
    "home_name": "Los Angeles Lakers",
    "state": "pre",
-   "spread_text": "HOU -1.5",
-   "spread": 1.5,
-   "total": 224.5,
+   "spread_text": "HOU -3.5",
+   "spread": 3.5,
+   "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
  "injuries": {
   "Atlanta Hawks": [
-   {
-    "player": "CJ McCollum",
-    "status": "Out",
-    "detail": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-    "type": "out",
-    "updated": "2026-12-29T17:06Z"
-   },
    {
     "player": "Mouhamed Gueye",
     "status": "Out",
@@ -160,13 +153,6 @@
     "detail": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports.",
     "type": "out",
     "updated": "2026-12-28T23:10Z"
-   },
-   {
-    "player": "Corey Kispert",
-    "status": "Day-To-Day",
-    "detail": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T22:20Z"
    },
    {
     "player": "Asa Newell",
@@ -206,37 +192,9 @@
     "detail": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
     "type": "out",
     "updated": "2026-12-29T19:29Z"
-   },
-   {
-    "player": "Moussa Diabate",
-    "status": "Out",
-    "detail": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando.",
-    "type": "out",
-    "updated": "2026-12-28T22:34Z"
-   },
-   {
-    "player": "Naz Reid",
-    "status": "Day-To-Day",
-    "detail": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T22:15Z"
    }
   ],
   "Chicago Bulls": [
-   {
-    "player": "Zach Collins",
-    "status": "Day-To-Day",
-    "detail": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T16:21Z"
-   },
-   {
-    "player": "Nic Claxton",
-    "status": "Day-To-Day",
-    "detail": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T16:19Z"
-   },
    {
     "player": "Jalen Smith",
     "status": "Out",
@@ -293,20 +251,6 @@
   ],
   "Indiana Pacers": [
    {
-    "player": "Jarace Walker",
-    "status": "Day-To-Day",
-    "detail": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T22:38Z"
-   },
-   {
-    "player": "Pascal Siakam",
-    "status": "Day-To-Day",
-    "detail": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T22:19Z"
-   },
-   {
     "player": "Tyrese Haliburton",
     "status": "Out",
     "detail": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
@@ -330,25 +274,11 @@
   ],
   "LA Clippers": [
    {
-    "player": "Baba Miller",
-    "status": "Day-To-Day",
-    "detail": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T17:51Z"
-   },
-   {
-    "player": "Isaiah Jackson",
-    "status": "Out",
-    "detail": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report.",
-    "type": "out",
-    "updated": "2026-12-29T17:47Z"
-   },
-   {
     "player": "Darius Garland",
-    "status": "Day-To-Day",
-    "detail": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T17:43Z"
+    "status": "Out",
+    "detail": "Garland (ankle) has been ruled out for Tuesday's game at Indiana.",
+    "type": "out",
+    "updated": "2026-12-29T22:50Z"
    },
    {
     "player": "Bradley Beal",
@@ -383,18 +313,18 @@
   ],
   "Memphis Grizzlies": [
    {
+    "player": "Kris Murray",
+    "status": "Out",
+    "detail": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
+    "type": "out",
+    "updated": "2026-12-30T00:14Z"
+   },
+   {
     "player": "Quinten Post",
     "status": "Out",
     "detail": "Post (ankle) has been ruled out for Tuesday's game against the Spurs.",
     "type": "out",
     "updated": "2026-12-28T23:28Z"
-   },
-   {
-    "player": "Kris Murray",
-    "status": "Day-To-Day",
-    "detail": "Murray (back) is questionable for Tuesday's game versus the Spurs.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T23:21Z"
    },
    {
     "player": "Karim Lopez",
@@ -628,20 +558,6 @@
   ],
   "San Antonio Spurs": [
    {
-    "player": "Jordan McLaughlin",
-    "status": "Day-To-Day",
-    "detail": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T23:05Z"
-   },
-   {
-    "player": "Victor Wembanyama",
-    "status": "Day-To-Day",
-    "detail": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies.",
-    "type": "day-to-day",
-    "updated": "2026-12-28T23:03Z"
-   },
-   {
     "player": "Maliq Brown",
     "status": "Day-To-Day",
     "detail": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
@@ -719,6 +635,104 @@
    "team": "Portland Trail Blazers",
    "player": "Damian Lillard",
    "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Atlanta Hawks",
+   "player": "CJ McCollum",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Atlanta Hawks",
+   "player": "Corey Kispert",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Charlotte Hornets",
+   "player": "Moussa Diabate",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Charlotte Hornets",
+   "player": "Naz Reid",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Chicago Bulls",
+   "player": "Zach Collins",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Chicago Bulls",
+   "player": "Nic Claxton",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Indiana Pacers",
+   "player": "Jarace Walker",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Indiana Pacers",
+   "player": "Pascal Siakam",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "LA Clippers",
+   "player": "Darius Garland",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "LA Clippers",
+   "player": "Baba Miller",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "LA Clippers",
+   "player": "Isaiah Jackson",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "Memphis Grizzlies",
+   "player": "Kris Murray",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "San Antonio Spurs",
+   "player": "Jordan McLaughlin",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-29 19:35",
+   "team": "San Antonio Spurs",
+   "player": "Victor Wembanyama",
+   "from": "Day-To-Day",
    "to": "removed from report"
   }
  ]
