@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_et": "2026-12-30 05:20",
+ "updated_et": "2026-12-30 12:41",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -12,9 +12,9 @@
    "away_name": "New Orleans Pelicans",
    "home_name": "Detroit Pistons",
    "state": "pre",
-   "spread_text": "DET -8.5",
-   "spread": -8.5,
-   "total": 220.5,
+   "spread_text": "DET -9.5",
+   "spread": -9.5,
+   "total": 217.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -26,9 +26,9 @@
    "away_name": "Washington Wizards",
    "home_name": "Toronto Raptors",
    "state": "pre",
-   "spread_text": "TOR -8.5",
-   "spread": -8.5,
-   "total": 221.5,
+   "spread_text": "TOR -7.5",
+   "spread": -7.5,
+   "total": 218.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -40,9 +40,9 @@
    "away_name": "Boston Celtics",
    "home_name": "Chicago Bulls",
    "state": "pre",
-   "spread_text": "BOS -11.5",
-   "spread": 11.5,
-   "total": 224.5,
+   "spread_text": "BOS -12.5",
+   "spread": 12.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -56,7 +56,7 @@
    "state": "pre",
    "spread_text": "PHX -3.5",
    "spread": -3.5,
-   "total": 218.5,
+   "total": 222.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -68,9 +68,9 @@
    "away_name": "New York Knicks",
    "home_name": "Utah Jazz",
    "state": "pre",
-   "spread_text": "NY -5.5",
-   "spread": 5.5,
-   "total": 226.5,
+   "spread_text": "NY -4.5",
+   "spread": 4.5,
+   "total": 225.5,
    "odds_source": "DraftKings",
    "season_type": 2
   },
@@ -82,9 +82,9 @@
    "away_name": "Houston Rockets",
    "home_name": "Golden State Warriors",
    "state": "pre",
-   "spread_text": "HOU -6.5",
-   "spread": 6.5,
-   "total": 219.5,
+   "spread_text": "HOU -8.5",
+   "spread": 8.5,
+   "total": 223.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -109,6 +109,13 @@
    }
   ],
   "Detroit Pistons": [
+   {
+    "player": "Ugonna Onyenso",
+    "status": "Day-To-Day",
+    "detail": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+    "type": "day-to-day",
+    "updated": "2026-12-30T15:38Z"
+   },
    {
     "player": "Tolu Smith",
     "status": "Day-To-Day",
@@ -184,6 +191,13 @@
   ],
   "Houston Rockets": [
    {
+    "player": "Julian Phillips",
+    "status": "Day-To-Day",
+    "detail": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+    "type": "day-to-day",
+    "updated": "2026-12-30T16:59Z"
+   },
+   {
     "player": "Tari Eason",
     "status": "Day-To-Day",
     "detail": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
@@ -194,20 +208,20 @@
   "New Orleans Pelicans": [
    {
     "player": "Saddiq Bey",
+    "status": "Out",
+    "detail": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+    "type": "out",
+    "updated": "2026-12-30T17:12Z"
+   },
+   {
+    "player": "Michael Porter Jr.",
     "status": "Day-To-Day",
-    "detail": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+    "detail": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
     "type": "day-to-day",
-    "updated": "2026-12-29T21:34Z"
+    "updated": "2026-12-30T17:06Z"
    }
   ],
   "New York Knicks": [
-   {
-    "player": "Landry Shamet",
-    "status": "Day-To-Day",
-    "detail": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T22:38Z"
-   },
    {
     "player": "Miles McBride",
     "status": "Out",
@@ -331,6 +345,13 @@
   ],
   "Washington Wizards": [
    {
+    "player": "Felix Okpara",
+    "status": "Day-To-Day",
+    "detail": "Okpara (illness) is available for Friday's game against Toronto.",
+    "type": "day-to-day",
+    "updated": "2026-12-30T16:00Z"
+   },
+   {
     "player": "Kyshawn George",
     "status": "Day-To-Day",
     "detail": "George (groin) is questionable for Wednesday's game against Toronto.",
@@ -388,5 +409,48 @@
    }
   ]
  },
- "status_changes": []
+ "status_changes": [
+  {
+   "at_et": "2026-12-30 12:41",
+   "team": "Detroit Pistons",
+   "player": "Ugonna Onyenso",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-30 12:41",
+   "team": "Houston Rockets",
+   "player": "Julian Phillips",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-30 12:41",
+   "team": "New Orleans Pelicans",
+   "player": "Saddiq Bey",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 12:41",
+   "team": "New Orleans Pelicans",
+   "player": "Michael Porter Jr.",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2026-12-30 12:41",
+   "team": "New York Knicks",
+   "player": "Landry Shamet",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 12:41",
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  }
+ ]
 }
