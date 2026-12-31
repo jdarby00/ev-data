@@ -47,7 +47,8 @@
   "2026-12-31T16:37:58Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-31T16:37:58Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-31T16:37:58Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-31T16:37:58Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-31T16:37:58Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-31T16:39:05Z push research: jdarby00/ev-data ops.yml research dispatch failed: HTTP 500"
  ],
  "news": {
   "at": {
@@ -129,5 +130,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "eb080844a95f0bfe9dbc129edd1d7ead161f8c40"
+ "watch": "53dd564ba17e07b9dfa998d9e67c6c8355ab0909"
 }
