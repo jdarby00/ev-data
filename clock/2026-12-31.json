@@ -64,7 +64,10 @@
   "2026-12-31T17:35:22Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
   "2026-12-31T17:40:29Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
   "2026-12-31T17:48:00Z fclose@2026-12-31T17:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-31T18:20:00Z lcheck@2026-12-31T18:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
+  "2026-12-31T18:20:00Z lcheck@2026-12-31T18:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
+  "2026-12-31T18:23:05Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-31T18:23:05Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-31T18:23:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -146,5 +149,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "dcf34501f3e7c580e4d6f5448a9808983481c5a4"
+ "watch": "ebad36855b27be87d692344e07af3f64d822984b"
 }
