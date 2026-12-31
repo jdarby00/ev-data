@@ -1,6 +1,7 @@
 {
  "date": "2026-12-31",
  "done": {
+  "autocard_1150": "2026-12-31T16:50:00Z",
   "boosts_1040": "2026-12-31T15:40:00Z",
   "box_0520": "2026-12-31T10:20:00Z",
   "escreen_1040": "2026-12-31T15:40:04Z",
@@ -49,12 +50,13 @@
   "2026-12-31T16:37:58Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-31T16:37:58Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-31T16:39:05Z push research: jdarby00/ev-data ops.yml research dispatch failed: HTTP 500",
-  "2026-12-31T16:40:08Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-31T16:40:08Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-31T16:50:00Z autocard_1150: dispatched jdarby00/ev-data ops.yml autocard (early) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-31T16:34:55Z",
-   "nhl": "2026-12-31T16:34:55Z"
+   "nba": "2026-12-31T16:50:00Z",
+   "nhl": "2026-12-31T16:50:00Z"
   },
   "fired": "2026-12-31T16:29:40Z",
   "seen": {
@@ -131,5 +133,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "53dd564ba17e07b9dfa998d9e67c6c8355ab0909"
+ "watch": "405c897ec3c527fee699b6df01b2c9c56dc9f418"
 }
