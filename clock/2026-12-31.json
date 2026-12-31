@@ -3,6 +3,7 @@
  "done": {
   "auto_1425": "2026-12-31T19:25:01Z",
   "autocard_1150": "2026-12-31T16:50:00Z",
+  "autocard_1712": "2026-12-31T22:12:00Z",
   "boosts_1040": "2026-12-31T15:40:00Z",
   "boosts_1550": "2026-12-31T20:50:00Z",
   "box_0520": "2026-12-31T10:20:00Z",
@@ -117,13 +118,15 @@
   "2026-12-31T21:53:52Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-31T21:53:52Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-31T21:54:58Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-31T21:59:27Z hand-over to a fresh clock run"
+  "2026-12-31T21:59:27Z hand-over to a fresh clock run",
+  "2026-12-31T22:00:13Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
+  "2026-12-31T22:12:00Z autocard_1712: dispatched jdarby00/ev-data ops.yml autocard (night) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-31T21:54:58Z",
-   "nfl": "2026-12-31T21:54:58Z",
-   "nhl": "2026-12-31T21:54:58Z"
+   "nba": "2026-12-31T22:10:43Z",
+   "nfl": "2026-12-31T22:05:25Z",
+   "nhl": "2026-12-31T22:10:43Z"
   },
   "fired": "2026-12-31T19:59:13Z",
   "seen": {
@@ -265,5 +268,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "518ca580427256109a85726748a8d188a7ed0990"
+ "watch": "b187a87f35947605ea4bdad479338f50e35a2efc"
 }
