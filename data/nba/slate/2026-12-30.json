@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_et": "2026-12-30 16:40",
+ "updated_et": "2026-12-30 19:27",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "DET",
    "away_name": "New Orleans Pelicans",
    "home_name": "Detroit Pistons",
-   "state": "pre",
+   "state": "in",
    "spread_text": "DET -9.5",
    "spread": -9.5,
    "total": 217.5,
@@ -26,10 +26,10 @@
    "away_name": "Washington Wizards",
    "home_name": "Toronto Raptors",
    "state": "pre",
-   "spread_text": "TOR -8.5",
-   "spread": -8.5,
-   "total": 217.5,
-   "odds_source": "Draft Kings",
+   "spread_text": "TOR -7.5",
+   "spread": -7.5,
+   "total": 218.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "BOS -12.5",
    "spread": 12.5,
    "total": 225.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -54,10 +54,10 @@
    "away_name": "Philadelphia 76ers",
    "home_name": "Phoenix Suns",
    "state": "pre",
-   "spread_text": "PHX -4.5",
-   "spread": -4.5,
+   "spread_text": "PHX -3.5",
+   "spread": -3.5,
    "total": 221.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "NY -5.5",
    "spread": 5.5,
    "total": 224.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -84,8 +84,8 @@
    "state": "pre",
    "spread_text": "HOU -4.5",
    "spread": 4.5,
-   "total": 218.5,
-   "odds_source": "Draft Kings",
+   "total": 220.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -101,20 +101,6 @@
   ],
   "Chicago Bulls": [
    {
-    "player": "Zach Collins",
-    "status": "Day-To-Day",
-    "detail": "Collins (illness) is probable for Wednesday's game against the Celtics.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T18:47Z"
-   },
-   {
-    "player": "Nic Claxton",
-    "status": "Day-To-Day",
-    "detail": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T18:36Z"
-   },
-   {
     "player": "Jalen Smith",
     "status": "Out",
     "detail": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
@@ -129,20 +115,6 @@
     "detail": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
     "type": "day-to-day",
     "updated": "2026-12-30T15:38Z"
-   },
-   {
-    "player": "Tolu Smith",
-    "status": "Day-To-Day",
-    "detail": "Smith (knee) is questionable for Wednesday's game against the Pelicans.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T20:50Z"
-   },
-   {
-    "player": "Jalen Duren",
-    "status": "Out",
-    "detail": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans.",
-    "type": "out",
-    "updated": "2026-12-29T20:49Z"
    },
    {
     "player": "John Collins",
@@ -169,10 +141,10 @@
   "Golden State Warriors": [
    {
     "player": "Gary Payton II",
-    "status": "Day-To-Day",
-    "detail": "Payton (knee) is questionable for Wednesday's game against Houston.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T20:34Z"
+    "status": "Out",
+    "detail": "Payton (knee) is out for Wednesday's game against the Rockets.",
+    "type": "out",
+    "updated": "2026-12-30T23:49Z"
    },
    {
     "player": "Will Richard",
@@ -249,21 +221,28 @@
   ],
   "New Orleans Pelicans": [
    {
+    "player": "Michael Porter Jr.",
+    "status": "Out",
+    "detail": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
+    "type": "out",
+    "updated": "2026-12-30T22:08Z"
+   },
+   {
     "player": "Saddiq Bey",
     "status": "Out",
     "detail": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
     "type": "out",
     "updated": "2026-12-30T17:12Z"
-   },
-   {
-    "player": "Michael Porter Jr.",
-    "status": "Day-To-Day",
-    "detail": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T17:06Z"
    }
   ],
   "New York Knicks": [
+   {
+    "player": "Mohamed Diawara",
+    "status": "Out",
+    "detail": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
+    "type": "out",
+    "updated": "2026-12-30T23:20Z"
+   },
    {
     "player": "Miles McBride",
     "status": "Out",
@@ -277,13 +256,6 @@
     "detail": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
     "type": "day-to-day",
     "updated": "2026-12-28T16:36Z"
-   },
-   {
-    "player": "Mohamed Diawara",
-    "status": "Out",
-    "detail": "Diawara (calf) has been ruled out for Sunday's game against the Nets.",
-    "type": "out",
-    "updated": "2026-12-26T21:39Z"
    }
   ],
   "Philadelphia 76ers": [
@@ -311,18 +283,18 @@
   ],
   "Phoenix Suns": [
    {
-    "player": "Dillon Brooks",
-    "status": "Out",
-    "detail": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
-    "type": "out",
-    "updated": "2026-12-24T00:34Z"
-   },
-   {
     "player": "Koa Peat",
     "status": "Out",
-    "detail": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
+    "detail": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers.",
     "type": "out",
-    "updated": "2026-12-24T00:29Z"
+    "updated": "2026-12-30T23:25Z"
+   },
+   {
+    "player": "Dillon Brooks",
+    "status": "Out",
+    "detail": "Brooks (knee) is out for Wednesday's game against the 76ers.",
+    "type": "out",
+    "updated": "2026-12-30T23:21Z"
    },
    {
     "player": "Mark Williams",
@@ -334,18 +306,11 @@
   ],
   "Toronto Raptors": [
    {
-    "player": "Nate Bittle",
-    "status": "Day-To-Day",
-    "detail": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T22:06Z"
-   },
-   {
     "player": "Immanuel Quickley",
-    "status": "Day-To-Day",
-    "detail": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
-    "type": "day-to-day",
-    "updated": "2026-12-29T21:31Z"
+    "status": "Out",
+    "detail": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
+    "type": "out",
+    "updated": "2026-12-30T23:04Z"
    },
    {
     "player": "Scottie Barnes",
@@ -605,6 +570,62 @@
    "player": "Kevin Durant",
    "from": "not listed",
    "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Chicago Bulls",
+   "player": "Zach Collins",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Chicago Bulls",
+   "player": "Nic Claxton",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Detroit Pistons",
+   "player": "Tolu Smith",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Detroit Pistons",
+   "player": "Jalen Duren",
+   "from": "Out",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Golden State Warriors",
+   "player": "Gary Payton II",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "New Orleans Pelicans",
+   "player": "Michael Porter Jr.",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Toronto Raptors",
+   "player": "Immanuel Quickley",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2026-12-30 19:27",
+   "team": "Toronto Raptors",
+   "player": "Nate Bittle",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }
