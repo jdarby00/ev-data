@@ -151,7 +151,10 @@
   "2026-12-31T00:18:00Z fclose@2026-12-31T00:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-31T00:48:00Z fclose@2026-12-31T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-31T00:58:00Z close@2026-12-31T00:58:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-31T01:20:00Z lcheck@2026-12-31T01:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
+  "2026-12-31T01:20:00Z lcheck@2026-12-31T01:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
+  "2026-12-31T01:23:05Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-31T01:23:05Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-31T01:23:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -253,5 +256,5 @@
    "ff2963ed6b": "38889b5425"
   }
  },
- "watch": "ea0a24666b378f0f38d95864d52a29ebd398bf9f"
+ "watch": "acec780fe08683f53e16863a8689ddab746ea10c"
 }
