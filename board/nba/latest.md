@@ -1,13 +1,11 @@
 # NBA board, 2026-12-30
 
-Slate updated 2026-12-30 19:27 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-30 20:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 16:15 Golden State Warriors: Gary Payton II not listed → Day-To-Day
-- 16:15 Philadelphia 76ers: Joel Embiid not listed → Out
 - 16:15 Philadelphia 76ers: LeBron James not listed → Out
 - 16:15 Philadelphia 76ers: Jaylen Brown Day-To-Day → removed from report
 - 16:40 Houston Rockets: Fred VanVleet not listed → Out
@@ -21,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:27 New Orleans Pelicans: Michael Porter Jr. Day-To-Day → Out
 - 19:27 Toronto Raptors: Immanuel Quickley Day-To-Day → Out
 - 19:27 Toronto Raptors: Nate Bittle Day-To-Day → removed from report
+- 20:44 Golden State Warriors: Will Richard Day-To-Day → removed from report
+- 20:44 Utah Jazz: Jaxson Hayes Day-To-Day → Out
 
 ## NO @ DET, 19:00 ET
 Line: DET -9.5, total 217.5 (Draft Kings).
@@ -149,7 +149,7 @@ Line: BOS -12.5, total 225.5 (DraftKings).
 | Jaylin Sellers | – | 17 (8.6) → 15.9 (5.1) | 10/6.6 → 6 (0–14) | 1.4/0.9 → 2 (0–5) | 2.8/2 → 2 (0–4) | 2.2/1.4 → 1 (0–3) | 10 (1–22) |
 
 ## PHI @ PHX, 21:00 ET
-Line: PHX -3.5, total 221.5 (DraftKings).
+Line: PHX -3.5, total 221.5 (Draft Kings).
 **PHI** (back-to-back). Out: LeBron James, Joel Embiid. Freed minutes: 64. Out all season so far (already in the lines): Ariel Hukporti.
 - Without Joel Embiid: Adem Bona min +8.2, pts +3.8, reb +2.9, ast +0.8 (n=9 vs 16)
 - Without LeBron James: Rayan Rupert min +8, pts +3, reb +2.2, ast +0.5 (n=3 vs 2)
@@ -191,7 +191,7 @@ Line: PHX -3.5, total 221.5 (DraftKings).
 | Luke Kennard | – | 15 (4.1) → 16.3 (8.6) | 3.6/6.6 → 5 (0–10) | 1.6/1.7 → 1 (0–4) | 1/1.4 → 1 (0–3) | 0.4/1.3 → 1 (0–2) | 8 (2–16) |
 
 ## NY @ UTAH, 21:00 ET
-Line: NY -5.5, total 224.5 (DraftKings).
+Line: NY -5.5, total 224.5 (Draft Kings).
 **NY** (2 rest days). Out: Miles McBride, Mohamed Diawara. Freed minutes: 29.1.
 - Without Miles McBride: Mikal Bridges min +8.4, pts +6.9, reb +0.9, ast +0.3 (n=11 vs 21)
 - Without Miles McBride: Jose Alvarado min +6.1, pts +5.3, reb +0.3, ast +0.2 (n=10 vs 14)
@@ -211,11 +211,11 @@ Line: NY -5.5, total 224.5 (DraftKings).
 | Mohamed Diawara | Out | 14 (6.1) | 4.6/3.1 | 2.2/1.9 | 0.8/1.1 | 1.4/0.7 | – |
 | Tyler Nickel | Day-To-Day | 4.2 (3.4) → 3.7 (0) | 1.2/1.2 → 1 (0–5) | 0/0 → 0 (0–2) | 0/0 → 0 (0–1) | 0.2/0.2 → 0 (0–1) | 1 (0–8) |
 
-**UTAH** (2 rest days). Out: Darryn Peterson, Jusuf Nurkic, Josh Green. Freed minutes: 71.6.
+**UTAH** (2 rest days). Out: Darryn Peterson, Jaxson Hayes, Jusuf Nurkic, Josh Green. Freed minutes: 94.9.
 - Without Jusuf Nurkic: Mo Bamba min +17, pts +7.5, reb +6.1, ast +0.9 (n=15 vs 4)
+- Without Jaxson Hayes: Mo Bamba min +16.8, pts +10.5, reb +2.1, ast +2 (n=4 vs 15)
 - Without Josh Green: Mo Bamba min -15.7, pts -7.4, reb -6.3, ast -0.7 (n=3 vs 16)
 - Without Jusuf Nurkic: Cam Thomas min +8.8, pts +8.2, reb -0.1, ast +1.9 (n=2 vs 10)
-- Without Jusuf Nurkic: Brice Sensabaugh min -7.7, pts -4.9, reb -0.7, ast -0.3 (n=21 vs 12)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -223,7 +223,7 @@ Line: NY -5.5, total 224.5 (DraftKings).
 | Keyonte George | – | 34.6 (3.8) → 35 (27.3) | 17/20.2 → 21 (11–31) | 3.4/3.7 → 3 (1–6) | 11.2/7.3 → 8 (4–14) | 1.2/2.2 → 2 (0–4) | 33 (19–47) |
 | Ace Bailey | – | 32 (4.6) → 31.2 (23.5) | 19.2/14.8 → 16 (8–26) | 5/5.4 → 5 (2–8) | 1.6/1.8 → 1 (0–3) | 2.8/1.8 → 2 (0–4) | 23 (12–35) |
 | Darryn Peterson | Out | 29 (7.9) | 12.2/15.6 | 2/4 | 4/3.9 | 0.8/1.6 | – |
-| Jaxson Hayes | Day-To-Day | 23.8 (4.1) → 23 (15.3) | 10.6/9.9 → 10 (3–17) | 5.6/6.2 → 5 (2–9) | 1.8/1.7 → 1 (0–3) | 0/0 → 0 (0–0) | 16 (7–27) |
+| Jaxson Hayes | Out | 23.8 (4.1) | 10.6/9.9 | 5.6/6.2 | 1.8/1.7 | 0/0 | – |
 | Svi Mykhailiuk | – | 22.2 (3.4) → 23.2 (15.6) | 6.2/6.9 → 8 (2–15) | 1.4/2.1 → 2 (0–4) | 1.4/1.6 → 1 (0–4) | 1.8/1.6 → 2 (0–4) | 12 (4–21) |
 | Jusuf Nurkic | Out | 21.2 (2.5) | 5.4/7.1 | 7.2/8 | 5.6/6.8 | 0.2/0.5 | – |
 | Jaren Jackson Jr. | – | 20 (6.9) → 21.4 (12.5) | 11.4/13.4 → 12 (5–22) | 5/4.5 → 4 (1–8) | 1.8/1.8 → 2 (0–4) | 0.8/1 → 1 (0–3) | 19 (8–32) |
@@ -232,7 +232,7 @@ Line: NY -5.5, total 224.5 (DraftKings).
 | Brice Sensabaugh | – | 19 (6.1) → 20.8 (12.7) | 8.8/11.6 → 11 (4–20) | 1.6/3.7 → 3 (1–6) | 1.2/1.6 → 1 (0–3) | 1.4/2 → 1 (0–4) | 15 (6–26) |
 
 ## HOU @ GS, 22:00 ET
-Line: HOU -4.5, total 220.5 (DraftKings).
+Line: HOU -4.5, total 219.5 (Draft Kings).
 **HOU** (back-to-back). Out: Kevin Durant, Fred VanVleet. Freed minutes: 62.9.
 - Without Fred VanVleet: Marcus Smart min +11.6, pts +8.4, reb +1.6, ast +1 (n=3 vs 23)
 - Without Fred VanVleet: Bogdan Bogdanovic min +6.4, pts +4.8, reb +0.3, ast +0.1 (n=5 vs 22)

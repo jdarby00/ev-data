@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_et": "2026-12-30 19:27",
+ "updated_et": "2026-12-30 20:44",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -25,7 +25,7 @@
    "home": "TOR",
    "away_name": "Washington Wizards",
    "home_name": "Toronto Raptors",
-   "state": "pre",
+   "state": "in",
    "spread_text": "TOR -7.5",
    "spread": -7.5,
    "total": 218.5,
@@ -39,7 +39,7 @@
    "home": "CHI",
    "away_name": "Boston Celtics",
    "home_name": "Chicago Bulls",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BOS -12.5",
    "spread": 12.5,
    "total": 225.5,
@@ -57,7 +57,7 @@
    "spread_text": "PHX -3.5",
    "spread": -3.5,
    "total": 221.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "NY -5.5",
    "spread": 5.5,
    "total": 224.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -84,8 +84,8 @@
    "state": "pre",
    "spread_text": "HOU -4.5",
    "spread": 4.5,
-   "total": 220.5,
-   "odds_source": "DraftKings",
+   "total": 219.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -140,6 +140,13 @@
   ],
   "Golden State Warriors": [
    {
+    "player": "Stephen Curry",
+    "status": "Out",
+    "detail": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+    "type": "out",
+    "updated": "2026-12-31T01:26Z"
+   },
+   {
     "player": "Gary Payton II",
     "status": "Out",
     "detail": "Payton (knee) is out for Wednesday's game against the Rockets.",
@@ -147,25 +154,11 @@
     "updated": "2026-12-30T23:49Z"
    },
    {
-    "player": "Will Richard",
-    "status": "Day-To-Day",
-    "detail": "Richard (back) is listed as questionable for Wednesday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T00:48Z"
-   },
-   {
     "player": "De'Anthony Melton",
     "status": "Out",
     "detail": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
     "type": "out",
     "updated": "2026-12-30T00:37Z"
-   },
-   {
-    "player": "Stephen Curry",
-    "status": "Out",
-    "detail": "Curry (knee) has been ruled out for Wednesday's game against Houston.",
-    "type": "out",
-    "updated": "2026-12-30T00:36Z"
    },
    {
     "player": "Anthony Davis",
@@ -237,18 +230,18 @@
   ],
   "New York Knicks": [
    {
+    "player": "Miles McBride",
+    "status": "Out",
+    "detail": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports.",
+    "type": "out",
+    "updated": "2026-12-31T01:18Z"
+   },
+   {
     "player": "Mohamed Diawara",
     "status": "Out",
     "detail": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
     "type": "out",
     "updated": "2026-12-30T23:20Z"
-   },
-   {
-    "player": "Miles McBride",
-    "status": "Out",
-    "detail": "McBride (groin) is out for Wednesday's game against the Jazz.",
-    "type": "out",
-    "updated": "2026-12-29T22:34Z"
    },
    {
     "player": "Tyler Nickel",
@@ -337,10 +330,10 @@
   "Utah Jazz": [
    {
     "player": "Jaxson Hayes",
-    "status": "Day-To-Day",
-    "detail": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
-    "type": "day-to-day",
-    "updated": "2026-12-30T18:33Z"
+    "status": "Out",
+    "detail": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
+    "type": "out",
+    "updated": "2026-12-31T01:09Z"
    },
    {
     "player": "Jusuf Nurkic",
@@ -626,6 +619,20 @@
    "player": "Nate Bittle",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 20:44",
+   "team": "Golden State Warriors",
+   "player": "Will Richard",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-30 20:44",
+   "team": "Utah Jazz",
+   "player": "Jaxson Hayes",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
