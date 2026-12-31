@@ -8,8 +8,10 @@
   "escreen_1040": "2026-12-31T15:40:04Z",
   "fclose:2026-12-31T18:00:00Z": "2026-12-31T17:48:00Z",
   "fclose:2026-12-31T20:00:00Z": "2026-12-31T19:48:00Z",
+  "fclose:2026-12-31T21:00:00Z": "2026-12-31T20:48:00Z",
   "fclose@2026-12-31T17:48:00Z": "2026-12-31T17:48:00Z",
   "fclose@2026-12-31T19:48:00Z": "2026-12-31T19:48:00Z",
+  "fclose@2026-12-31T20:48:00Z": "2026-12-31T20:48:00Z",
   "lab_0610": "2026-12-31T11:10:00Z",
   "lab_1435": "2026-12-31T19:35:01Z",
   "lcheck@2026-12-31T16:20:00Z": "2026-12-31T16:20:01Z",
@@ -89,11 +91,12 @@
   "2026-12-31T20:05:01Z lcheck@2026-12-31T20:05:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
   "2026-12-31T20:08:05Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-31T20:08:05Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
-  "2026-12-31T20:08:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-31T20:08:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-31T20:48:00Z fclose@2026-12-31T20:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-31T20:04:25Z",
+   "nba": "2026-12-31T20:44:41Z",
    "nhl": "2026-12-31T19:59:13Z"
   },
   "fired": "2026-12-31T19:59:13Z",
@@ -171,5 +174,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "7e92e41c62dac91ff157e49bee2919a681cad911"
+ "watch": "59cfe9b3cc4d8d4dcaedea3a2197934838517fae"
 }
