@@ -81,7 +81,10 @@
   "2026-12-31T19:25:01Z auto_1425: dispatched jdarby00/dk-odds auto.yml (HTTP 204)",
   "2026-12-31T19:35:01Z lab_1435: dispatched jdarby00/ev-data ops.yml lab (HTTP 204)",
   "2026-12-31T19:48:00Z fclose@2026-12-31T19:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-31T19:59:13Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
+  "2026-12-31T19:59:13Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
+  "2026-12-31T20:01:17Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
+  "2026-12-31T20:01:17Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
+  "2026-12-31T20:01:17Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -163,5 +166,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "8c77ddf2f7b45c1f0163fe1ec5cfe27da114da2e"
+ "watch": "64dccdc88aaf76101e635a415fbc4854b0ef3589"
 }
