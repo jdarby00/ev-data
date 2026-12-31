@@ -5,6 +5,7 @@
   "box_0520": "2026-12-31T10:20:00Z",
   "escreen_1040": "2026-12-31T15:40:04Z",
   "lab_0610": "2026-12-31T11:10:00Z",
+  "lcheck@2026-12-31T16:20:00Z": "2026-12-31T16:20:01Z",
   "record_0640": "2026-12-31T11:40:00Z",
   "sgo_1045": "2026-12-31T15:45:00Z"
  },
@@ -26,12 +27,13 @@
   "2026-12-31T15:51:07Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2026-12-31T15:51:07Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-31T15:51:07Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2026-12-31T15:55:18Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2026-12-31T15:55:18Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2026-12-31T16:20:01Z lcheck@2026-12-31T16:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-31T15:54:16Z",
-   "nhl": "2026-12-31T15:54:16Z"
+   "nba": "2026-12-31T16:19:40Z",
+   "nhl": "2026-12-31T16:19:40Z"
   },
   "seen": {
    "041581b4c0": "041581b4c0",
@@ -107,5 +109,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "f81f7f90a1a5aa5a92f9d3363cb74e2808a3f6b1"
+ "watch": "42a7a5f02e9abe481a6bdf03489721cdb5905ae8"
 }
