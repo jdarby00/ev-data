@@ -29,6 +29,7 @@
   "mscreen_1615": "2026-12-31T21:15:01Z",
   "news_1810": "2026-12-31T23:10:00Z",
   "recheck_1740": "2026-12-31T22:40:00Z",
+  "recheck_1820": "2026-12-31T23:20:00Z",
   "record_0640": "2026-12-31T11:40:00Z",
   "sgo_1045": "2026-12-31T15:45:00Z",
   "sgo_1620": "2026-12-31T21:20:07Z"
@@ -130,13 +131,14 @@
   "2026-12-31T22:43:04Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2026-12-31T22:43:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2026-12-31T22:48:01Z fclose@2026-12-31T22:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
-  "2026-12-31T23:10:00Z news_1810: dispatched jdarby00/dk-odds late-news.yml (HTTP 204)"
+  "2026-12-31T23:10:00Z news_1810: dispatched jdarby00/dk-odds late-news.yml (HTTP 204)",
+  "2026-12-31T23:20:00Z recheck_1820: dispatched jdarby00/ev-data ops.yml recheck (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2026-12-31T23:06:16Z",
-   "nfl": "2026-12-31T23:06:16Z",
-   "nhl": "2026-12-31T23:06:16Z"
+   "nba": "2026-12-31T23:16:06Z",
+   "nfl": "2026-12-31T23:16:06Z",
+   "nhl": "2026-12-31T23:16:06Z"
   },
   "fired": "2026-12-31T19:59:13Z",
   "seen": {
