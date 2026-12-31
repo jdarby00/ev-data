@@ -1,11 +1,17 @@
 # NBA board, 2026-12-31
 
-Slate updated 2026-12-31 05:20 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-31 12:55 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
+## Status changes today
+
+- 12:55 Charlotte Hornets: Grant Williams not listed → Out
+- 12:55 Indiana Pacers: T.J. McConnell not listed → Day-To-Day
+- 12:55 Los Angeles Lakers: Chris Manon not listed → Day-To-Day
+
 ## SA @ CHA, 13:00 ET
-Line: SA -8.5, total 206.5 (DraftKings).
+Line: SA -8.5, total 204.5 (DraftKings).
 **SA** (1 rest day). Out: De'Aaron Fox, Keldon Johnson. Freed minutes: 52.6. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +10.5, pts +5.9, reb +1.5, ast +0.4 (n=11 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +10.2, pts +1.8, reb +0.9, ast +1.5 (n=12 vs 3)
@@ -26,11 +32,11 @@ Line: SA -8.5, total 206.5 (DraftKings).
 | Luke Kornet | – | 16.2 (5.3) → 16.3 (8.6) | 4/3.7 → 4 (0–9) | 4.2/3.7 → 4 (1–8) | 0.8/1.1 → 1 (0–3) | 0/0 → 0 (0–0) | 10 (2–19) |
 | Ja'Kobi Gillespie | – | 15 (6.1) → 13.2 (5.2) | 3.8/3.1 → 4 (0–9) | 1.2/0.7 → 2 (0–4) | 2/1.2 → 1 (0–3) | 0.6/0.7 → 0 (0–2) | 7 (1–15) |
 
-**CHA** (1 rest day). Out: Coby White, Kon Knueppel. Freed minutes: 31.5.
+**CHA** (1 rest day). Out: Coby White, Grant Williams, Kon Knueppel. Freed minutes: 52.8.
 - Without Coby White: Dennis Schroder min +12.9, pts +6, reb +0.8, ast +2.9 (n=11 vs 10)
-- Without Coby White: Grant Williams min +6.9, pts +1.1, reb +1.5, ast +0.1 (n=4 vs 15)
-- Without Coby White: Royce O'Neale min -4.2, pts +0.5, reb -1, ast -0.5 (n=9 vs 11)
-- Without Coby White: Naz Reid min -4, pts -0.3, reb +0.1, ast +0.1 (n=10 vs 21)
+- Without Grant Williams: Sion James min +8.6, pts +2.5, reb -0.5, ast +1.1 (n=13 vs 17)
+- Without Grant Williams: Dennis Schroder min +8.3, pts +1, reb +1.5, ast +1.1 (n=9 vs 12)
+- Without Grant Williams: Liam McNeeley min +7.8, pts +3.5, reb +1.6, ast +0.6 (n=8 vs 3)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -41,13 +47,13 @@ Line: SA -8.5, total 206.5 (DraftKings).
 | Coby White | Out | 26.4 (6) | 19.4/18.1 | 2/2.5 | 3.8/4.2 | 2.4/2.4 | – |
 | Moussa Diabate | – | 25.8 (6) → 27.8 (19.7) | 7.4/9.9 → 8 (3–15) | 7/10 → 8 (4–14) | 2.2/2.3 → 2 (0–5) | 0/0 → 0 (0–0) | 19 (9–31) |
 | Ryan Kalkbrenner | – | 24.6 (6.2) → 21.5 (13.3) | 5.6/5 → 6 (1–12) | 5.6/5.3 → 5 (2–9) | 3.2/1.6 → 1 (0–3) | 0.2/0 → 0 (0–0) | 13 (5–23) |
-| Grant Williams | – | 23 (6) → 22.6 (14.6) | 8.8/7.9 → 8 (2–14) | 2.6/2.6 → 3 (1–6) | 0.6/0.7 → 1 (0–3) | 1.6/1.7 → 1 (0–4) | 12 (4–22) |
+| Grant Williams | Out | 23 (6) | 8.8/7.9 | 2.6/2.6 | 0.6/0.7 | 1.6/1.7 | – |
 | Christian Anderson | – | 22.4 (3.8) → 21.2 (13.5) | 8/7.3 → 8 (2–15) | 1.6/1.8 → 3 (1–5) | 3.2/2.5 → 2 (0–5) | 1.6/1.5 → 1 (0–3) | 13 (5–23) |
 | Sion James | – | 16.4 (6.3) → 16.5 (8.1) | 7.4/5 → 5 (0–10) | 2.8/3.3 → 2 (0–6) | 1.2/2.1 → 1 (0–3) | 1.2/0.8 → 1 (0–2) | 8 (2–17) |
 | Hannes Steinbach | – | 14 (6.8) → 12.2 (3.4) | 5.2/3.8 → 4 (0–10) | 5.6/4.4 → 3 (0–7) | 1/0.7 → 1 (0–3) | 0/0 → 0 (0–1) | 8 (0–17) |
 
 ## MIL @ ATL, 15:00 ET
-Line: ATL -10.5, total 228.5 (DraftKings).
+Line: ATL -10.5, total 229.5 (DraftKings).
 **MIL** (1 rest day). Out: Ryan Rollins, Jaime Jaquez Jr., Kyle Kuzma, Myles Turner. Freed minutes: 107.9.
 - Without Jaime Jaquez Jr.: Caris LeVert min +13.3, pts +2.8, reb +1.2, ast +0.5 (n=3 vs 8)
 - Without Myles Turner: Kel'el Ware min +10.6, pts +4.6, reb +2.2, ast +0.8 (n=15 vs 19)
@@ -169,11 +175,11 @@ Line: IND -2.5, total 217.5 (DraftKings).
 | Obi Toppin | – | 20.8 (2.4) → 20.3 (12.6) | 14.8/11.9 → 13 (5–22) | 3.8/4 → 4 (1–8) | 2/1.6 → 2 (0–5) | 3/1.8 → 2 (0–5) | 20 (9–32) |
 | Blake Wesley | – | 18.6 (7.1) → 15.7 (6.5) | 4.8/4.1 → 5 (0–12) | 2.4/2.1 → 2 (0–4) | 3/2 → 2 (0–5) | 0.8/0.6 → 0 (0–2) | 10 (2–19) |
 | Quenton Jackson | Out | 18.2 (4.1) | 8.2/9.1 | 2/3.2 | 1.4/2.6 | 0.6/1 | – |
-| T.J. McConnell | – | 15.8 (2.6) → 15.6 (7.9) | 6.2/7 → 7 (1–14) | 3/2.3 → 2 (0–5) | 5.6/4.6 → 4 (1–9) | 0/0.1 → 0 (0–1) | 14 (4–25) |
+| T.J. McConnell | Day-To-Day | 15.8 (2.6) → 15.6 (7.9) | 6.2/7 → 7 (1–14) | 3/2.3 → 2 (0–5) | 5.6/4.6 → 4 (1–9) | 0/0.1 → 0 (0–1) | 14 (4–25) |
 | Braden Smith | – | 13.2 (7.3) → 14.8 (5.3) | 2.8/4.2 → 4 (0–10) | 2/1.6 → 2 (0–5) | 3.2/3.2 → 2 (0–4) | 0.4/0.5 → 0 (0–2) | 8 (1–18) |
 
 ## DEN @ MIN, 16:00 ET
-Line: DEN -2.5, total 230.5 (DraftKings).
+Line: DEN -1.5, total 230.5 (DraftKings).
 **DEN** (2 rest days). Out: Rui Hachimura, Trevon Brazile, Derrick Jones Jr., Spencer Jones. Freed minutes: 90.7.
 - Without Spencer Jones: Bryce Hopkins min +13.3, pts +3.3, reb +3.1, ast +0.3 (n=9 vs 3)
 - Without Rui Hachimura: DeMar DeRozan min +9.8, pts +6.2, reb -0.8, ast +1 (n=23 vs 3)
@@ -257,7 +263,7 @@ Line: BKN -4.5, total 224.5 (DraftKings).
 | Leaky Black | Out | 13.8 (5.4) | 2.2/3.7 | 2.6/2.9 | 1.2/1.3 | 0/0.8 | – |
 
 ## LAL @ NO, 20:00 ET
-Line: LAL -12.5, total 226.5 (DraftKings).
+Line: LAL -10.5, total 226.5 (DraftKings).
 **LAL** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -291,7 +297,7 @@ Line: LAL -12.5, total 226.5 (DraftKings).
 | Bennedict Mathurin | – | 15 (6.5) → 16.1 (7.6) | 6.4/6.1 → 8 (2–16) | 1.2/1.7 → 2 (0–5) | 0.4/1.1 → 1 (0–3) | 0.6/0.5 → 0 (0–2) | 12 (3–22) |
 
 ## MIA @ OKC, 20:00 ET
-Line: OKC -2.5, total 229.5 (DraftKings).
+Line: OKC -2.5, total 227.5 (DraftKings).
 **MIA** (1 rest day). Out: none listed. Freed minutes: 0.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
