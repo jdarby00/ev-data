@@ -8,6 +8,7 @@
   "box_0520": "2026-12-31T10:20:00Z",
   "cbbscreen_1605": "2026-12-31T21:05:00Z",
   "escreen_1040": "2026-12-31T15:40:04Z",
+  "escreen_1620": "2026-12-31T21:20:00Z",
   "fclose:2026-12-31T18:00:00Z": "2026-12-31T17:48:00Z",
   "fclose:2026-12-31T20:00:00Z": "2026-12-31T19:48:00Z",
   "fclose:2026-12-31T21:00:00Z": "2026-12-31T20:48:00Z",
@@ -98,7 +99,8 @@
   "2026-12-31T20:48:00Z fclose@2026-12-31T20:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2026-12-31T20:50:00Z boosts_1550: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
   "2026-12-31T21:05:00Z cbbscreen_1605: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)",
-  "2026-12-31T21:15:01Z mscreen_1615: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)"
+  "2026-12-31T21:15:01Z mscreen_1615: dispatched jdarby00/ev-data ops.yml market-screen (HTTP 204)",
+  "2026-12-31T21:20:00Z escreen_1620: dispatched jdarby00/ev-data ops.yml espn-screen (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -180,5 +182,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "67d6797bace21565b683749146574b8e08d01465"
+ "watch": "a760baaaba376421a9607a1c9d7e32887d32f39f"
 }
