@@ -1,13 +1,11 @@
 # NBA board, 2026-12-30
 
-Slate updated 2026-12-30 20:44 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-30 22:01 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 16:15 Philadelphia 76ers: LeBron James not listed → Out
-- 16:15 Philadelphia 76ers: Jaylen Brown Day-To-Day → removed from report
 - 16:40 Houston Rockets: Fred VanVleet not listed → Out
 - 16:40 Houston Rockets: Alperen Sengun not listed → Day-To-Day
 - 16:40 Houston Rockets: Kevin Durant not listed → Out
@@ -21,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:27 Toronto Raptors: Nate Bittle Day-To-Day → removed from report
 - 20:44 Golden State Warriors: Will Richard Day-To-Day → removed from report
 - 20:44 Utah Jazz: Jaxson Hayes Day-To-Day → Out
+- 22:01 Houston Rockets: Tari Eason Day-To-Day → Out
+- 22:01 Houston Rockets: Alperen Sengun Day-To-Day → removed from report
 
 ## NO @ DET, 19:00 ET
 Line: DET -9.5, total 217.5 (Draft Kings).
@@ -232,21 +232,21 @@ Line: NY -5.5, total 224.5 (Draft Kings).
 | Brice Sensabaugh | – | 19 (6.1) → 20.8 (12.7) | 8.8/11.6 → 11 (4–20) | 1.6/3.7 → 3 (1–6) | 1.2/1.6 → 1 (0–3) | 1.4/2 → 1 (0–4) | 15 (6–26) |
 
 ## HOU @ GS, 22:00 ET
-Line: HOU -4.5, total 219.5 (Draft Kings).
-**HOU** (back-to-back). Out: Kevin Durant, Fred VanVleet. Freed minutes: 62.9.
+Line: HOU -5.5, total 222.5 (DraftKings).
+**HOU** (back-to-back). Out: Kevin Durant, Fred VanVleet, Tari Eason. Freed minutes: 87.2.
 - Without Fred VanVleet: Marcus Smart min +11.6, pts +8.4, reb +1.6, ast +1 (n=3 vs 23)
 - Without Fred VanVleet: Bogdan Bogdanovic min +6.4, pts +4.8, reb +0.3, ast +0.1 (n=5 vs 22)
 - Without Fred VanVleet: Reed Sheppard min +5.3, pts +1.5, reb +0.6, ast +1.4 (n=4 vs 25)
-- Without Fred VanVleet: Tari Eason min +5.2, pts +6.5, reb +0.5, ast +0.2 (n=5 vs 26)
+- Without Fred VanVleet: Isaiah Crawford min +4.2, pts +1.8, reb -0.3, ast +0 (n=4 vs 16)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Alperen Sengun | Day-To-Day | 36 (3.9) → 34.9 (27.2) | 28.4/23.2 → 24 (14–36) | 10.4/9.2 → 9 (5–15) | 6.2/7.2 → 6 (3–11) | 1.2/0.9 → 1 (0–2) | 40 (25–57) |
+| Alperen Sengun | – | 36 (3.9) → 34.9 (27.2) | 28.4/23.2 → 24 (14–36) | 10.4/9.2 → 9 (5–15) | 6.2/7.2 → 6 (3–11) | 1.2/0.9 → 1 (0–2) | 40 (25–57) |
 | Kevin Durant | Out | 32.6 (3.1) | 19.4/21.3 | 3/4.7 | 3.2/3.8 | 0.8/1.5 | – |
 | Amen Thompson | – | 32.4 (5.6) → 33 (25.4) | 13.2/16.5 → 15 (7–24) | 7/7 → 7 (3–12) | 3.6/3.3 → 4 (1–7) | 0.8/0.6 → 0 (0–2) | 27 (15–40) |
 | Fred VanVleet | Out | 29.2 (3.8) | 9.8/12 | 2.2/2.6 | 4/5.5 | 2.2/2.5 | – |
 | Jabari Smith Jr. | – | 25.4 (7.1) → 29.1 (19.8) | 11.8/14.9 → 13 (5–21) | 5.6/6.2 → 5 (2–10) | 1/1.8 → 1 (0–3) | 1.2/2.1 → 2 (0–4) | 20 (9–32) |
-| Tari Eason | Day-To-Day | 25.4 (4.8) → 25.6 (17.9) | 13.2/10.8 → 11 (4–19) | 5.8/5.8 → 6 (2–10) | 1.8/1.6 → 1 (0–3) | 2/1.3 → 1 (0–3) | 19 (9–30) |
+| Tari Eason | Out | 25.4 (4.8) | 13.2/10.8 | 5.8/5.8 | 1.8/1.6 | 2/1.3 | – |
 | Marcus Smart | – | 21 (5.2) → 21.9 (14.2) | 9.6/7.2 → 7 (2–14) | 2.4/2.6 → 2 (0–4) | 2.4/2.8 → 2 (0–5) | 2/1.3 → 1 (0–3) | 12 (4–21) |
 | Reed Sheppard | – | 19.4 (3.2) → 19.9 (12.2) | 9.6/9.2 → 10 (3–18) | 1.4/1.7 → 2 (0–4) | 1.6/2.3 → 2 (0–4) | 2.2/2.1 → 2 (0–5) | 14 (5–24) |
 | Julian Phillips | Day-To-Day | 3 (–) → 5 (0) | 3/3 → 1 (0–6) | 0/0 → 0 (0–2) | 0/0 → 0 (0–1) | 1/1 → 0 (0–1) | 2 (0–8) |
