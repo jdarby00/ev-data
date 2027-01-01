@@ -15,6 +15,7 @@
   "lcheck@2027-01-01T16:20:00Z": "2027-01-01T16:20:01Z",
   "lcheck@2027-01-01T18:20:00Z": "2027-01-01T18:20:00Z",
   "lcheck@2027-01-01T19:20:00Z": "2027-01-01T19:20:00Z",
+  "lcheck@2027-01-01T20:20:00Z": "2027-01-01T20:20:00Z",
   "record_0640": "2027-01-01T11:40:00Z",
   "sgo_1045": "2027-01-01T15:45:00Z"
  },
@@ -66,12 +67,13 @@
   "2027-01-01T19:45:01Z board_1445: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
   "2027-01-01T19:48:00Z fclose@2027-01-01T19:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2027-01-01T19:59:13Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
-  "2027-01-01T20:01:18Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2027-01-01T20:01:18Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2027-01-01T20:20:00Z lcheck@2027-01-01T20:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2027-01-01T20:00:17Z",
-   "nhl": "2027-01-01T19:59:13Z",
+   "nba": "2027-01-01T20:15:33Z",
+   "nhl": "2027-01-01T20:19:36Z",
    "soccer": "2027-01-01T19:59:13Z"
   },
   "fired": "2027-01-01T19:59:13Z",
