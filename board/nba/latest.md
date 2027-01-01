@@ -1,6 +1,6 @@
 # NBA board, 2027-01-01
 
-Slate updated 2027-01-01 13:14 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2027-01-01 14:06 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -13,7 +13,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 13:14 San Antonio Spurs: Stephon Castle not listed → Out
 
 ## SA @ WSH, 17:00 ET
-Line: SA -11.5, total 216.5 (DraftKings).
+Line: SA -12.5, total 216.5 (DraftKings).
 **SA** (back-to-back). Out: Stephon Castle, Julian Champagnie, De'Aaron Fox, Keldon Johnson. Freed minutes: 113.2. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +10.8, pts +5.1, reb +1.7, ast +0.4 (n=12 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +10.2, pts +1.8, reb +0.9, ast +1.5 (n=13 vs 3)
@@ -55,7 +55,7 @@ Line: SA -11.5, total 216.5 (DraftKings).
 | John Ukomadu | – | 15 (8.2) → 16.8 (6.3) | 5.5/5.5 → 6 (0–13) | 4.5/4.5 → 3 (1–7) | 1/1 → 1 (0–3) | 0.8/0.8 → 1 (0–2) | 11 (2–21) |
 
 ## ORL @ DET, 19:30 ET
-Line: DET -6.5, total 211.5 (DraftKings).
+Line: DET -6.5, total 212.5 (DraftKings).
 **ORL** (back-to-back). Out: Paolo Banchero, Franz Wagner, Goga Bitadze. Freed minutes: 88. Out all season so far (already in the lines): Noah Penda, Jonathan Isaac, Izaiyah Nelson.
 - Without Paolo Banchero: Nikola Vucevic min +12.9, pts +6, reb +3.8, ast +1.3 (n=28 vs 2)
 - Without Franz Wagner: Nikola Vucevic min +12.3, pts +5.5, reb +4.6, ast +1.8 (n=10 vs 20)
@@ -97,7 +97,7 @@ Line: DET -6.5, total 211.5 (DraftKings).
 | Ebuka Okorie | – | 16 (2.7) → 15.5 (7.8) | 9/6.9 → 7 (1–14) | 1.2/0.7 → 2 (0–4) | 2.2/1.4 → 1 (0–4) | 0.6/0.4 → 0 (0–2) | 10 (3–20) |
 
 ## LAC @ TOR, 19:30 ET
-Line: TOR -10.5, total 219.5 (DraftKings).
+Line: TOR -9.5, total 218.5 (DraftKings).
 **LAC** (back-to-back). Out: Baba Miller, Darius Garland. Freed minutes: 44.3. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Baba Miller: Cam Christie min +13.8, pts +2.5, reb +0.4, ast +1.5 (n=2 vs 13)
 - Without Darius Garland: Jalen Pickett min +13.4, pts +2.6, reb +1.6, ast +3.4 (n=4 vs 9)
@@ -106,7 +106,7 @@ Line: TOR -10.5, total 219.5 (DraftKings).
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Brandon Ingram | – | 29.6 (8.5) → 27.9 (17.1) | 12.8/15.8 → 15 (6–25) | 3.2/4.4 → 4 (1–7) | 2.8/3.9 → 3 (1–6) | 0.8/1.2 → 1 (0–3) | 22 (10–36) |
+| Brandon Ingram | – | 29.6 (8.5) → 29.4 (18.6) | 12.8/15.8 → 16 (7–26) | 3.2/4.4 → 4 (1–8) | 2.8/3.9 → 3 (1–6) | 0.8/1.2 → 1 (0–3) | 23 (11–37) |
 | Max Strus | – | 28.8 (6.4) → 26.8 (18.4) | 12/8.7 → 11 (4–19) | 6.4/4.5 → 5 (2–9) | 3/2.7 → 2 (0–5) | 2.4/2.1 → 2 (1–5) | 19 (9–31) |
 | Aaron Gordon | – | 26.8 (4.5) → 26.1 (18.4) | 14/10.8 → 13 (5–22) | 6.6/5.3 → 6 (2–10) | 3.6/2.6 → 3 (1–5) | 1/0.9 → 1 (0–3) | 22 (11–34) |
 | Kobe Sanders | – | 25.6 (4.9) → 23.7 (16) | 8.8/6.8 → 8 (2–14) | 2.2/2.2 → 2 (0–4) | 1.2/1.6 → 1 (0–3) | 2.6/1.4 → 1 (0–4) | 11 (4–20) |
@@ -127,10 +127,10 @@ Line: TOR -10.5, total 219.5 (DraftKings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Scottie Barnes | Out | 35 (3.3) | 29.8/28.1 | 7.4/6.8 | 6.6/5.5 | 0.2/0.9 | – |
-| RJ Barrett | – | 34.4 (4.7) → 32.8 (25.1) | 23.6/20.6 → 21 (12–32) | 5.2/5.9 → 5 (2–9) | 4.4/4.2 → 4 (1–7) | 1.4/1.4 → 1 (0–3) | 31 (18–45) |
-| Immanuel Quickley | Day-To-Day | 30 (4.6) → 29.7 (22) | 22/18 → 17 (9–27) | 3.4/3.8 → 3 (1–7) | 6.6/7.1 → 6 (3–10) | 2.6/2.5 → 2 (0–4) | 27 (15–41) |
+| RJ Barrett | – | 34.4 (4.7) → 34.3 (26.6) | 23.6/20.6 → 22 (12–33) | 5.2/5.9 → 5 (2–9) | 4.4/4.2 → 4 (2–7) | 1.4/1.4 → 1 (0–3) | 32 (19–47) |
+| Immanuel Quickley | Day-To-Day | 30 (4.6) → 31.2 (23.5) | 22/18 → 18 (9–28) | 3.4/3.8 → 4 (1–7) | 6.6/7.1 → 6 (3–11) | 2.6/2.5 → 2 (0–5) | 29 (16–42) |
 | Collin Murray-Boyles | – | 29.6 (5.4) → 27.7 (20) | 15.6/11.7 → 13 (5–21) | 9.2/6 → 7 (3–12) | 3.4/2.2 → 3 (1–5) | 0.8/0.6 → 0 (0–2) | 23 (12–35) |
-| Ja'Kobe Walter | – | 29.4 (5.6) → 28.3 (20.6) | 6.6/10.8 → 9 (3–15) | 2.2/3.6 → 3 (1–5) | 1.2/2 → 1 (0–3) | 1.4/2.1 → 2 (0–4) | 13 (5–22) |
+| Ja'Kobe Walter | – | 29.4 (5.6) → 29.8 (22.1) | 6.6/10.8 → 9 (3–16) | 2.2/3.6 → 3 (1–6) | 1.2/2 → 1 (0–3) | 1.4/2.1 → 2 (0–4) | 14 (6–23) |
 | Jamal Shead | – | 26.4 (5.9) → 25.7 (17.7) | 8.2/7.8 → 8 (2–14) | 3.4/1.9 → 2 (0–5) | 5.4/5.9 → 6 (2–10) | 0.4/0.8 → 1 (0–2) | 16 (7–26) |
 | Kawhi Leonard | Out | 26 (2) | 19.5/19.5 | 7.5/7.5 | 1.5/1.5 | 2/2 | – |
 | Jakob Poeltl | Day-To-Day | 25.8 (5.4) → 27.2 (19.5) | 15.2/11 → 13 (5–21) | 7.2/7.5 → 7 (4–12) | 1.4/1.8 → 2 (0–4) | 0/0 → 0 (0–0) | 22 (11–35) |
