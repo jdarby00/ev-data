@@ -24,6 +24,7 @@
   "lcheck@2027-01-01T19:20:00Z": "2027-01-01T19:20:00Z",
   "lcheck@2027-01-01T20:20:00Z": "2027-01-01T20:20:00Z",
   "lcheck@2027-01-01T21:20:00Z": "2027-01-01T21:20:03Z",
+  "news_1810": "2027-01-01T23:10:00Z",
   "recheck_1740": "2027-01-01T22:40:02Z",
   "record_0640": "2027-01-01T11:40:00Z",
   "sgo_1045": "2027-01-01T15:45:00Z",
@@ -118,11 +119,12 @@
   "2027-01-01T22:45:11Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2027-01-01T22:45:11Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2027-01-01T22:45:11Z push tests: dispatched jdarby00/ev-data ops.yml tests (HTTP 204)",
-  "2027-01-01T23:08:32Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)"
+  "2027-01-01T23:08:32Z push ledger-import: dispatched jdarby00/ev-data ops.yml ledger-import (HTTP 204)",
+  "2027-01-01T23:10:00Z news_1810: dispatched jdarby00/dk-odds late-news.yml (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2027-01-01T23:04:30Z",
+   "nba": "2027-01-01T23:09:35Z",
    "nhl": "2027-01-01T22:58:26Z",
    "soccer": "2027-01-01T19:59:13Z"
   },
@@ -202,5 +204,5 @@
    "fef3ad564e": "fef3ad564e"
   }
  },
- "watch": "cd1111a6507a4db275455f452a4a63d7647e33e8"
+ "watch": "38a4497664d2221b66604f713b84c80854e4bea6"
 }
