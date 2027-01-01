@@ -64,15 +64,16 @@
   "2027-01-01T19:25:00Z auto_1425: dispatched jdarby00/dk-odds auto.yml (HTTP 204)",
   "2027-01-01T19:35:01Z lab_1435: dispatched jdarby00/ev-data ops.yml lab (HTTP 204)",
   "2027-01-01T19:45:01Z board_1445: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
-  "2027-01-01T19:48:00Z fclose@2027-01-01T19:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
+  "2027-01-01T19:48:00Z fclose@2027-01-01T19:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
+  "2027-01-01T19:59:13Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2027-01-01T19:45:01Z",
-   "nhl": "2027-01-01T19:44:13Z",
-   "soccer": "2027-01-01T19:44:13Z"
+   "nba": "2027-01-01T19:55:10Z",
+   "nhl": "2027-01-01T19:59:13Z",
+   "soccer": "2027-01-01T19:59:13Z"
   },
-  "fired": "2027-01-01T19:07:04Z",
+  "fired": "2027-01-01T19:59:13Z",
   "seen": {
    "09e31ea771": "09e31ea771",
    "0f2123e746": "0f2123e746",
@@ -80,7 +81,7 @@
    "66e73e21f0": "66e73e21f0",
    "7a32a6fd10": "2422f7536a",
    "8d2d408205": "ebfe3c4d3e",
-   "8d7ea50274": "6b82e5fc14",
+   "8d7ea50274": "a1faad3691",
    "9d69bc1286": "9d69bc1286",
    "a370ba95f8": "bc19c0212a",
    "b0be7a6c3c": "b0be7a6c3c",
@@ -90,5 +91,5 @@
    "f92437aa0c": "83260a5d0d"
   }
  },
- "watch": "44c18268e4b2caa06176aae56277b6feac95c6a0"
+ "watch": "fb9bb4600ae57a3ed1a520d23a31d464a566bb9f"
 }
