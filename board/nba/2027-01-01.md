@@ -1,6 +1,6 @@
 # NBA board, 2027-01-01
 
-Slate updated 2027-01-01 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2027-01-01 16:15 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -14,6 +14,7 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 14:45 Boston Celtics: Devin Carter Day-To-Day → Out
 - 14:45 Boston Celtics: Mitchell Robinson Day-To-Day → Out
 - 14:45 Boston Celtics: Jayson Tatum Day-To-Day → Out
+- 16:15 Washington Wizards: Alex Sarr Day-To-Day → removed from report
 
 ## SA @ WSH, 17:00 ET
 Line: SA -11.5, total 216.5 (DraftKings).
@@ -49,7 +50,7 @@ Line: SA -11.5, total 216.5 (DraftKings).
 | Kyshawn George | Out | 33.6 (2.8) | 18.8/17.6 | 3.6/4.7 | 3.2/4.2 | 2/2.4 | – |
 | Trae Young | – | 33.4 (1.7) → 31.3 (23.6) | 17/17.4 → 18 (9–28) | 3.6/2.7 → 2 (1–5) | 9.8/9.1 → 9 (5–15) | 2.2/2.4 → 2 (0–5) | 30 (17–44) |
 | AJ Dybantsa | – | 33.2 (1.7) → 32.1 (24.4) | 19.4/17.3 → 15 (7–24) | 5/7 → 6 (2–10) | 3.8/3.2 → 3 (1–6) | 0.4/1 → 1 (0–2) | 24 (13–36) |
-| Alex Sarr | Day-To-Day | 30.6 (4) → 27.8 (20.1) | 15/11.1 → 14 (7–23) | 5.4/6.1 → 6 (3–10) | 1/1.5 → 2 (0–4) | 2.6/1.4 → 1 (0–4) | 22 (11–35) |
+| Alex Sarr | – | 30.6 (4) → 27.8 (20.1) | 15/11.1 → 14 (7–23) | 5.4/6.1 → 6 (3–10) | 1/1.5 → 2 (0–4) | 2.6/1.4 → 1 (0–4) | 22 (11–35) |
 | Will Riley | Day-To-Day | 27.6 (7.1) → 25.3 (16.1) | 10.6/5.4 → 10 (4–18) | 3.4/1.5 → 3 (1–6) | 2/0.8 → 2 (0–4) | 1.4/0.7 → 1 (0–3) | 15 (6–26) |
 | Bilal Coulibaly | – | 24 (4.8) → 23.3 (15.6) | 6.8/6.4 → 8 (2–14) | 2.4/3.4 → 3 (1–6) | 1.8/0.9 → 2 (0–4) | 1/0.7 → 1 (0–2) | 13 (5–22) |
 | Tre Johnson | – | 21.2 (5.9) → 20.5 (12.7) | 10/8.4 → 10 (3–17) | 2.4/1.8 → 2 (0–5) | 2.2/1.1 → 2 (0–4) | 2/1.5 → 2 (0–4) | 14 (5–24) |
@@ -100,7 +101,7 @@ Line: DET -6.5, total 213.5 (DraftKings).
 | Ebuka Okorie | – | 16 (2.7) → 15.5 (7.8) | 9/6.9 → 7 (1–14) | 1.2/0.7 → 2 (0–4) | 2.2/1.4 → 1 (0–4) | 0.6/0.4 → 0 (0–2) | 10 (3–20) |
 
 ## LAC @ TOR, 19:30 ET
-Line: TOR -9.5, total 218.5 (DraftKings).
+Line: TOR -9.5, total 217.5 (DraftKings).
 **LAC** (back-to-back). Out: Baba Miller, Darius Garland. Freed minutes: 44.3. Out all season so far (already in the lines): Bradley Beal, Jordan Miller.
 - Without Baba Miller: Cam Christie min +13.8, pts +2.5, reb +0.4, ast +1.5 (n=2 vs 13)
 - Without Darius Garland: Jalen Pickett min +13.4, pts +2.6, reb +1.6, ast +3.4 (n=4 vs 9)
@@ -216,7 +217,7 @@ Line: HOU -13.5, total 219.5 (DraftKings).
 | Julian Phillips | Day-To-Day | 3 (–) → 5 (0) | 3/3 → 1 (0–6) | 0/0 → 0 (0–2) | 0/0 → 0 (0–1) | 1/1 → 0 (0–1) | 2 (0–8) |
 
 ## BOS @ UTAH, 21:30 ET
-Line: BOS -7.5, total 223.5 (DraftKings).
+Line: BOS -8.5, total 224.5 (DraftKings).
 **BOS** (1 rest day). Out: Jayson Tatum, Mitchell Robinson, Devin Carter. Freed minutes: 61.
 - Without Devin Carter: Mike Conley min -9.4, pts -6.5, reb -2.1, ast -3.1 (n=10 vs 3)
 - Without Jayson Tatum: Ron Harper Jr. min +8.7, pts +1.8, reb +0.3, ast +0.7 (n=2 vs 18)
