@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "updated_et": "2026-12-31 19:28",
+ "updated_et": "2026-12-31 20:56",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -81,7 +81,7 @@
    "home": "SAC",
    "away_name": "Brooklyn Nets",
    "home_name": "Sacramento Kings",
-   "state": "in",
+   "state": "post",
    "spread_text": "BKN -5.5",
    "spread": 5.5,
    "total": 224.5,
@@ -95,7 +95,7 @@
    "home": "NO",
    "away_name": "Los Angeles Lakers",
    "home_name": "New Orleans Pelicans",
-   "state": "pre",
+   "state": "in",
    "spread_text": "LAL -11.5",
    "spread": 11.5,
    "total": 225.5,
@@ -109,7 +109,7 @@
    "home": "OKC",
    "away_name": "Miami Heat",
    "home_name": "Oklahoma City Thunder",
-   "state": "pre",
+   "state": "in",
    "spread_text": "OKC -2.5",
    "spread": -2.5,
    "total": 226.5,
@@ -126,7 +126,7 @@
    "state": "pre",
    "spread_text": "NY -1.5",
    "spread": 1.5,
-   "total": 214.5,
+   "total": 215.5,
    "odds_source": "DraftKings",
    "season_type": 2
   }
@@ -403,16 +403,16 @@
    {
     "player": "Herbert Jones",
     "status": "Out",
-    "detail": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers.",
+    "detail": "Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
     "type": "out",
-    "updated": "2027-01-01T00:20Z"
+    "updated": "2027-01-01T00:23Z"
    },
    {
     "player": "Michael Porter Jr.",
     "status": "Out",
-    "detail": "Porter (illness) is questionable for Thursday's game against the Lakers.",
+    "detail": "Porter (illness) has been ruled out for Thursday's game against the Lakers.",
     "type": "out",
-    "updated": "2027-01-01T00:18Z"
+    "updated": "2027-01-01T00:19Z"
    },
    {
     "player": "Zion Williamson",
@@ -420,13 +420,6 @@
     "detail": "Williamson (lower back pain) is out for Thursday's game against the Lakers.",
     "type": "out",
     "updated": "2026-12-31T19:09Z"
-   },
-   {
-    "player": "Saddiq Bey",
-    "status": "Day-To-Day",
-    "detail": "Bey (illness) is questionable for Thursday's game against the Lakers.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T19:06Z"
    }
   ],
   "New York Knicks": [
@@ -548,6 +541,13 @@
    }
   ],
   "Phoenix Suns": [
+   {
+    "player": "Dejounte Murray",
+    "status": "Out",
+    "detail": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
+    "type": "out",
+    "updated": "2027-01-01T01:13Z"
+   },
    {
     "player": "Koa Peat",
     "status": "Out",
@@ -820,6 +820,20 @@
    "player": "Jalen Brunson",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-31 20:56",
+   "team": "New Orleans Pelicans",
+   "player": "Saddiq Bey",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2026-12-31 20:56",
+   "team": "Phoenix Suns",
+   "player": "Dejounte Murray",
+   "from": "not listed",
+   "to": "Out"
   }
  ]
 }

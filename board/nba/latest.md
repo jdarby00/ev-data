@@ -1,13 +1,11 @@
 # NBA board, 2026-12-31
 
-Slate updated 2026-12-31 19:28 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2026-12-31 20:56 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 16:32 New Orleans Pelicans: Zion Williamson not listed → Out
-- 16:32 New York Knicks: Landry Shamet not listed → Out
 - 16:32 New York Knicks: Jalen Brunson not listed → Day-To-Day
 - 16:32 New York Knicks: OG Anunoby not listed → Out
 - 16:32 Sacramento Kings: De'Andre Hunter Day-To-Day → Out
@@ -21,6 +19,8 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:28 New Orleans Pelicans: Herbert Jones Day-To-Day → Out
 - 19:28 New Orleans Pelicans: Michael Porter Jr. Day-To-Day → Out
 - 19:28 New York Knicks: Jalen Brunson Day-To-Day → removed from report
+- 20:56 New Orleans Pelicans: Saddiq Bey Day-To-Day → removed from report
+- 20:56 Phoenix Suns: Dejounte Murray not listed → Out
 
 ## SA @ CHA, 13:00 ET
 Line: SA -8.5, total 204.5 (DraftKings).
@@ -300,7 +300,7 @@ Line: LAL -11.5, total 225.5 (DraftKings).
 | Jeremiah Fears | – | 33.2 (4.5) → 30 (22.3) | 15.4/14.9 → 14 (6–22) | 4/4.5 → 4 (1–7) | 4.8/5.2 → 4 (1–7) | 0.4/1 → 1 (0–2) | 22 (11–34) |
 | Michael Porter Jr. | Out | 29.2 (4.2) | 12.6/19 | 7.8/6.9 | 2.6/1.9 | 1.2/3 | – |
 | Jalen Green | – | 28.6 (4.6) → 26.8 (19.1) | 15.8/14.1 → 16 (8–26) | 1.6/3.3 → 3 (1–5) | 1.6/2.9 → 2 (0–5) | 1.6/1.4 → 2 (0–4) | 21 (11–33) |
-| Saddiq Bey | Day-To-Day | 24.4 (4.8) → 25.6 (17.9) | 14/14.3 → 14 (6–23) | 4.6/4.4 → 4 (2–8) | 1.4/2.3 → 2 (0–4) | 2/2 → 2 (0–4) | 20 (10–32) |
+| Saddiq Bey | – | 24.4 (4.8) → 25.6 (17.9) | 14/14.3 → 14 (6–23) | 4.6/4.4 → 4 (2–8) | 1.4/2.3 → 2 (0–4) | 2/2 → 2 (0–4) | 20 (10–32) |
 | Derik Queen | – | 19.4 (4.2) → 20.6 (12.9) | 7.6/11 → 9 (3–16) | 6.8/7.1 → 6 (3–11) | 3.8/2.3 → 3 (1–6) | 0.2/0.4 → 0 (0–1) | 19 (8–31) |
 | Bryce McGowens | – | 17.8 (6.5) → 18.4 (9.9) | 2.6/5.8 → 5 (1–11) | 1.8/1.6 → 2 (0–4) | 0.6/1 → 1 (0–3) | 0/0.7 → 0 (0–2) | 8 (2–16) |
 | Jaron Pierre Jr. | – | 17.6 (8.3) → 15.5 (5) | 7.8/6.1 → 5 (0–12) | 2.8/2.6 → 3 (0–6) | 0.2/0.1 → 1 (0–2) | 1.6/1.3 → 1 (0–3) | 9 (1–19) |
@@ -351,7 +351,7 @@ Line: OKC -2.5, total 226.5 (DraftKings).
 | Cason Wallace | Out | 16.3 (7.6) | 6.3/6.3 | 2.3/2.3 | 1.3/1.3 | 1/1 | – |
 
 ## NY @ PHX, 21:00 ET
-Line: NY -1.5, total 214.5 (DraftKings).
+Line: NY -1.5, total 215.5 (DraftKings).
 **NY** (back-to-back). Out: OG Anunoby, Landry Shamet, Miles McBride, Mohamed Diawara. Freed minutes: 90.7.
 - Without Landry Shamet: Dalton Knecht min +10.5, pts +0.5, reb +2, ast -0.2 (n=2 vs 8)
 - Without Landry Shamet: Jose Alvarado min +10.2, pts +4.2, reb +0.9, ast -0.2 (n=4 vs 21)
@@ -371,11 +371,11 @@ Line: NY -1.5, total 214.5 (DraftKings).
 | Mohamed Diawara | Out | 14 (6.1) | 4.6/3.1 | 2.2/1.9 | 0.8/1.1 | 1.4/0.7 | – |
 | Tyler Nickel | Day-To-Day | 4.2 (3.4) → 3.7 (0) | 1.2/1.2 → 1 (0–5) | 0/0 → 0 (0–2) | 0/0 → 0 (0–1) | 0.2/0.2 → 0 (0–1) | 1 (0–8) |
 
-**PHX** (back-to-back). Out: Dillon Brooks, Koa Peat. Freed minutes: 33.5. Out all season so far (already in the lines): Mark Williams.
+**PHX** (back-to-back). Out: Dillon Brooks, Dejounte Murray, Koa Peat. Freed minutes: 60.7. Out all season so far (already in the lines): Mark Williams.
 - Without Koa Peat: Jamaree Bouyea min +10.9, pts +3, reb +1.3, ast +1.3 (n=7 vs 11)
 - Without Dillon Brooks: Jamaree Bouyea min +8.7, pts +2.5, reb +0.4, ast -0.1 (n=4 vs 14)
+- Without Dejounte Murray: Jamaree Bouyea min -7.1, pts -2.9, reb -0.9, ast -0.8 (n=9 vs 9)
 - Without Dillon Brooks: Miles Bridges min +6.8, pts +5.1, reb -1.2, ast -0.6 (n=6 vs 27)
-- Without Dillon Brooks: Ryan Dunn min +5.8, pts +1.9, reb +0.9, ast +0.4 (n=6 vs 27)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
@@ -384,7 +384,7 @@ Line: NY -1.5, total 214.5 (DraftKings).
 | Dillon Brooks | Out | 27.8 (7.6) | 22.2/17.3 | 2.4/3.4 | 2/2.3 | 2.2/2 | – |
 | Collin Gillespie | – | 26 (4.8) → 26.1 (18.4) | 15/10.9 → 13 (5–21) | 2.4/3.1 → 3 (1–6) | 4.6/3.9 → 4 (1–7) | 3.6/2.4 → 3 (1–5) | 20 (10–31) |
 | Jordan Goodwin | – | 24.8 (3.4) → 24 (16.3) | 7/7.6 → 8 (2–14) | 4.8/4.5 → 5 (2–8) | 2/2.6 → 2 (0–4) | 1.6/1.7 → 1 (0–3) | 15 (6–24) |
-| Dejounte Murray | – | 24.2 (5.2) → 25 (17.3) | 12.4/12.2 → 13 (5–22) | 2/3.6 → 3 (1–6) | 3.6/3.7 → 4 (2–8) | 1.2/0.9 → 1 (0–3) | 21 (10–33) |
+| Dejounte Murray | Out | 24.2 (5.2) | 12.4/12.2 | 2/3.6 | 3.6/3.7 | 1.2/0.9 | – |
 | Ryan Dunn | – | 22.2 (3.5) → 21.2 (13.5) | 6.8/4.5 → 6 (1–11) | 4.6/4.1 → 4 (2–8) | 1.4/1.2 → 1 (0–3) | 0.6/0.6 → 1 (0–2) | 12 (4–21) |
 | Oso Ighodaro | – | 22 (5.3) → 21 (13.3) | 4/5.4 → 5 (1–10) | 4.6/4.8 → 4 (2–8) | 1.8/2.8 → 2 (0–4) | 0/0 → 0 (0–0) | 11 (4–20) |
 | Khaman Maluach | – | 21.2 (4.4) → 20.8 (13.1) | 4/7.4 → 6 (1–11) | 6.8/6.6 → 6 (3–11) | 0.6/0.8 → 0 (0–1) | 0/0.1 → 0 (0–1) | 13 (5–23) |
