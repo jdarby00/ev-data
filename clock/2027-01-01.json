@@ -5,6 +5,7 @@
   "autocard_1150": "2027-01-01T16:50:00Z",
   "board_1405": "2027-01-01T19:05:00Z",
   "board_1445": "2027-01-01T19:45:01Z",
+  "board_1615": "2027-01-01T21:15:00Z",
   "boosts_1040": "2027-01-01T15:40:00Z",
   "boosts_1550": "2027-01-01T20:50:00Z",
   "box_0520": "2027-01-01T10:20:00Z",
@@ -75,11 +76,12 @@
   "2027-01-01T20:23:04Z hand-over to a fresh clock run",
   "2027-01-01T20:23:48Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2027-01-01T20:50:00Z boosts_1550: dispatched jdarby00/ev-data ops.yml boosts (HTTP 204)",
-  "2027-01-01T21:05:00Z cbbscreen_1605: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)"
+  "2027-01-01T21:05:00Z cbbscreen_1605: dispatched jdarby00/ev-data ops.yml market-screen (cbb) (HTTP 204)",
+  "2027-01-01T21:15:00Z board_1615: dispatched jdarby00/ev-data nba.yml (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2027-01-01T21:01:10Z",
+   "nba": "2027-01-01T21:11:07Z",
    "nhl": "2027-01-01T20:55:06Z",
    "soccer": "2027-01-01T19:59:13Z"
   },
@@ -101,5 +103,5 @@
    "f92437aa0c": "83260a5d0d"
   }
  },
- "watch": "8eee6c23696ee96d4ab614dcb5f6703dcedb1bcd"
+ "watch": "8a98d49fb5f04fc8a06943c56f1b63deaf042320"
 }
