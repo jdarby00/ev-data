@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "built_at": "2026-12-31T23:57:32Z",
+ "built_at": "2026-12-31T23:59:53Z",
  "code_card": [
   {
    "lane": "likely",
@@ -162,7 +162,7 @@
    "min_price_boost50": 279,
    "boost_needed": "50% only",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-31T23:57:31Z",
+   "first_shown": "2026-12-31T23:59:53Z",
    "changed": ""
   }
  ],
@@ -190,6 +190,39 @@
    "decimal": 3.3,
    "edge": 0.0646,
    "gate_evidence": "cleared 5 of 14 this season, 2 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nba",
+   "game": "NY @ PHX",
+   "start_utc": "2027-01-01T02:00Z",
+   "event_id": "401910234",
+   "kind": "prop",
+   "player": "Josh Hart",
+   "team": "NY",
+   "stat": "reb",
+   "line": 7.5,
+   "side": "over",
+   "bet": "Josh Hart over 7.5 rebounds",
+   "book": "fanduel",
+   "price": 110,
+   "p": 0.4926,
+   "p_mkt": 0.4716,
+   "p_model": 0.6813,
+   "basis": "market 47% (8 books), board 68%",
+   "flags": [
+    "minutes adj +6.1 min, mean +1.4",
+    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
+   ],
+   "tier": "Value",
+   "decimal": 2.1,
+   "edge": 0.0345,
+   "rec_n": 28,
+   "rec_rate": 0.357,
+   "rec_last10": 0.3,
+   "min_floor": 1.03,
+   "gate_evidence": "cleared 10 of 28 this season, 3 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 33; minutes tonight +6.1 (minutes moved: straight only, after a role check)",
    "parlay_ok": false
   }
  ],
@@ -382,9 +415,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 80%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "anchor_only": true,
    "tier": "Best bet",
@@ -1029,9 +1060,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 75%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "anchor_only": true,
    "tier": "Best bet",
@@ -1331,9 +1360,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 70%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "tier": "Best bet",
    "decimal": 1.424,
@@ -1427,16 +1454,16 @@
    "bet": "Dejounte Murray under 1.5 threes",
    "book": "fanduel",
    "price": -225,
-   "p": 0.6586,
-   "p_mkt": 0.654,
+   "p": 0.6584,
+   "p_mkt": 0.6538,
    "p_model": 0.6997,
-   "basis": "market 65% (4 books), board 70%",
+   "basis": "market 65% (5 books), board 70%",
    "flags": [
     "minutes adj -4.0 min, mean -0.2"
    ],
    "tier": "Best bet",
    "decimal": 1.444,
-   "edge": -0.049,
+   "edge": -0.0493,
    "rec_n": 20,
    "rec_rate": 0.85,
    "rec_last10": 0.9,
@@ -1556,17 +1583,17 @@
    "bet": "Jeremiah Fears under 1.5 threes",
    "book": "fanduel",
    "price": -215,
-   "p": 0.6532,
-   "p_mkt": 0.6368,
+   "p": 0.6535,
+   "p_mkt": 0.6371,
    "p_model": 0.8011,
-   "basis": "market 64% (8 books), board 80%",
+   "basis": "market 64% (7 books), board 80%",
    "flags": [
     "minutes adj -5.2 min, mean -0.1",
     "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
    ],
    "tier": "Best bet",
    "decimal": 1.465,
-   "edge": -0.0431,
+   "edge": -0.0426,
    "rec_n": 35,
    "rec_rate": 0.686,
    "rec_last10": 0.6,
@@ -1954,9 +1981,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 68%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "tier": "Straight",
    "decimal": 1.476,
@@ -2268,6 +2293,39 @@
   {
    "lane": "likely",
    "sport": "nba",
+   "game": "NY @ PHX",
+   "start_utc": "2027-01-01T02:00Z",
+   "event_id": "401910234",
+   "kind": "prop",
+   "player": "Jalen Brunson",
+   "team": "NY",
+   "stat": "tpm",
+   "line": 2.5,
+   "side": "under",
+   "bet": "Jalen Brunson under 2.5 threes",
+   "book": "draftkings",
+   "price": -178,
+   "p": 0.6186,
+   "p_mkt": 0.6081,
+   "p_model": 0.713,
+   "basis": "market 61% (6 books), board 71%",
+   "flags": [
+    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
+   ],
+   "tier": "Straight",
+   "decimal": 1.562,
+   "edge": -0.0337,
+   "rec_n": 32,
+   "rec_rate": 0.625,
+   "rec_last10": 0.9,
+   "min_floor": 1.01,
+   "gate_evidence": "cleared 20 of 32 this season, 9 of 10 in the last 10; minutes 36 a game, fewest in the last 5: 36",
+   "parlay_ok": true,
+   "team_spread": 1.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nba",
    "game": "MIA @ OKC",
    "start_utc": "2027-01-01T01:00Z",
    "event_id": "401910233",
@@ -2346,55 +2404,21 @@
    "bet": "Josh Hart under 1.5 steals",
    "book": "draftkings",
    "price": -169,
-   "p": 0.6179,
-   "p_mkt": 0.6179,
+   "p": 0.6148,
+   "p_mkt": 0.6148,
    "p_model": null,
-   "basis": "market 62% (3 books)",
+   "basis": "market 61% (3 books)",
    "flags": [
     "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
    ],
    "tier": "Straight",
    "decimal": 1.592,
-   "edge": -0.0163,
+   "edge": -0.0212,
    "rec_n": 28,
    "rec_rate": 0.679,
    "rec_last10": 0.8,
    "min_floor": 1.03,
    "gate_evidence": "cleared 19 of 28 this season, 8 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 33",
-   "parlay_ok": true,
-   "team_spread": 1.5
-  },
-  {
-   "lane": "likely",
-   "sport": "nba",
-   "game": "NY @ PHX",
-   "start_utc": "2027-01-01T02:00Z",
-   "event_id": "401910234",
-   "kind": "prop",
-   "player": "Jalen Brunson",
-   "team": "NY",
-   "stat": "tpm",
-   "line": 2.5,
-   "side": "under",
-   "bet": "Jalen Brunson under 2.5 threes",
-   "book": "draftkings",
-   "price": -178,
-   "p": 0.6156,
-   "p_mkt": 0.6048,
-   "p_model": 0.713,
-   "basis": "market 60% (6 books), board 71%",
-   "flags": [
-    "status Day-To-Day",
-    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
-   ],
-   "tier": "Straight",
-   "decimal": 1.562,
-   "edge": -0.0384,
-   "rec_n": 32,
-   "rec_rate": 0.625,
-   "rec_last10": 0.9,
-   "min_floor": 1.01,
-   "gate_evidence": "cleared 20 of 32 this season, 9 of 10 in the last 10; minutes 36 a game, fewest in the last 5: 36",
    "parlay_ok": true,
    "team_spread": 1.5
   },
@@ -2501,6 +2525,40 @@
    "start_utc": "2027-01-01T01:00Z",
    "event_id": "401910232",
    "kind": "prop",
+   "player": "Saddiq Bey",
+   "team": "NO",
+   "stat": "tpm",
+   "line": 2.5,
+   "side": "under",
+   "bet": "Saddiq Bey under 2.5 threes",
+   "book": "draftkings",
+   "price": -176,
+   "p": 0.6109,
+   "p_mkt": 0.6002,
+   "p_model": 0.707,
+   "basis": "market 60% (8 books), board 71%",
+   "flags": [
+    "status Day-To-Day",
+    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
+   ],
+   "tier": "Straight",
+   "decimal": 1.568,
+   "edge": -0.0421,
+   "rec_n": 34,
+   "rec_rate": 0.735,
+   "rec_last10": 0.8,
+   "min_floor": 0.6,
+   "gate_evidence": "cleared 25 of 34 this season, 8 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 17",
+   "parlay_ok": true,
+   "team_spread": 10.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nba",
+   "game": "LAL @ NO",
+   "start_utc": "2027-01-01T01:00Z",
+   "event_id": "401910232",
+   "kind": "prop",
    "player": "Jake LaRavia",
    "team": "LAL",
    "stat": "tpm",
@@ -2525,40 +2583,6 @@
    "gate_evidence": "cleared 22 of 32 this season, 8 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 18",
    "parlay_ok": true,
    "team_spread": -10.5
-  },
-  {
-   "lane": "likely",
-   "sport": "nba",
-   "game": "LAL @ NO",
-   "start_utc": "2027-01-01T01:00Z",
-   "event_id": "401910232",
-   "kind": "prop",
-   "player": "Saddiq Bey",
-   "team": "NO",
-   "stat": "tpm",
-   "line": 2.5,
-   "side": "under",
-   "bet": "Saddiq Bey under 2.5 threes",
-   "book": "draftkings",
-   "price": -176,
-   "p": 0.6087,
-   "p_mkt": 0.5978,
-   "p_model": 0.707,
-   "basis": "market 60% (8 books), board 71%",
-   "flags": [
-    "status Day-To-Day",
-    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
-   ],
-   "tier": "Straight",
-   "decimal": 1.568,
-   "edge": -0.0456,
-   "rec_n": 34,
-   "rec_rate": 0.735,
-   "rec_last10": 0.8,
-   "min_floor": 0.6,
-   "gate_evidence": "cleared 25 of 34 this season, 8 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 17",
-   "parlay_ok": true,
-   "team_spread": 10.5
   },
   {
    "lane": "likely",
@@ -2914,7 +2938,7 @@
    "min_price_boost50": 279,
    "boost_needed": "50% only",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-31T23:57:31Z",
+   "first_shown": "2026-12-31T23:59:53Z",
    "changed": ""
   },
   {
@@ -3056,7 +3080,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -3072,16 +3096,86 @@
      "game": "LAL @ NO",
      "bet": "Saddiq Bey under 2.5 threes",
      "price": -176,
-     "p": 0.6087,
+     "p": 0.6109,
      "tier": "Straight"
     }
    ],
-   "p": 0.2435,
+   "p": 0.2432,
    "decimal": 3.727,
    "american": 273,
-   "ev": -0.0924,
-   "ev_boost30": 0.1069,
-   "ev_boost50": 0.2397
+   "ev": -0.0937,
+   "ev_boost30": 0.1053,
+   "ev_boost50": 0.2379
+  },
+  {
+   "book": "draftkings",
+   "legs": [
+    {
+     "sport": "nba",
+     "game": "MIA @ OKC",
+     "bet": "Giannis Antetokounmpo under 1.5 blocks",
+     "price": -203,
+     "p": 0.6475,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "NY @ PHX",
+     "bet": "Jalen Brunson under 2.5 threes",
+     "price": -178,
+     "p": 0.6186,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "LAL @ NO",
+     "bet": "Luka Doncic 7+ assists",
+     "price": -191,
+     "p": 0.6192,
+     "tier": "Straight"
+    }
+   ],
+   "p": 0.248,
+   "decimal": 3.554,
+   "american": 255,
+   "ev": -0.1185,
+   "ev_boost30": 0.0715,
+   "ev_boost50": 0.1982
+  },
+  {
+   "book": "draftkings",
+   "legs": [
+    {
+     "sport": "nba",
+     "game": "NY @ PHX",
+     "bet": "Jalen Brunson under 2.5 threes",
+     "price": -178,
+     "p": 0.6186,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "LAL @ NO",
+     "bet": "Saddiq Bey under 2.5 threes",
+     "price": -176,
+     "p": 0.6109,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "MIA @ OKC",
+     "bet": "Andrew Wiggins 2+ rebounds",
+     "price": -185,
+     "p": 0.6124,
+     "tier": "Straight"
+    }
+   ],
+   "p": 0.2314,
+   "decimal": 3.774,
+   "american": 277,
+   "ev": -0.1265,
+   "ev_boost30": 0.0661,
+   "ev_boost50": 0.1945
   },
   {
    "book": "draftkings",
@@ -3091,7 +3185,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -3111,47 +3205,12 @@
      "tier": "Straight"
     }
    ],
-   "p": 0.2343,
+   "p": 0.2331,
    "decimal": 3.739,
    "american": 274,
-   "ev": -0.124,
-   "ev_boost30": 0.0685,
-   "ev_boost50": 0.1969
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "MIA @ OKC",
-     "bet": "Giannis Antetokounmpo under 1.5 blocks",
-     "price": -203,
-     "p": 0.6475,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "NY @ PHX",
-     "bet": "Jalen Brunson under 2.5 threes",
-     "price": -178,
-     "p": 0.6156,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "LAL @ NO",
-     "bet": "Luka Doncic 7+ assists",
-     "price": -191,
-     "p": 0.6192,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.2468,
-   "decimal": 3.554,
-   "american": 255,
-   "ev": -0.1228,
-   "ev_boost30": 0.0663,
-   "ev_boost50": 0.1924
+   "ev": -0.1284,
+   "ev_boost30": 0.0632,
+   "ev_boost50": 0.1909
   },
   {
    "book": "draftkings",
@@ -3161,7 +3220,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -3181,12 +3240,12 @@
      "tier": "Straight"
     }
    ],
-   "p": 0.2454,
+   "p": 0.2442,
    "decimal": 3.57,
    "american": 257,
-   "ev": -0.1239,
-   "ev_boost30": 0.0653,
-   "ev_boost50": 0.1914
+   "ev": -0.1283,
+   "ev_boost30": 0.0599,
+   "ev_boost50": 0.1854
   },
   {
    "book": "draftkings",
@@ -3196,7 +3255,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -3216,47 +3275,12 @@
      "tier": "Straight"
     }
    ],
-   "p": 0.2568,
+   "p": 0.2555,
    "decimal": 3.412,
    "american": 241,
-   "ev": -0.1239,
-   "ev_boost30": 0.0619,
-   "ev_boost50": 0.1858
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "NY @ PHX",
-     "bet": "Jalen Brunson under 2.5 threes",
-     "price": -178,
-     "p": 0.6156,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "LAL @ NO",
-     "bet": "Saddiq Bey under 2.5 threes",
-     "price": -176,
-     "p": 0.6087,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "MIA @ OKC",
-     "bet": "Andrew Wiggins 2+ rebounds",
-     "price": -185,
-     "p": 0.6124,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.2295,
-   "decimal": 3.774,
-   "american": 277,
-   "ev": -0.1339,
-   "ev_boost30": 0.0571,
-   "ev_boost50": 0.1844
+   "ev": -0.1283,
+   "ev_boost30": 0.0566,
+   "ev_boost50": 0.1798
   }
  ],
  "candidates": [
@@ -3283,6 +3307,39 @@
    "decimal": 3.3,
    "edge": 0.0646,
    "gate_evidence": "cleared 5 of 14 this season, 2 of 5 in the last 5; role check by hand",
+   "parlay_ok": false
+  },
+  {
+   "lane": "value",
+   "sport": "nba",
+   "game": "NY @ PHX",
+   "start_utc": "2027-01-01T02:00Z",
+   "event_id": "401910234",
+   "kind": "prop",
+   "player": "Josh Hart",
+   "team": "NY",
+   "stat": "reb",
+   "line": 7.5,
+   "side": "over",
+   "bet": "Josh Hart over 7.5 rebounds",
+   "book": "fanduel",
+   "price": 110,
+   "p": 0.4926,
+   "p_mkt": 0.4716,
+   "p_model": 0.6813,
+   "basis": "market 47% (8 books), board 68%",
+   "flags": [
+    "minutes adj +6.1 min, mean +1.4",
+    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
+   ],
+   "tier": "Value",
+   "decimal": 2.1,
+   "edge": 0.0345,
+   "rec_n": 28,
+   "rec_rate": 0.357,
+   "rec_last10": 0.3,
+   "min_floor": 1.03,
+   "gate_evidence": "cleared 10 of 28 this season, 3 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 33; minutes tonight +6.1 (minutes moved: straight only, after a role check)",
    "parlay_ok": false
   },
   {
@@ -3473,9 +3530,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 80%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "anchor_only": true,
    "tier": "Best bet",
@@ -4120,9 +4175,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 75%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "anchor_only": true,
    "tier": "Best bet",
@@ -4422,9 +4475,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 70%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "tier": "Best bet",
    "decimal": 1.424,
@@ -4518,16 +4569,16 @@
    "bet": "Dejounte Murray under 1.5 threes",
    "book": "fanduel",
    "price": -225,
-   "p": 0.6586,
-   "p_mkt": 0.654,
+   "p": 0.6584,
+   "p_mkt": 0.6538,
    "p_model": 0.6997,
-   "basis": "market 65% (4 books), board 70%",
+   "basis": "market 65% (5 books), board 70%",
    "flags": [
     "minutes adj -4.0 min, mean -0.2"
    ],
    "tier": "Best bet",
    "decimal": 1.444,
-   "edge": -0.049,
+   "edge": -0.0493,
    "rec_n": 20,
    "rec_rate": 0.85,
    "rec_last10": 0.9,
@@ -4647,17 +4698,17 @@
    "bet": "Jeremiah Fears under 1.5 threes",
    "book": "fanduel",
    "price": -215,
-   "p": 0.6532,
-   "p_mkt": 0.6368,
+   "p": 0.6535,
+   "p_mkt": 0.6371,
    "p_model": 0.8011,
-   "basis": "market 64% (8 books), board 80%",
+   "basis": "market 64% (7 books), board 80%",
    "flags": [
     "minutes adj -5.2 min, mean -0.1",
     "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
    ],
    "tier": "Best bet",
    "decimal": 1.465,
-   "edge": -0.0431,
+   "edge": -0.0426,
    "rec_n": 35,
    "rec_rate": 0.686,
    "rec_last10": 0.6,
@@ -5045,9 +5096,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 68%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "tier": "Straight",
    "decimal": 1.476,
@@ -5359,6 +5408,39 @@
   {
    "lane": "likely",
    "sport": "nba",
+   "game": "NY @ PHX",
+   "start_utc": "2027-01-01T02:00Z",
+   "event_id": "401910234",
+   "kind": "prop",
+   "player": "Jalen Brunson",
+   "team": "NY",
+   "stat": "tpm",
+   "line": 2.5,
+   "side": "under",
+   "bet": "Jalen Brunson under 2.5 threes",
+   "book": "draftkings",
+   "price": -178,
+   "p": 0.6186,
+   "p_mkt": 0.6081,
+   "p_model": 0.713,
+   "basis": "market 61% (6 books), board 71%",
+   "flags": [
+    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
+   ],
+   "tier": "Straight",
+   "decimal": 1.562,
+   "edge": -0.0337,
+   "rec_n": 32,
+   "rec_rate": 0.625,
+   "rec_last10": 0.9,
+   "min_floor": 1.01,
+   "gate_evidence": "cleared 20 of 32 this season, 9 of 10 in the last 10; minutes 36 a game, fewest in the last 5: 36",
+   "parlay_ok": true,
+   "team_spread": 1.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nba",
    "game": "MIA @ OKC",
    "start_utc": "2027-01-01T01:00Z",
    "event_id": "401910233",
@@ -5437,55 +5519,21 @@
    "bet": "Josh Hart under 1.5 steals",
    "book": "draftkings",
    "price": -169,
-   "p": 0.6179,
-   "p_mkt": 0.6179,
+   "p": 0.6148,
+   "p_mkt": 0.6148,
    "p_model": null,
-   "basis": "market 62% (3 books)",
+   "basis": "market 61% (3 books)",
    "flags": [
     "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
    ],
    "tier": "Straight",
    "decimal": 1.592,
-   "edge": -0.0163,
+   "edge": -0.0212,
    "rec_n": 28,
    "rec_rate": 0.679,
    "rec_last10": 0.8,
    "min_floor": 1.03,
    "gate_evidence": "cleared 19 of 28 this season, 8 of 10 in the last 10; minutes 32 a game, fewest in the last 5: 33",
-   "parlay_ok": true,
-   "team_spread": 1.5
-  },
-  {
-   "lane": "likely",
-   "sport": "nba",
-   "game": "NY @ PHX",
-   "start_utc": "2027-01-01T02:00Z",
-   "event_id": "401910234",
-   "kind": "prop",
-   "player": "Jalen Brunson",
-   "team": "NY",
-   "stat": "tpm",
-   "line": 2.5,
-   "side": "under",
-   "bet": "Jalen Brunson under 2.5 threes",
-   "book": "draftkings",
-   "price": -178,
-   "p": 0.6156,
-   "p_mkt": 0.6048,
-   "p_model": 0.713,
-   "basis": "market 60% (6 books), board 71%",
-   "flags": [
-    "status Day-To-Day",
-    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
-   ],
-   "tier": "Straight",
-   "decimal": 1.562,
-   "edge": -0.0384,
-   "rec_n": 32,
-   "rec_rate": 0.625,
-   "rec_last10": 0.9,
-   "min_floor": 1.01,
-   "gate_evidence": "cleared 20 of 32 this season, 9 of 10 in the last 10; minutes 36 a game, fewest in the last 5: 36",
    "parlay_ok": true,
    "team_spread": 1.5
   },
@@ -5592,6 +5640,40 @@
    "start_utc": "2027-01-01T01:00Z",
    "event_id": "401910232",
    "kind": "prop",
+   "player": "Saddiq Bey",
+   "team": "NO",
+   "stat": "tpm",
+   "line": 2.5,
+   "side": "under",
+   "bet": "Saddiq Bey under 2.5 threes",
+   "book": "draftkings",
+   "price": -176,
+   "p": 0.6109,
+   "p_mkt": 0.6002,
+   "p_model": 0.707,
+   "basis": "market 60% (8 books), board 71%",
+   "flags": [
+    "status Day-To-Day",
+    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
+   ],
+   "tier": "Straight",
+   "decimal": 1.568,
+   "edge": -0.0421,
+   "rec_n": 34,
+   "rec_rate": 0.735,
+   "rec_last10": 0.8,
+   "min_floor": 0.6,
+   "gate_evidence": "cleared 25 of 34 this season, 8 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 17",
+   "parlay_ok": true,
+   "team_spread": 10.5
+  },
+  {
+   "lane": "likely",
+   "sport": "nba",
+   "game": "LAL @ NO",
+   "start_utc": "2027-01-01T01:00Z",
+   "event_id": "401910232",
+   "kind": "prop",
    "player": "Jake LaRavia",
    "team": "LAL",
    "stat": "tpm",
@@ -5616,40 +5698,6 @@
    "gate_evidence": "cleared 22 of 32 this season, 8 of 10 in the last 10; minutes 26 a game, fewest in the last 5: 18",
    "parlay_ok": true,
    "team_spread": -10.5
-  },
-  {
-   "lane": "likely",
-   "sport": "nba",
-   "game": "LAL @ NO",
-   "start_utc": "2027-01-01T01:00Z",
-   "event_id": "401910232",
-   "kind": "prop",
-   "player": "Saddiq Bey",
-   "team": "NO",
-   "stat": "tpm",
-   "line": 2.5,
-   "side": "under",
-   "bet": "Saddiq Bey under 2.5 threes",
-   "book": "draftkings",
-   "price": -176,
-   "p": 0.6087,
-   "p_mkt": 0.5978,
-   "p_model": 0.707,
-   "basis": "market 60% (8 books), board 71%",
-   "flags": [
-    "status Day-To-Day",
-    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
-   ],
-   "tier": "Straight",
-   "decimal": 1.568,
-   "edge": -0.0456,
-   "rec_n": 34,
-   "rec_rate": 0.735,
-   "rec_last10": 0.8,
-   "min_floor": 0.6,
-   "gate_evidence": "cleared 25 of 34 this season, 8 of 10 in the last 10; minutes 28 a game, fewest in the last 5: 17",
-   "parlay_ok": true,
-   "team_spread": 10.5
   },
   {
    "lane": "likely",
@@ -6005,7 +6053,7 @@
    "min_price_boost50": 279,
    "boost_needed": "50% only",
    "price_note": "separate legs multiplied; the book's SGP price is usually shorter: check the slip",
-   "first_shown": "2026-12-31T23:57:31Z",
+   "first_shown": "2026-12-31T23:59:53Z",
    "changed": ""
   },
   {
@@ -6147,7 +6195,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -6163,16 +6211,86 @@
      "game": "LAL @ NO",
      "bet": "Saddiq Bey under 2.5 threes",
      "price": -176,
-     "p": 0.6087,
+     "p": 0.6109,
      "tier": "Straight"
     }
    ],
-   "p": 0.2435,
+   "p": 0.2432,
    "decimal": 3.727,
    "american": 273,
-   "ev": -0.0924,
-   "ev_boost30": 0.1069,
-   "ev_boost50": 0.2397
+   "ev": -0.0937,
+   "ev_boost30": 0.1053,
+   "ev_boost50": 0.2379
+  },
+  {
+   "book": "draftkings",
+   "legs": [
+    {
+     "sport": "nba",
+     "game": "MIA @ OKC",
+     "bet": "Giannis Antetokounmpo under 1.5 blocks",
+     "price": -203,
+     "p": 0.6475,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "NY @ PHX",
+     "bet": "Jalen Brunson under 2.5 threes",
+     "price": -178,
+     "p": 0.6186,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "LAL @ NO",
+     "bet": "Luka Doncic 7+ assists",
+     "price": -191,
+     "p": 0.6192,
+     "tier": "Straight"
+    }
+   ],
+   "p": 0.248,
+   "decimal": 3.554,
+   "american": 255,
+   "ev": -0.1185,
+   "ev_boost30": 0.0715,
+   "ev_boost50": 0.1982
+  },
+  {
+   "book": "draftkings",
+   "legs": [
+    {
+     "sport": "nba",
+     "game": "NY @ PHX",
+     "bet": "Jalen Brunson under 2.5 threes",
+     "price": -178,
+     "p": 0.6186,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "LAL @ NO",
+     "bet": "Saddiq Bey under 2.5 threes",
+     "price": -176,
+     "p": 0.6109,
+     "tier": "Straight"
+    },
+    {
+     "sport": "nba",
+     "game": "MIA @ OKC",
+     "bet": "Andrew Wiggins 2+ rebounds",
+     "price": -185,
+     "p": 0.6124,
+     "tier": "Straight"
+    }
+   ],
+   "p": 0.2314,
+   "decimal": 3.774,
+   "american": 277,
+   "ev": -0.1265,
+   "ev_boost30": 0.0661,
+   "ev_boost50": 0.1945
   },
   {
    "book": "draftkings",
@@ -6182,7 +6300,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -6202,47 +6320,12 @@
      "tier": "Straight"
     }
    ],
-   "p": 0.2343,
+   "p": 0.2331,
    "decimal": 3.739,
    "american": 274,
-   "ev": -0.124,
-   "ev_boost30": 0.0685,
-   "ev_boost50": 0.1969
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "MIA @ OKC",
-     "bet": "Giannis Antetokounmpo under 1.5 blocks",
-     "price": -203,
-     "p": 0.6475,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "NY @ PHX",
-     "bet": "Jalen Brunson under 2.5 threes",
-     "price": -178,
-     "p": 0.6156,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "LAL @ NO",
-     "bet": "Luka Doncic 7+ assists",
-     "price": -191,
-     "p": 0.6192,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.2468,
-   "decimal": 3.554,
-   "american": 255,
-   "ev": -0.1228,
-   "ev_boost30": 0.0663,
-   "ev_boost50": 0.1924
+   "ev": -0.1284,
+   "ev_boost30": 0.0632,
+   "ev_boost50": 0.1909
   },
   {
    "book": "draftkings",
@@ -6252,7 +6335,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -6272,12 +6355,12 @@
      "tier": "Straight"
     }
    ],
-   "p": 0.2454,
+   "p": 0.2442,
    "decimal": 3.57,
    "american": 257,
-   "ev": -0.1239,
-   "ev_boost30": 0.0653,
-   "ev_boost50": 0.1914
+   "ev": -0.1283,
+   "ev_boost30": 0.0599,
+   "ev_boost50": 0.1854
   },
   {
    "book": "draftkings",
@@ -6287,7 +6370,7 @@
      "game": "NY @ PHX",
      "bet": "Josh Hart under 1.5 steals",
      "price": -169,
-     "p": 0.6179,
+     "p": 0.6148,
      "tier": "Straight"
     },
     {
@@ -6307,47 +6390,12 @@
      "tier": "Straight"
     }
    ],
-   "p": 0.2568,
+   "p": 0.2555,
    "decimal": 3.412,
    "american": 241,
-   "ev": -0.1239,
-   "ev_boost30": 0.0619,
-   "ev_boost50": 0.1858
-  },
-  {
-   "book": "draftkings",
-   "legs": [
-    {
-     "sport": "nba",
-     "game": "NY @ PHX",
-     "bet": "Jalen Brunson under 2.5 threes",
-     "price": -178,
-     "p": 0.6156,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "LAL @ NO",
-     "bet": "Saddiq Bey under 2.5 threes",
-     "price": -176,
-     "p": 0.6087,
-     "tier": "Straight"
-    },
-    {
-     "sport": "nba",
-     "game": "MIA @ OKC",
-     "bet": "Andrew Wiggins 2+ rebounds",
-     "price": -185,
-     "p": 0.6124,
-     "tier": "Straight"
-    }
-   ],
-   "p": 0.2295,
-   "decimal": 3.774,
-   "american": 277,
-   "ev": -0.1339,
-   "ev_boost30": 0.0571,
-   "ev_boost50": 0.1844
+   "ev": -0.1283,
+   "ev_boost30": 0.0566,
+   "ev_boost50": 0.1798
   }
  ],
  "cut_by_checks": [
@@ -6366,8 +6414,8 @@
    "bet": "Karl-Anthony Towns over 12.5 rebounds",
    "book": "fanduel",
    "price": -120,
-   "p": 0.55,
-   "p_mkt": 0.5334,
+   "p": 0.5506,
+   "p_mkt": 0.5341,
    "p_model": 0.6992,
    "basis": "board 70% vs market 53%: lines tend to move toward the board; bet early at the best price",
    "flags": [
@@ -6376,7 +6424,7 @@
    ],
    "tier": "Lean",
    "decimal": 1.833,
-   "edge": 0.0082,
+   "edge": 0.0092,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
@@ -6449,23 +6497,53 @@
    "kind": "prop",
    "player": "Jeremiah Fears",
    "team": "NO",
-   "stat": "pra",
-   "line": 27.5,
+   "stat": "pts",
+   "line": 16.5,
    "side": "under",
-   "bet": "Jeremiah Fears under 27.5 pts+reb+ast",
+   "bet": "Jeremiah Fears under 16.5 points",
    "book": "fanduel",
-   "price": -115,
-   "p": 0.5458,
-   "p_mkt": 0.5121,
-   "p_model": 0.8493,
-   "basis": "board 85% vs market 51%: lines tend to move toward the board; bet early at the best price",
+   "price": -104,
+   "p": 0.5216,
+   "p_mkt": 0.4931,
+   "p_model": 0.7785,
+   "basis": "board 78% vs market 49%: lines tend to move toward the board; bet early at the best price",
    "flags": [
-    "minutes adj -5.2 min, mean -3.8",
+    "minutes adj -5.2 min, mean -2.4",
     "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
    ],
    "tier": "Value",
-   "decimal": 1.87,
-   "edge": 0.0206,
+   "decimal": 1.962,
+   "edge": 0.0234,
+   "gate_evidence": "model vs market",
+   "parlay_ok": false,
+   "gate_cut": "model-disagreement pick: this lane loses"
+  },
+  {
+   "lane": "early",
+   "sport": "nba",
+   "game": "NY @ PHX",
+   "start_utc": "2027-01-01T02:00Z",
+   "event_id": "401910234",
+   "kind": "prop",
+   "player": "Karl-Anthony Towns",
+   "team": "NY",
+   "stat": "ast",
+   "line": 3.5,
+   "side": "over",
+   "bet": "Karl-Anthony Towns over 3.5 assists",
+   "book": "fanduel",
+   "price": -108,
+   "p": 0.5294,
+   "p_mkt": 0.5138,
+   "p_model": 0.6693,
+   "basis": "board 67% vs market 51%: lines tend to move toward the board; bet early at the best price",
+   "flags": [
+    "minutes adj +5.3 min, mean +0.6",
+    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
+   ],
+   "tier": "Value",
+   "decimal": 1.926,
+   "edge": 0.0196,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
@@ -6485,8 +6563,8 @@
    "bet": "Ryan Dunn under 4.5 rebounds",
    "book": "draftkings",
    "price": 111,
-   "p": 0.4827,
-   "p_mkt": 0.4676,
+   "p": 0.4829,
+   "p_mkt": 0.4678,
    "p_model": 0.6189,
    "basis": "board 62% vs market 47%: lines tend to move toward the board; bet early at the best price",
    "flags": [
@@ -6494,7 +6572,67 @@
    ],
    "tier": "Value",
    "decimal": 2.11,
-   "edge": 0.0185,
+   "edge": 0.0189,
+   "gate_evidence": "model vs market",
+   "parlay_ok": false,
+   "gate_cut": "model-disagreement pick: this lane loses"
+  },
+  {
+   "lane": "early",
+   "sport": "nba",
+   "game": "LAL @ NO",
+   "start_utc": "2027-01-01T01:00Z",
+   "event_id": "401910232",
+   "kind": "prop",
+   "player": "Jeremiah Fears",
+   "team": "NO",
+   "stat": "pra",
+   "line": 27.5,
+   "side": "under",
+   "bet": "Jeremiah Fears under 27.5 pts+reb+ast",
+   "book": "fanduel",
+   "price": -115,
+   "p": 0.5433,
+   "p_mkt": 0.5093,
+   "p_model": 0.8493,
+   "basis": "board 85% vs market 51%: lines tend to move toward the board; bet early at the best price",
+   "flags": [
+    "minutes adj -5.2 min, mean -3.8",
+    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
+   ],
+   "tier": "Value",
+   "decimal": 1.87,
+   "edge": 0.016,
+   "gate_evidence": "model vs market",
+   "parlay_ok": false,
+   "gate_cut": "model-disagreement pick: this lane loses"
+  },
+  {
+   "lane": "early",
+   "sport": "nba",
+   "game": "LAL @ NO",
+   "start_utc": "2027-01-01T01:00Z",
+   "event_id": "401910232",
+   "kind": "prop",
+   "player": "Jalen Green",
+   "team": "NO",
+   "stat": "pra",
+   "line": 23.5,
+   "side": "under",
+   "bet": "Jalen Green under 23.5 pts+reb+ast",
+   "book": "fanduel",
+   "price": -106,
+   "p": 0.5193,
+   "p_mkt": 0.4944,
+   "p_model": 0.743,
+   "basis": "board 74% vs market 49%: lines tend to move toward the board; bet early at the best price",
+   "flags": [
+    "minutes adj -4.6 min, mean -3.7",
+    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
+   ],
+   "tier": "Value",
+   "decimal": 1.943,
+   "edge": 0.009,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
@@ -6514,16 +6652,16 @@
    "bet": "Luka Doncic under 6.5 rebounds",
    "book": "fanduel",
    "price": 102,
-   "p": 0.5029,
-   "p_mkt": 0.4858,
+   "p": 0.4988,
+   "p_mkt": 0.4812,
    "p_model": 0.657,
-   "basis": "board 66% vs market 49%: lines tend to move toward the board; bet early at the best price",
+   "basis": "board 66% vs market 48%: lines tend to move toward the board; bet early at the best price",
    "flags": [
     "team status changes today: Chris Manon: not listed -> Day-To-Day; Walker Kessler: not listed -> Day-To-Day; Cameron Carr: Day-To-Day -> removed from report"
    ],
    "tier": "Value",
    "decimal": 2.02,
-   "edge": 0.0159,
+   "edge": 0.0076,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
@@ -6543,106 +6681,17 @@
    "bet": "Josh Hart over 10.5 points",
    "book": "draftkings",
    "price": -101,
-   "p": 0.5097,
-   "p_mkt": 0.4881,
+   "p": 0.5052,
+   "p_mkt": 0.4831,
    "p_model": 0.7044,
-   "basis": "board 70% vs market 49%: lines tend to move toward the board; bet early at the best price",
+   "basis": "board 70% vs market 48%: lines tend to move toward the board; bet early at the best price",
    "flags": [
     "minutes adj +6.1 min, mean +2.1",
     "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
    ],
    "tier": "Value",
    "decimal": 1.99,
-   "edge": 0.0143,
-   "gate_evidence": "model vs market",
-   "parlay_ok": false,
-   "gate_cut": "model-disagreement pick: this lane loses"
-  },
-  {
-   "lane": "early",
-   "sport": "nba",
-   "game": "LAL @ NO",
-   "start_utc": "2027-01-01T01:00Z",
-   "event_id": "401910232",
-   "kind": "prop",
-   "player": "Jeremiah Fears",
-   "team": "NO",
-   "stat": "pts",
-   "line": 16.5,
-   "side": "under",
-   "bet": "Jeremiah Fears under 16.5 points",
-   "book": "fanduel",
-   "price": -104,
-   "p": 0.5156,
-   "p_mkt": 0.4864,
-   "p_model": 0.7785,
-   "basis": "board 78% vs market 49%: lines tend to move toward the board; bet early at the best price",
-   "flags": [
-    "minutes adj -5.2 min, mean -2.4",
-    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
-   ],
-   "tier": "Value",
-   "decimal": 1.962,
-   "edge": 0.0116,
-   "gate_evidence": "model vs market",
-   "parlay_ok": false,
-   "gate_cut": "model-disagreement pick: this lane loses"
-  },
-  {
-   "lane": "early",
-   "sport": "nba",
-   "game": "NY @ PHX",
-   "start_utc": "2027-01-01T02:00Z",
-   "event_id": "401910234",
-   "kind": "prop",
-   "player": "Josh Hart",
-   "team": "NY",
-   "stat": "reb",
-   "line": 7.5,
-   "side": "over",
-   "bet": "Josh Hart over 7.5 rebounds",
-   "book": "fanduel",
-   "price": 108,
-   "p": 0.4841,
-   "p_mkt": 0.4622,
-   "p_model": 0.6813,
-   "basis": "board 68% vs market 46%: lines tend to move toward the board; bet early at the best price",
-   "flags": [
-    "minutes adj +6.1 min, mean +1.4",
-    "team status changes today: Landry Shamet: not listed -> Out; Jalen Brunson: not listed -> Day-To-Day; OG Anunoby: not listed -> Out"
-   ],
-   "tier": "Value",
-   "decimal": 2.08,
-   "edge": 0.0069,
-   "gate_evidence": "model vs market",
-   "parlay_ok": false,
-   "gate_cut": "model-disagreement pick: this lane loses"
-  },
-  {
-   "lane": "early",
-   "sport": "nba",
-   "game": "LAL @ NO",
-   "start_utc": "2027-01-01T01:00Z",
-   "event_id": "401910232",
-   "kind": "prop",
-   "player": "Quentin Grimes",
-   "team": "LAL",
-   "stat": "pts",
-   "line": 10.5,
-   "side": "over",
-   "bet": "Quentin Grimes over 10.5 points",
-   "book": "fanduel",
-   "price": -115,
-   "p": 0.5374,
-   "p_mkt": 0.5174,
-   "p_model": 0.717,
-   "basis": "board 72% vs market 52%: lines tend to move toward the board; bet early at the best price",
-   "flags": [
-    "team status changes today: Chris Manon: not listed -> Day-To-Day; Walker Kessler: not listed -> Day-To-Day; Cameron Carr: Day-To-Day -> removed from report"
-   ],
-   "tier": "Value",
-   "decimal": 1.87,
-   "edge": 0.0049,
+   "edge": 0.0053,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
@@ -6713,25 +6762,24 @@
    "start_utc": "2027-01-01T01:00Z",
    "event_id": "401910232",
    "kind": "prop",
-   "player": "Jalen Green",
-   "team": "NO",
-   "stat": "pra",
-   "line": 23.5,
-   "side": "under",
-   "bet": "Jalen Green under 23.5 pts+reb+ast",
+   "player": "Quentin Grimes",
+   "team": "LAL",
+   "stat": "pts",
+   "line": 10.5,
+   "side": "over",
+   "bet": "Quentin Grimes over 10.5 points",
    "book": "fanduel",
-   "price": -106,
-   "p": 0.5167,
-   "p_mkt": 0.4916,
-   "p_model": 0.743,
-   "basis": "board 74% vs market 49%: lines tend to move toward the board; bet early at the best price",
+   "price": -115,
+   "p": 0.5361,
+   "p_mkt": 0.516,
+   "p_model": 0.717,
+   "basis": "board 72% vs market 52%: lines tend to move toward the board; bet early at the best price",
    "flags": [
-    "minutes adj -4.6 min, mean -3.7",
-    "team status changes today: Herbert Jones: not listed -> Day-To-Day; Zion Williamson: not listed -> Out"
+    "team status changes today: Chris Manon: not listed -> Day-To-Day; Walker Kessler: not listed -> Day-To-Day; Cameron Carr: Day-To-Day -> removed from report"
    ],
    "tier": "Value",
-   "decimal": 1.943,
-   "edge": 0.0039,
+   "decimal": 1.87,
+   "edge": 0.0025,
    "gate_evidence": "model vs market",
    "parlay_ok": false,
    "gate_cut": "model-disagreement pick: this lane loses"
@@ -7950,9 +7998,7 @@
    "p_mkt": null,
    "p_model": null,
    "basis": "DraftKings milestone price 68%, about 6% margin taken out",
-   "flags": [
-    "status Day-To-Day"
-   ],
+   "flags": [],
    "milestone": true,
    "tier": "Straight",
    "decimal": 1.461,
