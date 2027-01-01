@@ -1,6 +1,6 @@
 # NBA board, 2027-01-01
 
-Slate updated 2027-01-01 14:06 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2027-01-01 14:45 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
@@ -11,9 +11,12 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 13:14 LA Clippers: Darius Garland not listed → Out
 - 13:14 San Antonio Spurs: Julian Champagnie not listed → Out
 - 13:14 San Antonio Spurs: Stephon Castle not listed → Out
+- 14:45 Boston Celtics: Devin Carter Day-To-Day → Out
+- 14:45 Boston Celtics: Mitchell Robinson Day-To-Day → Out
+- 14:45 Boston Celtics: Jayson Tatum Day-To-Day → Out
 
 ## SA @ WSH, 17:00 ET
-Line: SA -12.5, total 216.5 (DraftKings).
+Line: SA -11.5, total 216.5 (DraftKings).
 **SA** (back-to-back). Out: Stephon Castle, Julian Champagnie, De'Aaron Fox, Keldon Johnson. Freed minutes: 113.2. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +10.8, pts +5.1, reb +1.7, ast +0.4 (n=12 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +10.2, pts +1.8, reb +0.9, ast +1.5 (n=13 vs 3)
@@ -55,7 +58,7 @@ Line: SA -12.5, total 216.5 (DraftKings).
 | John Ukomadu | – | 15 (8.2) → 16.8 (6.3) | 5.5/5.5 → 6 (0–13) | 4.5/4.5 → 3 (1–7) | 1/1 → 1 (0–3) | 0.8/0.8 → 1 (0–2) | 11 (2–21) |
 
 ## ORL @ DET, 19:30 ET
-Line: DET -6.5, total 212.5 (DraftKings).
+Line: DET -6.5, total 213.5 (DraftKings).
 **ORL** (back-to-back). Out: Paolo Banchero, Franz Wagner, Goga Bitadze. Freed minutes: 88. Out all season so far (already in the lines): Noah Penda, Jonathan Isaac, Izaiyah Nelson.
 - Without Paolo Banchero: Nikola Vucevic min +12.9, pts +6, reb +3.8, ast +1.3 (n=28 vs 2)
 - Without Franz Wagner: Nikola Vucevic min +12.3, pts +5.5, reb +4.6, ast +1.8 (n=10 vs 20)
@@ -139,7 +142,7 @@ Line: TOR -9.5, total 218.5 (DraftKings).
 | Tyreke Key | – | 18 (–) → 18 (10.3) | 3/3 → 6 (1–12) | 2/2 → 3 (1–6) | 1/1 → 1 (0–3) | 0/0 → 0 (0–2) | 10 (3–19) |
 
 ## PHI @ MIL, 20:00 ET
-Line: PHI -13.5, total 229.5 (DraftKings).
+Line: PHI -12.5, total 229.5 (DraftKings).
 **PHI** (1 rest day). Out: none who have played this season. Freed minutes: 0. Out all season so far (already in the lines): Ariel Hukporti.
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
@@ -213,22 +216,26 @@ Line: HOU -13.5, total 219.5 (DraftKings).
 | Julian Phillips | Day-To-Day | 3 (–) → 5 (0) | 3/3 → 1 (0–6) | 0/0 → 0 (0–2) | 0/0 → 0 (0–1) | 1/1 → 0 (0–1) | 2 (0–8) |
 
 ## BOS @ UTAH, 21:30 ET
-Line: BOS -8.5, total 225.5 (DraftKings).
-**BOS** (1 rest day). Out: none listed. Freed minutes: 0.
+Line: BOS -7.5, total 223.5 (DraftKings).
+**BOS** (1 rest day). Out: Jayson Tatum, Mitchell Robinson, Devin Carter. Freed minutes: 61.
+- Without Devin Carter: Mike Conley min -9.4, pts -6.5, reb -2.1, ast -3.1 (n=10 vs 3)
+- Without Jayson Tatum: Ron Harper Jr. min +8.7, pts +1.8, reb +0.3, ast +0.7 (n=2 vs 18)
+- Without Devin Carter: Ron Harper Jr. min -8.5, pts -3.9, reb -0.4, ast -0.8 (n=16 vs 4)
+- Without Jayson Tatum: Sam Hauser min +8, pts +5.9, reb +0.3, ast +0.8 (n=3 vs 31)
 
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
-| Jayson Tatum | Day-To-Day | 35.2 (3.8) → 35 (27.3) | 27.4/27 → 26 (15–37) | 5.8/7.3 → 8 (4–12) | 6.8/7 → 7 (3–11) | 3/3 → 3 (1–6) | 40 (25–57) |
+| Jayson Tatum | Out | 35.2 (3.8) | 27.4/27 | 5.8/7.3 | 6.8/7 | 3/3 | – |
 | Paul George | – | 33.6 (6) → 31.9 (23.9) | 20.4/18.9 → 18 (9–28) | 4.6/4.9 → 5 (2–8) | 2.8/3.7 → 3 (1–6) | 3.8/3.2 → 3 (1–6) | 27 (15–40) |
 | Derrick White | – | 31.6 (4.6) → 31.2 (23.5) | 13.6/13.7 → 14 (6–23) | 5.2/3.6 → 4 (2–7) | 4.8/5 → 5 (2–8) | 1.8/2.1 → 2 (0–4) | 23 (12–35) |
 | Payton Pritchard | – | 31.4 (3) → 31.4 (23.7) | 19.4/14.5 → 18 (9–28) | 3.2/2.8 → 3 (1–6) | 4/4.2 → 4 (2–8) | 3.6/2.5 → 3 (1–6) | 26 (14–38) |
 | Neemias Queta | – | 22 (4.9) → 23.4 (15.8) | 12.2/11.1 → 11 (4–19) | 8.4/7.5 → 7 (3–13) | 1.8/2.1 → 2 (0–4) | 1/0.5 → 0 (0–1) | 20 (10–33) |
 | Baylor Scheierman | – | 20.8 (5.5) → 21.7 (14) | 6.6/7.2 → 7 (2–14) | 5.8/4.6 → 5 (2–9) | 1.4/1.6 → 2 (0–4) | 1.4/1.5 → 1 (0–3) | 14 (5–24) |
-| Mitchell Robinson | Day-To-Day | 20.6 (4.1) → 20.1 (12.4) | 5.6/5.3 → 5 (1–11) | 8.2/6.4 → 8 (3–14) | 1.2/0.8 → 1 (0–2) | 0/0 → 0 (0–0) | 14 (5–24) |
+| Mitchell Robinson | Out | 20.6 (4.1) | 5.6/5.3 | 8.2/6.4 | 1.2/0.8 | 0/0 | – |
 | Sam Hauser | – | 15.8 (6.8) → 19.1 (10.2) | 3.6/7.6 → 6 (1–13) | 1.6/2.8 → 2 (0–5) | 1.4/1.3 → 1 (0–3) | 1.2/2.1 → 2 (0–4) | 10 (3–19) |
 | Jordan Walsh | – | 15.6 (5) → 15.4 (7.7) | 5.8/5.6 → 5 (0–11) | 4.8/3.1 → 3 (1–7) | 1/0.5 → 0 (0–2) | 1/1 → 1 (0–2) | 9 (2–18) |
 | Mike Conley | – | 13 (6.5) → 13.4 (4.9) | 4.2/5.3 → 4 (0–9) | 1.6/1.4 → 1 (0–3) | 4.2/2.6 → 2 (0–6) | 0.6/1.2 → 1 (0–2) | 8 (1–16) |
-| Devin Carter | Day-To-Day | 6.5 (3.3) → 7.9 (0.2) | 0/0 → 3 (0–8) | 2/2 → 1 (0–4) | 1/1 → 1 (0–3) | 0/0 → 0 (0–1) | 5 (0–14) |
+| Devin Carter | Out | 6.5 (3.3) | 0/0 | 2/2 | 1/1 | 0/0 | – |
 
 **UTAH** (1 rest day). Out: Ace Bailey, Darryn Peterson, Jaxson Hayes, Jusuf Nurkic, Josh Green. Freed minutes: 125.7.
 - Without Jusuf Nurkic: Mo Bamba min +17.4, pts +7.4, reb +6.4, ast +0.9 (n=16 vs 4)
