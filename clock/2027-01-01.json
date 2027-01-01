@@ -1,6 +1,7 @@
 {
  "date": "2027-01-01",
  "done": {
+  "auto_1425": "2027-01-01T19:25:00Z",
   "autocard_1150": "2027-01-01T16:50:00Z",
   "board_1405": "2027-01-01T19:05:00Z",
   "boosts_1040": "2027-01-01T15:40:00Z",
@@ -55,13 +56,14 @@
   "2027-01-01T19:07:04Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
   "2027-01-01T19:09:09Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2027-01-01T19:20:00Z lcheck@2027-01-01T19:20:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
-  "2027-01-01T19:22:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2027-01-01T19:22:05Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2027-01-01T19:25:00Z auto_1425: dispatched jdarby00/dk-odds auto.yml (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2027-01-01T19:20:00Z",
-   "nhl": "2027-01-01T19:19:21Z",
-   "soccer": "2027-01-01T19:19:21Z"
+   "nba": "2027-01-01T19:25:00Z",
+   "nhl": "2027-01-01T19:24:10Z",
+   "soccer": "2027-01-01T19:24:10Z"
   },
   "fired": "2027-01-01T19:07:04Z",
   "seen": {
