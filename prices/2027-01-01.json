@@ -1,0 +1,4387 @@
+{
+ "credits_remaining": 499,
+ "date": "2027-01-01",
+ "groups": {
+  "basketball_ncaab|slate|h2h": {
+   "away": "*",
+   "close": false,
+   "commence_time": "2027-01-02T00:00:00Z",
+   "event_id": "slate",
+   "games": 12,
+   "home": "*",
+   "issues": [],
+   "market": "h2h",
+   "players": [],
+   "requested_rev": 1,
+   "slate": true,
+   "snapshots": [
+    {
+     "books": {
+      "slate": {
+       "events": 28
+      }
+     },
+     "events": {
+      "02b88c739a71904e3d56b4d8a114e37d": {
+       "away": "Charleston Southern Buccaneers",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029244986",
+         "event_sid": "1029244986",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 160,
+           "sid": "4477527806",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -200,
+           "sid": "4477527805",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/charleston-southern-at-longwood-20221477",
+         "event_sid": "20221477",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221477-1590075823-2381739159&type=Single",
+           "player": "",
+           "price": 145,
+           "sid": "2381739159",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221477-1590075823-2381739160&type=Single",
+           "player": "",
+           "price": -180,
+           "sid": "2381739160",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029244986",
+         "event_sid": "1029244986",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 160,
+           "sid": "4477527806",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -200,
+           "sid": "4477527805",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244986",
+         "event_sid": "1029244986",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244986?coupon={pickType}|4477527806|{wagerAmount}",
+           "player": "",
+           "price": 160,
+           "sid": "4477527806",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244986?coupon={pickType}|4477527805|{wagerAmount}",
+           "player": "",
+           "price": -200,
+           "sid": "4477527805",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/charleston-southern-longwood-202701011700",
+         "event_sid": "35388802",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 155,
+           "sid": "2520566534",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -180,
+           "sid": "2520566535",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277676",
+         "event_sid": "35277676",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873706_3",
+           "player": "",
+           "price": 150,
+           "sid": "0ML87873706_3",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873706_1",
+           "player": "",
+           "price": -182,
+           "sid": "0ML87873706_1",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/5e0b513f-5d1e-42b0-b209-8af3186c8b94",
+         "event_sid": "5e0b513f-5d1e-42b0-b209-8af3186c8b94",
+         "last_update": "2027-01-01T16:33:08Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/5e0b513f-5d1e-42b0-b209-8af3186c8b94/section/lines",
+         "market_sid": "284296c5-7f88-4c09-b08c-da4070c5b595",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=506daa2c-d5e3-4f6c-8726-0fd71ed75b84&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 150,
+           "sid": "506daa2c-d5e3-4f6c-8726-0fd71ed75b84",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=b06fffde-d02c-4e3b-b593-10a89cae02d1&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -175,
+           "sid": "b06fffde-d02c-4e3b-b593-10a89cae02d1",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/charleston-southern-%40-longwood-36488011",
+         "event_sid": "36488011",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930535&selectionId=5145584",
+           "player": "",
+           "price": 150,
+           "sid": "5145584",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930535&selectionId=5145589",
+           "player": "",
+           "price": -178,
+           "sid": "5145589",
+           "side": "Longwood Lancers"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/7908532964812784044",
+         "event_sid": "7908532964812784044",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "842123082257793416",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/4697309916403204488",
+           "player": "",
+           "price": 160,
+           "sid": "4697309916403204488",
+           "side": "Charleston Southern Buccaneers"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2918388063591858568",
+           "player": "",
+           "price": -200,
+           "sid": "2918388063591858568",
+           "side": "Longwood Lancers"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T22:00:00Z",
+       "home": "Longwood Lancers"
+      },
+      "036407d4d14118ccc3abb7b63231dd6e": {
+       "away": "Georgia Bulldogs",
+       "books": {
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282115",
+         "event_sid": "35282115",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883496_3",
+           "player": "",
+           "price": 314,
+           "sid": "0ML87883496_3",
+           "side": "Georgia Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883496_1",
+           "player": "",
+           "price": -398,
+           "sid": "0ML87883496_1",
+           "side": "Ole Miss Rebels"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/georgia-%40-ole-miss-36489714",
+         "event_sid": "36489714",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638061841&selectionId=332210",
+           "player": "",
+           "price": 360,
+           "sid": "332210",
+           "side": "Georgia Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638061841&selectionId=5991319",
+           "player": "",
+           "price": -465,
+           "sid": "5991319",
+           "side": "Ole Miss Rebels"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T18:00:00Z",
+       "home": "Ole Miss Rebels"
+      },
+      "18a16e48c24998ab3ca114cfaf4a1c2f": {
+       "away": "Texas Tech Red Raiders",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029175413",
+         "event_sid": "1029175413",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -130,
+           "sid": "4478068385",
+           "side": "Cincinnati Bearcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 107,
+           "sid": "4478068386",
+           "side": "Texas Tech Red Raiders"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029175413",
+         "event_sid": "1029175413",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -130,
+           "sid": "4478068385",
+           "side": "Cincinnati Bearcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 107,
+           "sid": "4478068386",
+           "side": "Texas Tech Red Raiders"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175413",
+         "event_sid": "1029175413",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175413?coupon={pickType}|4478068385|{wagerAmount}",
+           "player": "",
+           "price": -132,
+           "sid": "4478068385",
+           "side": "Cincinnati Bearcats"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175413?coupon={pickType}|4478068386|{wagerAmount}",
+           "player": "",
+           "price": 106,
+           "sid": "4478068386",
+           "side": "Texas Tech Red Raiders"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282109",
+         "event_sid": "35282109",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883490_1",
+           "player": "",
+           "price": -122,
+           "sid": "0ML87883490_1",
+           "side": "Cincinnati Bearcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883490_3",
+           "player": "",
+           "price": 101,
+           "sid": "0ML87883490_3",
+           "side": "Texas Tech Red Raiders"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/texas-tech-%40-cincinnati-36489617",
+         "event_sid": "36489617",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638059132&selectionId=332214",
+           "player": "",
+           "price": -120,
+           "sid": "332214",
+           "side": "Cincinnati Bearcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638059132&selectionId=284244",
+           "player": "",
+           "price": 100,
+           "sid": "284244",
+           "side": "Texas Tech Red Raiders"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T17:00:00Z",
+       "home": "Cincinnati Bearcats"
+      },
+      "1e0da31aa5da7d131bbf46884ea14104": {
+       "away": "USC Trojans",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029163858",
+         "event_sid": "1029163858",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -295,
+           "sid": "4478048911",
+           "side": "Indiana Hoosiers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 235,
+           "sid": "4478048912",
+           "side": "USC Trojans"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029163858",
+         "event_sid": "1029163858",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -295,
+           "sid": "4478048911",
+           "side": "Indiana Hoosiers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 235,
+           "sid": "4478048912",
+           "side": "USC Trojans"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163858",
+         "event_sid": "1029163858",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163858?coupon={pickType}|4478048911|{wagerAmount}",
+           "player": "",
+           "price": -305,
+           "sid": "4478048911",
+           "side": "Indiana Hoosiers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163858?coupon={pickType}|4478048912|{wagerAmount}",
+           "player": "",
+           "price": 235,
+           "sid": "4478048912",
+           "side": "USC Trojans"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282146",
+         "event_sid": "35282146",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883527_1",
+           "player": "",
+           "price": -274,
+           "sid": "0ML87883527_1",
+           "side": "Indiana Hoosiers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883527_3",
+           "player": "",
+           "price": 222,
+           "sid": "0ML87883527_3",
+           "side": "USC Trojans"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/usc-%40-indiana-36489761",
+         "event_sid": "36489761",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638063820&selectionId=13116",
+           "player": "",
+           "price": -295,
+           "sid": "13116",
+           "side": "Indiana Hoosiers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638063820&selectionId=29830",
+           "player": "",
+           "price": 240,
+           "sid": "29830",
+           "side": "USC Trojans"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T19:00:00Z",
+       "home": "Indiana Hoosiers"
+      },
+      "2365f5b3d396ce5c8b12ee4e0fd47c36": {
+       "away": "Kentucky Wildcats",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028566549",
+         "event_sid": "1028566549",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -122,
+           "sid": "4478140587",
+           "side": "Kentucky Wildcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 100,
+           "sid": "4478140586",
+           "side": "Oklahoma Sooners"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028566549",
+         "event_sid": "1028566549",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -122,
+           "sid": "4478140587",
+           "side": "Kentucky Wildcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 100,
+           "sid": "4478140586",
+           "side": "Oklahoma Sooners"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566549",
+         "event_sid": "1028566549",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566549?coupon={pickType}|4478140587|{wagerAmount}",
+           "player": "",
+           "price": -122,
+           "sid": "4478140587",
+           "side": "Kentucky Wildcats"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566549?coupon={pickType}|4478140586|{wagerAmount}",
+           "player": "",
+           "price": 100,
+           "sid": "4478140586",
+           "side": "Oklahoma Sooners"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282170",
+         "event_sid": "35282170",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883551_3",
+           "player": "",
+           "price": -120,
+           "sid": "0ML87883551_3",
+           "side": "Kentucky Wildcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883551_1",
+           "player": "",
+           "price": -101,
+           "sid": "0ML87883551_1",
+           "side": "Oklahoma Sooners"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/kentucky-%40-oklahoma-36489747",
+         "event_sid": "36489747",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638062713&selectionId=332189",
+           "player": "",
+           "price": -118,
+           "sid": "332189",
+           "side": "Kentucky Wildcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638062713&selectionId=332191",
+           "player": "",
+           "price": -102,
+           "sid": "332191",
+           "side": "Oklahoma Sooners"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T21:00:00Z",
+       "home": "Oklahoma Sooners"
+      },
+      "306adbec2cbf01e7840bccf442acfb2d": {
+       "away": "UNC Asheville Bulldogs",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029244987",
+         "event_sid": "1029244987",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -115,
+           "sid": "4477500736",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -106,
+           "sid": "4477500737",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/nc-asheville-at-usc-upstate-20221471",
+         "event_sid": "20221471",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221471-1590075805-2381739148&type=Single",
+           "player": "",
+           "price": -102,
+           "sid": "2381739148",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221471-1590075805-2381739147&type=Single",
+           "player": "",
+           "price": -118,
+           "sid": "2381739147",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029244987",
+         "event_sid": "1029244987",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -115,
+           "sid": "4477500736",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -106,
+           "sid": "4477500737",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244987",
+         "event_sid": "1029244987",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244987?coupon={pickType}|4477500736|{wagerAmount}",
+           "player": "",
+           "price": -117,
+           "sid": "4477500736",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244987?coupon={pickType}|4477500737|{wagerAmount}",
+           "player": "",
+           "price": -107,
+           "sid": "4477500737",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/unc-asheville-usc-upstate-202701011400",
+         "event_sid": "35359200",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -110,
+           "sid": "2519864184",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -110,
+           "sid": "2519864183",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277672",
+         "event_sid": "35277672",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873702_1",
+           "player": "",
+           "price": -110,
+           "sid": "0ML87873702_1",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873702_3",
+           "player": "",
+           "price": -110,
+           "sid": "0ML87873702_3",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/8d55f68d-882f-4b07-b141-29eea7cd7a1e",
+         "event_sid": "8d55f68d-882f-4b07-b141-29eea7cd7a1e",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/8d55f68d-882f-4b07-b141-29eea7cd7a1e/section/lines",
+         "market_sid": "6daa8dfb-507f-47f8-8188-1aca5451750c",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=427faf16-c42a-4daa-8f94-99968f70c9fd&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -110,
+           "sid": "427faf16-c42a-4daa-8f94-99968f70c9fd",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=06ef4215-4ffa-4fa9-ac64-9ccd4f016132&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -110,
+           "sid": "06ef4215-4ffa-4fa9-ac64-9ccd4f016132",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/unc-asheville-%40-south-carolina-upstate-36488006",
+         "event_sid": "36488006",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930033&selectionId=3715435",
+           "player": "",
+           "price": -111,
+           "sid": "3715435",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930033&selectionId=6233933",
+           "player": "",
+           "price": -108,
+           "sid": "6233933",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/500904877575242119",
+         "event_sid": "500904877575242119",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "4663168396733579662",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2120886407082934670",
+           "player": "",
+           "price": -115,
+           "sid": "2120886407082934670",
+           "side": "South Carolina Upstate Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/3675472703455887758",
+           "player": "",
+           "price": -105,
+           "sid": "3675472703455887758",
+           "side": "UNC Asheville Bulldogs"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T19:00:00Z",
+       "home": "South Carolina Upstate Spartans"
+      },
+      "46bd50afb2f3735587a95f3fd0e879d9": {
+       "away": "Auburn Tigers",
+       "books": {
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/auburn-%40-texas-a%26m-36489656",
+         "event_sid": "36489656",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638061558&selectionId=356182",
+           "player": "",
+           "price": 158,
+           "sid": "356182",
+           "side": "Auburn Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638061558&selectionId=701629",
+           "player": "",
+           "price": -188,
+           "sid": "701629",
+           "side": "Texas A&M Aggies"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-03T01:30:00Z",
+       "home": "Texas A&M Aggies"
+      },
+      "556a9716c939ffd1e78fe7b76cf1c805": {
+       "away": "Utah Utes",
+       "books": {
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/utah-%40-ucf-36489729",
+         "event_sid": "36489729",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638061981&selectionId=4399083",
+           "player": "",
+           "price": -1000,
+           "sid": "4399083",
+           "side": "UCF Knights"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638061981&selectionId=13119",
+           "player": "",
+           "price": 660,
+           "sid": "13119",
+           "side": "Utah Utes"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T21:00:00Z",
+       "home": "UCF Knights"
+      },
+      "5748e2238abba91fd89f64d2ed943789": {
+       "away": "Michigan St Spartans",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029163856",
+         "event_sid": "1029163856",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 128,
+           "sid": "4478070728",
+           "side": "Michigan St Spartans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -159,
+           "sid": "4478070727",
+           "side": "Nebraska Cornhuskers"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029163856",
+         "event_sid": "1029163856",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 128,
+           "sid": "4478070728",
+           "side": "Michigan St Spartans"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -159,
+           "sid": "4478070727",
+           "side": "Nebraska Cornhuskers"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163856",
+         "event_sid": "1029163856",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163856?coupon={pickType}|4478070728|{wagerAmount}",
+           "player": "",
+           "price": 128,
+           "sid": "4478070728",
+           "side": "Michigan St Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029163856?coupon={pickType}|4478070727|{wagerAmount}",
+           "player": "",
+           "price": -159,
+           "sid": "4478070727",
+           "side": "Nebraska Cornhuskers"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282165",
+         "event_sid": "35282165",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883546_3",
+           "player": "",
+           "price": 135,
+           "sid": "0ML87883546_3",
+           "side": "Michigan St Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883546_1",
+           "player": "",
+           "price": -163,
+           "sid": "0ML87883546_1",
+           "side": "Nebraska Cornhuskers"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/michigan-state-%40-nebraska-36489607",
+         "event_sid": "36489607",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058613&selectionId=29834",
+           "player": "",
+           "price": 130,
+           "sid": "29834",
+           "side": "Michigan St Spartans"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058613&selectionId=710160",
+           "player": "",
+           "price": -156,
+           "sid": "710160",
+           "side": "Nebraska Cornhuskers"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T20:45:00Z",
+       "home": "Nebraska Cornhuskers"
+      },
+      "68af42c668fabc145b027991b4bf6b3b": {
+       "away": "Presbyterian Blue Hose",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029244988",
+         "event_sid": "1029244988",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 105,
+           "sid": "4477544481",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -127,
+           "sid": "4477544480",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/presbyterian-at-radford-20221475",
+         "event_sid": "20221475",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221475-1590075817-2381739155&type=Single",
+           "player": "",
+           "price": 105,
+           "sid": "2381739155",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221475-1590075817-2381739156&type=Single",
+           "player": "",
+           "price": -125,
+           "sid": "2381739156",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029244988",
+         "event_sid": "1029244988",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 105,
+           "sid": "4477544481",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -127,
+           "sid": "4477544480",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244988",
+         "event_sid": "1029244988",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244988?coupon={pickType}|4477544481|{wagerAmount}",
+           "player": "",
+           "price": 104,
+           "sid": "4477544481",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244988?coupon={pickType}|4477544480|{wagerAmount}",
+           "player": "",
+           "price": -129,
+           "sid": "4477544480",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/presbyterian-radford-202701011600",
+         "event_sid": "35358848",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 110,
+           "sid": "2519862953",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -130,
+           "sid": "2519862954",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277675",
+         "event_sid": "35277675",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873705_3",
+           "player": "",
+           "price": 100,
+           "sid": "0ML87873705_3",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873705_1",
+           "player": "",
+           "price": -121,
+           "sid": "0ML87873705_1",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/1d248562-d347-4ecd-82c5-b976d0b70241",
+         "event_sid": "1d248562-d347-4ecd-82c5-b976d0b70241",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/1d248562-d347-4ecd-82c5-b976d0b70241/section/lines",
+         "market_sid": "1dec9f7e-d4ae-45f2-b544-830b2ec4332e",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=35cdc490-15e1-4e24-8a1a-a4f7a1338de2&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 105,
+           "sid": "35cdc490-15e1-4e24-8a1a-a4f7a1338de2",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e1c26052-7120-4e8e-9383-3231446e9584&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -125,
+           "sid": "e1c26052-7120-4e8e-9383-3231446e9584",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/presbyterian-%40-radford-36488008",
+         "event_sid": "36488008",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930217&selectionId=3472602",
+           "player": "",
+           "price": 102,
+           "sid": "3472602",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930217&selectionId=3582723",
+           "player": "",
+           "price": -122,
+           "sid": "3582723",
+           "side": "Radford Highlanders"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/8710269544974909831",
+         "event_sid": "8710269544974909831",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "8572309125447418260",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/1531775532983779732",
+           "player": "",
+           "price": 105,
+           "sid": "1531775532983779732",
+           "side": "Presbyterian Blue Hose"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2530730225329897876",
+           "player": "",
+           "price": -125,
+           "sid": "2530730225329897876",
+           "side": "Radford Highlanders"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T21:00:00Z",
+       "home": "Radford Highlanders"
+      },
+      "6f17e65c6e261052cd7c774ee3d67fef": {
+       "away": "BYU Cougars",
+       "books": {
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/byu-%40-arizona-state-36489612",
+         "event_sid": "36489612",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058725&selectionId=712840",
+           "player": "",
+           "price": 104,
+           "sid": "712840",
+           "side": "Arizona St Sun Devils"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058725&selectionId=715476",
+           "player": "",
+           "price": -122,
+           "sid": "715476",
+           "side": "BYU Cougars"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-03T03:00:00Z",
+       "home": "Arizona St Sun Devils"
+      },
+      "706ddd597f8bd6c7e362ef0d510b126f": {
+       "away": "Iona Gaels",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028846394",
+         "event_sid": "1028846394",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 330,
+           "sid": "4477339698",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -435,
+           "sid": "4477339697",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/iona-at-siena-20221474",
+         "event_sid": "20221474",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221474-1590075814-2381739153&type=Single",
+           "player": "",
+           "price": 280,
+           "sid": "2381739153",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221474-1590075814-2381739154&type=Single",
+           "player": "",
+           "price": -350,
+           "sid": "2381739154",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216357",
+         "event_sid": "491216357",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 296,
+           "sid": null,
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -370,
+           "sid": null,
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028846394",
+         "event_sid": "1028846394",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 330,
+           "sid": "4477339698",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -435,
+           "sid": "4477339697",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846394",
+         "event_sid": "1028846394",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846394?coupon={pickType}|4477339698|{wagerAmount}",
+           "player": "",
+           "price": 330,
+           "sid": "4477339698",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846394?coupon={pickType}|4477339697|{wagerAmount}",
+           "player": "",
+           "price": -455,
+           "sid": "4477339697",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/iona-siena-202701011500",
+         "event_sid": "35358853",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 280,
+           "sid": "2519864015",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -360,
+           "sid": "2519864016",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277673",
+         "event_sid": "35277673",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873703_3",
+           "player": "",
+           "price": 297,
+           "sid": "0ML87873703_3",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873703_1",
+           "player": "",
+           "price": -375,
+           "sid": "0ML87873703_1",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/affb2da0-728c-49e7-bf6b-a777f6d248a1",
+         "event_sid": "affb2da0-728c-49e7-bf6b-a777f6d248a1",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/affb2da0-728c-49e7-bf6b-a777f6d248a1/section/lines",
+         "market_sid": "c9e4e548-4eb2-40b2-bddc-3e963adb8ccf",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=0fe1691b-f667-4628-a1e8-c2bd8ca4eae5&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 290,
+           "sid": "0fe1691b-f667-4628-a1e8-c2bd8ca4eae5",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=39cfe622-f78a-4f79-a376-6dcca00444f2&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -380,
+           "sid": "39cfe622-f78a-4f79-a376-6dcca00444f2",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/iona-%40-siena-36488002",
+         "event_sid": "36488002",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=662739",
+           "player": "",
+           "price": 310,
+           "sid": "662739",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929849&selectionId=276228",
+           "player": "",
+           "price": -385,
+           "sid": "276228",
+           "side": "Siena Saints"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/3861402008542118306",
+         "event_sid": "3861402008542118306",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "1157796702776852902",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/7221893601031225766",
+           "player": "",
+           "price": 325,
+           "sid": "7221893601031225766",
+           "side": "Iona Gaels"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2272437610551050662",
+           "player": "",
+           "price": -425,
+           "sid": "2272437610551050662",
+           "side": "Siena Saints"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T20:00:00Z",
+       "home": "Siena Saints"
+      },
+      "7368957faaec1b4bf8524ebfb168a02f": {
+       "away": "Gardner-Webb Bulldogs",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029244990",
+         "event_sid": "1029244990",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 210,
+           "sid": "4477534587",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -265,
+           "sid": "4477534586",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/gardner-webb-at-winthrop-20221472",
+         "event_sid": "20221472",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221472-1590075808-2381739149&type=Single",
+           "player": "",
+           "price": 195,
+           "sid": "2381739149",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221472-1590075808-2381739150&type=Single",
+           "player": "",
+           "price": -235,
+           "sid": "2381739150",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029244990",
+         "event_sid": "1029244990",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 210,
+           "sid": "4477534587",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -265,
+           "sid": "4477534586",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244990",
+         "event_sid": "1029244990",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244990?coupon={pickType}|4477534587|{wagerAmount}",
+           "player": "",
+           "price": 210,
+           "sid": "4477534587",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029244990?coupon={pickType}|4477534586|{wagerAmount}",
+           "player": "",
+           "price": -275,
+           "sid": "4477534586",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/gardner-webb-winthrop-202701011400",
+         "event_sid": "35358852",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 210,
+           "sid": "2519862813",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -250,
+           "sid": "2519862744",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277668",
+         "event_sid": "35277668",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873698_3",
+           "player": "",
+           "price": 201,
+           "sid": "0ML87873698_3",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873698_1",
+           "player": "",
+           "price": -247,
+           "sid": "0ML87873698_1",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/c55560cd-0252-4bab-92c8-740e7a97373a",
+         "event_sid": "c55560cd-0252-4bab-92c8-740e7a97373a",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/c55560cd-0252-4bab-92c8-740e7a97373a/section/lines",
+         "market_sid": "b9783cb7-f69c-491b-ad91-8fa9417a4b2a",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=e6605ee1-5d9e-4941-840c-84c03d1d4dbe&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 200,
+           "sid": "e6605ee1-5d9e-4941-840c-84c03d1d4dbe",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=22145881-ada4-44c1-b674-ac9bbb9e4610&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -240,
+           "sid": "22145881-ada4-44c1-b674-ac9bbb9e4610",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/gardner-webb-%40-winthrop-36488007",
+         "event_sid": "36488007",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930129&selectionId=4373614",
+           "player": "",
+           "price": 188,
+           "sid": "4373614",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637930129&selectionId=1095271",
+           "player": "",
+           "price": -225,
+           "sid": "1095271",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/868036208136159619",
+         "event_sid": "868036208136159619",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "7693136707299967408",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/8384439250101338544",
+           "player": "",
+           "price": 210,
+           "sid": "8384439250101338544",
+           "side": "Gardner-Webb Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/1869982389109916080",
+           "player": "",
+           "price": -260,
+           "sid": "1869982389109916080",
+           "side": "Winthrop Eagles"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T19:00:00Z",
+       "home": "Winthrop Eagles"
+      },
+      "76fde23562ea5850000d0b6569713241": {
+       "away": "West Virginia Mountaineers",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029175415",
+         "event_sid": "1029175415",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -335,
+           "sid": "4478094955",
+           "side": "Kansas Jayhawks"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 260,
+           "sid": "4478094956",
+           "side": "West Virginia Mountaineers"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029175415",
+         "event_sid": "1029175415",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -335,
+           "sid": "4478094955",
+           "side": "Kansas Jayhawks"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 260,
+           "sid": "4478094956",
+           "side": "West Virginia Mountaineers"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175415",
+         "event_sid": "1029175415",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175415?coupon={pickType}|4478094955|{wagerAmount}",
+           "player": "",
+           "price": -345,
+           "sid": "4478094955",
+           "side": "Kansas Jayhawks"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175415?coupon={pickType}|4478094956|{wagerAmount}",
+           "player": "",
+           "price": 260,
+           "sid": "4478094956",
+           "side": "West Virginia Mountaineers"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282122",
+         "event_sid": "35282122",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883503_1",
+           "player": "",
+           "price": -334,
+           "sid": "0ML87883503_1",
+           "side": "Kansas Jayhawks"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883503_3",
+           "player": "",
+           "price": 267,
+           "sid": "0ML87883503_3",
+           "side": "West Virginia Mountaineers"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/west-virginia-%40-kansas-36489631",
+         "event_sid": "36489631",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638059973&selectionId=29837",
+           "player": "",
+           "price": -300,
+           "sid": "29837",
+           "side": "Kansas Jayhawks"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638059973&selectionId=715470",
+           "player": "",
+           "price": 240,
+           "sid": "715470",
+           "side": "West Virginia Mountaineers"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T18:30:00Z",
+       "home": "Kansas Jayhawks"
+      },
+      "7d65fa032a7a74195bb104295a1f07c5": {
+       "away": "Merrimack Warriors",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028846127",
+         "event_sid": "1028846127",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 155,
+           "sid": "4477311803",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -195,
+           "sid": "4477311804",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/merrimack-at-manhattan-20221470",
+         "event_sid": "20221470",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221470-1590075802-2381739146&type=Single",
+           "player": "",
+           "price": 150,
+           "sid": "2381739146",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221470-1590075802-2381739145&type=Single",
+           "player": "",
+           "price": -185,
+           "sid": "2381739145",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216354",
+         "event_sid": "491216354",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 153,
+           "sid": null,
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -175,
+           "sid": null,
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028846127",
+         "event_sid": "1028846127",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 155,
+           "sid": "4477311803",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -195,
+           "sid": "4477311804",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846127",
+         "event_sid": "1028846127",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846127?coupon={pickType}|4477311803|{wagerAmount}",
+           "player": "",
+           "price": 155,
+           "sid": "4477311803",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846127?coupon={pickType}|4477311804|{wagerAmount}",
+           "player": "",
+           "price": -195,
+           "sid": "4477311804",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/merrimack-manhattan-202701011400",
+         "event_sid": "35359402",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 155,
+           "sid": "2519863811",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -180,
+           "sid": "2519863810",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277669",
+         "event_sid": "35277669",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873699_1",
+           "player": "",
+           "price": 147,
+           "sid": "0ML87873699_1",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873699_3",
+           "player": "",
+           "price": -179,
+           "sid": "0ML87873699_3",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/a076b45e-1700-4525-abf9-7cc7cd40160d",
+         "event_sid": "a076b45e-1700-4525-abf9-7cc7cd40160d",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/a076b45e-1700-4525-abf9-7cc7cd40160d/section/lines",
+         "market_sid": "3ea93684-e837-4846-9444-2aa5b6b3b32f",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=217a9435-885a-4459-939a-be707d62fa0b&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 155,
+           "sid": "217a9435-885a-4459-939a-be707d62fa0b",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c91694a1-e781-46ef-b0a3-96a49a8013e2&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -185,
+           "sid": "c91694a1-e781-46ef-b0a3-96a49a8013e2",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/merrimack-%40-manhattan-36488000",
+         "event_sid": "36488000",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929571&selectionId=701495",
+           "player": "",
+           "price": 142,
+           "sid": "701495",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929571&selectionId=26808803",
+           "player": "",
+           "price": -172,
+           "sid": "26808803",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/5657684780588859791",
+         "event_sid": "5657684780588859791",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "3368274859445584260",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/3810472047858024836",
+           "player": "",
+           "price": 155,
+           "sid": "3810472047858024836",
+           "side": "Manhattan Jaspers"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/6523890823348748676",
+           "player": "",
+           "price": -190,
+           "sid": "6523890823348748676",
+           "side": "Merrimack Warriors"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T19:00:00Z",
+       "home": "Manhattan Jaspers"
+      },
+      "8ac5a8398bd1a495f71ebd50357ecf93": {
+       "away": "Niagara Purple Eagles",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028846344",
+         "event_sid": "1028846344",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 205,
+           "sid": "4477312332",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -265,
+           "sid": "4477312331",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/niagara-at-sacred-heart-20221469",
+         "event_sid": "20221469",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221469-1590075799-2381739143&type=Single",
+           "player": "",
+           "price": 185,
+           "sid": "2381739143",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221469-1590075799-2381739144&type=Single",
+           "player": "",
+           "price": -225,
+           "sid": "2381739144",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216355",
+         "event_sid": "491216355",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 189,
+           "sid": null,
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -225,
+           "sid": null,
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028846344",
+         "event_sid": "1028846344",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 205,
+           "sid": "4477312332",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -265,
+           "sid": "4477312331",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846344",
+         "event_sid": "1028846344",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846344?coupon={pickType}|4477312332|{wagerAmount}",
+           "player": "",
+           "price": 205,
+           "sid": "4477312332",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846344?coupon={pickType}|4477312331|{wagerAmount}",
+           "player": "",
+           "price": -265,
+           "sid": "4477312331",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/niagara-sacred-heart-202701011400",
+         "event_sid": "35359405",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 195,
+           "sid": "2519862822",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -235,
+           "sid": "2519862823",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277670",
+         "event_sid": "35277670",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873700_3",
+           "player": "",
+           "price": 182,
+           "sid": "0ML87873700_3",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873700_1",
+           "player": "",
+           "price": -223,
+           "sid": "0ML87873700_1",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ea86b478-c839-469d-950e-5e86b9489328",
+         "event_sid": "ea86b478-c839-469d-950e-5e86b9489328",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ea86b478-c839-469d-950e-5e86b9489328/section/lines",
+         "market_sid": "17bd4de4-2fa3-4e2d-a1ce-645c45239f6b",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=db7cec2e-3162-46cb-a374-f370f0bc6dd0&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 190,
+           "sid": "db7cec2e-3162-46cb-a374-f370f0bc6dd0",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=edae8907-0bc1-4d25-a905-b9ed1edb5652&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -225,
+           "sid": "edae8907-0bc1-4d25-a905-b9ed1edb5652",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/niagara-%40-sacred-heart-36487996",
+         "event_sid": "36487996",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929404&selectionId=707382",
+           "player": "",
+           "price": 188,
+           "sid": "707382",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929404&selectionId=2329362",
+           "player": "",
+           "price": -225,
+           "sid": "2329362",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/3840886951223886234",
+         "event_sid": "3840886951223886234",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "3713139498996072838",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/7867710155245355398",
+           "player": "",
+           "price": 210,
+           "sid": "7867710155245355398",
+           "side": "Niagara Purple Eagles"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/60720201198600582",
+           "player": "",
+           "price": -260,
+           "sid": "60720201198600582",
+           "side": "Sacred Heart Pioneers"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T19:00:00Z",
+       "home": "Sacred Heart Pioneers"
+      },
+      "8c4029dc5c2b1627434fddf5d274ec73": {
+       "away": "Canisius Golden Griffins",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028846143",
+         "event_sid": "1028846143",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 700,
+           "sid": "4477339521",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1250,
+           "sid": "4477339520",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/canisius-at-marist-20221473",
+         "event_sid": "20221473",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221473-1590075811-2381739151&type=Single",
+           "player": "",
+           "price": 625,
+           "sid": "2381739151",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221473-1590075811-2381739152&type=Single",
+           "player": "",
+           "price": -1000,
+           "sid": "2381739152",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216356",
+         "event_sid": "491216356",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 661,
+           "sid": null,
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1000,
+           "sid": null,
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028846143",
+         "event_sid": "1028846143",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 700,
+           "sid": "4477339521",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1250,
+           "sid": "4477339520",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846143",
+         "event_sid": "1028846143",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846143?coupon={pickType}|4477339521|{wagerAmount}",
+           "player": "",
+           "price": 700,
+           "sid": "4477339521",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846143?coupon={pickType}|4477339520|{wagerAmount}",
+           "player": "",
+           "price": -1250,
+           "sid": "4477339520",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/canisius-marist-202701011400",
+         "event_sid": "35358841",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 575,
+           "sid": "2519862691",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -900,
+           "sid": "2519862692",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277667",
+         "event_sid": "35277667",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873697_3",
+           "player": "",
+           "price": 660,
+           "sid": "0ML87873697_3",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873697_1",
+           "player": "",
+           "price": -930,
+           "sid": "0ML87873697_1",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/48995698-6a6b-42aa-a22d-f5c2ae5f83aa",
+         "event_sid": "48995698-6a6b-42aa-a22d-f5c2ae5f83aa",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/48995698-6a6b-42aa-a22d-f5c2ae5f83aa/section/lines",
+         "market_sid": "1962dba5-0ee7-409e-97f7-1eed4ca67f7e",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=091d111f-c801-49de-9f50-6936d5dda5ab&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 700,
+           "sid": "091d111f-c801-49de-9f50-6936d5dda5ab",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=84b46bb4-d6b3-4ccd-b807-1f46b934b006&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -1200,
+           "sid": "84b46bb4-d6b3-4ccd-b807-1f46b934b006",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/canisius-%40-marist-36487995",
+         "event_sid": "36487995",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929253&selectionId=671853",
+           "player": "",
+           "price": 660,
+           "sid": "671853",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929253&selectionId=692687",
+           "player": "",
+           "price": -1000,
+           "sid": "692687",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/664248324997644681",
+         "event_sid": "664248324997644681",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "5012588399931031957",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/844506944799637909",
+           "player": "",
+           "price": 700,
+           "sid": "844506944799637909",
+           "side": "Canisius Golden Griffins"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/8847403482637009301",
+           "player": "",
+           "price": -1100,
+           "sid": "8847403482637009301",
+           "side": "Marist Red Foxes"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T19:00:00Z",
+       "home": "Marist Red Foxes"
+      },
+      "9eb85c17dc63339be5ac93ef340d328c": {
+       "away": "Drake Bulldogs",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029175152",
+         "event_sid": "1029175152",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1000,
+           "sid": "4477348673",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -2500,
+           "sid": "4477348672",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/drake-at-murray-state-20221476",
+         "event_sid": "20221476",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221476-1590075820-2381739157&type=Single",
+           "player": "",
+           "price": 950,
+           "sid": "2381739157",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221476-1590075820-2381739158&type=Single",
+           "player": "",
+           "price": -2000,
+           "sid": "2381739158",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216353",
+         "event_sid": "491216353",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1156,
+           "sid": null,
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -2500,
+           "sid": null,
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029175152",
+         "event_sid": "1029175152",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 1000,
+           "sid": "4477348673",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -2500,
+           "sid": "4477348672",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175152",
+         "event_sid": "1029175152",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175152?coupon={pickType}|4477348673|{wagerAmount}",
+           "player": "",
+           "price": 1000,
+           "sid": "4477348673",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175152?coupon={pickType}|4477348672|{wagerAmount}",
+           "player": "",
+           "price": -2500,
+           "sid": "4477348672",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/drake-murray-state-202701011600",
+         "event_sid": "35359400",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 950,
+           "sid": "2519862334",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -2000,
+           "sid": "2519862336",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277674",
+         "event_sid": "35277674",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873704_3",
+           "player": "",
+           "price": 1160,
+           "sid": "0ML87873704_3",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873704_1",
+           "player": "",
+           "price": -1900,
+           "sid": "0ML87873704_1",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/08671100-f811-41ac-9ac3-b0b1ad121ccf",
+         "event_sid": "08671100-f811-41ac-9ac3-b0b1ad121ccf",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/08671100-f811-41ac-9ac3-b0b1ad121ccf/section/lines",
+         "market_sid": "d5649fc9-f417-4851-95c2-df5dd2b5d059",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=7d19233c-d99d-4490-88ae-19241182544b&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 1100,
+           "sid": "7d19233c-d99d-4490-88ae-19241182544b",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=42e23c7b-8db9-4155-bcd7-40c25c41c42e&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -2500,
+           "sid": "42e23c7b-8db9-4155-bcd7-40c25c41c42e",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/drake-%40-murray-state-36488003",
+         "event_sid": "36488003",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929855&selectionId=735897",
+           "player": "",
+           "price": 1100,
+           "sid": "735897",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929855&selectionId=727605",
+           "player": "",
+           "price": -2500,
+           "sid": "727605",
+           "side": "Murray St Racers"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/2673901219724001675",
+         "event_sid": "2673901219724001675",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "2686159200150749612",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2909087381705589164",
+           "player": "",
+           "price": 1000,
+           "sid": "2909087381705589164",
+           "side": "Drake Bulldogs"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/5870204136701690284",
+           "player": "",
+           "price": -2500,
+           "sid": "5870204136701690284",
+           "side": "Murray St Racers"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T21:00:00Z",
+       "home": "Murray St Racers"
+      },
+      "b4f65ea38b41e00243222d3e41e27112": {
+       "away": "Loyola Marymount Lions",
+       "books": {
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/loyola-marymount-%40-seattle-36489733",
+         "event_sid": "36489733",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638062170&selectionId=3558390",
+           "player": "",
+           "price": 590,
+           "sid": "3558390",
+           "side": "Loyola Marymount Lions"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638062170&selectionId=13130",
+           "player": "",
+           "price": -880,
+           "sid": "13130",
+           "side": "Seattle Redhawks"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-03T03:00:00Z",
+       "home": "Seattle Redhawks"
+      },
+      "be0c477711bf07b464662259c000e141": {
+       "away": "UIC Flames",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029175151",
+         "event_sid": "1029175151",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 108,
+           "sid": "4477326124",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -132,
+           "sid": "4477326127",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/illinois-chicago-at-belmont-20221478",
+         "event_sid": "20221478",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221478-1590075826-2381739162&type=Single",
+           "player": "",
+           "price": 100,
+           "sid": "2381739162",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221478-1590075826-2381739161&type=Single",
+           "player": "",
+           "price": -120,
+           "sid": "2381739161",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216349",
+         "event_sid": "491216349",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 100,
+           "sid": null,
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -120,
+           "sid": null,
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029175151",
+         "event_sid": "1029175151",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 108,
+           "sid": "4477326124",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -132,
+           "sid": "4477326127",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175151",
+         "event_sid": "1029175151",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175151?coupon={pickType}|4477326124|{wagerAmount}",
+           "player": "",
+           "price": 107,
+           "sid": "4477326124",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175151?coupon={pickType}|4477326127|{wagerAmount}",
+           "player": "",
+           "price": -132,
+           "sid": "4477326127",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/illinois-chicago-belmont-202701011700",
+         "event_sid": "35495605",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 105,
+           "sid": "2523368309",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -125,
+           "sid": "2523368308",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277677",
+         "event_sid": "35277677",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873707_1",
+           "player": "",
+           "price": -101,
+           "sid": "0ML87873707_1",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873707_3",
+           "player": "",
+           "price": -120,
+           "sid": "0ML87873707_3",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/fc19c996-cb64-4233-b36a-123596b04a82",
+         "event_sid": "fc19c996-cb64-4233-b36a-123596b04a82",
+         "last_update": "2027-01-01T16:33:08Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/fc19c996-cb64-4233-b36a-123596b04a82/section/lines",
+         "market_sid": "e0d50609-1872-4c80-94f5-1829462af5b3",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=22e04138-aa55-4261-9864-f8d821557b99&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 105,
+           "sid": "22e04138-aa55-4261-9864-f8d821557b99",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=cf612d61-b8eb-4491-87c8-d5ed6829bcb5&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -125,
+           "sid": "cf612d61-b8eb-4491-87c8-d5ed6829bcb5",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/uic-%40-belmont-36488004",
+         "event_sid": "36488004",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929976&selectionId=719467",
+           "player": "",
+           "price": -102,
+           "sid": "719467",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929976&selectionId=42324447",
+           "player": "",
+           "price": -118,
+           "sid": "42324447",
+           "side": "UIC Flames"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/6691048137422930333",
+         "event_sid": "6691048137422930333",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "5761947733659353497",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/2278413421888274841",
+           "player": "",
+           "price": 110,
+           "sid": "2278413421888274841",
+           "side": "Belmont Bruins"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/3116927377509319065",
+           "player": "",
+           "price": -130,
+           "sid": "3116927377509319065",
+           "side": "UIC Flames"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T22:00:00Z",
+       "home": "Belmont Bruins"
+      },
+      "bfa9e10a76265eed807082cd868e6030": {
+       "away": "TCU Horned Frogs",
+       "books": {
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/tcu-%40-houston-36489640",
+         "event_sid": "36489640",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638060545&selectionId=13123",
+           "player": "",
+           "price": -1000,
+           "sid": "13123",
+           "side": "Houston Cougars"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638060545&selectionId=711186",
+           "player": "",
+           "price": 660,
+           "sid": "711186",
+           "side": "TCU Horned Frogs"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-03T01:00:00Z",
+       "home": "Houston Cougars"
+      },
+      "ccf526641364c7061383bd004a3f12f7": {
+       "away": "Fairfield Stags",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028846278",
+         "event_sid": "1028846278",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -480,
+           "sid": "4477365986",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 350,
+           "sid": "4477365983",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/fairfield-at-rider-20221479",
+         "event_sid": "20221479",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221479-1590075829-2381739163&type=Single",
+           "player": "",
+           "price": -450,
+           "sid": "2381739163",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221479-1590075829-2381739164&type=Single",
+           "player": "",
+           "price": 340,
+           "sid": "2381739164",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216350",
+         "event_sid": "491216350",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -450,
+           "sid": null,
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 350,
+           "sid": null,
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028846278",
+         "event_sid": "1028846278",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -480,
+           "sid": "4477365986",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 350,
+           "sid": "4477365983",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846278",
+         "event_sid": "1028846278",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846278?coupon={pickType}|4477365986|{wagerAmount}",
+           "player": "",
+           "price": -500,
+           "sid": "4477365986",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846278?coupon={pickType}|4477365983|{wagerAmount}",
+           "player": "",
+           "price": 350,
+           "sid": "4477365983",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/fairfield-rider-202701011900",
+         "event_sid": "35388419",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -510,
+           "sid": "2520566478",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 370,
+           "sid": "2520566479",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277678",
+         "event_sid": "35277678",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_3",
+           "player": "",
+           "price": -429,
+           "sid": "0ML87873708_3",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873708_1",
+           "player": "",
+           "price": 336,
+           "sid": "0ML87873708_1",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/b0358e3b-5ebb-4691-9a6d-a6569c1ef7d0",
+         "event_sid": "b0358e3b-5ebb-4691-9a6d-a6569c1ef7d0",
+         "last_update": "2027-01-01T16:33:08Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/b0358e3b-5ebb-4691-9a6d-a6569c1ef7d0/section/lines",
+         "market_sid": "dd416a9c-7420-47a5-85df-faed2e88611e",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=8ef77b2e-ea6a-463d-85ea-4cd1df42b08d&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -450,
+           "sid": "8ef77b2e-ea6a-463d-85ea-4cd1df42b08d",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=c6e7e4ab-25db-4e35-a19d-990ee64a4dc4&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 340,
+           "sid": "c6e7e4ab-25db-4e35-a19d-990ee64a4dc4",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/fairfield-%40-rider-36488005",
+         "event_sid": "36488005",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929883&selectionId=692684",
+           "player": "",
+           "price": -410,
+           "sid": "692684",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929883&selectionId=697753",
+           "player": "",
+           "price": 320,
+           "sid": "697753",
+           "side": "Rider Broncs"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/4438608601243845010",
+         "event_sid": "4438608601243845010",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "458416494722810263",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/464608944210444695",
+           "player": "",
+           "price": -475,
+           "sid": "464608944210444695",
+           "side": "Fairfield Stags"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/6927274409487106455",
+           "player": "",
+           "price": 350,
+           "sid": "6927274409487106455",
+           "side": "Rider Broncs"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T00:00:00Z",
+       "home": "Rider Broncs"
+      },
+      "d09c21f35215b283f7dbe83fbef42919": {
+       "away": "Florida Gators",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028566538",
+         "event_sid": "1028566538",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 123,
+           "sid": "4478029265",
+           "side": "Florida Gators"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -150,
+           "sid": "4478029264",
+           "side": "Texas Longhorns"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028566538",
+         "event_sid": "1028566538",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 123,
+           "sid": "4478029265",
+           "side": "Florida Gators"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -150,
+           "sid": "4478029264",
+           "side": "Texas Longhorns"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566538",
+         "event_sid": "1028566538",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566538?coupon={pickType}|4478029265|{wagerAmount}",
+           "player": "",
+           "price": 123,
+           "sid": "4478029265",
+           "side": "Florida Gators"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566538?coupon={pickType}|4478029264|{wagerAmount}",
+           "player": "",
+           "price": -152,
+           "sid": "4478029264",
+           "side": "Texas Longhorns"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282208",
+         "event_sid": "35282208",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883589_3",
+           "player": "",
+           "price": 112,
+           "sid": "0ML87883589_3",
+           "side": "Florida Gators"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883589_1",
+           "player": "",
+           "price": -135,
+           "sid": "0ML87883589_1",
+           "side": "Texas Longhorns"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/florida-%40-texas-36482716",
+         "event_sid": "36482716",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637531573&selectionId=332192",
+           "player": "",
+           "price": 110,
+           "sid": "332192",
+           "side": "Florida Gators"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637531573&selectionId=332193",
+           "player": "",
+           "price": -132,
+           "sid": "332193",
+           "side": "Texas Longhorns"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T23:00:00Z",
+       "home": "Texas Longhorns"
+      },
+      "e3fb371cf52adbb3dc076d5a23db40c0": {
+       "away": "Arizona Wildcats",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1029175416",
+         "event_sid": "1029175416",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -103,
+           "sid": "4478037494",
+           "side": "Arizona Wildcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -121,
+           "sid": "4478037493",
+           "side": "Iowa State Cyclones"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1029175416",
+         "event_sid": "1029175416",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -103,
+           "sid": "4478037494",
+           "side": "Arizona Wildcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -121,
+           "sid": "4478037493",
+           "side": "Iowa State Cyclones"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175416",
+         "event_sid": "1029175416",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175416?coupon={pickType}|4478037494|{wagerAmount}",
+           "player": "",
+           "price": -103,
+           "sid": "4478037494",
+           "side": "Arizona Wildcats"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1029175416?coupon={pickType}|4478037493|{wagerAmount}",
+           "player": "",
+           "price": -121,
+           "sid": "4478037493",
+           "side": "Iowa State Cyclones"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282102",
+         "event_sid": "35282102",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883483_3",
+           "player": "",
+           "price": -103,
+           "sid": "0ML87883483_3",
+           "side": "Arizona Wildcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883483_1",
+           "player": "",
+           "price": -118,
+           "sid": "0ML87883483_1",
+           "side": "Iowa State Cyclones"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/arizona-%40-iowa-state-36489600",
+         "event_sid": "36489600",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058372&selectionId=29835",
+           "player": "",
+           "price": 112,
+           "sid": "29835",
+           "side": "Arizona Wildcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058372&selectionId=708779",
+           "player": "",
+           "price": -134,
+           "sid": "708779",
+           "side": "Iowa State Cyclones"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T17:00:00Z",
+       "home": "Iowa State Cyclones"
+      },
+      "e4ddabb2629fa9bd35287c3711a98e98": {
+       "away": "Vanderbilt Commodores",
+       "books": {
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282231",
+         "event_sid": "35282231",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883612_1",
+           "player": "",
+           "price": 121,
+           "sid": "0ML87883612_1",
+           "side": "Tennessee Volunteers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883612_3",
+           "player": "",
+           "price": -147,
+           "sid": "0ML87883612_3",
+           "side": "Vanderbilt Commodores"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/vanderbilt-%40-tennessee-36489606",
+         "event_sid": "36489606",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058616&selectionId=366629",
+           "player": "",
+           "price": 136,
+           "sid": "366629",
+           "side": "Tennessee Volunteers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638058616&selectionId=701625",
+           "player": "",
+           "price": -162,
+           "sid": "701625",
+           "side": "Vanderbilt Commodores"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-03T01:00:00Z",
+       "home": "Tennessee Volunteers"
+      },
+      "eddc3ecf9aded7eb536550bbf5d8c081": {
+       "away": "South Carolina Gamecocks",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028566528",
+         "event_sid": "1028566528",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1000,
+           "sid": "4478087737",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 600,
+           "sid": "4478087738",
+           "side": "South Carolina Gamecocks"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028566528",
+         "event_sid": "1028566528",
+         "last_update": "2027-01-01T16:33:34Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -1000,
+           "sid": "4478087737",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 600,
+           "sid": "4478087738",
+           "side": "South Carolina Gamecocks"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566528",
+         "event_sid": "1028566528",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566528?coupon={pickType}|4478087737|{wagerAmount}",
+           "player": "",
+           "price": -1000,
+           "sid": "4478087737",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028566528?coupon={pickType}|4478087738|{wagerAmount}",
+           "player": "",
+           "price": 600,
+           "sid": "4478087738",
+           "side": "South Carolina Gamecocks"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35282163",
+         "event_sid": "35282163",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883544_1",
+           "player": "",
+           "price": -920,
+           "sid": "0ML87883544_1",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87883544_3",
+           "player": "",
+           "price": 650,
+           "sid": "0ML87883544_3",
+           "side": "South Carolina Gamecocks"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/south-carolina-%40-lsu-36489646",
+         "event_sid": "36489646",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638060959&selectionId=352409",
+           "player": "",
+           "price": -900,
+           "sid": "352409",
+           "side": "LSU Tigers"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638060959&selectionId=705560",
+           "player": "",
+           "price": 610,
+           "sid": "705560",
+           "side": "South Carolina Gamecocks"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T20:30:00Z",
+       "home": "LSU Tigers"
+      },
+      "f46cf046471187472bcfddb6cfd70b0b": {
+       "away": "Saint Peter's Peacocks",
+       "books": {
+        "ballybet": {
+         "event_link": "https://play.ballybet.com/sports#event/1028846254",
+         "event_sid": "1028846254",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -182,
+           "sid": "4477328014",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 148,
+           "sid": "4477328015",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "betmgm": {
+         "event_link": "https://sports.{state}.betmgm.com/en/sports/events/saint-peter's-at-quinnipiac-20221468",
+         "event_sid": "20221468",
+         "last_update": "2027-01-01T16:33:20Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221468-1590075796-2381739142&type=Single",
+           "player": "",
+           "price": -170,
+           "sid": "2381739142",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": "https://sports.{state}.betmgm.com/en/sports?options=20221468-1590075796-2381739141&type=Single",
+           "player": "",
+           "price": 140,
+           "sid": "2381739141",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "betonlineag": {
+         "event_link": "https://sports.betonline.ag/sportsbook/basketball/ncaa/game/491216358",
+         "event_sid": "491216358",
+         "last_update": "2027-01-01T16:33:55Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -170,
+           "sid": null,
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 149,
+           "sid": null,
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "betparx": {
+         "event_link": "https://{state}.betparx.com/kambi#event/1028846254",
+         "event_sid": "1028846254",
+         "last_update": "2027-01-01T16:33:33Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -182,
+           "sid": "4477328014",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 148,
+           "sid": "4477328015",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "betrivers": {
+         "event_link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846254",
+         "event_sid": "1028846254",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846254?coupon={pickType}|4477328014|{wagerAmount}",
+           "player": "",
+           "price": -186,
+           "sid": "4477328014",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": "https://{state}.betrivers.com/?page=sportsbook#event/1028846254?coupon={pickType}|4477328015|{wagerAmount}",
+           "player": "",
+           "price": 148,
+           "sid": "4477328015",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "bovada": {
+         "event_link": "https://www.bovada.lv/sports/basketball/college-basketball/st-peter-s-quinnipiac-202701011400",
+         "event_sid": "35596806",
+         "last_update": "2027-01-01T16:33:37Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": -165,
+           "sid": "2525969039",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": null,
+           "player": "",
+           "price": 140,
+           "sid": "2525969038",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "draftkings": {
+         "event_link": "https://sportsbook.draftkings.com/event/35277671",
+         "event_sid": "35277671",
+         "last_update": "2027-01-01T16:33:21Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873701_1",
+           "player": "",
+           "price": -178,
+           "sid": "0ML87873701_1",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.draftkings.com/?outcomes=0ML87873701_3",
+           "player": "",
+           "price": 147,
+           "sid": "0ML87873701_3",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "espnbet": {
+         "event_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ffa4def3-3ec0-4d7b-b9dc-17caca8b4b25",
+         "event_sid": "ffa4def3-3ec0-4d7b-b9dc-17caca8b4b25",
+         "last_update": "2027-01-01T16:33:07Z",
+         "market_link": "https://sportsbook.thescore.bet/sport/basketball/organization/united-states/competition/ncaab/event/ffa4def3-3ec0-4d7b-b9dc-17caca8b4b25/section/lines",
+         "market_sid": "2322e34c-7fd8-4bbe-b5ad-93a8f4d4acf0",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=f8926baf-2464-45b8-87f8-0829d64f32ac&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": -170,
+           "sid": "f8926baf-2464-45b8-87f8-0829d64f32ac",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.thescore.bet/?market_selection_id[0]=9990acc5-a876-4383-9a2a-9cdeeb98dd0f&odds_numerator[0]=2&odds_denominator[0]=1",
+           "player": "",
+           "price": 145,
+           "sid": "9990acc5-a876-4383-9a2a-9cdeeb98dd0f",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/saint-peter%27s-%40-quinnipiac-36487997",
+         "event_sid": "36487997",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929546&selectionId=4571309",
+           "player": "",
+           "price": -160,
+           "sid": "4571309",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.637929546&selectionId=41651977",
+           "player": "",
+           "price": 134,
+           "sid": "41651977",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        },
+        "hardrockbet": {
+         "event_link": "https://app.hardrock.bet/home/competition/ncaam/959867419288011144",
+         "event_sid": "959867419288011144",
+         "last_update": "2027-01-01T16:33:14Z",
+         "market_link": null,
+         "market_sid": "8958853623360651669",
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/6542672423276380565",
+           "player": "",
+           "price": -180,
+           "sid": "6542672423276380565",
+           "side": "Quinnipiac Bobcats"
+          },
+          {
+           "line": null,
+           "link": "https://app.hardrock.bet/?deep_link_value=betslip/953705285709595029",
+           "player": "",
+           "price": 150,
+           "sid": "953705285709595029",
+           "side": "Saint Peter's Peacocks"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-01T19:00:00Z",
+       "home": "Quinnipiac Bobcats"
+      },
+      "f5c7e1f73ed8fccc4d8db8bc92a8c0e3": {
+       "away": "Alabama Crimson Tide",
+       "books": {
+        "fanduel": {
+         "event_link": "https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/alabama-%40-mississippi-state-36489627",
+         "event_sid": "36489627",
+         "last_update": "2027-01-01T16:33:47Z",
+         "market_link": null,
+         "market_sid": null,
+         "outcomes": [
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638059615&selectionId=332212",
+           "player": "",
+           "price": -122,
+           "sid": "332212",
+           "side": "Alabama Crimson Tide"
+          },
+          {
+           "line": null,
+           "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.638059615&selectionId=332211",
+           "player": "",
+           "price": 104,
+           "sid": "332211",
+           "side": "Mississippi St Bulldogs"
+          }
+         ]
+        }
+       },
+       "commence_time": "2027-01-02T23:00:00Z",
+       "home": "Mississippi St Bulldogs"
+      }
+     },
+     "fetched_at": "2027-01-01T16:34:00Z",
+     "kind": "lock",
+     "minutes_to_tip": 446.0,
+     "raw": "raw/2027-01-01/slate-h2h-lock-20270101T163400639710Z.json",
+     "rev": 1
+    }
+   ],
+   "sport": "basketball_ncaab"
+  }
+ },
+ "issues": [],
+ "spent_month": 1,
+ "spent_today": 1,
+ "stop": null,
+ "updated": "2027-01-01T16:34:00Z"
+}
