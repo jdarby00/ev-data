@@ -28,6 +28,7 @@
   "lcheck@2026-12-31T19:20:00Z": "2026-12-31T19:20:01Z",
   "lcheck@2026-12-31T20:05:00Z": "2026-12-31T20:05:01Z",
   "lcheck@2026-12-31T21:20:00Z": "2026-12-31T21:20:03Z",
+  "lcheck@2027-01-01T00:50:00Z": "2027-01-01T00:50:00Z",
   "mscreen_1615": "2026-12-31T21:15:01Z",
   "news_1810": "2026-12-31T23:10:00Z",
   "recheck_1740": "2026-12-31T22:40:00Z",
@@ -157,7 +158,8 @@
   "2027-01-01T00:35:37Z push sharp-links (request): dispatched jdarby00/ev-data ops.yml sharp-links (request) (HTTP 204)",
   "2027-01-01T00:35:37Z push odds: dispatched jdarby00/ev-data ops.yml odds (HTTP 204)",
   "2027-01-01T00:35:37Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2027-01-01T00:48:01Z fclose@2027-01-01T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
+  "2027-01-01T00:48:01Z fclose@2027-01-01T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
+  "2027-01-01T00:50:00Z lcheck@2027-01-01T00:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
@@ -305,5 +307,5 @@
    "fe0910200a": "fe0910200a"
   }
  },
- "watch": "25877e873a05e69b13108256a50ed90e2e7bd3f4"
+ "watch": "a6b14e0c02cd2588370d1b714f614093b32741cf"
 }
