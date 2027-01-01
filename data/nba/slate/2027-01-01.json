@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated_et": "2027-01-01 16:15",
+ "updated_et": "2027-01-01 16:50",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -14,8 +14,8 @@
    "state": "pre",
    "spread_text": "SA -11.5",
    "spread": 11.5,
-   "total": 216.5,
-   "odds_source": "DraftKings",
+   "total": 215.5,
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -29,7 +29,7 @@
    "spread_text": "DET -6.5",
    "spread": -6.5,
    "total": 213.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -43,7 +43,7 @@
    "spread_text": "TOR -9.5",
    "spread": -9.5,
    "total": 217.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -57,7 +57,7 @@
    "spread_text": "PHI -12.5",
    "spread": 12.5,
    "total": 229.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "HOU -13.5",
    "spread": -13.5,
    "total": 219.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   },
   {
@@ -85,7 +85,7 @@
    "spread_text": "BOS -8.5",
    "spread": 8.5,
    "total": 224.5,
-   "odds_source": "DraftKings",
+   "odds_source": "Draft Kings",
    "season_type": 2
   }
  ],
@@ -485,6 +485,13 @@
   ],
   "Washington Wizards": [
    {
+    "player": "Will Riley",
+    "status": "Out",
+    "detail": "Riley (head) is listed as out for Friday's game against the Spurs.",
+    "type": "out",
+    "updated": "2027-01-01T21:10Z"
+   },
+   {
     "player": "Draymond Green",
     "status": "Out",
     "detail": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
@@ -504,13 +511,6 @@
     "detail": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN.",
     "type": "out",
     "updated": "2026-12-31T23:06Z"
-   },
-   {
-    "player": "Will Riley",
-    "status": "Day-To-Day",
-    "detail": "Riley (head) is listed as questionable for Friday's game against the Spurs.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T21:55Z"
    },
    {
     "player": "Kyshawn George",
@@ -605,6 +605,13 @@
    "player": "Alex Sarr",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2027-01-01 16:50",
+   "team": "Washington Wizards",
+   "player": "Will Riley",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
