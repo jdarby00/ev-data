@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated_et": "2027-01-01 16:50",
+ "updated_et": "2027-01-01 19:40",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -11,7 +11,7 @@
    "home": "WSH",
    "away_name": "San Antonio Spurs",
    "home_name": "Washington Wizards",
-   "state": "pre",
+   "state": "post",
    "spread_text": "SA -11.5",
    "spread": 11.5,
    "total": 215.5,
@@ -29,7 +29,7 @@
    "spread_text": "DET -6.5",
    "spread": -6.5,
    "total": 213.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -42,8 +42,8 @@
    "state": "pre",
    "spread_text": "TOR -9.5",
    "spread": -9.5,
-   "total": 217.5,
-   "odds_source": "Draft Kings",
+   "total": 219.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -54,10 +54,10 @@
    "away_name": "Philadelphia 76ers",
    "home_name": "Milwaukee Bucks",
    "state": "pre",
-   "spread_text": "PHI -12.5",
-   "spread": 12.5,
+   "spread_text": "PHI -11.5",
+   "spread": 11.5,
    "total": 229.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -71,7 +71,7 @@
    "spread_text": "HOU -13.5",
    "spread": -13.5,
    "total": 219.5,
-   "odds_source": "Draft Kings",
+   "odds_source": "DraftKings",
    "season_type": 2
   },
   {
@@ -84,8 +84,8 @@
    "state": "pre",
    "spread_text": "BOS -8.5",
    "spread": 8.5,
-   "total": 224.5,
-   "odds_source": "Draft Kings",
+   "total": 223.5,
+   "odds_source": "DraftKings",
    "season_type": 2
   }
  ],
@@ -115,32 +115,32 @@
   ],
   "Dallas Mavericks": [
    {
+    "player": "Caleb Martin",
+    "status": "Out",
+    "detail": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+    "type": "out",
+    "updated": "2027-01-02T00:05Z"
+   },
+   {
+    "player": "Daniel Gafford",
+    "status": "Out",
+    "detail": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+    "type": "out",
+    "updated": "2027-01-02T00:03Z"
+   },
+   {
+    "player": "Cooper Flagg",
+    "status": "Out",
+    "detail": "Flagg (arm) won't play in Friday's game against Houston.",
+    "type": "out",
+    "updated": "2027-01-01T23:59Z"
+   },
+   {
     "player": "Tobi Lawal",
     "status": "Out",
     "detail": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
     "type": "out",
     "updated": "2026-12-31T22:56Z"
-   },
-   {
-    "player": "Cooper Flagg",
-    "status": "Day-To-Day",
-    "detail": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T22:54Z"
-   },
-   {
-    "player": "Caleb Martin",
-    "status": "Day-To-Day",
-    "detail": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T22:50Z"
-   },
-   {
-    "player": "Daniel Gafford",
-    "status": "Day-To-Day",
-    "detail": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T22:48Z"
    },
    {
     "player": "Kyrie Irving",
@@ -204,17 +204,10 @@
   "Houston Rockets": [
    {
     "player": "Marcus Smart",
-    "status": "Day-To-Day",
-    "detail": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
-    "type": "day-to-day",
-    "updated": "2027-01-01T17:40Z"
-   },
-   {
-    "player": "Tari Eason",
-    "status": "Day-To-Day",
-    "detail": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T22:58Z"
+    "status": "Out",
+    "detail": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+    "type": "out",
+    "updated": "2027-01-02T00:10Z"
    },
    {
     "player": "Julian Phillips",
@@ -257,10 +250,10 @@
   "Milwaukee Bucks": [
    {
     "player": "Ryan Rollins",
-    "status": "Day-To-Day",
-    "detail": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
-    "type": "day-to-day",
-    "updated": "2027-01-01T19:08Z"
+    "status": "Out",
+    "detail": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
+    "type": "out",
+    "updated": "2027-01-01T23:06Z"
    },
    {
     "player": "Kyle Kuzma",
@@ -331,17 +324,17 @@
   "Philadelphia 76ers": [
    {
     "player": "Kentavious Caldwell-Pope",
-    "status": "Day-To-Day",
-    "detail": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T23:10Z"
+    "status": "Out",
+    "detail": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+    "type": "out",
+    "updated": "2027-01-01T23:37Z"
    },
    {
     "player": "VJ Edgecombe",
-    "status": "Day-To-Day",
-    "detail": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T23:08Z"
+    "status": "Out",
+    "detail": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+    "type": "out",
+    "updated": "2027-01-01T23:36Z"
    },
    {
     "player": "Ariel Hukporti",
@@ -398,17 +391,10 @@
   "Toronto Raptors": [
    {
     "player": "Jakob Poeltl",
-    "status": "Day-To-Day",
-    "detail": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T21:19Z"
-   },
-   {
-    "player": "Immanuel Quickley",
-    "status": "Day-To-Day",
-    "detail": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-    "type": "day-to-day",
-    "updated": "2026-12-31T17:52Z"
+    "status": "Out",
+    "detail": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+    "type": "out",
+    "updated": "2027-01-01T22:54Z"
    },
    {
     "player": "Scottie Barnes",
@@ -612,6 +598,76 @@
    "player": "Will Riley",
    "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Dallas Mavericks",
+   "player": "Caleb Martin",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Dallas Mavericks",
+   "player": "Daniel Gafford",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Dallas Mavericks",
+   "player": "Cooper Flagg",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Houston Rockets",
+   "player": "Marcus Smart",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Houston Rockets",
+   "player": "Tari Eason",
+   "from": "Day-To-Day",
+   "to": "removed from report"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Milwaukee Bucks",
+   "player": "Ryan Rollins",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Philadelphia 76ers",
+   "player": "Kentavious Caldwell-Pope",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Philadelphia 76ers",
+   "player": "VJ Edgecombe",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Toronto Raptors",
+   "player": "Jakob Poeltl",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "at_et": "2027-01-01 19:40",
+   "team": "Toronto Raptors",
+   "player": "Immanuel Quickley",
+   "from": "Day-To-Day",
+   "to": "removed from report"
   }
  ]
 }
