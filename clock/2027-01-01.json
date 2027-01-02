@@ -33,6 +33,7 @@
   "lcheck@2027-01-01T20:20:00Z": "2027-01-01T20:20:00Z",
   "lcheck@2027-01-01T21:20:00Z": "2027-01-01T21:20:03Z",
   "lcheck@2027-01-02T00:50:00Z": "2027-01-02T00:50:00Z",
+  "lcheck@2027-01-02T01:50:00Z": "2027-01-02T01:50:00Z",
   "news_1810": "2027-01-01T23:10:00Z",
   "recheck_1740": "2027-01-01T22:40:02Z",
   "recheck_1820": "2027-01-01T23:20:00Z",
@@ -141,11 +142,12 @@
   "2027-01-02T00:48:00Z fclose@2027-01-02T00:48:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
   "2027-01-02T00:50:00Z lcheck@2027-01-02T00:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
   "2027-01-02T00:52:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
-  "2027-01-02T01:18:00Z fclose@2027-01-02T01:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)"
+  "2027-01-02T01:18:00Z fclose@2027-01-02T01:18:00Z: dispatched jdarby00/ev-data ops.yml closes (HTTP 204)",
+  "2027-01-02T01:50:00Z lcheck@2027-01-02T01:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "nba": "2027-01-02T01:15:23Z",
+   "nba": "2027-01-02T01:45:22Z",
    "nhl": "2027-01-01T22:58:26Z",
    "soccer": "2027-01-01T19:59:13Z"
   },
@@ -225,5 +227,5 @@
    "fef3ad564e": "fef3ad564e"
   }
  },
- "watch": "20bed197522194e1e2a9b0e64064fa3ffde7a7a8"
+ "watch": "2afe810d7abe55fbdaf963b5cf5e92cc762706f2"
 }
