@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated_et": "2027-01-01 21:00",
+ "updated_et": "2027-01-01 21:54",
  "source": "ESPN public scoreboard and injuries feeds",
  "injuries_fetched": true,
  "games": [
@@ -81,7 +81,7 @@
    "home": "UTAH",
    "away_name": "Boston Celtics",
    "home_name": "Utah Jazz",
-   "state": "pre",
+   "state": "in",
    "spread_text": "BOS -8.5",
    "spread": 8.5,
    "total": 223.5,
@@ -173,6 +173,13 @@
   ],
   "Detroit Pistons": [
    {
+    "player": "Paul Reed",
+    "status": "Day-To-Day",
+    "detail": "Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+    "type": "day-to-day",
+    "updated": "2027-01-02T02:16Z"
+   },
+   {
     "player": "Ugonna Onyenso",
     "status": "Day-To-Day",
     "detail": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
@@ -218,6 +225,13 @@
    }
   ],
   "LA Clippers": [
+   {
+    "player": "Jalen Pickett",
+    "status": "Day-To-Day",
+    "detail": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+    "type": "day-to-day",
+    "updated": "2027-01-02T02:35Z"
+   },
    {
     "player": "Baba Miller",
     "status": "Out",
@@ -347,10 +361,17 @@
   "San Antonio Spurs": [
    {
     "player": "Julian Champagnie",
-    "status": "Out",
+    "status": "Day-To-Day",
     "detail": "Champagnie is out for Friday's game against the Wizards due to rest.",
-    "type": "out",
-    "updated": "2027-01-01T17:32Z"
+    "type": "day-to-day",
+    "updated": "2027-01-02T02:46Z"
+   },
+   {
+    "player": "Stephon Castle",
+    "status": "Day-To-Day",
+    "detail": "Castle is out for Friday's game against the Wizards due to rest.",
+    "type": "day-to-day",
+    "updated": "2027-01-02T02:45Z"
    },
    {
     "player": "Keldon Johnson",
@@ -358,13 +379,6 @@
     "detail": "Johnson (hamstring) is out for Friday's game against the Wizards.",
     "type": "out",
     "updated": "2027-01-01T17:25Z"
-   },
-   {
-    "player": "Stephon Castle",
-    "status": "Out",
-    "detail": "Castle is out for Friday's game against the Wizards due to rest.",
-    "type": "out",
-    "updated": "2027-01-01T17:23Z"
    },
    {
     "player": "Jayden Quaintance",
@@ -668,6 +682,34 @@
    "player": "Immanuel Quickley",
    "from": "Day-To-Day",
    "to": "removed from report"
+  },
+  {
+   "at_et": "2027-01-01 21:54",
+   "team": "Detroit Pistons",
+   "player": "Paul Reed",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2027-01-01 21:54",
+   "team": "LA Clippers",
+   "player": "Jalen Pickett",
+   "from": "not listed",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2027-01-01 21:54",
+   "team": "San Antonio Spurs",
+   "player": "Julian Champagnie",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "at_et": "2027-01-01 21:54",
+   "team": "San Antonio Spurs",
+   "player": "Stephon Castle",
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }

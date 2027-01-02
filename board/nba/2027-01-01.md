@@ -1,15 +1,11 @@
 # NBA board, 2027-01-01
 
-Slate updated 2027-01-01 21:00 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
+Slate updated 2027-01-01 21:54 ET. Baselines from ESPN box scores. L5 = last 5 games played; Min sd = spread of minutes over the last 10. Status from ESPN's injury feed.
 
 Stat cells: last 5 / season → projected median (10–90% range). Minutes: → projected (10% floor). Projections are minutes x per-minute rates with fitted spreads. Ranges are honest (83-91% of outcomes landed inside the 10-90% band in testing), but the centre does not beat the betting market: on 2,607 closing props (20-26 Oct 2026) the model's Brier score was 0.259 vs the market's 0.248. Use it for minutes, ranges and where to look, never as a win chance on its own. See MODEL.md.
 
 ## Status changes today
 
-- 14:45 Boston Celtics: Devin Carter Day-To-Day → Out
-- 14:45 Boston Celtics: Mitchell Robinson Day-To-Day → Out
-- 14:45 Boston Celtics: Jayson Tatum Day-To-Day → Out
-- 16:15 Washington Wizards: Alex Sarr Day-To-Day → removed from report
 - 16:50 Washington Wizards: Will Riley Day-To-Day → Out
 - 19:40 Dallas Mavericks: Caleb Martin Day-To-Day → Out
 - 19:40 Dallas Mavericks: Daniel Gafford Day-To-Day → Out
@@ -21,10 +17,14 @@ Stat cells: last 5 / season → projected median (10–90% range). Minutes: → 
 - 19:40 Philadelphia 76ers: VJ Edgecombe Day-To-Day → Out
 - 19:40 Toronto Raptors: Jakob Poeltl Day-To-Day → Out
 - 19:40 Toronto Raptors: Immanuel Quickley Day-To-Day → removed from report
+- 21:54 Detroit Pistons: Paul Reed not listed → Day-To-Day
+- 21:54 LA Clippers: Jalen Pickett not listed → Day-To-Day
+- 21:54 San Antonio Spurs: Julian Champagnie Out → Day-To-Day
+- 21:54 San Antonio Spurs: Stephon Castle Out → Day-To-Day
 
 ## SA @ WSH, 17:00 ET
 Line: SA -11.5, total 215.5 (Draft Kings).
-**SA** (back-to-back). Out: Stephon Castle, Julian Champagnie, De'Aaron Fox, Keldon Johnson. Freed minutes: 113.2. Out all season so far (already in the lines): Jayden Quaintance.
+**SA** (back-to-back). Out: De'Aaron Fox, Keldon Johnson. Freed minutes: 52.6. Out all season so far (already in the lines): Jayden Quaintance.
 - Without Keldon Johnson: Carter Bryant min +10.8, pts +5.1, reb +1.7, ast +0.4 (n=12 vs 24)
 - Without De'Aaron Fox: Ja'Kobi Gillespie min +10.2, pts +1.8, reb +0.9, ast +1.5 (n=13 vs 3)
 - Without De'Aaron Fox: Carter Bryant min +7.2, pts +2.9, reb +1.7, ast +0.5 (n=14 vs 22)
@@ -33,10 +33,10 @@ Line: SA -11.5, total 215.5 (Draft Kings).
 | Player | Status | Min L5 (sd) → proj (floor) | Pts | Reb | Ast | 3PM | PRA |
 |---|---|---|---|---|---|---|---|
 | Dylan Harper | – | 32.4 (2) → 29.2 (21.5) | 15.4/18.4 → 15 (7–24) | 5.4/4.9 → 4 (2–8) | 6.4/4.9 → 5 (2–9) | 1.4/1.1 → 1 (0–3) | 25 (13–38) |
-| Stephon Castle | Out | 32 (3) | 17.8/17.9 | 3.2/5 | 8/7 | 2.6/2.4 | – |
+| Stephon Castle | Day-To-Day | 32 (3) → 30.7 (23) | 17.8/17.9 → 18 (9–28) | 3.2/5 → 4 (1–7) | 8/7 → 8 (4–13) | 2.6/2.4 → 2 (0–4) | 30 (17–44) |
 | Victor Wembanyama | – | 32 (4.1) → 30 (22.3) | 29.8/31.6 → 28 (16–41) | 12.6/12.6 → 11 (6–18) | 1.6/2.8 → 2 (1–5) | 1.8/2.2 → 2 (0–4) | 42 (26–60) |
 | Devin Vassell | – | 31.4 (3.8) → 30 (22.3) | 11/12.1 → 12 (5–20) | 5/4 → 4 (2–7) | 3.6/3.1 → 3 (1–5) | 1.6/1.8 → 2 (0–4) | 19 (10–30) |
-| Julian Champagnie | Out | 30.8 (3.6) | 10/10.4 | 5.6/4.9 | 1.8/1.7 | 2.6/2.6 | – |
+| Julian Champagnie | Day-To-Day | 30.8 (3.6) → 29.4 (21.7) | 10/10.4 → 10 (4–17) | 5.6/4.9 → 5 (2–9) | 1.8/1.7 → 1 (0–4) | 2.6/2.6 → 2 (0–5) | 17 (8–28) |
 | De'Aaron Fox | Out | 30.6 (4.4) | 14.2/12.3 | 5.2/4.1 | 7/5.7 | 1.4/0.9 | – |
 | Tobias Harris | – | 23.8 (3.5) → 23.8 (16.2) | 9.8/10.2 → 11 (4–19) | 6.8/6.6 → 5 (2–9) | 1.8/1.7 → 2 (0–4) | 1.2/1.2 → 1 (0–3) | 18 (8–29) |
 | Carter Bryant | – | 21.2 (4.6) → 22 (14.3) | 10.4/5.5 → 8 (2–15) | 3.2/2.6 → 4 (1–7) | 0.8/0.9 → 1 (0–3) | 1.8/1.2 → 1 (0–3) | 13 (5–23) |
@@ -101,7 +101,7 @@ Line: DET -6.5, total 213.5 (DraftKings).
 | Ausar Thompson | – | 27.6 (4.3) → 28.3 (20.6) | 10.2/11.2 → 11 (4–18) | 7.4/8.4 → 7 (3–12) | 6.8/5.8 → 5 (2–9) | 0.2/0 → 0 (0–0) | 23 (12–35) |
 | Kevin Huerter | – | 27 (4.3) → 26.9 (19.2) | 11.6/10.4 → 12 (5–20) | 3/3.1 → 3 (1–6) | 3.6/3.2 → 3 (1–6) | 1.8/1.5 → 2 (0–4) | 18 (9–29) |
 | John Collins | Out | 22.6 (9.1) | 11.4/12.2 | 5.8/5.3 | 1.8/1 | 1.8/1.7 | – |
-| Paul Reed | – | 21.2 (4.6) → 21 (13.3) | 9.4/10.7 → 10 (3–17) | 7.2/6.9 → 6 (3–11) | 1.6/2 → 1 (0–4) | 0.2/0.3 → 0 (0–1) | 18 (8–30) |
+| Paul Reed | Day-To-Day | 21.2 (4.6) → 21 (13.3) | 9.4/10.7 → 10 (3–17) | 7.2/6.9 → 6 (3–11) | 1.6/2 → 1 (0–4) | 0.2/0.3 → 0 (0–1) | 18 (8–30) |
 | Ronald Holland II | – | 18.2 (3.5) → 18.9 (11.2) | 11.6/7.4 → 9 (3–16) | 3.8/3.6 → 4 (1–7) | 0.4/1.5 → 1 (0–2) | 0.6/0.6 → 0 (0–2) | 14 (5–24) |
 | Jalen Duren | – | 17.8 (6.5) → 18.5 (9.7) | 12.2/12.2 → 12 (4–22) | 8/8 → 7 (3–13) | 2/2 → 1 (0–3) | 0.5/0.5 → 0 (0–1) | 21 (8–37) |
 | Ebuka Okorie | – | 16 (2.7) → 15.5 (7.8) | 9/6.9 → 7 (1–14) | 1.2/0.7 → 2 (0–4) | 2.2/1.4 → 1 (0–4) | 0.6/0.4 → 0 (0–2) | 10 (3–20) |
@@ -125,7 +125,7 @@ Line: TOR -9.5, total 219.5 (DraftKings).
 | Keaton Wagler | – | 24.4 (5.1) → 23.5 (15.8) | 13.8/11.8 → 11 (4–19) | 3.6/3.4 → 4 (1–7) | 3/2.5 → 2 (0–5) | 1.8/1.4 → 1 (0–3) | 18 (8–29) |
 | Brook Lopez | – | 24 (4.9) → 23.3 (15.6) | 13/13 → 10 (4–18) | 5.8/5 → 4 (2–8) | 1.4/1.6 → 1 (0–3) | 2.4/1.8 → 2 (0–4) | 16 (7–26) |
 | Gradey Dick | – | 18.6 (4.5) → 17.6 (9.9) | 7.4/6.5 → 7 (1–13) | 3/3.1 → 2 (1–5) | 1.6/1 → 1 (0–3) | 1.2/0.8 → 1 (0–2) | 10 (3–19) |
-| Jalen Pickett | – | 18 (7.9) → 15.2 (5.2) | 6.8/4.4 → 5 (0–11) | 1.8/1.1 → 2 (0–4) | 4.8/2.8 → 3 (0–6) | 1/0.8 → 1 (0–2) | 9 (1–20) |
+| Jalen Pickett | Day-To-Day | 18 (7.9) → 15.2 (5.2) | 6.8/4.4 → 5 (0–11) | 1.8/1.1 → 2 (0–4) | 4.8/2.8 → 3 (0–6) | 1/0.8 → 1 (0–2) | 9 (1–20) |
 | Yanic Konan Niederhauser | – | 15.8 (4.1) → 15.7 (8) | 10.2/7.2 → 7 (2–15) | 5.6/4.6 → 4 (1–9) | 0.6/0.4 → 0 (0–1) | 0.2/0.2 → 0 (0–1) | 13 (4–23) |
 
 **TOR** (1 rest day). Out: Scottie Barnes, Kawhi Leonard, Jakob Poeltl, Trayce Jackson-Davis. Freed minutes: 95.8.
