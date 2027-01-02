@@ -16,14 +16,16 @@
   "2027-01-02T07:35:13Z ops.yml runs: autocard, boosts, closes, espn-screen, lab, ledger-import, market-screen, odds, recheck, record, research, sgo-links, sharp-links, tests (clock/ops.json)",
   "2027-01-02T10:20:00Z box_0520: dispatched jdarby00/ev-data nba.yml (HTTP 204)",
   "2027-01-02T10:50:00Z lcheck@2027-01-02T10:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
-  "2027-01-02T10:53:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2027-01-02T10:53:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2027-01-02T10:54:07Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)"
  ],
  "news": {
   "at": {
-   "soccer": "2027-01-02T10:49:20Z"
+   "soccer": "2027-01-02T10:54:07Z"
   },
+  "fired": "2027-01-02T10:54:07Z",
   "seen": {
-   "b74fef7992": "b74fef7992"
+   "b74fef7992": "5a2d7925b2"
   }
  },
  "watch": "67db2fe505e489cc4fab7f9d07943c69c25f32e2"
