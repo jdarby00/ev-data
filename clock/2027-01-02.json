@@ -2,6 +2,7 @@
  "date": "2027-01-02",
  "done": {
   "box_0520": "2027-01-02T10:20:00Z",
+  "lab_0610": "2027-01-02T11:10:00Z",
   "lcheck@2027-01-02T10:50:00Z": "2027-01-02T10:50:00Z"
  },
  "log": [
@@ -18,11 +19,12 @@
   "2027-01-02T10:50:00Z lcheck@2027-01-02T10:50:00Z: dispatched jdarby00/ev-data ops.yml recheck (late) (HTTP 204)",
   "2027-01-02T10:53:04Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
   "2027-01-02T10:54:07Z news watch: 1 changed; dispatched jdarby00/ev-data ops.yml recheck (news) (HTTP 204)",
-  "2027-01-02T10:56:10Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)"
+  "2027-01-02T10:56:10Z push research: dispatched jdarby00/ev-data ops.yml research (HTTP 204)",
+  "2027-01-02T11:10:00Z lab_0610: dispatched jdarby00/ev-data ops.yml lab (HTTP 204)"
  ],
  "news": {
   "at": {
-   "soccer": "2027-01-02T10:54:07Z"
+   "soccer": "2027-01-02T11:09:22Z"
   },
   "fired": "2027-01-02T10:54:07Z",
   "seen": {
